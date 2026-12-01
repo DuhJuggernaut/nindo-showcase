@@ -1,0 +1,54 @@
+{
+  "updated": "2026-12-01",
+  "news": [
+    {"date": "2026-12-01", "feature": "poison", "text": "Poison: Venom Skin, Mist Slip and Choking Cloud added"},
+    {"date": "2026-12-01", "feature": "poison", "text": "Poison: the first two techniques, and poison that spreads"},
+    {"date": "2026-12-01", "feature": "poison", "text": "New element: Poison"}
+  ],
+  "groups": [
+    {"id": "elements", "name": "Elements", "blurb": "Every character is born with one element. Each element has its own way to fight and eight techniques to learn."}
+  ],
+  "features": [
+    {
+      "id": "poison",
+      "group": "elements",
+      "name": "Poison",
+      "title": "The Blight kit",
+      "colour": "#b26ad8",
+      "status": "Being built",
+      "progress": [2, 5],
+      "intro": "Poison keeps hurting after you stop hitting. Every poison hit leaves a Toxin on the enemy, and each Toxin keeps eating away at their health every second. Stack three and the enemy starts Festering: their healing is cut in half, and the poison starts jumping to anyone standing next to them.",
+      "how": [
+        ["Toxin", "Each poison hit adds one, up to three. Every Toxin hurts the enemy once a second for 6 seconds, and blocking or dodging can't stop it. Hitting them again resets the clock."],
+        ["Festering", "At three Toxin the enemy breaks out in blisters. Healing does half as much, and every second a drop of poison jumps to the nearest enemy within 2 tiles."],
+        ["Teamwork", "With a Dark ally, Shaded enemies take poison damage twice as fast (Nightshade). With a Wind ally, a gust blows the poison into a cloud that poisons everyone nearby (Miasma)."]
+      ],
+      "clips": [
+        {
+          "id": "p1",
+          "file": "clips/p1_toxin_festering_miasma.mp4",
+          "title": "Senbon, Venom Rake and spreading poison",
+          "text": "A poisoned needle hits a training dummy, and its health keeps dropping every second afterwards. A claw swipe poisons two dummies at once; one more needle and the first starts Festering, then passes its poison to the dummy beside it. Then the two team-ups: poison plus Dark speeds the damage up, and poison plus Wind lifts a poison cloud.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "p2",
+          "file": "clips/p2_skin_slip_choke.mp4",
+          "title": "Venom Skin, Mist Slip and Choking Cloud",
+          "text": "Venom Skin covers you in venom for 4 seconds: hits on you hurt less, and whoever punches you gets poisoned. Mist Slip turns you into purple mist for a short dash straight through enemies, poisoning each one you pass. Choking Cloud drops a thick cloud that poisons everyone inside every second, and stops them throwing kunai.",
+          "date": "2026-12-01"
+        }
+      ],
+      "techniques": [
+        ["Viper Senbon", "1", "Throw a poisoned needle up to 8 tiles. Three throws before it needs to recharge."],
+        ["Venom Rake", "1", "A claw swipe in front of you that poisons everyone it hits twice."],
+        ["Venom Skin", "2", "For 4 seconds, hits hurt you less and anyone who hits you up close is poisoned."],
+        ["Mist Slip", "2", "Dash 4 tiles as mist, passing through enemies and poisoning them."],
+        ["Choking Cloud", "3", "A poison cloud 3 tiles wide: enemies inside are poisoned every second and can't throw kunai."],
+        ["Acid Spray", "3", "Coming next: a spray of acid that melts enemies' armour."],
+        ["Blightbloom", "5", "Coming next: a field of poison flowers where poison never wears off."],
+        ["Plague Tide", "6", "Coming next (ultimate): a huge fog around you. Every enemy in it starts Festering at once."]
+      ]
+    }
+  ]
+}

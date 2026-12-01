@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nindo Showcase</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Layout: the game's navy-and-gold; home = news + feature tiles, #<id> = one feature page. All content comes from data.json. */
+:root{
+  --bg:#0b1426; --panel:#121d33; --line:#2b3a57; --fg:#e8ecf4; --muted:#9aa6bd; --gold:#c9a24a;
+  --display:"Cinzel",Georgia,serif; --body:"Source Sans 3",system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--bg);color:var(--fg);font:17px/1.55 var(--body)}
+main{max-width:1000px;margin:0 auto;padding-block:36px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:30px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,5vw,42px)} h2{font-size:22px;color:var(--gold)} h3{font-size:18px}
+p{margin:0;max-width:68ch}
+.muted{color:var(--muted)}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+header{display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--gold);padding-bottom:16px}
+a{color:var(--gold)}
+.news{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.news li{display:flex;gap:14px;align-items:baseline}
+.news time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px;flex:none}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.tile{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);padding:14px 16px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--fg)}
+.tile:hover,.tile:focus-visible{border-color:var(--c)}
+.bar{height:6px;background:var(--line)} .bar i{display:block;height:100%;background:var(--c)}
+.clip{background:var(--panel);border:1px solid var(--line)}
+.clip video{display:block;width:100%;height:auto;background:#000;cursor:zoom-in}
+.clip div{padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.how div{background:var(--panel);border-left:3px solid var(--c);padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+tr:last-child td{border-bottom:0}
+.box{position:fixed;inset:0;background:rgba(3,7,15,.94);display:grid;place-items:center;padding:16px;z-index:20;cursor:zoom-out}
+.box video{max-width:100%;max-height:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+body{margin:0}
+</style>
+
+</head>
+<body>
+<main id="app"><p class="muted">Loading…</p></main>
+<div class="box" id="box" hidden><video id="big" muted loop playsinline autoplay></video></div>
+
+<script>
+const app = document.getElementById('app');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let data = null;
+
+function home() {
+  const groups = data.groups.map(g => {
+    const tiles = data.features.filter(f => f.group === g.id).map(f => {
+      const [d, t] = f.progress;
+      return `<a class="tile" href="#${f.id}" style="--c:${f.colour}">
+        <h3>${esc(f.name)}</h3><span class="muted">${esc(f.title)} · ${esc(f.status)}</span>
+        <div class="bar"><i style="width:${Math.round(d / t * 100)}%"></i></div>
+        <span class="muted">Step ${d} of ${t} done</span></a>`;
+    }).join('');
+    return `<section style="display:flex;flex-direction:column;gap:12px"><h2>${esc(g.name)}</h2><p class="muted">${esc(g.blurb)}</p><div class="tiles">${tiles}</div></section>`;
+  }).join('');
+  const news = data.news.map(n => `<li><time>${esc(n.date)}</time><a href="#${n.feature}">${esc(n.text)}</a></li>`).join('');
+  app.innerHTML = `<header><span class="eyebrow">Nindo: The Village</span><h1>Showcase</h1>
+    <p class="muted">Everything in the game, shown as it plays right now. Updated ${esc(data.updated)}.</p></header>
+    <section style="display:flex;flex-direction:column;gap:12px"><h2>What's new</h2><ul class="news">${news}</ul></section>${groups}`;
+}
+
+function page(f) {
+  const [d, t] = f.progress;
+  const how = f.how.map(([k, v]) => `<div><strong>${esc(k)}</strong><span>${esc(v)}</span></div>`).join('');
+  const clips = f.clips.map(c => `<article class="clip"><video src="${esc(c.file)}" autoplay muted loop playsinline tabindex="0" aria-label="${esc(c.title)}"></video>
+    <div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="muted">${esc(c.date)}</span></div></article>`).join('');
+  const rows = f.techniques.map(([n, r, w]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(r)}</td><td>${esc(w)}</td></tr>`).join('');
+  app.innerHTML = `<header style="--c:${f.colour}"><a href="#" class="eyebrow">← Showcase</a><h1 style="color:${f.colour}">${esc(f.name)}: ${esc(f.title)}</h1>
+    <p>${esc(f.intro)}</p><div class="bar" style="--c:${f.colour};max-width:320px"><i style="width:${Math.round(d / t * 100)}%"></i></div>
+    <span class="muted">${esc(f.status)} · step ${d} of ${t} done</span></header>
+    <section style="display:flex;flex-direction:column;gap:12px;--c:${f.colour}"><h2>How it works</h2><div class="how">${how}</div></section>
+    <section style="display:flex;flex-direction:column;gap:14px"><h2>In the game</h2>${clips}</section>
+    <section style="display:flex;flex-direction:column;gap:12px"><h2>Techniques</h2><div class="tablewrap"><table>
+    <tr><th>Technique</th><th>Rank</th><th>What it does</th></tr>${rows}</table></div></section>`;
+  app.querySelectorAll('.clip video').forEach(v => {
+    const open = () => { big.src = v.src; box.hidden = false; big.play().catch(() => {}); };
+    v.addEventListener('click', open);
+    v.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
+  });
+}
+
+function route() {
+  if (!data) return;
+  const f = data.features.find(x => '#' + x.id === location.hash);
+  f ? page(f) : home();
+  window.scrollTo(0, 0);
+}
+
+const box = document.getElementById('box'), big = document.getElementById('big');
+box.addEventListener('click', () => { box.hidden = true; big.pause(); big.removeAttribute('src'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) box.click(); });
+window.addEventListener('hashchange', route);
+fetch('data.json').then(r => r.json()).then(j => { data = j; route(); })
+  .catch(() => { app.innerHTML = '<p>The showcase data could not load. Refresh the page to try again.</p>'; });
+</script>
+
+</body>
+</html>
