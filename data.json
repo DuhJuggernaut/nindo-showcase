@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-01",
   "news": [
+    {"date": "2026-12-01", "feature": "poison", "text": "Poison: Acid Spray, Blightbloom and the Plague Tide ultimate added. All eight techniques are in"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: Venom Skin, Mist Slip and Choking Cloud added"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: the first two techniques, and poison that spreads"},
     {"date": "2026-12-01", "feature": "poison", "text": "New element: Poison"}
@@ -16,7 +17,7 @@
       "title": "The Blight kit",
       "colour": "#b26ad8",
       "status": "Being built",
-      "progress": [2, 5],
+      "progress": [3, 5],
       "intro": "Poison keeps hurting after you stop hitting. Every poison hit leaves a Toxin on the enemy, and each Toxin keeps eating away at their health every second. Stack three and the enemy starts Festering: their healing is cut in half, and the poison starts jumping to anyone standing next to them.",
       "how": [
         ["Toxin", "Each poison hit adds one, up to three. Every Toxin hurts the enemy once a second for 6 seconds, and blocking or dodging can't stop it. Hitting them again resets the clock."],
@@ -37,6 +38,13 @@
           "title": "Venom Skin, Mist Slip and Choking Cloud",
           "text": "Venom Skin covers you in venom for 4 seconds: hits on you hurt less, and whoever punches you gets poisoned. Mist Slip turns you into purple mist for a short dash straight through enemies, poisoning each one you pass. Choking Cloud drops a thick cloud that poisons everyone inside every second, and stops them throwing kunai.",
           "date": "2026-12-01"
+        },
+        {
+          "id": "p3",
+          "file": "clips/p3_acid_bloom_tide.mp4",
+          "title": "Acid Spray, Blightbloom and Plague Tide",
+          "text": "Acid Spray fans a sheet of acid across two training dummies: both are poisoned and start to melt, and a melting enemy takes more damage from everything for 4 seconds. Blightbloom grows a patch of poison flowers that poisons everyone standing in it every second, and the poison won't wear off while they stay. Then the ultimate, Plague Tide: a purple fog rolls out all around you, and every enemy caught in it starts Festering at once. The dummy just outside the fog is untouched.",
+          "date": "2026-12-01"
         }
       ],
       "techniques": [
@@ -45,9 +53,9 @@
         ["Venom Skin", "2", "For 4 seconds, hits hurt you less and anyone who hits you up close is poisoned."],
         ["Mist Slip", "2", "Dash 4 tiles as mist, passing through enemies and poisoning them."],
         ["Choking Cloud", "3", "A poison cloud 3 tiles wide: enemies inside are poisoned every second and can't throw kunai."],
-        ["Acid Spray", "3", "Coming next: a spray of acid that melts enemies' armour."],
-        ["Blightbloom", "5", "Coming next: a field of poison flowers where poison never wears off."],
-        ["Plague Tide", "6", "Coming next (ultimate): a huge fog around you. Every enemy in it starts Festering at once."]
+        ["Acid Spray", "3", "Spray acid 4 tiles ahead. Everyone it hits is poisoned and starts melting: for 4 seconds they take 15% more damage from everything."],
+        ["Blightbloom", "5", "Grow a patch of poison flowers 4 tiles wide for 8 seconds. Enemies in it are poisoned every second, and their poison won't wear off while they stay."],
+        ["Plague Tide", "6", "Ultimate. A purple fog 8 tiles around you for 6 seconds: every enemy in it is hit and starts Festering at once, and inside the fog poison hurts twice as fast and spreads twice as far."]
       ]
     }
   ]
