@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "fire",
+      "text": "Every element now shows all its weapons imbued: sword, bow, spear, axe, greatsword, glaive and crossbow."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "fire",
       "text": "Every element now also shows a bow and a spear imbued with it."
     },
     {
@@ -3487,6 +3492,34 @@
           "title": "Fire imbued on a spear",
           "text": "Each thrust sends a streak of Fire out past the spear's tip into a training dummy. When it lands, the dummy catches fire.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_axe",
+          "file": "clips/imbue_axe_fire.mp4",
+          "title": "Fire imbued on an axe",
+          "text": "The axe head glows with Fire and each chop leaves a Fire trail into a training dummy. When it lands, the dummy catches fire.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_greatsword",
+          "file": "clips/imbue_greatsword_fire.mp4",
+          "title": "Fire imbued on a greatsword",
+          "text": "The great blade glows with Fire and each heavy overhead swing leaves a wide Fire arc into a training dummy. When it lands, the dummy catches fire.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_glaive",
+          "file": "clips/imbue_glaive_fire.mp4",
+          "title": "Fire imbued on a glaive",
+          "text": "The long glaive glows with Fire and each thrust sends a streak of Fire out past its blade into a training dummy. When it lands, the dummy catches fire.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_crossbow",
+          "file": "clips/imbue_crossbow_fire.mp4",
+          "title": "Fire imbued on a crossbow",
+          "text": "The crossbow glows with Fire, and each bolt trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy catches fire.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -3639,6 +3672,34 @@
           "title": "Water imbued on a spear",
           "text": "Each thrust sends a streak of Water out past the spear's tip into a training dummy. When it lands, the dummy is pushed back and Soaked.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_axe",
+          "file": "clips/imbue_axe_water.mp4",
+          "title": "Water imbued on an axe",
+          "text": "The axe head glows with Water and each chop leaves a Water trail into a training dummy. When it lands, the dummy is pushed back and Soaked.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_greatsword",
+          "file": "clips/imbue_greatsword_water.mp4",
+          "title": "Water imbued on a greatsword",
+          "text": "The great blade glows with Water and each heavy overhead swing leaves a wide Water arc into a training dummy. When it lands, the dummy is pushed back and Soaked.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_glaive",
+          "file": "clips/imbue_glaive_water.mp4",
+          "title": "Water imbued on a glaive",
+          "text": "The long glaive glows with Water and each thrust sends a streak of Water out past its blade into a training dummy. When it lands, the dummy is pushed back and Soaked.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_crossbow",
+          "file": "clips/imbue_crossbow_water.mp4",
+          "title": "Water imbued on a crossbow",
+          "text": "The crossbow glows with Water, and each bolt trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is pushed back and Soaked.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -3786,6 +3847,34 @@
           "file": "clips/imbue_spear_earth.mp4",
           "title": "Earth imbued on a spear",
           "text": "Each thrust sends a streak of Earth out past the spear's tip into a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_axe",
+          "file": "clips/imbue_axe_earth.mp4",
+          "title": "Earth imbued on an axe",
+          "text": "The axe head glows with Earth and each chop leaves a Earth trail into a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_greatsword",
+          "file": "clips/imbue_greatsword_earth.mp4",
+          "title": "Earth imbued on a greatsword",
+          "text": "The great blade glows with Earth and each heavy overhead swing leaves a wide Earth arc into a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_glaive",
+          "file": "clips/imbue_glaive_earth.mp4",
+          "title": "Earth imbued on a glaive",
+          "text": "The long glaive glows with Earth and each thrust sends a streak of Earth out past its blade into a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_crossbow",
+          "file": "clips/imbue_crossbow_earth.mp4",
+          "title": "Earth imbued on a crossbow",
+          "text": "The crossbow glows with Earth, and each bolt trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
           "date": "2026-12-02"
         }
       ],
@@ -3935,6 +4024,34 @@
           "title": "Lightning imbued on a spear",
           "text": "Each thrust sends a streak of Lightning out past the spear's tip into a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_axe",
+          "file": "clips/imbue_axe_lightning.mp4",
+          "title": "Lightning imbued on an axe",
+          "text": "The axe head glows with Lightning and each chop leaves a Lightning trail into a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_greatsword",
+          "file": "clips/imbue_greatsword_lightning.mp4",
+          "title": "Lightning imbued on a greatsword",
+          "text": "The great blade glows with Lightning and each heavy overhead swing leaves a wide Lightning arc into a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_glaive",
+          "file": "clips/imbue_glaive_lightning.mp4",
+          "title": "Lightning imbued on a glaive",
+          "text": "The long glaive glows with Lightning and each thrust sends a streak of Lightning out past its blade into a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_crossbow",
+          "file": "clips/imbue_crossbow_lightning.mp4",
+          "title": "Lightning imbued on a crossbow",
+          "text": "The crossbow glows with Lightning, and each bolt trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4082,6 +4199,34 @@
           "file": "clips/imbue_spear_wind.mp4",
           "title": "Wind imbued on a spear",
           "text": "Each thrust sends a streak of Wind out past the spear's tip into a training dummy. When it lands, the dummy is buffeted by Gust.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_axe",
+          "file": "clips/imbue_axe_wind.mp4",
+          "title": "Wind imbued on an axe",
+          "text": "The axe head glows with Wind and each chop leaves a Wind trail into a training dummy. When it lands, the dummy is buffeted by Gust.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_greatsword",
+          "file": "clips/imbue_greatsword_wind.mp4",
+          "title": "Wind imbued on a greatsword",
+          "text": "The great blade glows with Wind and each heavy overhead swing leaves a wide Wind arc into a training dummy. When it lands, the dummy is buffeted by Gust.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_glaive",
+          "file": "clips/imbue_glaive_wind.mp4",
+          "title": "Wind imbued on a glaive",
+          "text": "The long glaive glows with Wind and each thrust sends a streak of Wind out past its blade into a training dummy. When it lands, the dummy is buffeted by Gust.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_crossbow",
+          "file": "clips/imbue_crossbow_wind.mp4",
+          "title": "Wind imbued on a crossbow",
+          "text": "The crossbow glows with Wind, and each bolt trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is buffeted by Gust.",
           "date": "2026-12-02"
         }
       ],
@@ -4235,6 +4380,34 @@
           "title": "Dark imbued on a spear",
           "text": "Each thrust sends a streak of Dark out past the spear's tip into a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_axe",
+          "file": "clips/imbue_axe_dark.mp4",
+          "title": "Dark imbued on an axe",
+          "text": "The axe head glows with Dark and each chop leaves a Dark trail into a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_greatsword",
+          "file": "clips/imbue_greatsword_dark.mp4",
+          "title": "Dark imbued on a greatsword",
+          "text": "The great blade glows with Dark and each heavy overhead swing leaves a wide Dark arc into a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_glaive",
+          "file": "clips/imbue_glaive_dark.mp4",
+          "title": "Dark imbued on a glaive",
+          "text": "The long glaive glows with Dark and each thrust sends a streak of Dark out past its blade into a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_crossbow",
+          "file": "clips/imbue_crossbow_dark.mp4",
+          "title": "Dark imbued on a crossbow",
+          "text": "The crossbow glows with Dark, and each bolt trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4383,6 +4556,34 @@
           "title": "Poison imbued on a spear",
           "text": "Each thrust sends a streak of Poison out past the spear's tip into a training dummy. When it lands, a Toxin starts ticking on the dummy.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_axe",
+          "file": "clips/imbue_axe_poison.mp4",
+          "title": "Poison imbued on an axe",
+          "text": "The axe head glows with Poison and each chop leaves a Poison trail into a training dummy. When it lands, a Toxin starts ticking on the dummy.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_greatsword",
+          "file": "clips/imbue_greatsword_poison.mp4",
+          "title": "Poison imbued on a greatsword",
+          "text": "The great blade glows with Poison and each heavy overhead swing leaves a wide Poison arc into a training dummy. When it lands, a Toxin starts ticking on the dummy.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_glaive",
+          "file": "clips/imbue_glaive_poison.mp4",
+          "title": "Poison imbued on a glaive",
+          "text": "The long glaive glows with Poison and each thrust sends a streak of Poison out past its blade into a training dummy. When it lands, a Toxin starts ticking on the dummy.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_crossbow",
+          "file": "clips/imbue_crossbow_poison.mp4",
+          "title": "Poison imbued on a crossbow",
+          "text": "The crossbow glows with Poison, and each bolt trails its sparks as it flies 4 tiles to a training dummy. When it lands, a Toxin starts ticking on the dummy.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4530,6 +4731,34 @@
           "file": "clips/imbue_spear_light.mp4",
           "title": "Light imbued on a spear",
           "text": "Each thrust sends a streak of Light out past the spear's tip into a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_axe",
+          "file": "clips/imbue_axe_light.mp4",
+          "title": "Light imbued on an axe",
+          "text": "The axe head glows with Light and each chop leaves a Light trail into a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_greatsword",
+          "file": "clips/imbue_greatsword_light.mp4",
+          "title": "Light imbued on a greatsword",
+          "text": "The great blade glows with Light and each heavy overhead swing leaves a wide Light arc into a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_glaive",
+          "file": "clips/imbue_glaive_light.mp4",
+          "title": "Light imbued on a glaive",
+          "text": "The long glaive glows with Light and each thrust sends a streak of Light out past its blade into a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_crossbow",
+          "file": "clips/imbue_crossbow_light.mp4",
+          "title": "Light imbued on a crossbow",
+          "text": "The crossbow glows with Light, and each bolt trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
           "date": "2026-12-02"
         }
       ],
