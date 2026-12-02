@@ -198,62 +198,62 @@
         [
           "Rending Claws",
           "1",
-          "Lunge in and rake the enemies in front with two claws. Heals you and Wounds them. Cooldown 4 s."
+          "Lunge up to 4 tiles and tear through up to three enemies with two claw strikes. Each hit heals you a little and Wounds them so Bloodtrail can track them."
         ],
         [
           "Savage Mauling",
           "1",
-          "Maul everyone within 2 tiles four times, then bite your target, slowing it. Cooldown 7 s."
+          "Maul everyone within 2 tiles with four quick claw and bite hits, then a final bite on your target that slows it. Each hit heals you a little."
         ],
         [
           "Bloodseeker's Charge",
           "2",
-          "Charge 4 tiles on all fours, tearing through everyone in your path and knocking them aside."
+          "Drop to all fours and charge 4 tiles, tearing through everyone in your path and knocking them aside. Hits 30% harder on badly hurt enemies, slows your target and heals you."
         ],
         [
           "Carving Frenzy",
           "2",
-          "Spin through five claw strikes on everyone around you, then knock them back. You can walk while spinning."
+          "Spin through five claw strikes on everyone within 2 tiles, walking slowly as you go, then a final strike that knocks them back. Badly hurt enemies are thrown 3 tiles. Each hit heals you a little."
         ],
         [
           "Primal Terror",
           "3",
-          "Hunch into a guard that halves the damage you take, then howl to fear everyone within 6 tiles."
+          "Hunch into a guard for up to 3 s and take half damage, walking slowly. Press again to howl and scare every enemy within 6 tiles into running. Every hit you soak makes the fear last longer."
         ],
         [
           "Blood Scent",
           "3",
-          "A low howl that reveals every badly hurt enemy within 12 tiles through walls, and Wounds them."
+          "A low howl that finds every badly hurt enemy within 12 tiles, showing them through walls and on the map for 6 s. You run 30% faster toward them, and your first Art on each heals you more."
         ],
         [
           "Feral Rampage",
           "4",
-          "Dash into a group, maul them six times, each hit harder than the last, then slam the ground."
+          "Dash up to 6 tiles into your enemies, then six bites and claws on everyone within 2 tiles, each harder than the last, and a ground slam out to 7 tiles that slows them all. Heals you."
         ],
         [
           "Packbreaker",
           "4",
-          "Leap up to 8 tiles and crash down on everyone within 5 tiles, gaining a shield for each one hit."
+          "Leap up to 8 tiles and crash down with a clawed slam that pushes everyone within 5 tiles away, knocking down those right under you. Each enemy hit gives you a small shield."
         ],
         [
           "Feast of the Fallen",
           "5",
-          "6 seconds of feeding frenzy: faster claw strikes that heal you, and longer with every kill."
+          "A 6 s feeding frenzy: your punches become claw strikes, come 50% faster, hit harder on badly hurt enemies and heal you. Keep landing hits and you take 15% less damage."
         ],
         [
           "Howl of the Pack",
           "5",
-          "A huge howl that speeds up your partner, slows every enemy within 10 tiles, and gets a fallen partner back up."
+          "A huge howl out to 10 tiles: your partner runs faster and takes less damage, every enemy is slowed and Wounded, and a knocked-out partner nearby gets back up."
         ],
         [
           "Blood Moon Pounce",
           "6",
-          "A huge leap of up to 20 tiles that pins an enemy for six mauls, then throws them 8 tiles."
+          "Crouch, then leap up to 20 tiles and pin the first enemy where you land: six mauls, then a throw of 8 tiles that hits everyone near. Each maul heals you."
         ],
         [
           "Blood Moon Ascendance",
           "6",
-          "Tear free as a towering werewolf for 15 seconds: more health, harder and faster claws, and a howl that fears."
+          "Howl as your body tears apart and become a towering werewolf for 15 s, throwing and scaring everyone near. You have more health, hit 25% harder and faster, heal more, and your punches become huge sweeping claws."
         ]
       ],
       "clips": [
@@ -394,62 +394,62 @@
         [
           "Razorfeather Volley",
           "1",
-          "Fling a fan of five sharpened feathers that slow whoever they hit. Works in the air."
+          "Your spirit wings fling a fan of five sharp feathers 3 tiles ahead. Each one slows whoever it hits. Works in the air, where it hits 10% harder."
         ],
         [
           "Talon Dive",
           "1",
-          "Dive talons-first up to 4 tiles onto a target, stagger it and spring back out of reach."
+          "Hop up on your wings and dive talons-first up to 4 tiles, out of any blade's reach. The enemy where you land is staggered, and you spring 2 tiles back. With nobody there, it's an escape."
         ],
         [
           "Gale Piercer",
           "2",
-          "Fire a spear of air 10 tiles that passes through everyone in a line, extra hard on anyone already down or flying."
+          "Your wings beat once and fire a spear of air 10 tiles. It passes through everyone in its line and slows them, and hits 30% harder on anyone flying, knocked down or held."
         ],
         [
           "Cyclone Sweep",
           "2",
-          "Spin and throw a ring of wind that pushes everyone within 4 tiles away, then run faster."
+          "Spin and throw a ring of wind: everyone within 4 tiles is pushed 2 tiles away, and you run 30% faster for a moment. Works in the air."
         ],
         [
           "Tailwind",
           "3",
-          "A wind current 16 tiles long: your team runs faster along it and your shots fly faster and hit harder."
+          "Send a wind current 16 tiles along your facing for 8 s. You and your allies run 25% faster with it, your shots fly faster and hit 15% harder, and enemy shots against it slow down."
         ],
         [
           "Aerial Reposition",
           "3",
-          "Fly for up to 3 seconds, faster, over walls, water and trees, shooting as you go."
+          "Fly for up to 3 s, 40% faster, over walls, water and trees. You can shoot and use your ranged Arts in the air, but not fight hand to hand. Press again to land."
         ],
         [
           "Storm Talon",
           "4",
-          "Climb high, then drive down onto a target, knocking it down and pushing everyone around away."
+          "Climb high, then drive down onto your target up to 8 tiles away. It's knocked down, and everyone round it takes half and is pushed out. Hits harder on an enemy who can't move."
         ],
         [
           "Wingstorm Barrage",
           "4",
-          "Fly backwards while raining seven feathers and a final gust along your facing."
+          "Fly 4 tiles backwards while firing seven feathers and a wide gust ahead, each one pushing back whoever it hits."
         ],
         [
           "Skyfall Barrage",
           "5",
-          "Hang in the air and rain twelve feathers into a huge ring, hitting anyone who stays inside again and again."
+          "Hang in the air while twelve feathers rain into a huge ring, hitting anyone who stays inside again and again. A final burst of wind slows everyone in it."
         ],
         [
           "Sovereign Winds",
           "5",
-          "A storm of wind wraps you for 8 seconds: faster movement, faster shots, and every ranged hit slows."
+          "A storm of wind wraps you for 8 s: you run faster, your bows and thrown weapons fire 25% faster, your shots fly faster, and every ranged hit slows."
         ],
         [
           "Sky Sovereign's Abduction",
           "6",
-          "Streak along the ground, snatch an enemy in your talons and drop them from the sky, or carry an ally to safety."
+          "Streak up to 20 tiles and snatch the first person in your path. Carry an enemy into the sky and drop it to knock down everyone round where it lands, or carry an ally to safety while they shoot harder. Beasts and bosses are struck instead."
         ],
         [
           "Cataclysmic Dive",
           "6",
-          "Shoot up out of reach, then fall like a spear on a spot up to 20 tiles away, knocking down everyone near."
+          "Shoot up out of reach, pick a spot up to 20 tiles away, and fall on it like a spear: everyone within 20 tiles is struck and pushed back, those within 10 knocked down. Then press again for a short escape flight."
         ]
       ],
       "clips": [
@@ -608,62 +608,62 @@
         [
           "Death's Bite",
           "1",
-          "Lunge and snap spirit jaws on an enemy, staggering it. Biting one that can't move cuts the cooldown."
+          "Lunge up to 5 tiles and snap spirit jaws shut on an enemy, staggering it. Biting an enemy that can't move cuts the cooldown."
         ],
         [
           "Tailbreaker",
           "1",
-          "Sweep a spirit tail round you, knocking enemies sideways and breaking off their attacks."
+          "Sweep a spirit tail round you, pushing everyone within 3 tiles away, breaking off their attacks and slowing them."
         ],
         [
           "Murk Stalker",
           "2",
-          "Drop low into the murk and move 60% faster, almost unseen. Your next hit lands harder and staggers."
+          "Drop into a low crouch and slip forward 60% faster for 2 s, hard to see from more than 5 tiles away. Your next hit lands 30% harder and staggers."
         ],
         [
           "Crushing Jaws",
           "2",
-          "Seize an enemy in front, crush it twice and fling it to your side, into anyone standing there."
+          "Seize an enemy in front in spirit jaws, crush it twice and fling it to your side. If it lands near someone, they're hit too."
         ],
         [
           "Burrow",
           "3",
-          "Sink into murky water and travel under the ground, then erupt with a bite that knocks down everyone near."
+          "Dive under the ground for up to 4 s while a patch of swamp water moves with you on top. Only earth Arts can reach you. Press again to erupt with a bite that knocks down everyone within 4 tiles."
         ],
         [
           "Swamp Veil",
           "3",
-          "Throw swamp mist over an area: enemies inside can barely see, while you see them all."
+          "Throw swamp mist over an area 14 tiles across for 8 s. Anyone inside can barely see, while you and your allies see through it. You move faster inside and your first hit from it lands harder."
         ],
         [
           "Death Roll",
           "4",
-          "Seize an enemy in spirit jaws, roll with it four times, then throw it 6 tiles."
+          "Lunge, seize an enemy in spirit jaws and roll with it four times, then throw it 6 tiles. Those near it take some of each roll."
         ],
         [
           "Swamp Quake",
           "4",
-          "Slam the ground: a heavy blow out to 8 tiles, knocking down those close and slowing the rest."
+          "Slam the ground after a warning ring: a heavy blow out to 8 tiles, knocking down those close and slowing the rest. It drags burrowed enemies up and leaves sucking mud."
         ],
         [
           "Sudden Devour",
           "5",
-          "Vanish into the mist and erupt beneath an enemy up to 10 tiles away, biting and slamming it down."
+          "Vanish into mist and erupt beneath an enemy up to 10 tiles away to bite and slam it down. A ripple warns them first. Hits much harder on a badly hurt enemy."
         ],
         [
           "Predator's Domain",
           "5",
-          "Flood the ground into a swamp where spirit jaws keep erupting under your enemies."
+          "Flood the ground round you into a swamp for 10 s. Jaws keep erupting under enemies inside, while you move faster, see through the mist and can dive underground."
         ],
         [
           "Primeval Maw",
           "6",
-          "Your body becomes one giant gator jaw that lunges 20 tiles, swallows everyone in its path and rolls them."
+          "Become an enormous spirit gator jaw that lunges 20 tiles and swallows everyone in its path, rolls them five times, healing you, then spits them out."
         ],
         [
           "King of the Murk",
           "6",
-          "Dig into the earth as a huge swamp spreads round you, great gators gliding beneath it, then burst up in an ambush."
+          "Dig in as a vast swamp spreads 40 tiles across with great jaws gliding beneath it. Move unseen for 8 s while jaws erupt under your enemies, then burst up in a final ambush."
         ]
       ],
       "clips": [
@@ -766,62 +766,62 @@
         [
           "Rage Fist",
           "1",
-          "Step in with a heavy punch that staggers, and a shockwave bursts round where the fist lands."
+          "Step in up to 5 tiles and drive a heavy punch into the enemy in front, knocking them back. A shockwave bursts 3 tiles round the fist even if the punch misses, pushing everyone away. Bigger as the Behemoth."
         ],
         [
           "Savage Clap",
           "1",
-          "Fling your arms wide and clap: a ring bursts out 4 tiles, staggering everyone and pushing them away."
+          "Fling your arms wide and clap: a ring bursts out 4 tiles, staggering everyone round you and pushing them away. Bigger as the Behemoth."
         ],
         [
           "Rampage",
           "2",
-          "Shoulders down, charge up to 10 tiles through everyone in your path, with a blast where you stop."
+          "Shoulders down, charge up to 10 tiles, knocking everyone in your path aside, then a shockwave where you stop pushes everyone 4 tiles away. A wall stops you."
         ],
         [
           "Bedrock Hurl",
           "2",
-          "Tear a slab out of the ground and smash it down ahead, leaving rubble that slows."
+          "Tear a slab out of the ground and smash it down 3 tiles ahead: everyone there is struck and pushed away, those in the middle knocked down, and the rubble slows anyone on it for 4 s."
         ],
         [
           "Unnatural Regeneration",
           "3",
-          "Flex and heal 30% of your missing health over 6 seconds, moving faster while you do."
+          "Tense and flex: over 6 s you heal 30% of the health you're missing and move 30% faster. Getting hit doesn't stop it."
         ],
         [
           "Unyielding Fury",
           "3",
-          "Beat your chest: take 30% less damage for 5 seconds, and stuns and slows last half as long."
+          "Beat your chest: a shockwave staggers everyone within 4 tiles and pushes them away. For 5 s you take 30% less damage, and stuns, slows and roots on you last half as long."
         ],
         [
           "Mountainfall",
           "4",
-          "Leap up to 8 tiles and crash down with both fists, knocking down everyone within 5 tiles."
+          "Leap up to 8 tiles and crash down with both fists: everyone within 5 tiles is knocked down, and those out to 8 tiles take half."
         ],
         [
           "Rampaging Destruction",
           "4",
-          "Four huge sweeping punches, stepping forward each time, then both fists down in a blast."
+          "Four huge sweeping punches, stepping forward with each, then both fists into the ground: a blast out to 8 tiles knocks everyone down and pushes them away."
         ],
         [
           "Behemoth Impact",
           "5",
-          "Raise both fists and strike the ground: three shockwaves, each wider than the last, knock everyone down."
+          "Raise both fists and strike the ground: three shockwaves roll out to 10, 12 and 14 tiles, knocking everyone down. Being staggered doesn't stop it. Bigger as the Behemoth."
         ],
         [
           "Endless Rampage",
           "5",
-          "Six ground punches, each shockwave harder than the last, the final one knocking everyone down."
+          "Stand and pound the ground six times, each shockwave harder than the last. The last one reaches 14 tiles and knocks everyone down. A stagger stops it."
         ],
         [
           "Behemoth Awakening",
           "6",
-          "Become the awakened Behemoth, 4 tiles tall, with bigger shockwaves and three times the healing."
+          "Become the awakened Behemoth with full Anger: a ring out to 10 tiles pushes everyone back. Until you change back you're 4 tiles tall, your shockwaves reach 6 tiles, you heal three times as fast and hit 15% harder."
         ],
         [
           "Behemoth Roar",
           "6",
-          "A roar that strikes everyone out to 20 tiles, pushes them away and slows them."
+          "Throw your head back and roar: everyone within 20 tiles is struck, pushed away and slowed for 4 s, harder within 10 tiles. As the Behemoth it reaches 25 tiles and the ground erupts round you."
         ]
       ],
       "clips": [
@@ -1008,62 +1008,62 @@
         [
           "Scorchclaw",
           "1",
-          "Step in and tear one burning claw across an enemy, setting it alight. Hitting an enemy standing in your fire spreads it to those around."
+          "Step in and tear a burning claw across an enemy, setting it alight for 3 s. If it's standing in your fire, up to four others near it catch fire too."
         ],
         [
           "Cinderfall",
           "1",
-          "Stamp and break the ground open in fire, with a burning crack running along your aim."
+          "Stamp and break the ground open in fire: everyone within 3 tiles is struck, and the ground burns for 3 s with a burning crack running 4 tiles along your aim."
         ],
         [
           "Dragon's Breath",
           "2",
-          "Pour out a cone of fire for 1.5 seconds, longer and hotter the higher your First Flame."
+          "Breathe a cone of fire for 1.5 s as you walk slowly. It's longer and hotter the higher your First Flame, and sets everyone in it burning. Four hits in a row slow them."
         ],
         [
           "Infernal Rush",
           "2",
-          "Charge up to 6 tiles wrapped in flame, slamming your target back and leaving a burning path."
+          "Charge up to 6 tiles wrapped in flame, shoving people aside and slamming your target back. Your path burns behind you. Started in your own fire, it goes 8 tiles."
         ],
         [
           "Ashen Wings",
           "3",
-          "Wings of fire lift you over walls, water and trees for 2 seconds, then dive down onto the ground below."
+          "Wings of fire lift you over walls, water and trees for up to 2 s, throwing out ash that slows. Press again to dive down onto the ground below, setting it burning."
         ],
         [
           "Basalt Scales",
           "3",
-          "Glowing rock scales shield you for 6 seconds and burn whoever strikes you, then burst."
+          "Glowing rock scales cover you for 6 s: a shield worth 15% of your health, and anyone who hits you up close gets burned. When the shield breaks, the scales burst outward."
         ],
         [
           "Magmaquake",
           "4",
-          "Drive both fists into the ground: a huge blow that knocks down those close, with molten cracks bursting outward."
+          "Drive both fists into the ground: everyone within 8 tiles is struck and pushed away, those close knocked down, and molten cracks burn outward. Bigger with more First Flame. Your burning ground in reach erupts."
         ],
         [
           "Rending Inferno",
           "4",
-          "Four great sweeps of burning claws, stepping forward each time, then a burst of fire."
+          "Four great sweeps of burning claws, stepping forward with each, then a burst of fire all round. Started with half your First Flame or more, nothing can stagger you out of it."
         ],
         [
           "Calderafall",
           "5",
-          "Leap on wings of fire and fall like a dragon up to 10 tiles away, leaving a molten pool that bursts."
+          "Leap on wings of fire and fall like a dragon up to 10 tiles away, knocking down everyone near and leaving a pool of lava that bursts when it cools."
         ],
         [
           "Infernal Devastation",
           "5",
-          "Plant your feet and pour out a river of fire that burns hotter on anyone who stays in it."
+          "Plant your feet and pour out a river of fire for up to 4 s. It burns hotter on anyone who stays in it, and melts those who stay too long so your Arts hit them harder."
         ],
         [
           "The Ancient Wakes",
           "6",
-          "At full First Flame, become the dragon for 15 seconds, bursting out in a charge that leaves the ground burning."
+          "At full First Flame, become the dragon for 15 s, bursting out in a charge that leaves the ground burning. The dragon claws and bites and uses greater versions of your Arts. As it ends, its body erupts."
         ],
         [
           "Extinction Flame",
           "6",
-          "Draw a great breath, then one blast of fire 40 tiles long that leaves the whole cone burning."
+          "Draw a great breath for 1.5 s, then one blast of fire 40 tiles long. Everyone in it burns, and the whole cone stays burning. Anyone already burning takes more."
         ]
       ],
       "clips": [
@@ -1281,62 +1281,62 @@
         [
           "Crushing Fist",
           "1",
-          "Step in with a heavy punch whose shockwave strikes everyone round the fist, staggering them."
+          "Step in and drive a heavy punch into the enemy in front. Its shockwave staggers everyone within 3 tiles of the fist. Gives Force."
         ],
         [
           "Groundbreaker",
           "1",
-          "Stamp the ground: a shockwave rolls out 3 tiles, slowing everyone it passes."
+          "Stamp the ground: a shockwave rolls out 3 tiles, slowing everyone it passes. Gives Force for each enemy hit."
         ],
         [
           "Relentless Charge",
           "2",
-          "Shoulder down and charge up to 10 tiles straight through everyone in your way, harder with more Force."
+          "Shoulder down and charge up to 10 tiles through everyone in your way, knocking them aside. Hits harder with more Force. A wall stops you and staggers you."
         ],
         [
           "Seismic Impact",
           "2",
-          "Leap and crash both fists into the ground, knocking everyone around away."
+          "Leap and crash both fists into the ground, knocking everyone near 2 tiles away. Wider with more Force."
         ],
         [
           "Unstoppable Engine",
           "3",
-          "For 6 seconds Force builds twice as fast, doesn't drop while you move, and slows wear off sooner."
+          "Wind yourself up: for 6 s, Force builds twice as fast and doesn't drop while you move, and slows on you last half as long."
         ],
         [
           "Immovable Object",
           "3",
-          "Plant your feet: take 40% less and nothing can move you for 3 seconds, then release a shockwave."
+          "Plant your feet for up to 3 s: take 40% less damage and nothing can move you. Press again to let go with a shockwave."
         ],
         [
           "Wrecking Ball",
           "4",
-          "A charge that speeds up as it goes and turns toward your aim, knocking everyone away."
+          "A charge that speeds up as it goes and bends toward your aim, knocking everyone away, or down with lots of Force. A wall stops you."
         ],
         [
           "World Shaker",
           "4",
-          "Jump and land on both feet: a shockwave knocks everyone down out to 8 tiles, more with Force."
+          "Jump and land on both feet: everyone within 8 tiles is knocked down and away. Your next blow on anyone near hits harder. Wider with more Force."
         ],
         [
           "Unstoppable Cataclysm",
           "5",
-          "A charge that ends in an explosion when you hit a wall or a boss."
+          "A long charge that shoves everyone aside, then explodes when it ends, hits a wall or meets a boss, knocking everyone down."
         ],
         [
           "Tremor Barrage",
           "5",
-          "Stomp four times, each shockwave wider and harder, the last knocking everyone down."
+          "Stomp four times, each shockwave wider and harder than the last. The last knocks everyone down. Force doesn't drop while you stomp."
         ],
         [
           "The Unstoppable Form",
           "6",
-          "Swell into a towering juggernaut for 15 seconds: no one can target or control you, and every blow is a shockwave."
+          "Swell into the Unstoppable Form for 15 s: no one can lock on to you or stop you, and every blow is a shockwave. At full speed nothing can hurt you."
         ],
         [
           "Continental Collision",
           "6",
-          "Leap up to 20 tiles and land like a falling mountain, knocking down everyone near."
+          "Leap up to 20 tiles, unstoppable in the air, and land like a falling mountain: everyone within 10 tiles is knocked down, and three aftershocks roll out after it."
         ]
       ],
       "clips": [
@@ -1477,62 +1477,62 @@
         [
           "Abyssal Strike",
           "1",
-          "A tentacle sweeps the ground in front of you, slowing enemies and dragging them 2 tiles toward you."
+          "A tentacle sweeps the ground in front of you out to 3 tiles, slowing everyone it hits and dragging them 2 tiles toward you. Each hit heals you."
         ],
         [
           "Wrath of the Deep",
           "1",
-          "A tentacle bursts up at your target and slams down, pushing everyone near it away."
+          "A tentacle bursts up at your target up to 5 tiles away and slams down after a warning, slowing everyone near and pushing them back. It stays for 6 s for your other Arts to use."
         ],
         [
           "Undertow Grasp",
           "2",
-          "Five tentacles burst up in a ring round your target and drag everyone inside toward the middle."
+          "Tentacles burst up in a ring round a spot up to 4 tiles away, dragging everyone in toward the middle. The one in the middle can't move for a moment; the rest are slowed. Every hit heals you."
         ],
         [
           "Crushing Undertow",
           "2",
-          "Every tentacle near you slams at once, and you take less damage for each enemy they hit."
+          "Every tentacle you have nearby slams at once. For 4 s you take less damage for each enemy hit, and the tentacles that slammed stay longer."
         ],
         [
           "Spawn of the Deep",
           "3",
-          "Raise a great tentacle that stands for 15 seconds for your other Arts to command."
+          "Raise a great tentacle up to 6 tiles away that stands for 15 s for your other Arts to command. Holds up to five charges."
         ],
         [
           "Abyssal Reprisal",
           "3",
-          "Plant your feet while guard tentacles coil round you: take 35% less, and strike back at anyone who hits you."
+          "Plant your feet for up to 4 s while tentacles coil round you: take 35% less damage, and anyone who hits you up close is struck back and slowed. When it ends, the tentacles lash out at everyone near."
         ],
         [
           "Leviathan's Embrace",
           "4",
-          "A huge tentacle bursts up under your target, tows it 6 tiles toward you and smashes it down."
+          "A huge tentacle bursts up under an enemy up to 6 tiles away, drags it 6 tiles toward you and smashes it down, hitting everyone near it too."
         ],
         [
           "Tidal Cataclysm",
           "4",
-          "Four huge tentacles sweep across a wide band in front of you, pulling everyone to its middle."
+          "Four huge tentacles sweep one after another across a strip 8 tiles ahead, pulling everyone in and slowing them. Anyone hit three times is knocked down. Every hit heals you."
         ],
         [
           "Judgment of the Abyss",
           "5",
-          "Every tentacle near you leans over and slams down on one area at your target."
+          "Every tentacle within 8 tiles slams down on one area 10 tiles across. Each picks its own enemy, and anyone struck twice can't move for a second. Needs at least one tentacle near."
         ],
         [
           "Abyssal Bulwark",
           "5",
-          "A ring of eight tentacles moves with you for 8 seconds: take 40% less, and anyone crossing it is struck."
+          "A ring of eight tentacles rises round you for 8 s and moves with you. You take 40% less damage and nothing can push you, and any enemy crossing the ring is struck and slowed."
         ],
         [
           "Wrath of the Kraken",
           "6",
-          "Leap up to 20 tiles and crash down, knocking down everyone near while your tentacles slam."
+          "Leap up to 20 tiles and crash down: everyone within 20 tiles is knocked down and pushed away, and all your tentacles slam. Then for 6 s your tentacles strike enemies on their own and heal you more."
         ],
         [
           "Maelstrom of the Abyss",
           "6",
-          "Open a huge whirlpool for 6 seconds that drags every enemy inside toward its centre."
+          "Raise your arms and open a whirlpool 40 tiles across up to 20 tiles away. For 6 s it drags enemies to its centre, slowing and hurting them, then collapses with a huge final blow."
         ]
       ],
       "clips": [
@@ -1645,62 +1645,62 @@
         [
           "Fang Strike",
           "1",
-          "Lunge forward with a strike while your hound springs at the same target."
+          "Lunge up to 5 tiles and strike while your hound springs at the same enemy, copying the blow at half strength. Marks it with Hunter's Scent and pushes it a tile away."
         ],
         [
           "Double Fang Rush",
           "1",
-          "Dash forward with your hound running beside you, striking three times on the way."
+          "Dash 5 tiles with your hound running beside you, striking three times on the way. The hound copies each hit at half strength, and the last pushes the enemy back a tile."
         ],
         [
           "Crossbite",
           "2",
-          "Strike the enemy in front while your hound bites its side: two angles at once."
+          "Strike the enemy in front while your hound bites from the side, staggering it. The bite hits harder if your strike landed too, and a scented enemy can't slip away from it."
         ],
         [
           "Pack Guard",
           "2",
-          "Brace while your hound steps in front of you, takes most of the first hit and bites back."
+          "Brace for up to 2.5 s while your hound stands guard. The next close hit on you is mostly soaked by the two of you, then the hound bites back. Press again to let go."
         ],
         [
           "Twin Formation",
           "3",
-          "Switch formation at once: your hound pounces from the far side, or blinks back to guard you."
+          "Your hound switches formation at once. Predator: it leaps behind your enemy and pulls it 2 tiles toward you. Guardian: it jumps back to your side and softens the next hit. Its copies hit harder for 3 s after."
         ],
         [
           "Guardian's Howl",
           "3",
-          "Your hound howls beside you: take 60% less damage from Arts and elements for 4 seconds."
+          "Your hound howls at your side: for 4 s you take 60% less damage from Arts and elements. Weaker enemies within 4 tiles are interrupted and pushed back."
         ],
         [
           "Fang Cyclone",
           "4",
-          "Spin with your hound, striking everyone around you six times while you move."
+          "Spin with your hound for about a second, hitting everyone within 8 tiles six times while you move slowly. The hound copies each hit at half strength."
         ],
         [
           "Hunting Grounds",
           "4",
-          "Point, and your hound sprints to the target, knocking aside everyone in its path, and tackles it down."
+          "Your hound sprints up to 8 tiles, knocking aside everyone near its path, and tackles the enemy there to the ground. For 2 s your hits on it land 15% harder."
         ],
         [
           "Beast Fang Barrage",
           "5",
-          "Lay into the enemy in front with your hound: eight blows, then a finisher that launches it."
+          "Lay into the enemy in front with your hound: eight quick blows, each copied by the hound, then a finishing strike that launches it 3 tiles."
         ],
         [
           "Alpha's Command",
           "5",
-          "Send your hound after a scented enemy, seen or not: it runs it down and holds it."
+          "Send your hound after a scented enemy up to 10 tiles away, seen or not. It runs it down and holds it with its bite, while you move 30% faster toward it."
         ],
         [
           "Bloodfang Frenzy",
           "6",
-          "Roar with your hound and fight as a frenzied pack for 12 seconds, harder and faster."
+          "Roar with your hound and fight as a frenzied pack for 12 s: you hit 30% harder and faster and run 20% faster, and your hound bites harder and more often."
         ],
         [
           "Twin Fang Execution",
           "6",
-          "Mark an enemy, rush it while your hound comes from behind, and finish it with a launching blow."
+          "Mark an enemy up to 20 tiles away, then rush it while your hound comes from behind. It's staggered and held while you land a finishing blow that launches it 4 tiles, with a shockwave out to 10 tiles."
         ]
       ],
       "clips": [
@@ -1852,62 +1852,62 @@
         [
           "Serpent Fang",
           "1",
-          "A serpent darts out of your arm and bites the first enemy in a line, poisoning it. A quick combo starter."
+          "A serpent darts out of your arm and bites the first enemy within 2 tiles, poisoning it with Serpent Venom and pushing it a tile away. Quick to recover."
         ],
         [
           "Coiling Lash",
           "1",
-          "Your arm becomes a long serpent and whips across a wide arc, biting up to four enemies."
+          "Your arm becomes a long serpent and whips across a wide arc out to 2 tiles, biting up to four enemies. Each is staggered, poisoned and pushed 2 tiles away."
         ],
         [
           "Venom Serpent Barrage",
           "2",
-          "Three snakes shoot from your sleeves and hunt the enemies ahead, poisoning and binding them."
+          "Three snakes shoot from your sleeves and hunt enemies up to 5 tiles ahead. Each bite poisons, and the first on each enemy coils round it so it can't move for a moment."
         ],
         [
           "Constrictor's Embrace",
           "2",
-          "A large serpent bursts out of the ground and wraps round an enemy, binding it."
+          "A ring marks a spot up to 5 tiles away, then a large serpent bursts up and wraps round the enemy there, squeezing twice and poisoning it. It can't move until your next hit breaks it free for extra damage."
         ],
         [
           "Shed Skin",
           "3",
-          "Grow a second skin that soaks up most of the hits you take, then shed it and slip away."
+          "Grow a second skin for up to 6 s that soaks 60% of every hit. Press again to shed it and slip a tile back, free of any hold, throwing the soaked damage away. If time runs out first, it all lands at once."
         ],
         [
           "Saboteur's Bite",
           "3",
-          "A small dark serpent darts along the ground and weakens the enemy with Saboteur's Venom."
+          "A small dark serpent darts along the ground at an enemy up to 5 tiles away. For 8 s it's poisoned, hits 15% softer and heals 30% less."
         ],
         [
           "Buried Predator",
           "4",
-          "Dive into the ground and travel unseen, then erupt with huge snakes around you."
+          "Dive underground for up to 3 s, where nothing can hit you. Press again to erupt: huge snakes burst up within 6 tiles, hitting, poisoning and holding up to five enemies."
         ],
         [
           "Serpent Pit",
           "4",
-          "Open a poisonous pit where snakes keep biting everyone inside, dragging the weakest down."
+          "Open a poison pit 8 tiles round a spot up to 8 tiles away for 3 s. Snakes keep biting everyone inside, poisoning and slowing them, and anyone bitten three times is dragged to the middle and held."
         ],
         [
           "Hidden Fang Execution",
           "5",
-          "A serpent shoots out up to 10 tiles and latches on, and you leap along it for a deep bite."
+          "A serpent shoots from your hand up to 10 tiles and latches onto an enemy; you leap along it and bite deep, knocking it 6 tiles back through anyone in its way. Venom splashes everyone near where it lands."
         ],
         [
           "Venomous Dominion",
           "5",
-          "A massive serpent bursts up and sweeps a huge arc in front of you, crushing up to eight enemies."
+          "A massive serpent sweeps a wide arc 10 tiles in front of you, crushing and poisoning up to eight enemies, then lies along the edge as a wall no one can cross for a moment. Poison mist hangs over the ground after."
         ],
         [
           "True Serpent Form",
           "6",
-          "Burst out of your skin as an enormous serpent for 12 seconds, biting, grabbing and slamming."
+          "Burst out as an enormous serpent for 12 s, throwing everyone near 7 tiles. You have more health, take less damage and move faster; your head bites up to three enemies at a time, and you can grab and crush them."
         ],
         [
           "Eight-Headed Cataclysm",
           "6",
-          "A gigantic eight-headed serpent rises round you, each head striking its own part of a huge ring."
+          "Hands in the ground, a ring 20 tiles round you warns everyone off, then a gigantic eight-headed serpent rises. Each head bites its own part of the ring, then all eight strike the middle, holding and poisoning everyone. A poison cloud stays for 6 s."
         ]
       ],
       "clips": [
@@ -2059,62 +2059,62 @@
         [
           "Glacial Swipe",
           "1",
-          "A huge claw swipe that sends a wave of freezing air across a wide arc."
+          "A huge claw swipe that sends a wave of freezing air across a wide arc in front of you, slowing everyone it hits. Builds a Glacial Shield for each enemy hit."
         ],
         [
           "Frostbite Maul",
           "1",
-          "Lunge, seize an enemy with both hands and bite down, harder if it's already slowed."
+          "Lunge up to 3 tiles, seize an enemy with both hands and bite down, holding it a moment and slowing it. Hits harder if it's already slowed. Builds a Glacial Shield."
         ],
         [
           "Avalanche Charge",
           "2",
-          "Drop to all fours and charge like a bear through anyone in your way, throwing them aside."
+          "Drop to all fours and charge 4 tiles like a bear, throwing aside everyone in your path. The one you drive into at the end is knocked down."
         ],
         [
           "Permafrost Prison",
           "2",
-          "Slam both paws down and raise a ring of ice walls round a spot: nobody gets in or out for 4 seconds."
+          "Slam both paws down and raise a ring of ice walls round a spot up to 4 tiles away. Everyone inside is slowed hard, and nobody gets through for 4 s unless they break a wall."
         ],
         [
           "Predator's Pursuit",
           "3",
-          "Start the hunt: move faster for 10 seconds, and your next hit lands harder and slows longer."
+          "Start the hunt: run 25% faster for 10 s, and your next hit lands 30% harder and slows for longer."
         ],
         [
           "Glacial Hibernation",
           "3",
-          "Brace in ice armour for up to 6 seconds, gaining a big shield and shrugging off crowd control."
+          "Brace in ice armour for up to 6 s: a shield worth 15% of your health, and stuns and slows on you last half as long. You move slower and can't use items or bows. Press again to end it."
         ],
         [
           "Tundra Breaker",
           "4",
-          "Rear up and slam both paws down, knocking down those close and freezing those farther out."
+          "Rear up and slam both paws down: everyone within 3 tiles is knocked down, and a freezing shockwave out to 6 tiles slows and pushes everyone else. A Glacial Shield for each enemy hit."
         ],
         [
           "Whiteout Maelstrom",
           "4",
-          "Four spinning claw swipes in a swirling ice storm round you."
+          "Four spinning claw swipes in an ice storm round you, hitting everyone within 6 tiles while you move slowly. Each hit slows longer, and the last throws everyone 2 tiles."
         ],
         [
           "Glacierfall",
           "5",
-          "Leap over anyone in the way and crash down with both paws up to 10 tiles away."
+          "Leap up to 10 tiles over anyone in the way and crash down with both paws: everyone within 5 tiles is knocked down, and everyone out to 10 is slowed hard."
         ],
         [
           "White Fang Rampage",
           "5",
-          "Six wide claw swipes, the last one twice as hard and knocking everyone down."
+          "Six wide claw swipes, arms alternating, each slowing longer. The last one hits twice as hard and knocks down."
         ],
         [
           "Wrath of the Ancient Bear",
           "6",
-          "Leap and crash down as an enormous ancient polar bear, and stay the bear for 12 seconds."
+          "Leap up to 10 tiles and crash down as an enormous ancient polar bear, knocking down everyone near. For 12 s you are the bear: more health, a freezing aura round you and huge paw swipes. When it ends you heal 25% of your health."
         ],
         [
           "Absolute Zero Dominion",
           "6",
-          "Roar and loose a blizzard 20 tiles round you for 8 seconds that slows everyone trying to leave."
+          "Roar and loose a blizzard 20 tiles round you for 8 s. Everyone inside is slowed while they stay, and slowed again when they try to leave. Each enemy caught adds to your Glacial Shield."
         ]
       ],
       "clips": [
@@ -2241,62 +2241,62 @@
         [
           "Frost Needle",
           "1",
-          "Flick a fast needle of ice. Low damage and quick to fire again and again to build Cold."
+          "Flick a fast needle of ice at the first enemy in its path. Quick to fire again and again to build Cold."
         ],
         [
           "Ice Shard Volley",
           "1",
-          "Three small shards in quick succession, each passing through to an enemy behind."
+          "Three shards of ice in quick succession. Each adds Cold and passes through to an enemy behind."
         ],
         [
           "Glacial Spear",
           "2",
-          "Launch a large spear of ice that shatters the target's Cold, then leaves fresh Cold behind."
+          "Launch a large spear of ice that shatters the enemy's Cold for extra damage, then leaves fresh Cold behind and flies on to one more enemy."
         ],
         [
           "Frostburst",
           "2",
-          "Throw a ball of ice that bursts into sharp fragments, chilling everyone close."
+          "Throw a ball of ice that bursts into sharp fragments, hurting and chilling everyone close by."
         ],
         [
           "Crystal Ice Mirrors",
           "3",
-          "Raise ice mirrors round you that catch your shots and fire them on."
+          "Raise an ice mirror round you with each press, up to six. Weaker shots that hit a mirror fly back at whoever threw them. Each mirror lasts 8 s or three hits."
         ],
         [
           "Mirror Passage",
           "3",
-          "Open an entrance mirror at your feet and an exit up to 5 tiles away, and step through."
+          "Place a mirror at your feet and another up to 5 tiles away. Press again, or step back in, to come out of the far one."
         ],
         [
           "Piercing Glacier",
           "4",
-          "An enormous lance of ice forms over you and pierces everything in a long line."
+          "An enormous lance of ice forms over you, then pierces everything in a long line. The first enemy has its Cold shattered."
         ],
         [
           "Frozen Execution",
           "4",
-          "Ice spikes gather over a target, their shadows warning, then five drive down."
+          "Ice spikes gather over your target, their shadows warning, then five drive down. Each hits harder on an enemy already very Cold."
         ],
         [
           "Endless Blizzard",
           "5",
-          "Channel a huge cone of shards and freezing wind for up to 3 seconds."
+          "Stand and pour out a huge cone of shards and freezing wind for up to 3 s, building Cold fast on everyone in it."
         ],
         [
           "Frost Dragon",
           "5",
-          "Raise a huge dragon of ice and send it surging through everything in its path."
+          "Send a huge dragon of ice surging 14 tiles through everything in its path. It bursts where it ends, and you can move as soon as it's away."
         ],
         [
           "Glacial Ascension",
           "6",
-          "Take a winged form of ice for 15 seconds: faster, with needles ready almost at once."
+          "Take a winged form of ice for 15 s: faster, Frost Needle ready almost at once, your punches throw icicles, and every Art adds extra Cold."
         ],
         [
           "Ice Age",
           "6",
-          "A wave of freezing energy freezes every enemy within 20 tiles solid for 3 seconds."
+          "A ring spreads round you, then a wave of freezing energy freezes every enemy within 20 tiles solid for 3 s. You and your allies are untouched."
         ]
       ],
       "clips": [
@@ -2392,62 +2392,62 @@
         [
           "Breakneck Jab",
           "1",
-          "Burst forward into a fast straight punch that cracks the air and throws the target."
+          "Charge up to 10 tiles into a fast straight punch that throws the enemy. Landing it builds Adrenaline and lets you use it again sooner. Press again to stop the charge early."
         ],
         [
           "Iron Rhythm",
           "1",
-          "Charge in, then a rapid three-punch combination finishing with a heavy body shot."
+          "Charge up to 10 tiles, then three quick punches, each bigger than the last, ending in a heavy body shot that throws the enemy. Builds Adrenaline."
         ],
         [
           "Dragon Step",
           "2",
-          "A rapid advancing step into a heavy punch that drives through the guard and throws the target back."
+          "Charge up to 10 tiles into a heavy straight punch that throws the enemy 3 tiles and hits anyone just behind it too. A straight line, so it can be sidestepped."
         ],
         [
           "Hammerfall Combination",
           "2",
-          "Two body punches, then a hammer fist that drives the target into the ground."
+          "Charge up to 10 tiles, two body punches, then a hammer fist that drives the enemy into the ground. Its shockwave staggers everyone close."
         ],
         [
           "Slipstream",
           "3",
-          "A quick dash that slips round an incoming attack, taking half damage for a moment."
+          "A quick 4-tile dash that slips round an attack, taking half damage. Slipping a hit staggers the attacker, and your next charging Art within 3 s hits 25% harder."
         ],
         [
           "Fighting Spirit",
           "3",
-          "A determined stance that turns stamina into Adrenaline, and a roar that shoves everyone back."
+          "Roar and turn up to half your stamina into Adrenaline, pushing everyone near you back a tile."
         ],
         [
           "Ground Zero",
           "4",
-          "Leap to a spot and slam both gauntlets into the ground."
+          "Leap up to 6 tiles and slam both fists into the ground: those in the middle are staggered and thrown 4 tiles, those further out 2. An aftershock strikes again a moment later."
         ],
         [
           "Whirlwind Barrage",
           "4",
-          "Five spinning strikes round you, a cyclone pulling those nearby in."
+          "Charge up to 10 tiles, then five spinning strikes that pull everyone near you in. The last throws everyone 4 tiles."
         ],
         [
           "Worldbreaker Drive",
           "5",
-          "An explosive charge into a devastating punch that sends the target flying."
+          "Crouch, then charge up to 10 tiles into a punch that sends the enemy flying 6 tiles, shoving aside anyone in your path. A miss leaves you open."
         ],
         [
           "Hundred-Fist Overdrive",
           "5",
-          "Ten rapid jabs, a storm of fists that also hits everyone just in front."
+          "Charge up to 10 tiles, then ten rapid jabs that drive the enemy back, finished by a heavy cross that throws it 5 tiles."
         ],
         [
           "Unbreakable Will",
           "6",
-          "A golden roar, then for 10 seconds nothing can bring you down."
+          "Needs full Adrenaline. A golden roar throws everyone within 5 tiles away, then for 10 s nothing can hurt you, stagger you or move you, and anyone who hits you is thrown back."
         ],
         [
           "King of the Last Stand",
           "6",
-          "Turn the damage you've taken into a shield, then one colossal punch through a huge cone."
+          "Needs full Adrenaline. All the damage you've taken becomes a shield, then you throw a colossal punch that hits everything 20 tiles ahead, hardest down the middle. The more damage you'd taken, the harder it hits."
         ]
       ],
       "clips": [
