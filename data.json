@@ -1,7 +1,8 @@
 {
   "updated": "2026-12-02",
   "news": [
-    {"date": "2026-12-02", "feature": "light", "text": "Coming next: Light, the last element. See the plan and the choices still open"},
+    {"date": "2026-12-02", "feature": "light", "text": "Light's plan is settled: healing on every hit, the blinding Dazzle, and the Dawn ultimate"},
+    {"date": "2026-12-02", "feature": "light", "text": "Coming next: Light, the last element"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison is complete: learn techniques by tracing their glyphs, unlock effects with mastery and Glyph Tablets, and hunt two rare finds"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: three named combos, Rot Bloom, Death Fog and Black Garden"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the cloud, the acid, the flowers and the Plague Tide"},
@@ -105,7 +106,7 @@
       "name": "Light",
       "title": "The Dawn kit",
       "colour": "#f0c060",
-      "status": "Being designed",
+      "status": "Being built",
       "progress": [
         0,
         5
@@ -229,38 +230,6 @@
           "For players who only use Light: enemies are Dazzled at two Radiance, and heals are stronger.",
           "Costs a lot more Life Force."
         ]
-      ],
-      "choices": [
-        {
-          "title": "How Light plays",
-          "pick": "Radiance heals you and your allies and stops enemies hiding, and three of it Dazzles. Light fights and heals at once.",
-          "other": "Light only heals, with nothing to fight with on its own."
-        },
-        {
-          "title": "How hard it hits",
-          "pick": "A little below average, with the healing on top.",
-          "other": "Very weak hits, but healing twice as strong."
-        },
-        {
-          "title": "The ultimate",
-          "pick": "Dawn: a sunrise 8 tiles around you that Dazzles every enemy and heals your team.",
-          "other": "Radiant Form: become living light for 4 seconds, untouchable, healing anyone you pass through."
-        },
-        {
-          "title": "Light on a weapon",
-          "pick": "Each hit adds Radiance and still gives its short dazzle.",
-          "other": "Radiance only, without the dazzle."
-        },
-        {
-          "title": "Team-ups",
-          "pick": "Twilight with Dark and Sunsear with Poison.",
-          "other": "Also a third with Fire, Solar Flare."
-        },
-        {
-          "title": "Colours",
-          "pick": "Warm gold and white with a soft rose-gold dawn glow, so it never looks like ice or lightning.",
-          "other": "Gold and white only."
-        }
       ]
     }
   ]
