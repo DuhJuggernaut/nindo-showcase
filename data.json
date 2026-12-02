@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "dark",
+      "text": "Every element now shows what a weapon imbued with it looks like, and the Dark blade is easier to see."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "light",
       "text": "Light is complete: earn its effects with mastery and Glyph Tablets, trace its glyphs in gold, and hunt two rare finds. All eight elements are done."
     },
@@ -3456,6 +3461,13 @@
           "title": "Rare finds",
           "text": "Two rare finds wait out in the world. Ashen Shroud, found in ruins, hides you in Kindling Step's smoke until you attack. Sunfire, from a world boss, reveals Branded enemies even through smoke.",
           "date": "2026-12-01"
+        },
+        {
+          "id": "imbue",
+          "file": "clips/imbue_fire.mp4",
+          "title": "Fire imbued on a weapon",
+          "text": "Fire on a blade: the sword glows orange with a red-hot edge, each swing leaves a flaming trail, and the training dummy catches fire and keeps burning after every hit. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -3587,6 +3599,13 @@
           "title": "Earning Water",
           "text": "Water is earned: techniques unlock as your Water mastery grows, and you learn each one by tracing its glyph in blue ink. Then a rare find, Rainmaker's Seal: after a Spring Pool, a light rain follows you and Soaks enemies near you.",
           "date": "2026-12-01"
+        },
+        {
+          "id": "imbue",
+          "file": "clips/imbue_water.mp4",
+          "title": "Water imbued on a weapon",
+          "text": "Water on a blade: the sword turns deep blue and drips, each swing leaves a wave-coloured trail, and every hit pushes the training dummy back and leaves it Soaked. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -3714,6 +3733,13 @@
           "title": "Earning Earth",
           "text": "Earth is earned: techniques unlock with mastery, and you learn each one by tracing its glyph in brown ink. Then two rare finds: Ancestral Stone walls carved with glowing spirals that give you Life Force, and a Mountain Fall of star-seamed Meteor Iron.",
           "date": "2026-12-01"
+        },
+        {
+          "id": "imbue",
+          "file": "clips/imbue_earth.mp4",
+          "title": "Earth imbued on a weapon",
+          "text": "Earth on a blade: the sword turns stone brown with grit falling from it, hits land harder, the training dummy is staggered for longer, and each hit adds Weight. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -3841,6 +3867,13 @@
           "title": "Earning Lightning",
           "text": "Lightning is earned: techniques unlock with mastery, and you learn each one by tracing its glyph in storm-yellow ink. Then a rare find, Storm Glass: every Flash Step leaves a crackling decoy that enemies strike instead of you.",
           "date": "2026-12-01"
+        },
+        {
+          "id": "imbue",
+          "file": "clips/imbue_lightning.mp4",
+          "title": "Lightning imbued on a weapon",
+          "text": "Lightning on a blade: the sword crackles bright yellow and flickers white, and every hit stuns the training dummy for a moment and Charges it. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -3968,6 +4001,13 @@
           "title": "Earning Wind",
           "text": "Wind is earned: techniques unlock with mastery, and you learn each one by tracing its glyph in jade ink. Then two rare finds: a paper kite that lifts your Slipstream over walls, and blue ribbons that wind through your Typhoon.",
           "date": "2026-12-01"
+        },
+        {
+          "id": "imbue",
+          "file": "clips/imbue_wind.mp4",
+          "title": "Wind imbued on a weapon",
+          "text": "Wind on a blade: the sword glows green with little swirls round it, the swing reaches further and sweeps wider, and each hit adds Gust. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4099,6 +4139,13 @@
           "title": "Earning Dark",
           "text": "Dark is earned: techniques unlock with mastery, and you learn each one by tracing its glyph in violet ink. Then two rare finds: a Gatekeeper's Shadow that steps through walls, and a Moonless Pearl that makes every Eclipse step strike.",
           "date": "2026-12-01"
+        },
+        {
+          "id": "imbue",
+          "file": "clips/imbue_dark.mp4",
+          "title": "Dark imbued on a weapon",
+          "text": "Dark on a blade: the sword turns black with a pale lilac rim and shadowy wisps, each swing leaves a black trail with a bright edge, and every hit holds the training dummy down for longer and adds Shade. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4226,6 +4273,13 @@
           "title": "Earning Poison",
           "text": "Poison is earned, not handed out. You start with the senbon and the rake; the rest unlock as your Poison mastery grows, and you learn each one by tracing its glyph stroke by stroke in purple ink. The neater the trace, the better the grade. Some effects come from mastery, others from Glyph Tablets found in the world. Two are rare finds: the Hollow Needle, hidden in ruins, lets one senbon pierce a whole line of enemies; the Bile Pearl, from the Rimecrown Wyrm's hoard, makes the Plague Tide poison a world boss three times as fast.",
           "date": "2026-12-01"
+        },
+        {
+          "id": "imbue",
+          "file": "clips/imbue_poison.mp4",
+          "title": "Poison imbued on a weapon",
+          "text": "Poison on a blade: the sword glows purple, each swing leaves a violet trail, and every hit adds a Toxin that keeps ticking on the training dummy. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4352,6 +4406,13 @@
           "file": "clips/r5_light_earning.mp4",
           "title": "Earning Light: mastery, glyphs and rare finds",
           "text": "Light is now earned like every other element. The Workshop shows which effects your Light mastery has unlocked and which still need more. You learn a technique by tracing its glyph in gold. Then the two rare finds: a Mirror of Day shaft hits a training dummy and bounces on to the nearest one, and a Sunstone Dawn glows with a deeper gold sun.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue",
+          "file": "clips/imbue_light.mp4",
+          "title": "Light imbued on a weapon",
+          "text": "Light on a blade: the sword shines cream and gold with sparkles, every hit stuns the training dummy for a moment and adds Radiance, and hitting it while it shines heals you. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
           "date": "2026-12-02"
         }
       ],
