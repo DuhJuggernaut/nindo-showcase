@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "gatorborn",
+      "text": "New family page: Gatorborn, the Swamp Executioners, who strike when you can't escape"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "dactylborn",
       "text": "New family page: Dactylborn, the Sky Reavers, flying with their pterosaur partners"
     },
@@ -501,6 +506,164 @@
           "title": "Rank 6: Cataclysmic Dive",
           "text": "The user shoots up out of sight, a great swirl of wind marks the ground, and they fall onto it, tearing a huge ring into the ground.",
           "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "gatorborn",
+      "group": "families",
+      "name": "Gatorborn",
+      "title": "The Swamp Executioners",
+      "colour": "#a3b86c",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A Navy family who keep the crocodiles of the mangrove swamps. Gatorborn wait beneath the murk and strike when an enemy can't get away: every enemy that's stunned, knocked down or held takes far more from them, whoever put it there. At the top rank their whole body becomes one giant gator jaw.",
+      "how": [
+        [
+          "Predator's Punishment",
+          "Every hit on an enemy who is stunned, staggered, knocked down, frozen, rooted, held or frightened deals 25% more. An ally's stun sets you up just as well as your own."
+        ],
+        [
+          "The Predator's Mark",
+          "Three amber slits glow on the ground in front of every enemy that can't move, so you can see who is open. A punished hit snaps spirit jaws shut over them."
+        ],
+        [
+          "Under the swamp",
+          "Several Arts let you sink under the ground or into murky water, where only earth Arts can reach you, and come up biting."
+        ],
+        [
+          "The crocodile",
+          "Every Gatorborn starts with a crocodile hatchling that fights at their side and grows with them."
+        ]
+      ],
+      "techniques": [
+        [
+          "Death's Bite",
+          "1",
+          "Lunge and snap spirit jaws on an enemy, staggering it. Biting one that can't move cuts the cooldown."
+        ],
+        [
+          "Tailbreaker",
+          "1",
+          "Sweep a spirit tail round you, knocking enemies sideways and breaking off their attacks."
+        ],
+        [
+          "Murk Stalker",
+          "2",
+          "Drop low into the murk and move 60% faster, almost unseen. Your next hit lands harder and staggers."
+        ],
+        [
+          "Crushing Jaws",
+          "2",
+          "Seize an enemy in front, crush it twice and fling it to your side, into anyone standing there."
+        ],
+        [
+          "Burrow",
+          "3",
+          "Sink into murky water and travel under the ground, then erupt with a bite that knocks down everyone near."
+        ],
+        [
+          "Swamp Veil",
+          "3",
+          "Throw swamp mist over an area: enemies inside can barely see, while you see them all."
+        ],
+        [
+          "Death Roll",
+          "4",
+          "Seize an enemy in spirit jaws, roll with it four times, then throw it 6 tiles."
+        ],
+        [
+          "Swamp Quake",
+          "4",
+          "Slam the ground: a heavy blow out to 8 tiles, knocking down those close and slowing the rest."
+        ],
+        [
+          "Sudden Devour",
+          "5",
+          "Vanish into the mist and erupt beneath an enemy up to 10 tiles away, biting and slamming it down."
+        ],
+        [
+          "Predator's Domain",
+          "5",
+          "Flood the ground into a swamp where spirit jaws keep erupting under your enemies."
+        ],
+        [
+          "Primeval Maw",
+          "6",
+          "Your body becomes one giant gator jaw that lunges 20 tiles, swallows everyone in its path and rolls them."
+        ],
+        [
+          "King of the Murk",
+          "6",
+          "Dig into the earth as a huge swamp spreads round you, great gators gliding beneath it, then burst up in an ambush."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "gator_01",
+          "file": "clips/gator_phase1-predators-mark.mp4",
+          "title": "Predator's Punishment",
+          "text": "The bound dummy has amber slits in front of it, and every punch on it snaps spirit jaws shut. The free dummy gets no jaws until it's knocked down too.",
+          "date": "2026-11-22"
+        },
+        {
+          "id": "gator_r1",
+          "file": "clips/gator_rank1-bite-and-tail.mp4",
+          "title": "Rank 1: Death's Bite and Tailbreaker",
+          "text": "A low lunge with spirit jaws closing on the dummy; the bound ones are bitten harder. Then a spirit tail sweeps round, knocking the dummies aside. All 8 directions.",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "gator_r2",
+          "file": "clips/gator_rank2-stalker-and-jaws.mp4",
+          "title": "Rank 2: Murk Stalker and Crushing Jaws",
+          "text": "A hunched prowl through the murk, almost unseen, into a hard bite. Then spirit jaws crush a dummy twice and fling it into another. All 8 directions.",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "gator_r3",
+          "file": "clips/gator_rank3-burrow-and-veil.mp4",
+          "title": "Rank 3: Burrow and Swamp Veil",
+          "text": "A dive into a patch of black swamp water that glides across the ground, then an eruption with giant jaws. Then a cloud of swamp mist where the enemies show only as dark shapes. All 8 directions.",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "gator_r4",
+          "file": "clips/gator_rank4-roll-and-quake.mp4",
+          "title": "Rank 4: Death Roll and Swamp Quake",
+          "text": "Spirit jaws seize a dummy, roll it round and round and fling it. Then a two-handed slam that knocks down the close dummies and leaves a crater of bubbling mud. All 8 directions.",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "gator_r5",
+          "file": "clips/gator_rank5-devour-and-domain.mp4",
+          "title": "Rank 5: Sudden Devour and Predator's Domain",
+          "text": "A vanish into mist, an amber ripple under a far dummy, then a burst up beside it with huge jaws. Then the ground floods into a black swamp where jaws erupt under every dummy inside.",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "gator_r6",
+          "file": "clips/gator_rank6-maw-and-murk.mp4",
+          "title": "Rank 6: Primeval Maw and King of the Murk",
+          "text": "The body becomes one enormous gator jaw that lunges, swallows two dummies, rolls and spits them out. Then a swamp spreads across the ground with great dark gators gliding beneath it, before the final ambush.",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "gator_o1",
+          "file": "clips/gator_outfit-gator-hood.mp4",
+          "title": "The family gator hood",
+          "text": "A hood made from a gator's head, a spiky gator-scale coat and a necklace of teeth, with open gator jaws on the back. Walking, running and the Arts.",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "gator_o2",
+          "file": "clips/gator_outfit-jaw-lord-skin.mp4",
+          "title": "The Jaw-lord coat (store outfit)",
+          "text": "A gator's head clamped on each shoulder, a sleeveless scale coat and clawed bracers. An outfit for the store, coming later.",
+          "date": "2026-11-23"
         }
       ]
     },
