@@ -38,6 +38,9 @@ table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
 th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
 tr:last-child td{border-bottom:0}
+.choices{display:flex;flex-direction:column;gap:12px}
+.choice{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--c);padding:12px 16px;display:flex;flex-direction:column;gap:6px}
+.pick{color:var(--c);font-weight:700}
 .box{position:fixed;inset:0;background:rgba(3,7,15,.94);display:grid;place-items:center;padding:16px;z-index:20;cursor:zoom-out}
 .box video{max-width:100%;max-height:100%}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -78,13 +81,22 @@ function page(f) {
   const clips = f.clips.map(c => `<article class="clip"><video src="${esc(c.file)}" autoplay muted loop playsinline tabindex="0" aria-label="${esc(c.title)}"></video>
     <div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="muted">${esc(c.date)}</span></div></article>`).join('');
   const rows = f.techniques.map(([n, r, w]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(r)}</td><td>${esc(w)}</td></tr>`).join('');
+  // Optional parts: a feature still being designed has no clips yet, and
+  // may list its effects and the choices still open.
+  const clipsPart = clips || `<p class="muted">Clips appear here as each step is built.</p>`;
+  const effects = (f.effects || []).map(([n, w, c]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(w)}</td><td>${esc(c)}</td></tr>`).join('');
+  const effectsPart = effects ? `<section style="display:flex;flex-direction:column;gap:12px"><h2>Effects</h2><p class="muted">Each technique can take extra effects. Every one is a trade.</p><div class="tablewrap"><table>
+    <tr><th>Effect</th><th>What it does</th><th>The trade</th></tr>${effects}</table></div></section>` : '';
+  const choices = (f.choices || []).map(c => `<div class="choice"><h3>${esc(c.title)}</h3><p><span class="pick">Suggested:</span> ${esc(c.pick)}</p><p class="muted">Or: ${esc(c.other)}</p></div>`).join('');
+  const choicesPart = choices ? `<section style="display:flex;flex-direction:column;gap:12px;--c:${f.colour}"><h2>Still being decided</h2><div class="choices">${choices}</div></section>` : '';
   app.innerHTML = `<header style="--c:${f.colour}"><a href="#" class="eyebrow">← Showcase</a><h1 style="color:${f.colour}">${esc(f.name)}: ${esc(f.title)}</h1>
     <p>${esc(f.intro)}</p><div class="bar" style="--c:${f.colour};max-width:320px"><i style="width:${Math.round(d / t * 100)}%"></i></div>
     <span class="muted">${esc(f.status)} · step ${d} of ${t} done</span></header>
     <section style="display:flex;flex-direction:column;gap:12px;--c:${f.colour}"><h2>How it works</h2><div class="how">${how}</div></section>
-    <section style="display:flex;flex-direction:column;gap:14px"><h2>In the game</h2>${clips}</section>
+    ${choicesPart}
+    <section style="display:flex;flex-direction:column;gap:14px"><h2>In the game</h2>${clipsPart}</section>
     <section style="display:flex;flex-direction:column;gap:12px"><h2>Techniques</h2><div class="tablewrap"><table>
-    <tr><th>Technique</th><th>Rank</th><th>What it does</th></tr>${rows}</table></div></section>`;
+    <tr><th>Technique</th><th>Rank</th><th>What it does</th></tr>${rows}</table></div></section>${effectsPart}`;
   app.querySelectorAll('.clip video').forEach(v => {
     const open = () => { big.src = v.src; box.hidden = false; big.play().catch(() => {}); };
     v.addEventListener('click', open);

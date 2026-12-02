@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "news": [
+    {"date": "2026-12-02", "feature": "light", "text": "Coming next: Light, the last element. See the plan and the choices still open"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison is complete: learn techniques by tracing their glyphs, unlock effects with mastery and Glyph Tablets, and hunt two rare finds"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: three named combos, Rot Bloom, Death Fog and Black Garden"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the cloud, the acid, the flowers and the Plague Tide"},
@@ -96,6 +97,170 @@
         ["Acid Spray", "3", "Spray acid 4 tiles ahead. Everyone it hits is poisoned and starts melting: for 4 seconds they take 15% more damage from everything."],
         ["Blightbloom", "5", "Grow a patch of poison flowers 4 tiles wide for 8 seconds. Enemies in it are poisoned every second, and their poison won't wear off while they stay."],
         ["Plague Tide", "6", "Ultimate. A purple fog 8 tiles around you for 6 seconds: every enemy in it is hit and starts Festering at once, and inside the fog poison hurts twice as fast and spreads twice as far."]
+      ]
+    },
+    {
+      "id": "light",
+      "group": "elements",
+      "name": "Light",
+      "title": "The Dawn kit",
+      "colour": "#f0c060",
+      "status": "Being designed",
+      "progress": [
+        0,
+        5
+      ],
+      "intro": "Light keeps its team standing and blinds whatever threatens it. It isn't a pure healer: it fights, and its hits are what heal. Every light hit leaves Radiance on the enemy, and while it shines, you and your allies heal each time you hit it.",
+      "how": [
+        [
+          "Radiance",
+          "Each light hit adds one, up to three, for 6 seconds. While an enemy shines, you and your allies heal a little every time you hit it, and it can't hide: shadow hiding, stealth and veils stop working on it."
+        ],
+        [
+          "Dazzled",
+          "At three Radiance the enemy stands blinking for 1 second: no attacks, no Arts, no moving. You and allies within 2 tiles heal. A world boss isn't held, but its next special move is delayed."
+        ],
+        [
+          "Teamwork",
+          "With a Dark ally, light and shadow cancel in a blinding flash (Twilight). With a Poison ally, the light burns all the poison out in one hit and heals allies nearby (Sunsear)."
+        ]
+      ],
+      "clips": [],
+      "techniques": [
+        [
+          "Sunshaft",
+          "1",
+          "Throw a shaft of light up to 9 tiles. It leaves Radiance on the first enemy it hits."
+        ],
+        [
+          "Radiant Palm",
+          "1",
+          "A palm of light just in front of you: two Radiance on everyone it hits, and you heal a little of the damage."
+        ],
+        [
+          "Halo Ward",
+          "2",
+          "A ring of light round you and allies within 2 tiles for 4 seconds. It soaks up the next hits."
+        ],
+        [
+          "Sunstride",
+          "2",
+          "Dash 5 tiles as a streak of light, straight through people. Allies you pass through are healed."
+        ],
+        [
+          "Blinding Flare",
+          "3",
+          "A burst of light up to 6 tiles away. Enemies looking at it are Dazzled for 1 second."
+        ],
+        [
+          "Dawnbreak",
+          "3",
+          "A wave of light rolling 4 tiles ahead. It marks enemies and heals allies it passes over."
+        ],
+        [
+          "Sanctuary",
+          "5",
+          "A circle of light 4 tiles wide for 8 seconds. Allies inside heal every second, and enemies inside start to shine."
+        ],
+        [
+          "Dawn",
+          "6",
+          "Ultimate. The sun rises 8 tiles around you for 6 seconds: every enemy is Dazzled at once, and allies inside heal every second."
+        ]
+      ],
+      "effects": [
+        [
+          "Lasting Radiance",
+          "Radiance lasts 9 seconds instead of 6.",
+          "Uses a slot."
+        ],
+        [
+          "Brilliant",
+          "Each hit adds two Radiance.",
+          "Slower to recharge."
+        ],
+        [
+          "Piercing Light",
+          "Gets further through an enemy's guard and block.",
+          "1 tile less reach."
+        ],
+        [
+          "Quickened",
+          "Comes out 40% faster.",
+          "15% less damage."
+        ],
+        [
+          "Warm Light",
+          "Heals 25% more.",
+          "15% less damage."
+        ],
+        [
+          "Wide",
+          "1 tile bigger.",
+          "20% less on each enemy."
+        ],
+        [
+          "Bright Path",
+          "Allies it heals run 20% faster for 2 seconds.",
+          "Costs more Life Force."
+        ],
+        [
+          "Blinding",
+          "Dazzles last 1.5 seconds instead of 1.",
+          "Costs more Life Force."
+        ],
+        [
+          "Revealing",
+          "Enemies it hits can't hide from anyone for 4 seconds.",
+          "Uses a slot."
+        ],
+        [
+          "Shared Light",
+          "Its healing spills over to allies near whoever it heals.",
+          "15% less damage."
+        ],
+        [
+          "Bright Bond",
+          "Team-ups on its Radiance are 30% stronger.",
+          "Uses a slot."
+        ],
+        [
+          "Heart of the Sun",
+          "For players who only use Light: enemies are Dazzled at two Radiance, and heals are stronger.",
+          "Costs a lot more Life Force."
+        ]
+      ],
+      "choices": [
+        {
+          "title": "How Light plays",
+          "pick": "Radiance heals you and your allies and stops enemies hiding, and three of it Dazzles. Light fights and heals at once.",
+          "other": "Light only heals, with nothing to fight with on its own."
+        },
+        {
+          "title": "How hard it hits",
+          "pick": "A little below average, with the healing on top.",
+          "other": "Very weak hits, but healing twice as strong."
+        },
+        {
+          "title": "The ultimate",
+          "pick": "Dawn: a sunrise 8 tiles around you that Dazzles every enemy and heals your team.",
+          "other": "Radiant Form: become living light for 4 seconds, untouchable, healing anyone you pass through."
+        },
+        {
+          "title": "Light on a weapon",
+          "pick": "Each hit adds Radiance and still gives its short dazzle.",
+          "other": "Radiance only, without the dazzle."
+        },
+        {
+          "title": "Team-ups",
+          "pick": "Twilight with Dark and Sunsear with Poison.",
+          "other": "Also a third with Fire, Solar Flare."
+        },
+        {
+          "title": "Colours",
+          "pick": "Warm gold and white with a soft rose-gold dawn glow, so it never looks like ice or lightning.",
+          "other": "Gold and white only."
+        }
       ]
     }
   ]
