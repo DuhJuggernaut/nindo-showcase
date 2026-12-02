@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-02",
   "news": [
+    {"date": "2026-12-02", "feature": "light", "text": "Light: step 1 is in. Radiance heals your team as you fight, and three of it Dazzles"},
     {"date": "2026-12-02", "feature": "light", "text": "Light: work has started on step 1, the shining mark that heals your team, Sunshaft and Radiant Palm"},
     {"date": "2026-12-02", "feature": "light", "text": "Light's plan is settled: healing on every hit, the blinding Dazzle, and the Dawn ultimate"},
     {"date": "2026-12-02", "feature": "light", "text": "Coming next: Light, the last element"},
@@ -107,11 +108,8 @@
       "name": "Light",
       "title": "The Dawn kit",
       "colour": "#f0c060",
-      "status": "Building step 1: Radiance, Sunshaft and Radiant Palm",
-      "progress": [
-        0,
-        5
-      ],
+      "status": "Being built",
+      "progress": [1, 5],
       "intro": "Light keeps its team standing and blinds whatever threatens it. It isn't a pure healer: it fights, and its hits are what heal. Every light hit leaves Radiance on the enemy, and while it shines, you and your allies heal each time you hit it.",
       "how": [
         [
@@ -127,7 +125,15 @@
           "With a Dark ally, light and shadow cancel in a blinding flash (Twilight). With a Poison ally, the light burns all the poison out in one hit and heals allies nearby (Sunsear)."
         ]
       ],
-      "clips": [],
+      "clips": [
+        {
+          "id": "r1",
+          "file": "clips/r1_radiance_dazzle.mp4",
+          "title": "Radiance, Sunshaft and Radiant Palm",
+          "text": "A shaft of light hits a training dummy and leaves it shining. A palm of light fans out across two dummies; one more shaft and the first is Dazzled, blinking under a burst of light. Every hit on a shining enemy heals you a little, so the hurt fighter's health bar creeps back up. Then the two team-ups: light meeting shadow goes off in a blinding flash, and light meeting poison burns all of it out in one hit.",
+          "date": "2026-12-02"
+        }
+      ],
       "techniques": [
         [
           "Sunshaft",
