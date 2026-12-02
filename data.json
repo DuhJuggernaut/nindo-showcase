@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "houndborn",
+      "text": "New family page: Houndborn, the Fang Pack, who fight as one with their hound"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "krakenborn",
       "text": "New family page: Krakenborn, the Abyssal Covenant, who hold the ground with tentacles"
     },
@@ -1567,6 +1572,209 @@
           "title": "The family gripped coat",
           "text": "A coat gripped by tentacles, with the family symbol on the back. Walking, running and the Arts.",
           "date": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "houndborn",
+      "group": "families",
+      "name": "Houndborn",
+      "title": "The Fang Pack",
+      "colour": "#fbbf24",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A World Government family who fight as one with their hound. The hound is never a summon that bites now and then: it is a partner in every fight, copying your attacks, flanking your target or guarding your side, and it grows from a small pup into a hound as big as you.",
+      "how": [
+        [
+          "Fang, the hound",
+          "Every Houndborn starts with a hound pup named Fang (rename it if you like). It copies your strikes and Arts at half your damage, and it grows through its own stages. Knocked out, it gets back up after a while."
+        ],
+        [
+          "Two formations",
+          "In Guardian Formation the hound stays at your hip, protects you and punishes anyone who comes close. In Predator Formation it circles to the far side of your target and pincers it with you. Neither is better; switch as the fight needs."
+        ],
+        [
+          "Hunter's Scent",
+          "Every enemy you or your hound strike is Scent Marked for 30 seconds. You can see it on your map even if it turns invisible or hides, and some Arts hit scented enemies harder."
+        ]
+      ],
+      "techniques": [
+        [
+          "Fang Strike",
+          "1",
+          "Lunge forward with a strike while your hound springs at the same target."
+        ],
+        [
+          "Double Fang Rush",
+          "1",
+          "Dash forward with your hound running beside you, striking three times on the way."
+        ],
+        [
+          "Crossbite",
+          "2",
+          "Strike the enemy in front while your hound bites its side: two angles at once."
+        ],
+        [
+          "Pack Guard",
+          "2",
+          "Brace while your hound steps in front of you, takes most of the first hit and bites back."
+        ],
+        [
+          "Twin Formation",
+          "3",
+          "Switch formation at once: your hound pounces from the far side, or blinks back to guard you."
+        ],
+        [
+          "Guardian's Howl",
+          "3",
+          "Your hound howls beside you: take 60% less damage from Arts and elements for 4 seconds."
+        ],
+        [
+          "Fang Cyclone",
+          "4",
+          "Spin with your hound, striking everyone around you six times while you move."
+        ],
+        [
+          "Hunting Grounds",
+          "4",
+          "Point, and your hound sprints to the target, knocking aside everyone in its path, and tackles it down."
+        ],
+        [
+          "Beast Fang Barrage",
+          "5",
+          "Lay into the enemy in front with your hound: eight blows, then a finisher that launches it."
+        ],
+        [
+          "Alpha's Command",
+          "5",
+          "Send your hound after a scented enemy, seen or not: it runs it down and holds it."
+        ],
+        [
+          "Bloodfang Frenzy",
+          "6",
+          "Roar with your hound and fight as a frenzied pack for 12 seconds, harder and faster."
+        ],
+        [
+          "Twin Fang Execution",
+          "6",
+          "Mark an enemy, rush it while your hound comes from behind, and finish it with a launching blow."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "hound_01",
+          "file": "clips/hound_fang_growth.mp4",
+          "title": "Fang grows up",
+          "text": "Fang grows from a small pup into a young hound, then into a hound as big as its partner.",
+          "date": "2026-11-12"
+        },
+        {
+          "id": "hound_02",
+          "file": "clips/hound_fang_pup.mp4",
+          "title": "Fang in the village",
+          "text": "The pup following its Houndborn around and joining the fight.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_03",
+          "file": "clips/hound_guardian_formation.mp4",
+          "title": "Guardian Formation",
+          "text": "The hound stays at the user's hip and mirrors every move.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_04",
+          "file": "clips/hound_predator_formation.mp4",
+          "title": "Predator Formation",
+          "text": "The hound circles to the far side of the target and attacks from behind it.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r1a",
+          "file": "clips/hound_fang_strike.mp4",
+          "title": "Rank 1: Fang Strike",
+          "text": "A lunge and a strike, the hound springing at the same dummy. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r1b",
+          "file": "clips/hound_double_fang_rush.mp4",
+          "title": "Rank 1: Double Fang Rush",
+          "text": "A dash with the hound running alongside, three strikes on the way. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r2a",
+          "file": "clips/hound_crossbite.mp4",
+          "title": "Rank 2: Crossbite",
+          "text": "A strike from the front while the hound bites from the side. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r2b",
+          "file": "clips/hound_pack_guard.mp4",
+          "title": "Rank 2: Pack Guard",
+          "text": "A brace while the hound steps in, takes the hit and bites back. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r3a",
+          "file": "clips/hound_twin_formation.mp4",
+          "title": "Rank 3: Twin Formation",
+          "text": "The hound switches sides in a flash, pouncing or returning to guard. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r3b",
+          "file": "clips/hound_guardians_howl.mp4",
+          "title": "Rank 3: Guardian's Howl",
+          "text": "The hound howls at its partner's side, shielding them. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r4a",
+          "file": "clips/hound_fang_cyclone.mp4",
+          "title": "Rank 4: Fang Cyclone",
+          "text": "A spinning vortex with the hound, striking every dummy around again and again. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r4b",
+          "file": "clips/hound_hunting_grounds.mp4",
+          "title": "Rank 4: Hunting Grounds",
+          "text": "A point, and the hound sprints out and tackles the target down. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r5a",
+          "file": "clips/hound_beast_fang_barrage.mp4",
+          "title": "Rank 5: Beast Fang Barrage",
+          "text": "A flurry of blows with the hound, then a finisher that launches the dummy. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r5b",
+          "file": "clips/hound_alphas_command.mp4",
+          "title": "Rank 5: Alpha's Command",
+          "text": "The hound is sent after a marked enemy, runs it down and bites. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r6a",
+          "file": "clips/hound_bloodfang_frenzy.mp4",
+          "title": "Rank 6: Bloodfang Frenzy",
+          "text": "A roar together, then partner and hound fight as a frenzied pack. All 8 directions.",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "hound_r6b",
+          "file": "clips/hound_twin_fang_execution.mp4",
+          "title": "Rank 6: Twin Fang Execution",
+          "text": "A rush from the front while the hound comes from behind, then a finishing blow. All 8 directions.",
+          "date": "2026-11-13"
         }
       ]
     },
