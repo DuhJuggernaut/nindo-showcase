@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "fire",
+      "text": "Every element now also shows a bow and a spear imbued with it."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "dark",
       "text": "Every element now shows what a weapon imbued with it looks like, and the Dark blade is easier to see."
     },
@@ -3468,6 +3473,20 @@
           "title": "Fire imbued on a weapon",
           "text": "Fire on a blade: the sword glows orange with a red-hot edge, each swing leaves a flaming trail, and the training dummy catches fire and keeps burning after every hit. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_bow",
+          "file": "clips/imbue_bow_fire.mp4",
+          "title": "Fire imbued on a bow",
+          "text": "The whole bow glows with Fire, and each arrow trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy catches fire.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_spear",
+          "file": "clips/imbue_spear_fire.mp4",
+          "title": "Fire imbued on a spear",
+          "text": "Each thrust sends a streak of Fire out past the spear's tip into a training dummy. When it lands, the dummy catches fire.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -3606,6 +3625,20 @@
           "title": "Water imbued on a weapon",
           "text": "Water on a blade: the sword turns deep blue and drips, each swing leaves a wave-coloured trail, and every hit pushes the training dummy back and leaves it Soaked. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_bow",
+          "file": "clips/imbue_bow_water.mp4",
+          "title": "Water imbued on a bow",
+          "text": "The whole bow glows with Water, and each arrow trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is pushed back and Soaked.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_spear",
+          "file": "clips/imbue_spear_water.mp4",
+          "title": "Water imbued on a spear",
+          "text": "Each thrust sends a streak of Water out past the spear's tip into a training dummy. When it lands, the dummy is pushed back and Soaked.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -3739,6 +3772,20 @@
           "file": "clips/imbue_earth.mp4",
           "title": "Earth imbued on a weapon",
           "text": "Earth on a blade: the sword turns stone brown with grit falling from it, hits land harder, the training dummy is staggered for longer, and each hit adds Weight. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_bow",
+          "file": "clips/imbue_bow_earth.mp4",
+          "title": "Earth imbued on a bow",
+          "text": "The whole bow glows with Earth, and each arrow trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_spear",
+          "file": "clips/imbue_spear_earth.mp4",
+          "title": "Earth imbued on a spear",
+          "text": "Each thrust sends a streak of Earth out past the spear's tip into a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
           "date": "2026-12-02"
         }
       ],
@@ -3874,6 +3921,20 @@
           "title": "Lightning imbued on a weapon",
           "text": "Lightning on a blade: the sword crackles bright yellow and flickers white, and every hit stuns the training dummy for a moment and Charges it. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_bow",
+          "file": "clips/imbue_bow_lightning.mp4",
+          "title": "Lightning imbued on a bow",
+          "text": "The whole bow glows with Lightning, and each arrow trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_spear",
+          "file": "clips/imbue_spear_lightning.mp4",
+          "title": "Lightning imbued on a spear",
+          "text": "Each thrust sends a streak of Lightning out past the spear's tip into a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4007,6 +4068,20 @@
           "file": "clips/imbue_wind.mp4",
           "title": "Wind imbued on a weapon",
           "text": "Wind on a blade: the sword glows green with little swirls round it, the swing reaches further and sweeps wider, and each hit adds Gust. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_bow",
+          "file": "clips/imbue_bow_wind.mp4",
+          "title": "Wind imbued on a bow",
+          "text": "The whole bow glows with Wind, and each arrow trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is buffeted by Gust.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_spear",
+          "file": "clips/imbue_spear_wind.mp4",
+          "title": "Wind imbued on a spear",
+          "text": "Each thrust sends a streak of Wind out past the spear's tip into a training dummy. When it lands, the dummy is buffeted by Gust.",
           "date": "2026-12-02"
         }
       ],
@@ -4146,6 +4221,20 @@
           "title": "Dark imbued on a weapon",
           "text": "Dark on a blade: the sword turns black with a pale lilac rim and shadowy wisps, each swing leaves a black trail with a bright edge, and every hit holds the training dummy down for longer and adds Shade. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_bow",
+          "file": "clips/imbue_bow_dark.mp4",
+          "title": "Dark imbued on a bow",
+          "text": "The whole bow glows with Dark, and each arrow trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_spear",
+          "file": "clips/imbue_spear_dark.mp4",
+          "title": "Dark imbued on a spear",
+          "text": "Each thrust sends a streak of Dark out past the spear's tip into a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4280,6 +4369,20 @@
           "title": "Poison imbued on a weapon",
           "text": "Poison on a blade: the sword glows purple, each swing leaves a violet trail, and every hit adds a Toxin that keeps ticking on the training dummy. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_bow",
+          "file": "clips/imbue_bow_poison.mp4",
+          "title": "Poison imbued on a bow",
+          "text": "The whole bow glows with Poison, and each arrow trails its sparks as it flies 4 tiles to a training dummy. When it lands, a Toxin starts ticking on the dummy.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_spear",
+          "file": "clips/imbue_spear_poison.mp4",
+          "title": "Poison imbued on a spear",
+          "text": "Each thrust sends a streak of Poison out past the spear's tip into a training dummy. When it lands, a Toxin starts ticking on the dummy.",
+          "date": "2026-12-02"
         }
       ],
       "techniques": [
@@ -4413,6 +4516,20 @@
           "file": "clips/imbue_light.mp4",
           "title": "Light imbued on a weapon",
           "text": "Light on a blade: the sword shines cream and gold with sparkles, every hit stuns the training dummy for a moment and adds Radiance, and hitting it while it shines heals you. Imbue a drawn weapon with V; it drains Life Force while it lasts.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_bow",
+          "file": "clips/imbue_bow_light.mp4",
+          "title": "Light imbued on a bow",
+          "text": "The whole bow glows with Light, and each arrow trails its sparks as it flies 4 tiles to a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "imbue_spear",
+          "file": "clips/imbue_spear_light.mp4",
+          "title": "Light imbued on a spear",
+          "text": "Each thrust sends a streak of Light out past the spear's tip into a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
           "date": "2026-12-02"
         }
       ],
