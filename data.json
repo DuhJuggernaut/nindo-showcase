@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "angerborn",
+      "text": "New family page: AngerBorn, the Unbound, and the Behemoth inside them"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "gatorborn",
       "text": "New family page: Gatorborn, the Swamp Executioners, who strike when you can't escape"
     },
@@ -664,6 +669,248 @@
           "title": "The Jaw-lord coat (store outfit)",
           "text": "A gator's head clamped on each shoulder, a sleeveless scale coat and clawed bracers. An outfit for the store, coming later.",
           "date": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "angerborn",
+      "group": "families",
+      "name": "AngerBorn",
+      "title": "The Unbound",
+      "colour": "#4ade80",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "Southern Village brawlers whose wounds only make them angrier. The more an AngerBorn bleeds, the faster they heal and the harder they hit. And something far larger waits under the skin: the Behemoth, a second body with its own health, so an enemy may have to beat the same AngerBorn twice in one fight.",
+      "how": [
+        [
+          "Endless Rage",
+          "You heal all the time, even while being hit, and the lower your health the faster it goes. Every blow you land also hits harder the more hurt you are, up to 35% more."
+        ],
+        [
+          "The Behemoth",
+          "From Rank 4, press R to swell into a giant with a second health bar, the Anger bar. Every punch throws a shockwave and every kick stomps a ring. Blows on the Behemoth come off Anger while your own body heals underneath. Change back whenever you like."
+        ],
+        [
+          "Last Breath of Rage",
+          "A blow that would knock you out turns you into the Behemoth instead for 5 seconds, unhurtable and at full rage. If an ally heals you in time, you live."
+        ],
+        [
+          "Pick your colour",
+          "The Behemoth can wear your own skin tone or green, red, white, gray or blue, and other players see the one you pick."
+        ]
+      ],
+      "techniques": [
+        [
+          "Rage Fist",
+          "1",
+          "Step in with a heavy punch that staggers, and a shockwave bursts round where the fist lands."
+        ],
+        [
+          "Savage Clap",
+          "1",
+          "Fling your arms wide and clap: a ring bursts out 4 tiles, staggering everyone and pushing them away."
+        ],
+        [
+          "Rampage",
+          "2",
+          "Shoulders down, charge up to 10 tiles through everyone in your path, with a blast where you stop."
+        ],
+        [
+          "Bedrock Hurl",
+          "2",
+          "Tear a slab out of the ground and smash it down ahead, leaving rubble that slows."
+        ],
+        [
+          "Unnatural Regeneration",
+          "3",
+          "Flex and heal 30% of your missing health over 6 seconds, moving faster while you do."
+        ],
+        [
+          "Unyielding Fury",
+          "3",
+          "Beat your chest: take 30% less damage for 5 seconds, and stuns and slows last half as long."
+        ],
+        [
+          "Mountainfall",
+          "4",
+          "Leap up to 8 tiles and crash down with both fists, knocking down everyone within 5 tiles."
+        ],
+        [
+          "Rampaging Destruction",
+          "4",
+          "Four huge sweeping punches, stepping forward each time, then both fists down in a blast."
+        ],
+        [
+          "Behemoth Impact",
+          "5",
+          "Raise both fists and strike the ground: three shockwaves, each wider than the last, knock everyone down."
+        ],
+        [
+          "Endless Rampage",
+          "5",
+          "Six ground punches, each shockwave harder than the last, the final one knocking everyone down."
+        ],
+        [
+          "Behemoth Awakening",
+          "6",
+          "Become the awakened Behemoth, 4 tiles tall, with bigger shockwaves and three times the healing."
+        ],
+        [
+          "Behemoth Roar",
+          "6",
+          "A roar that strikes everyone out to 20 tiles, pushes them away and slows them."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "anger_r1a",
+          "file": "clips/anger_rank1-rage-fist.mp4",
+          "title": "Rank 1: Rage Fist",
+          "text": "A heavy haymaker with a shockwave bursting where the fist lands. The last two directions are at low health: a green rim pulses round him, he steams, and the blows hit harder. All 8 directions.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r1b",
+          "file": "clips/anger_rank1-savage-clap.mp4",
+          "title": "Rank 1: Savage Clap",
+          "text": "Arms flung wide, then clapped: a ring bursts out and pushes the near dummies away. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "anger_r2a",
+          "file": "clips/anger_rank2-rampage.mp4",
+          "title": "Rank 2: Rampage",
+          "text": "Shoulders down, a charge through two dummies that are knocked aside, then a ring bursting where he stops. All 8 directions.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r2b",
+          "file": "clips/anger_rank2-bedrock-hurl.mp4",
+          "title": "Rank 2: Bedrock Hurl",
+          "text": "A slab torn from the ground, raised overhead and smashed down, leaving rubble behind. All 8 directions.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r3a",
+          "file": "clips/anger_rank3-unnatural-regeneration.mp4",
+          "title": "Rank 3: Unnatural Regeneration",
+          "text": "At low health he tenses and flexes, then green motes and steam rise off him as he heals and runs faster.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "anger_r3b",
+          "file": "clips/anger_rank3-unyielding-fury.mp4",
+          "title": "Rank 3: Unyielding Fury",
+          "text": "A chest beat that staggers the dummy beside him, then a violet rim pulses round him while he shrugs off harm. All 8 directions.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_b1",
+          "file": "clips/anger_behemoth-change.mp4",
+          "title": "The Behemoth: the change",
+          "text": "He roars and swells to three times his size, a ring pushes the dummies away, and the Anger bar lights up. Then he shrinks back.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_b2",
+          "file": "clips/anger_behemoth-blows.mp4",
+          "title": "The Behemoth: punches and stomps",
+          "text": "Every punch throws a shockwave where the fist lands, and a stomp sends a ring all round him.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_b3",
+          "file": "clips/anger_behemoth-breath.mp4",
+          "title": "Last Breath of Rage",
+          "text": "A knockout blow turns him into the Behemoth at once, with five seconds counting down; a heal saves him. Then the Anger bar runs out and the Behemoth breaks, leaving him staggered.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_b4",
+          "file": "clips/anger_behemoth-move.mp4",
+          "title": "The Behemoth runs",
+          "text": "As the Behemoth he always runs, however slowly he's moving.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_b5",
+          "file": "clips/anger_behemoth-arts.mp4",
+          "title": "Every Art as the Behemoth",
+          "text": "The Behemoth's own smash, kneel, roar, clap, charge, hooks and chest beat, on every Art.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r4a",
+          "file": "clips/anger_rank4-mountainfall.mp4",
+          "title": "Rank 4: Mountainfall",
+          "text": "A leap with both fists raised and a crash down that knocks down the dummy at the landing and pushes the next away. The last direction as the Behemoth. All 8 directions.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r4b",
+          "file": "clips/anger_rank4-rampaging-destruction.mp4",
+          "title": "Rank 4: Rampaging Destruction",
+          "text": "Four wide sweeping punches, stepping forward each time, then both fists into the ground. All 8 directions.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r5a",
+          "file": "clips/anger_rank5-behemoth-impact.mp4",
+          "title": "Rank 5: Behemoth Impact",
+          "text": "Both arms up, then down on one knee in a cracked crater as three rings go out one after another, knocking the dummies down.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r5b",
+          "file": "clips/anger_rank5-endless-rampage.mp4",
+          "title": "Rank 5: Endless Rampage",
+          "text": "Six ground punches with alternating fists, each ring cracking the ground further, the last one knocking everything down.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r6a",
+          "file": "clips/anger_rank6-behemoth-awakening.mp4",
+          "title": "Rank 6: Behemoth Awakening",
+          "text": "He rises and swells to four times his size behind a plume of dust, steaming and glowing, leaving cracked footprints and throwing huge waves.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_r6b",
+          "file": "clips/anger_rank6-behemoth-roar.mp4",
+          "title": "Rank 6: Behemoth Roar",
+          "text": "Head thrown back, a pressure wave rolls out and slows every dummy it strikes. As the Behemoth, rock spikes erupt round him too.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_o1",
+          "file": "clips/anger_outfit-shredded-brute-moves.mp4",
+          "title": "The family outfit: the shredded brute",
+          "text": "Bare chest, a rope belt, trousers torn into strips and iron cuffs with broken chains. Walking and running.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_o2",
+          "file": "clips/anger_outfit-shredded-brute-arts.mp4",
+          "title": "The shredded brute: the Arts",
+          "text": "Every Art in the family outfit.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_o3",
+          "file": "clips/anger_skin-burst-shirt-arts.mp4",
+          "title": "The burst shirt (store outfit)",
+          "text": "A violet work shirt split open with the sleeves torn off. An outfit for the store, coming later.",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "anger_o4",
+          "file": "clips/anger_skin-arena-harness-arts.mp4",
+          "title": "The arena harness (store outfit)",
+          "text": "Leather straps, a cracked iron shoulder plate and a war-kilt. An outfit for the store, coming later.",
+          "date": "2026-11-27"
         }
       ]
     },
