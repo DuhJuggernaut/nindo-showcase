@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "light",
+      "text": "Light: unique effects for Sunshaft, Radiant Palm, Halo Ward and Sunstride."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
       "text": "Light: its twelve Art effects are in the Technique Workshop."
     },
     {
@@ -4304,6 +4309,13 @@
           "file": "clips/r4a_light_effects.mp4",
           "title": "Light's Art effects",
           "text": "The Technique Workshop now takes Light: each technique gets effects to fit, every one a trade. Then a few in action on training dummies: a Brilliant shaft leaves two Radiance at once, a Blinding flare keeps its target Dazzled half a second longer, a Shared Light palm heals the fighter and spills onto the allies beside them, a Revealing shaft marks its target so it can't hide, and Heart of the Sun Dazzles at two Radiance instead of three.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "r4b",
+          "file": "clips/r4b_light_uniques.mp4",
+          "title": "Uniques: Sunshaft, Radiant Palm, Halo Ward, Sunstride",
+          "text": "Each technique now has two unique effects to choose from. A Prism Shaft splits into three on impact and lights up the dummies behind, straight ahead and on the diagonal. A Searing Palm Dazzles at once. A Mending Palm sends its healing to the two hurt allies beside the fighter. A Reflecting Halo throws Radiance back at whoever strikes it. Last, a Long Stride crosses 7 tiles and a Shining Trail stays on the ground, healing an ally who walks across it.",
           "date": "2026-12-02"
         }
       ],
