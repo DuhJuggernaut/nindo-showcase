@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-02",
   "news": [
+    {"date": "2026-12-02", "feature": "light", "text": "Light: work has started on step 1, the shining mark that heals your team, Sunshaft and Radiant Palm"},
     {"date": "2026-12-02", "feature": "light", "text": "Light's plan is settled: healing on every hit, the blinding Dazzle, and the Dawn ultimate"},
     {"date": "2026-12-02", "feature": "light", "text": "Coming next: Light, the last element"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison is complete: learn techniques by tracing their glyphs, unlock effects with mastery and Glyph Tablets, and hunt two rare finds"},
@@ -106,7 +107,7 @@
       "name": "Light",
       "title": "The Dawn kit",
       "colour": "#f0c060",
-      "status": "Being built",
+      "status": "Building step 1: Radiance, Sunshaft and Radiant Palm",
       "progress": [
         0,
         5
