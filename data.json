@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "forceborn",
+      "text": "New family page: ForceBorn, the Unstoppable, who get stronger the faster they move"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "dragonkinborn",
       "text": "New family page: Dragonkinborn, the Scions of the First Flame, who become the dragon"
     },
@@ -1193,6 +1198,202 @@
           "title": "The cinder mantle (store outfit)",
           "text": "An outfit for the store, coming later, shown on the family's Arts.",
           "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "forceborn",
+      "group": "families",
+      "name": "ForceBorn",
+      "title": "The Unstoppable",
+      "colour": "#a78bfa",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "Southern Village juggernauts who get stronger the faster they move. Once a ForceBorn gets going, stopping them is the other side's problem: every stomp throws out a shockwave, every charge carries them through a crowd, and at the top rank they swell into the Unstoppable Form, which nothing can harm at full speed.",
+      "how": [
+        [
+          "Force",
+          "A bar from 0 to 100 under your health. It fills while you move, faster when you keep going the same way, and with every enemy you run into or hit. Standing still drains it, sharp turns cost some, and a wall or a stun cuts it in half."
+        ],
+        [
+          "Stages",
+          "As Force rises you move faster, your charges hit harder, you deal more and take less, and stuns and slows wear off sooner. At 100 and running flat out you reach Full Speed and take 40% less damage."
+        ],
+        [
+          "Shockwaves",
+          "ForceBorn hit with their whole body. Punches, stomps and landings send out rings that strike everyone they pass, and many grow wider with more Force."
+        ]
+      ],
+      "techniques": [
+        [
+          "Crushing Fist",
+          "1",
+          "Step in with a heavy punch whose shockwave strikes everyone round the fist, staggering them."
+        ],
+        [
+          "Groundbreaker",
+          "1",
+          "Stamp the ground: a shockwave rolls out 3 tiles, slowing everyone it passes."
+        ],
+        [
+          "Relentless Charge",
+          "2",
+          "Shoulder down and charge up to 10 tiles straight through everyone in your way, harder with more Force."
+        ],
+        [
+          "Seismic Impact",
+          "2",
+          "Leap and crash both fists into the ground, knocking everyone around away."
+        ],
+        [
+          "Unstoppable Engine",
+          "3",
+          "For 6 seconds Force builds twice as fast, doesn't drop while you move, and slows wear off sooner."
+        ],
+        [
+          "Immovable Object",
+          "3",
+          "Plant your feet: take 40% less and nothing can move you for 3 seconds, then release a shockwave."
+        ],
+        [
+          "Wrecking Ball",
+          "4",
+          "A charge that speeds up as it goes and turns toward your aim, knocking everyone away."
+        ],
+        [
+          "World Shaker",
+          "4",
+          "Jump and land on both feet: a shockwave knocks everyone down out to 8 tiles, more with Force."
+        ],
+        [
+          "Unstoppable Cataclysm",
+          "5",
+          "A charge that ends in an explosion when you hit a wall or a boss."
+        ],
+        [
+          "Tremor Barrage",
+          "5",
+          "Stomp four times, each shockwave wider and harder, the last knocking everyone down."
+        ],
+        [
+          "The Unstoppable Form",
+          "6",
+          "Swell into a towering juggernaut for 15 seconds: no one can target or control you, and every blow is a shockwave."
+        ],
+        [
+          "Continental Collision",
+          "6",
+          "Leap up to 20 tiles and land like a falling mountain, knocking down everyone near."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "force_r1a",
+          "file": "clips/force_rank1-crushing-fist.mp4",
+          "title": "Rank 1: Crushing Fist",
+          "text": "A heavy punch into a dummy with a shockwave round the fist. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r1b",
+          "file": "clips/force_rank1-groundbreaker.mp4",
+          "title": "Rank 1: Groundbreaker",
+          "text": "A knee raised and a stamp, sending a ring out across the ground. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r2a",
+          "file": "clips/force_rank2-relentless-charge.mp4",
+          "title": "Rank 2: Relentless Charge",
+          "text": "Shoulder down, a charge straight through the dummies, knocking each aside. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r2b",
+          "file": "clips/force_rank2-seismic-impact.mp4",
+          "title": "Rank 2: Seismic Impact",
+          "text": "A leap and both fists into the ground, throwing the dummies back. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r3a",
+          "file": "clips/force_rank3-unstoppable-engine.mp4",
+          "title": "Rank 3: Unstoppable Engine",
+          "text": "Wound up, the Force bar climbs twice as fast as he runs.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r3b",
+          "file": "clips/force_rank3-immovable-object.mp4",
+          "title": "Rank 3: Immovable Object",
+          "text": "Feet planted, nothing moves him, then a shockwave as he lets go. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r4a",
+          "file": "clips/force_rank4-wrecking-ball.mp4",
+          "title": "Rank 4: Wrecking Ball",
+          "text": "A charge that speeds up and bends toward the aim, bowling the dummies over. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r4b",
+          "file": "clips/force_rank4-world-shaker.mp4",
+          "title": "Rank 4: World Shaker",
+          "text": "A jump straight up and a landing on both feet that knocks everything down. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r5a",
+          "file": "clips/force_rank5-unstoppable-cataclysm.mp4",
+          "title": "Rank 5: Unstoppable Cataclysm",
+          "text": "A long charge that shoves everything aside and explodes at its end. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r5b",
+          "file": "clips/force_rank5-tremor-barrage.mp4",
+          "title": "Rank 5: Tremor Barrage",
+          "text": "Four stomps, each ring wider than the last, the final one knocking everyone down.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r6a",
+          "file": "clips/force_rank6-unstoppable-form.mp4",
+          "title": "Rank 6: The Unstoppable Form",
+          "text": "He swells into the iron-skinned juggernaut, and every blow becomes a shockwave.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_r6b",
+          "file": "clips/force_rank6-continental-collision.mp4",
+          "title": "Rank 6: Continental Collision",
+          "text": "A huge leap with the landing marked for everyone, then a fall like a mountain. All 8 directions.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_f1",
+          "file": "clips/force_form-arts-all.mp4",
+          "title": "The Unstoppable Form's own moves",
+          "text": "The juggernaut's own charge, slam, roar and guard, drawn for the form.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_o1",
+          "file": "clips/force_outfit-brawler-moves.mp4",
+          "title": "The family brawler vest",
+          "text": "The family outfit, walking and running, with the form's face as the crest on the back.",
+          "date": "2026-11-26"
+        },
+        {
+          "id": "force_o2",
+          "file": "clips/force_outfit-brawler-arts.mp4",
+          "title": "The brawler vest: the Arts",
+          "text": "The family's Arts in the brawler vest.",
+          "date": "2026-11-26"
         }
       ]
     },
