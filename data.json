@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "fire",
+      "text": "The greatsword's cut now blurs through its swing, and the glaive thrusts then cleaves overhead."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "fire",
       "text": "Every element now shows all its weapons imbued: sword, bow, spear, axe, greatsword, glaive and crossbow."
     },
     {
@@ -3504,14 +3509,14 @@
           "id": "imbue_greatsword",
           "file": "clips/imbue_greatsword_fire.mp4",
           "title": "Fire imbued on a greatsword",
-          "text": "The great blade glows with Fire and each heavy overhead swing leaves a wide Fire arc into a training dummy. When it lands, the dummy catches fire.",
+          "text": "The great blade glows with Fire; it is raised overhead and comes down in a heavy cut, the blade blurring through the swing and leaving a wide Fire arc on a training dummy. When it lands, the dummy catches fire.",
           "date": "2026-12-02"
         },
         {
           "id": "imbue_glaive",
           "file": "clips/imbue_glaive_fire.mp4",
           "title": "Fire imbued on a glaive",
-          "text": "The long glaive glows with Fire and each thrust sends a streak of Fire out past its blade into a training dummy. When it lands, the dummy catches fire.",
+          "text": "The long glaive glows with Fire. It thrusts straight out, then swings overhead in a heavy cleave, the blade blurring as it comes down on a training dummy. When it lands, the dummy catches fire.",
           "date": "2026-12-02"
         },
         {
@@ -3684,14 +3689,14 @@
           "id": "imbue_greatsword",
           "file": "clips/imbue_greatsword_water.mp4",
           "title": "Water imbued on a greatsword",
-          "text": "The great blade glows with Water and each heavy overhead swing leaves a wide Water arc into a training dummy. When it lands, the dummy is pushed back and Soaked.",
+          "text": "The great blade glows with Water; it is raised overhead and comes down in a heavy cut, the blade blurring through the swing and leaving a wide Water arc on a training dummy. When it lands, the dummy is pushed back and Soaked.",
           "date": "2026-12-02"
         },
         {
           "id": "imbue_glaive",
           "file": "clips/imbue_glaive_water.mp4",
           "title": "Water imbued on a glaive",
-          "text": "The long glaive glows with Water and each thrust sends a streak of Water out past its blade into a training dummy. When it lands, the dummy is pushed back and Soaked.",
+          "text": "The long glaive glows with Water. It thrusts straight out, then swings overhead in a heavy cleave, the blade blurring as it comes down on a training dummy. When it lands, the dummy is pushed back and Soaked.",
           "date": "2026-12-02"
         },
         {
@@ -3860,14 +3865,14 @@
           "id": "imbue_greatsword",
           "file": "clips/imbue_greatsword_earth.mp4",
           "title": "Earth imbued on a greatsword",
-          "text": "The great blade glows with Earth and each heavy overhead swing leaves a wide Earth arc into a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
+          "text": "The great blade glows with Earth; it is raised overhead and comes down in a heavy cut, the blade blurring through the swing and leaving a wide Earth arc on a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
           "date": "2026-12-02"
         },
         {
           "id": "imbue_glaive",
           "file": "clips/imbue_glaive_earth.mp4",
           "title": "Earth imbued on a glaive",
-          "text": "The long glaive glows with Earth and each thrust sends a streak of Earth out past its blade into a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
+          "text": "The long glaive glows with Earth. It thrusts straight out, then swings overhead in a heavy cleave, the blade blurring as it comes down on a training dummy. When it lands, the dummy is staggered for longer and weighed down.",
           "date": "2026-12-02"
         },
         {
@@ -4036,14 +4041,14 @@
           "id": "imbue_greatsword",
           "file": "clips/imbue_greatsword_lightning.mp4",
           "title": "Lightning imbued on a greatsword",
-          "text": "The great blade glows with Lightning and each heavy overhead swing leaves a wide Lightning arc into a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
+          "text": "The great blade glows with Lightning; it is raised overhead and comes down in a heavy cut, the blade blurring through the swing and leaving a wide Lightning arc on a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
           "date": "2026-12-02"
         },
         {
           "id": "imbue_glaive",
           "file": "clips/imbue_glaive_lightning.mp4",
           "title": "Lightning imbued on a glaive",
-          "text": "The long glaive glows with Lightning and each thrust sends a streak of Lightning out past its blade into a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
+          "text": "The long glaive glows with Lightning. It thrusts straight out, then swings overhead in a heavy cleave, the blade blurring as it comes down on a training dummy. When it lands, the dummy is stunned for a moment and Charged.",
           "date": "2026-12-02"
         },
         {
@@ -4212,14 +4217,14 @@
           "id": "imbue_greatsword",
           "file": "clips/imbue_greatsword_wind.mp4",
           "title": "Wind imbued on a greatsword",
-          "text": "The great blade glows with Wind and each heavy overhead swing leaves a wide Wind arc into a training dummy. When it lands, the dummy is buffeted by Gust.",
+          "text": "The great blade glows with Wind; it is raised overhead and comes down in a heavy cut, the blade blurring through the swing and leaving a wide Wind arc on a training dummy. When it lands, the dummy is buffeted by Gust.",
           "date": "2026-12-02"
         },
         {
           "id": "imbue_glaive",
           "file": "clips/imbue_glaive_wind.mp4",
           "title": "Wind imbued on a glaive",
-          "text": "The long glaive glows with Wind and each thrust sends a streak of Wind out past its blade into a training dummy. When it lands, the dummy is buffeted by Gust.",
+          "text": "The long glaive glows with Wind. It thrusts straight out, then swings overhead in a heavy cleave, the blade blurring as it comes down on a training dummy. When it lands, the dummy is buffeted by Gust.",
           "date": "2026-12-02"
         },
         {
@@ -4392,14 +4397,14 @@
           "id": "imbue_greatsword",
           "file": "clips/imbue_greatsword_dark.mp4",
           "title": "Dark imbued on a greatsword",
-          "text": "The great blade glows with Dark and each heavy overhead swing leaves a wide Dark arc into a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
+          "text": "The great blade glows with Dark; it is raised overhead and comes down in a heavy cut, the blade blurring through the swing and leaving a wide Dark arc on a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
           "date": "2026-12-02"
         },
         {
           "id": "imbue_glaive",
           "file": "clips/imbue_glaive_dark.mp4",
           "title": "Dark imbued on a glaive",
-          "text": "The long glaive glows with Dark and each thrust sends a streak of Dark out past its blade into a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
+          "text": "The long glaive glows with Dark. It thrusts straight out, then swings overhead in a heavy cleave, the blade blurring as it comes down on a training dummy. When it lands, the dummy is held down for longer and shrouded in Shade.",
           "date": "2026-12-02"
         },
         {
@@ -4568,14 +4573,14 @@
           "id": "imbue_greatsword",
           "file": "clips/imbue_greatsword_poison.mp4",
           "title": "Poison imbued on a greatsword",
-          "text": "The great blade glows with Poison and each heavy overhead swing leaves a wide Poison arc into a training dummy. When it lands, a Toxin starts ticking on the dummy.",
+          "text": "The great blade glows with Poison; it is raised overhead and comes down in a heavy cut, the blade blurring through the swing and leaving a wide Poison arc on a training dummy. When it lands, a Toxin starts ticking on the dummy.",
           "date": "2026-12-02"
         },
         {
           "id": "imbue_glaive",
           "file": "clips/imbue_glaive_poison.mp4",
           "title": "Poison imbued on a glaive",
-          "text": "The long glaive glows with Poison and each thrust sends a streak of Poison out past its blade into a training dummy. When it lands, a Toxin starts ticking on the dummy.",
+          "text": "The long glaive glows with Poison. It thrusts straight out, then swings overhead in a heavy cleave, the blade blurring as it comes down on a training dummy. When it lands, a Toxin starts ticking on the dummy.",
           "date": "2026-12-02"
         },
         {
@@ -4744,14 +4749,14 @@
           "id": "imbue_greatsword",
           "file": "clips/imbue_greatsword_light.mp4",
           "title": "Light imbued on a greatsword",
-          "text": "The great blade glows with Light and each heavy overhead swing leaves a wide Light arc into a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
+          "text": "The great blade glows with Light; it is raised overhead and comes down in a heavy cut, the blade blurring through the swing and leaving a wide Light arc on a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
           "date": "2026-12-02"
         },
         {
           "id": "imbue_glaive",
           "file": "clips/imbue_glaive_light.mp4",
           "title": "Light imbued on a glaive",
-          "text": "The long glaive glows with Light and each thrust sends a streak of Light out past its blade into a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
+          "text": "The long glaive glows with Light. It thrusts straight out, then swings overhead in a heavy cleave, the blade blurring as it comes down on a training dummy. When it lands, the dummy is stunned for a moment and starts to shine.",
           "date": "2026-12-02"
         },
         {
