@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-01",
   "news": [
+    {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the senbon, the rake, Venom Skin and Mist Slip"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: twelve effects to fit on your techniques, like poison that stacks to four or spreads to two enemies at once"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: Acid Spray, Blightbloom and the Plague Tide ultimate added. All eight techniques are in"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: Venom Skin, Mist Slip and Choking Cloud added"},
@@ -52,6 +53,13 @@
           "file": "clips/p4a_poison_effects.mp4",
           "title": "Twelve ways to change your poison",
           "text": "In the Technique Workshop each Poison technique can take extra effects, and every one is a trade. Virulent makes each needle leave two Toxin instead of one, but the needle recharges slower. Heart of Venom, for players who only use Poison, lets Toxin stack to four and makes each one hurt more. Contagion makes a Festering enemy pass its poison to the two nearest enemies at once; here both dummies beside it are poisoned. Corrosive makes the claw swipe melt what it hits, so they take more damage from everything for a few seconds.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "p4b",
+          "file": "clips/p4b_poison_uniques_1.mp4",
+          "title": "Special upgrades for the first four techniques",
+          "text": "Each technique has two special upgrades of its own. Senbon Fan throws three needles at once. Deep Rake poisons so deeply that one swipe makes an enemy Fester straight away. Infecting Rake, used on an enemy that is already Festering, spreads its poison to everyone standing close by; the dummy further away is untouched. Long Slip drifts further, and Lingering Mist leaves a trail that keeps poisoning anyone standing in it. Purging Skin bursts off any burning, soaking or poison on you.",
           "date": "2026-12-01"
         }
       ],
