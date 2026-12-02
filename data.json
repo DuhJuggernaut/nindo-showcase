@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "wolfborn",
+      "text": "Every family's Arts re-recorded at today's ranges, with the practice dummies standing right on each Art's edges: Wolfborn, Dactylborn, Gatorborn, AngerBorn, Dragonkinborn, ForceBorn, Krakenborn, Houndborn, Serpentborn, Floeborn, Frostveil, Ironfist, Clear-Eye, Boneforge, Earthbreaker, Momentumborn."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "fire",
       "text": "The greatsword's cut now blurs through its swing, and the glaive thrusts then cleaves overhead."
     },
@@ -399,88 +404,88 @@
           "date": "2026-11-15"
         },
         {
-          "id": "wolf_r1a",
-          "file": "clips/wolf_r1_rending_claws.mp4",
+          "id": "arts_wolf_01",
+          "file": "clips/arts_wolf_01.mp4",
           "title": "Rank 1: Rending Claws",
-          "text": "A lunge and two claws, right then left, raking the dummies in front. Claw marks stay on the ground. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Lunge up to 4 tiles and tear through up to three enemies with two claw strikes. Each hit heals you a little and Wounds them so Bloodtrail can track them. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r1b",
-          "file": "clips/wolf_r1_savage_mauling.mp4",
+          "id": "arts_wolf_02",
+          "file": "clips/arts_wolf_02.mp4",
           "title": "Rank 1: Savage Mauling",
-          "text": "Standing their ground, the Wolfborn mauls every dummy around four times, then bites the one ahead. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Maul everyone within 2 tiles with four quick claw and bite hits, then a final bite on your target that slows it. Each hit heals you a little. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r2a",
-          "file": "clips/wolf_r2_bloodseekers_charge.mp4",
+          "id": "arts_wolf_03",
+          "file": "clips/arts_wolf_03.mp4",
           "title": "Rank 2: Bloodseeker's Charge",
-          "text": "Down on all fours and straight through the dummies in the way, knocking each aside. A torn furrow stays behind. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Drop to all fours and charge 4 tiles, tearing through everyone in your path and knocking them aside. Hits 30% harder on badly hurt enemies, slows your target and heals you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r2b",
-          "file": "clips/wolf_r2_carving_frenzy.mp4",
+          "id": "arts_wolf_04",
+          "file": "clips/arts_wolf_04.mp4",
           "title": "Rank 2: Carving Frenzy",
-          "text": "A spinning run of claws on every dummy around, then a final strike that knocks them out. A ring of claw marks stays. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Spin through five claw strikes on everyone within 2 tiles, walking slowly as you go, then a final strike that knocks them back. Badly hurt enemies are thrown 3 tiles. Each hit heals you a little. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r3a",
-          "file": "clips/wolf_r3_primal_terror.mp4",
+          "id": "arts_wolf_05",
+          "file": "clips/arts_wolf_05.mp4",
           "title": "Rank 3: Primal Terror",
-          "text": "A bristling crimson guard soaks the hits, then the howl sends out red rings and fears everyone near. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Hunch into a guard for up to 3 s and take half damage, walking slowly. Press again to howl and scare every enemy within 6 tiles into running. Every hit you soak makes the fear last longer. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r3b",
-          "file": "clips/wolf_r3_blood_scent.mp4",
+          "id": "arts_wolf_06",
+          "file": "clips/arts_wolf_06.mp4",
           "title": "Rank 3: Blood Scent",
-          "text": "A low howl, and a red pulse spreads over the ground, showing every wounded enemy around. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "A low howl that finds every badly hurt enemy within 12 tiles, showing them through walls and on the map for 6 s. You run 30% faster toward them, and your first Art on each heals you more. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r4a",
-          "file": "clips/wolf_r4_feral_rampage.mp4",
+          "id": "arts_wolf_07",
+          "file": "clips/arts_wolf_07.mp4",
           "title": "Rank 4: Feral Rampage",
-          "text": "A dash into the dummies, six savage hits, then a slam that leaves a crater. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Dash up to 6 tiles into your enemies, then six bites and claws on everyone within 2 tiles, each harder than the last, and a ground slam out to 7 tiles that slows them all. Heals you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r4b",
-          "file": "clips/wolf_r4_packbreaker.mp4",
+          "id": "arts_wolf_08",
+          "file": "clips/arts_wolf_08.mp4",
           "title": "Rank 4: Packbreaker",
-          "text": "A crouch, a high leap, and a clawed slam that throws the dummies back. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Leap up to 8 tiles and crash down with a clawed slam that pushes everyone within 5 tiles away, knocking down those right under you. Each enemy hit gives you a small shield. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r5a",
-          "file": "clips/wolf_r5_feast_of_the_fallen.mp4",
+          "id": "arts_wolf_09",
+          "file": "clips/arts_wolf_09.mp4",
           "title": "Rank 5: Feast of the Fallen",
-          "text": "A snarl, then fast claw strikes that heal with every hit. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "A 6 s feeding frenzy: your punches become claw strikes, come 50% faster, hit harder on badly hurt enemies and heal you. Keep landing hits and you take 15% less damage. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r5b",
-          "file": "clips/wolf_r5_howl_of_the_pack.mp4",
+          "id": "arts_wolf_10",
+          "file": "clips/arts_wolf_10.mp4",
           "title": "Rank 5: Howl of the Pack",
-          "text": "A huge howl with a blood-moon flash, slowing every enemy around. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "A huge howl out to 10 tiles: your partner runs faster and takes less damage, every enemy is slowed and Wounded, and a knocked-out partner nearby gets back up. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r6a",
-          "file": "clips/wolf_r6_blood_moon_pounce.mp4",
+          "id": "arts_wolf_11",
+          "file": "clips/arts_wolf_11.mp4",
           "title": "Rank 6: Blood Moon Pounce",
-          "text": "A huge leap onto the target, a flurry of mauls while it's pinned, then a release that throws it far. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Crouch, then leap up to 20 tiles and pin the first enemy where you land: six mauls, then a throw of 8 tiles that hits everyone near. Each maul heals you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "wolf_r6b",
-          "file": "clips/wolf_r6_blood_moon_ascendance.mp4",
+          "id": "arts_wolf_12",
+          "file": "clips/arts_wolf_12.mp4",
           "title": "Rank 6: Blood Moon Ascendance",
-          "text": "The body tears apart and the werewolf breaks out under a crimson moon, then fights with sweeping claws. All 8 directions.",
-          "date": "2026-11-15"
+          "text": "Howl as your body tears apart and become a towering werewolf for 15 s, throwing and scaring everyone near. You have more health, hit 25% harder and faster, heal more, and your punches become huge sweeping claws. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -637,60 +642,88 @@
           "date": "2026-11-24"
         },
         {
-          "id": "dact_r1",
-          "file": "clips/dact_rank1-volley-and-dive.mp4",
-          "title": "Rank 1: Razorfeather Volley and Talon Dive",
-          "text": "A fan of crimson-tipped feathers into a dummy, then a dive feet first onto it and a spring back. Feathers that miss stick in the ground.",
-          "date": "2026-11-25"
+          "id": "arts_dact_01",
+          "file": "clips/arts_dact_01.mp4",
+          "title": "Rank 1: Razorfeather Volley",
+          "text": "Your spirit wings fling a fan of five sharp feathers 3 tiles ahead. Each one slows whoever it hits. Works in the air, where it hits 10% harder. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "dact_r2",
-          "file": "clips/dact_rank2-gale-and-cyclone.mp4",
-          "title": "Rank 2: Gale Piercer and Cyclone Sweep",
-          "text": "A spear of wind through two dummies in a line, tearing a furrow, then a spin that throws a ring of wind and pushes everyone away.",
-          "date": "2026-11-23"
+          "id": "arts_dact_02",
+          "file": "clips/arts_dact_02.mp4",
+          "title": "Rank 1: Talon Dive",
+          "text": "Hop up on your wings and dive talons-first up to 4 tiles, out of any blade's reach. The enemy where you land is staggered, and you spring 2 tiles back. With nobody there, it's an escape. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "dact_r3",
-          "file": "clips/dact_rank3-tailwind-and-reposition.mp4",
-          "title": "Rank 3: Tailwind and Aerial Reposition",
-          "text": "A current of wind lays the grass flat and a volley flies down it harder. Then a spring into the air, a flight across and a volley from above.",
-          "date": "2026-11-25"
+          "id": "arts_dact_03",
+          "file": "clips/arts_dact_03.mp4",
+          "title": "Rank 2: Gale Piercer",
+          "text": "Your wings beat once and fire a spear of air 10 tiles. It passes through everyone in its line and slows them, and hits 30% harder on anyone flying, knocked down or held. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "dact_r4",
-          "file": "clips/dact_rank4-storm-and-barrage.mp4",
-          "title": "Rank 4: Storm Talon and Wingstorm Barrage",
-          "text": "A climb, then a drive down onto a dummy that knocks it down and leaves a crater. Then flying backwards, raining feathers and a final gust.",
-          "date": "2026-11-24"
+          "id": "arts_dact_04",
+          "file": "clips/arts_dact_04.mp4",
+          "title": "Rank 2: Cyclone Sweep",
+          "text": "Spin and throw a ring of wind: everyone within 4 tiles is pushed 2 tiles away, and you run 30% faster for a moment. Works in the air. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "dact_r5",
-          "file": "clips/dact_rank5-skyfall-and-sovereign.mp4",
-          "title": "Rank 5: Skyfall Barrage and Sovereign Winds",
-          "text": "Feathers rain down into a marked ring again and again, then a burst of wind. Then a storm wraps the user and they fire volley after volley.",
-          "date": "2026-11-24"
+          "id": "arts_dact_05",
+          "file": "clips/arts_dact_05.mp4",
+          "title": "Rank 3: Tailwind",
+          "text": "Send a wind current 16 tiles along your facing for 8 s. You and your allies run 25% faster with it, your shots fly faster and hit 15% harder, and enemy shots against it slow down. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "dact_r6a",
-          "file": "clips/dact_rank6-abduction-enemy.mp4",
-          "title": "Rank 6: Sky Sovereign's Abduction, on an enemy",
-          "text": "Talons of wind snatch a dummy and carry it into the sky, then drop it. It hits the ground hard and knocks down the dummy beside it.",
-          "date": "2026-11-24"
+          "id": "arts_dact_06",
+          "file": "clips/arts_dact_06.mp4",
+          "title": "Rank 3: Aerial Reposition",
+          "text": "Fly for up to 3 s, 40% faster, over walls, water and trees. You can shoot and use your ranged Arts in the air, but not fight hand to hand. Press again to land. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "dact_r6b",
-          "file": "clips/dact_rank6-abduction-ally.mp4",
-          "title": "Rank 6: Sky Sovereign's Abduction, on an ally",
-          "text": "The same talons close gently round an ally's shoulders and carry them across the sky to safety.",
-          "date": "2026-11-24"
+          "id": "arts_dact_07",
+          "file": "clips/arts_dact_07.mp4",
+          "title": "Rank 4: Storm Talon",
+          "text": "Climb high, then drive down onto your target up to 8 tiles away. It's knocked down, and everyone round it takes half and is pushed out. Hits harder on an enemy who can't move. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "dact_r6c",
-          "file": "clips/dact_rank6-dive.mp4",
+          "id": "arts_dact_08",
+          "file": "clips/arts_dact_08.mp4",
+          "title": "Rank 4: Wingstorm Barrage",
+          "text": "Fly 4 tiles backwards while firing seven feathers and a wide gust ahead, each one pushing back whoever it hits. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dact_09",
+          "file": "clips/arts_dact_09.mp4",
+          "title": "Rank 5: Skyfall Barrage",
+          "text": "Hang in the air while twelve feathers rain into a huge ring, hitting anyone who stays inside again and again. A final burst of wind slows everyone in it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dact_10",
+          "file": "clips/arts_dact_10.mp4",
+          "title": "Rank 5: Sovereign Winds",
+          "text": "A storm of wind wraps you for 8 s: you run faster, your bows and thrown weapons fire 25% faster, your shots fly faster, and every ranged hit slows. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dact_11",
+          "file": "clips/arts_dact_11.mp4",
+          "title": "Rank 6: Sky Sovereign's Abduction",
+          "text": "Streak up to 20 tiles and snatch the first person in your path. Carry an enemy into the sky and drop it to knock down everyone round where it lands, or carry an ally to safety while they shoot harder. Beasts and bosses are struck instead. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dact_12",
+          "file": "clips/arts_dact_12.mp4",
           "title": "Rank 6: Cataclysmic Dive",
-          "text": "The user shoots up out of sight, a great swirl of wind marks the ground, and they fall onto it, tearing a huge ring into the ground.",
-          "date": "2026-11-25"
+          "text": "Shoot up out of reach, pick a spot up to 20 tiles away, and fall on it like a spear: everyone within 20 tiles is struck and pushed back, those within 10 knocked down. Then press again for a short escape flight. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -795,46 +828,88 @@
           "date": "2026-11-22"
         },
         {
-          "id": "gator_r1",
-          "file": "clips/gator_rank1-bite-and-tail.mp4",
-          "title": "Rank 1: Death's Bite and Tailbreaker",
-          "text": "A low lunge with spirit jaws closing on the dummy; the bound ones are bitten harder. Then a spirit tail sweeps round, knocking the dummies aside. All 8 directions.",
-          "date": "2026-11-23"
+          "id": "arts_gator_01",
+          "file": "clips/arts_gator_01.mp4",
+          "title": "Rank 1: Death's Bite",
+          "text": "Lunge up to 5 tiles and snap spirit jaws shut on an enemy, staggering it. Biting an enemy that can't move cuts the cooldown. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "gator_r2",
-          "file": "clips/gator_rank2-stalker-and-jaws.mp4",
-          "title": "Rank 2: Murk Stalker and Crushing Jaws",
-          "text": "A hunched prowl through the murk, almost unseen, into a hard bite. Then spirit jaws crush a dummy twice and fling it into another. All 8 directions.",
-          "date": "2026-11-23"
+          "id": "arts_gator_02",
+          "file": "clips/arts_gator_02.mp4",
+          "title": "Rank 1: Tailbreaker",
+          "text": "Sweep a spirit tail round you, pushing everyone within 3 tiles away, breaking off their attacks and slowing them. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "gator_r3",
-          "file": "clips/gator_rank3-burrow-and-veil.mp4",
-          "title": "Rank 3: Burrow and Swamp Veil",
-          "text": "A dive into a patch of black swamp water that glides across the ground, then an eruption with giant jaws. Then a cloud of swamp mist where the enemies show only as dark shapes. All 8 directions.",
-          "date": "2026-11-23"
+          "id": "arts_gator_03",
+          "file": "clips/arts_gator_03.mp4",
+          "title": "Rank 2: Murk Stalker",
+          "text": "Drop into a low crouch and slip forward 60% faster for 2 s, hard to see from more than 5 tiles away. Your next hit lands 30% harder and staggers. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "gator_r4",
-          "file": "clips/gator_rank4-roll-and-quake.mp4",
-          "title": "Rank 4: Death Roll and Swamp Quake",
-          "text": "Spirit jaws seize a dummy, roll it round and round and fling it. Then a two-handed slam that knocks down the close dummies and leaves a crater of bubbling mud. All 8 directions.",
-          "date": "2026-11-23"
+          "id": "arts_gator_04",
+          "file": "clips/arts_gator_04.mp4",
+          "title": "Rank 2: Crushing Jaws",
+          "text": "Seize an enemy in front in spirit jaws, crush it twice and fling it to your side. If it lands near someone, they're hit too. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "gator_r5",
-          "file": "clips/gator_rank5-devour-and-domain.mp4",
-          "title": "Rank 5: Sudden Devour and Predator's Domain",
-          "text": "A vanish into mist, an amber ripple under a far dummy, then a burst up beside it with huge jaws. Then the ground floods into a black swamp where jaws erupt under every dummy inside.",
-          "date": "2026-11-23"
+          "id": "arts_gator_05",
+          "file": "clips/arts_gator_05.mp4",
+          "title": "Rank 3: Burrow",
+          "text": "Dive under the ground for up to 4 s while a patch of swamp water moves with you on top. Only earth Arts can reach you. Press again to erupt with a bite that knocks down everyone within 4 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "gator_r6",
-          "file": "clips/gator_rank6-maw-and-murk.mp4",
-          "title": "Rank 6: Primeval Maw and King of the Murk",
-          "text": "The body becomes one enormous gator jaw that lunges, swallows two dummies, rolls and spits them out. Then a swamp spreads across the ground with great dark gators gliding beneath it, before the final ambush.",
-          "date": "2026-11-23"
+          "id": "arts_gator_06",
+          "file": "clips/arts_gator_06.mp4",
+          "title": "Rank 3: Swamp Veil",
+          "text": "Throw swamp mist over an area 14 tiles across for 8 s. Anyone inside can barely see, while you and your allies see through it. You move faster inside and your first hit from it lands harder. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_gator_07",
+          "file": "clips/arts_gator_07.mp4",
+          "title": "Rank 4: Death Roll",
+          "text": "Lunge, seize an enemy in spirit jaws and roll with it four times, then throw it 6 tiles. Those near it take some of each roll. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_gator_08",
+          "file": "clips/arts_gator_08.mp4",
+          "title": "Rank 4: Swamp Quake",
+          "text": "Slam the ground after a warning ring: a heavy blow out to 8 tiles, knocking down those close and slowing the rest. It drags burrowed enemies up and leaves sucking mud. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_gator_09",
+          "file": "clips/arts_gator_09.mp4",
+          "title": "Rank 5: Sudden Devour",
+          "text": "Vanish into mist and erupt beneath an enemy up to 10 tiles away to bite and slam it down. A ripple warns them first. Hits much harder on a badly hurt enemy. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_gator_10",
+          "file": "clips/arts_gator_10.mp4",
+          "title": "Rank 5: Predator's Domain",
+          "text": "Flood the ground round you into a swamp for 10 s. Jaws keep erupting under enemies inside, while you move faster, see through the mist and can dive underground. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_gator_11",
+          "file": "clips/arts_gator_11.mp4",
+          "title": "Rank 6: Primeval Maw",
+          "text": "Become an enormous spirit gator jaw that lunges 20 tiles and swallows everyone in its path, rolls them five times, healing you, then spits them out. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_gator_12",
+          "file": "clips/arts_gator_12.mp4",
+          "title": "Rank 6: King of the Murk",
+          "text": "Dig in as a vast swamp spreads 40 tiles across with great jaws gliding beneath it. Move unseen for 8 s while jaws erupt under your enemies, then burst up in a final ambush. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
           "id": "gator_o1",
@@ -946,32 +1021,32 @@
       ],
       "clips": [
         {
-          "id": "anger_r1a",
-          "file": "clips/anger_rank1-rage-fist.mp4",
+          "id": "arts_anger_01",
+          "file": "clips/arts_anger_01.mp4",
           "title": "Rank 1: Rage Fist",
-          "text": "A heavy haymaker with a shockwave bursting where the fist lands. The last two directions are at low health: a green rim pulses round him, he steams, and the blows hit harder. All 8 directions.",
-          "date": "2026-11-27"
+          "text": "Step in up to 5 tiles and drive a heavy punch into the enemy in front, knocking them back. A shockwave bursts 3 tiles round the fist even if the punch misses, pushing everyone away. Bigger as the Behemoth. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "anger_r1b",
-          "file": "clips/anger_rank1-savage-clap.mp4",
+          "id": "arts_anger_02",
+          "file": "clips/arts_anger_02.mp4",
           "title": "Rank 1: Savage Clap",
-          "text": "Arms flung wide, then clapped: a ring bursts out and pushes the near dummies away. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "Fling your arms wide and clap: a ring bursts out 4 tiles, staggering everyone round you and pushing them away. Bigger as the Behemoth. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "anger_r2a",
-          "file": "clips/anger_rank2-rampage.mp4",
+          "id": "arts_anger_03",
+          "file": "clips/arts_anger_03.mp4",
           "title": "Rank 2: Rampage",
-          "text": "Shoulders down, a charge through two dummies that are knocked aside, then a ring bursting where he stops. All 8 directions.",
-          "date": "2026-11-27"
+          "text": "Shoulders down, charge up to 10 tiles, knocking everyone in your path aside, then a shockwave where you stop pushes everyone 4 tiles away. A wall stops you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "anger_r2b",
-          "file": "clips/anger_rank2-bedrock-hurl.mp4",
+          "id": "arts_anger_04",
+          "file": "clips/arts_anger_04.mp4",
           "title": "Rank 2: Bedrock Hurl",
-          "text": "A slab torn from the ground, raised overhead and smashed down, leaving rubble behind. All 8 directions.",
-          "date": "2026-11-27"
+          "text": "Tear a slab out of the ground and smash it down 3 tiles ahead: everyone there is struck and pushed away, those in the middle knocked down, and the rubble slows anyone on it for 4 s. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
           "id": "anger_r3a",
@@ -981,11 +1056,60 @@
           "date": "2026-11-26"
         },
         {
-          "id": "anger_r3b",
-          "file": "clips/anger_rank3-unyielding-fury.mp4",
+          "id": "arts_anger_05",
+          "file": "clips/arts_anger_05.mp4",
           "title": "Rank 3: Unyielding Fury",
-          "text": "A chest beat that staggers the dummy beside him, then a violet rim pulses round him while he shrugs off harm. All 8 directions.",
-          "date": "2026-11-27"
+          "text": "Beat your chest: a shockwave staggers everyone within 4 tiles and pushes them away. For 5 s you take 30% less damage, and stuns, slows and roots on you last half as long. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_anger_06",
+          "file": "clips/arts_anger_06.mp4",
+          "title": "Rank 4: Mountainfall",
+          "text": "Leap up to 8 tiles and crash down with both fists: everyone within 5 tiles is knocked down, and those out to 8 tiles take half. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_anger_07",
+          "file": "clips/arts_anger_07.mp4",
+          "title": "Rank 4: Rampaging Destruction",
+          "text": "Four huge sweeping punches, stepping forward with each, then both fists into the ground: a blast out to 8 tiles knocks everyone down and pushes them away. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_anger_08",
+          "file": "clips/arts_anger_08.mp4",
+          "title": "Rank 5: Behemoth Impact",
+          "text": "Raise both fists and strike the ground: three shockwaves roll out to 10, 12 and 14 tiles, knocking everyone down. Being staggered doesn't stop it. Bigger as the Behemoth. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_anger_09",
+          "file": "clips/arts_anger_09.mp4",
+          "title": "Rank 5: Endless Rampage",
+          "text": "Stand and pound the ground six times, each shockwave harder than the last. The last one reaches 14 tiles and knocks everyone down. A stagger stops it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_anger_10",
+          "file": "clips/arts_anger_10.mp4",
+          "title": "Rank 6: Behemoth Awakening",
+          "text": "Become the awakened Behemoth with full Anger: a ring out to 10 tiles pushes everyone back. Until you change back you're 4 tiles tall, your shockwaves reach 6 tiles, you heal three times as fast and hit 15% harder. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_anger_11",
+          "file": "clips/arts_anger_11.mp4",
+          "title": "Rank 6: Behemoth Roar",
+          "text": "Throw your head back and roar: everyone within 20 tiles is struck, pushed away and slowed for 4 s, harder within 10 tiles. As the Behemoth it reaches 25 tiles and the ground erupts round you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_anger_12",
+          "file": "clips/arts_anger_12.mp4",
+          "title": "The Behemoth's own blows",
+          "text": "As the Behemoth: the change, a punch and a stomp, each with its shockwave, with dummies on each shockwave's edge. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
           "id": "anger_b1",
@@ -1020,48 +1144,6 @@
           "file": "clips/anger_behemoth-arts.mp4",
           "title": "Every Art as the Behemoth",
           "text": "The Behemoth's own smash, kneel, roar, clap, charge, hooks and chest beat, on every Art.",
-          "date": "2026-11-27"
-        },
-        {
-          "id": "anger_r4a",
-          "file": "clips/anger_rank4-mountainfall.mp4",
-          "title": "Rank 4: Mountainfall",
-          "text": "A leap with both fists raised and a crash down that knocks down the dummy at the landing and pushes the next away. The last direction as the Behemoth. All 8 directions.",
-          "date": "2026-11-27"
-        },
-        {
-          "id": "anger_r4b",
-          "file": "clips/anger_rank4-rampaging-destruction.mp4",
-          "title": "Rank 4: Rampaging Destruction",
-          "text": "Four wide sweeping punches, stepping forward each time, then both fists into the ground. All 8 directions.",
-          "date": "2026-11-27"
-        },
-        {
-          "id": "anger_r5a",
-          "file": "clips/anger_rank5-behemoth-impact.mp4",
-          "title": "Rank 5: Behemoth Impact",
-          "text": "Both arms up, then down on one knee in a cracked crater as three rings go out one after another, knocking the dummies down.",
-          "date": "2026-11-27"
-        },
-        {
-          "id": "anger_r5b",
-          "file": "clips/anger_rank5-endless-rampage.mp4",
-          "title": "Rank 5: Endless Rampage",
-          "text": "Six ground punches with alternating fists, each ring cracking the ground further, the last one knocking everything down.",
-          "date": "2026-11-27"
-        },
-        {
-          "id": "anger_r6a",
-          "file": "clips/anger_rank6-behemoth-awakening.mp4",
-          "title": "Rank 6: Behemoth Awakening",
-          "text": "He rises and swells to four times his size behind a plume of dust, steaming and glowing, leaving cracked footprints and throwing huge waves.",
-          "date": "2026-11-27"
-        },
-        {
-          "id": "anger_r6b",
-          "file": "clips/anger_rank6-behemoth-roar.mp4",
-          "title": "Rank 6: Behemoth Roar",
-          "text": "Head thrown back, a pressure wave rolls out and slows every dummy it strikes. As the Behemoth, rock spikes erupt round him too.",
           "date": "2026-11-27"
         },
         {
@@ -1209,38 +1291,94 @@
           "date": "2026-11-25"
         },
         {
-          "id": "dragon_r1a",
-          "file": "clips/dragon_rank1-scorchclaw.mp4",
+          "id": "arts_dragon_01",
+          "file": "clips/arts_dragon_01.mp4",
           "title": "Rank 1: Scorchclaw",
-          "text": "A burning hand raised, then three lines of fire torn across a dummy, which burns. All 8 directions, the First Flame rising.",
-          "date": "2026-11-25"
+          "text": "Step in and tear a burning claw across an enemy, setting it alight for 3 s. If it's standing in your fire, up to four others near it catch fire too. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "dragon_r1b",
-          "file": "clips/dragon_rank1-cinderfall.mp4",
+          "id": "arts_dragon_02",
+          "file": "clips/arts_dragon_02.mp4",
           "title": "Rank 1: Cinderfall",
-          "text": "A stamp that breaks the ground open in fire, with a burning crack along the aim. All 8 directions.",
-          "date": "2026-11-25"
+          "text": "Stamp and break the ground open in fire: everyone within 3 tiles is struck, and the ground burns for 3 s with a burning crack running 4 tiles along your aim. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_03",
+          "file": "clips/arts_dragon_03.mp4",
+          "title": "Rank 2: Dragon's Breath",
+          "text": "Breathe a cone of fire for 1.5 s as you walk slowly. It's longer and hotter the higher your First Flame, and sets everyone in it burning. Four hits in a row slow them. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_04",
+          "file": "clips/arts_dragon_04.mp4",
+          "title": "Rank 2: Infernal Rush",
+          "text": "Charge up to 6 tiles wrapped in flame, shoving people aside and slamming your target back. Your path burns behind you. Started in your own fire, it goes 8 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_05",
+          "file": "clips/arts_dragon_05.mp4",
+          "title": "Rank 3: Ashen Wings",
+          "text": "Wings of fire lift you over walls, water and trees for up to 2 s, throwing out ash that slows. Press again to dive down onto the ground below, setting it burning. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_06",
+          "file": "clips/arts_dragon_06.mp4",
+          "title": "Rank 3: Basalt Scales",
+          "text": "Glowing rock scales cover you for 6 s: a shield worth 15% of your health, and anyone who hits you up close gets burned. When the shield breaks, the scales burst outward. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_07",
+          "file": "clips/arts_dragon_07.mp4",
+          "title": "Rank 4: Magmaquake",
+          "text": "Drive both fists into the ground: everyone within 8 tiles is struck and pushed away, those close knocked down, and molten cracks burn outward. Bigger with more First Flame. Your burning ground in reach erupts. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_08",
+          "file": "clips/arts_dragon_08.mp4",
+          "title": "Rank 4: Rending Inferno",
+          "text": "Four great sweeps of burning claws, stepping forward with each, then a burst of fire all round. Started with half your First Flame or more, nothing can stagger you out of it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_09",
+          "file": "clips/arts_dragon_09.mp4",
+          "title": "Rank 5: Calderafall",
+          "text": "Leap on wings of fire and fall like a dragon up to 10 tiles away, knocking down everyone near and leaving a pool of lava that bursts when it cools. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_10",
+          "file": "clips/arts_dragon_10.mp4",
+          "title": "Rank 5: Infernal Devastation",
+          "text": "Plant your feet and pour out a river of fire for up to 4 s. It burns hotter on anyone who stays in it, and melts those who stay too long so your Arts hit them harder. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_11",
+          "file": "clips/arts_dragon_11.mp4",
+          "title": "Rank 6: The Ancient Wakes",
+          "text": "At full First Flame, become the dragon for 15 s, bursting out in a charge that leaves the ground burning. The dragon claws and bites and uses greater versions of your Arts. As it ends, its body erupts. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_dragon_12",
+          "file": "clips/arts_dragon_12.mp4",
+          "title": "Rank 6: Extinction Flame",
+          "text": "Draw a great breath for 1.5 s, then one blast of fire 40 tiles long. Everyone in it burns, and the whole cone stays burning. Anyone already burning takes more. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
           "id": "dragon_r1c",
           "file": "clips/dragon_rank1-fanned-flames.mp4",
           "title": "Fanned Flames",
           "text": "Scorchclaw on a dummy standing in the burning crack sets three dummies near it alight too.",
-          "date": "2026-11-25"
-        },
-        {
-          "id": "dragon_r2a",
-          "file": "clips/dragon_rank2-dragons-breath.mp4",
-          "title": "Rank 2: Dragon's Breath",
-          "text": "A crouched breath in, then a roaring cone of fire over two dummies, which burn. All 8 directions.",
-          "date": "2026-11-25"
-        },
-        {
-          "id": "dragon_r2b",
-          "file": "clips/dragon_rank2-infernal-rush.mp4",
-          "title": "Rank 2: Infernal Rush",
-          "text": "A burning charge that shoves one dummy aside and slams the next one back, leaving the path on fire. All 8 directions.",
           "date": "2026-11-25"
         },
         {
@@ -1251,38 +1389,10 @@
           "date": "2026-11-25"
         },
         {
-          "id": "dragon_r3a",
-          "file": "clips/dragon_rank3-ashen-wings.mp4",
-          "title": "Rank 3: Ashen Wings",
-          "text": "A burst of ash, a flight on wings of fire, then a dive that burns the ground and leaves the shadow of two wings. All 8 directions.",
-          "date": "2026-11-25"
-        },
-        {
-          "id": "dragon_r3b",
-          "file": "clips/dragon_rank3-basalt-scales.mp4",
-          "title": "Rank 3: Basalt Scales",
-          "text": "Rock plates harden over the coat, their seams glowing brighter as blows wear them down, then they burst.",
-          "date": "2026-11-25"
-        },
-        {
-          "id": "dragon_r4a",
-          "file": "clips/dragon_rank4-magmaquake.mp4",
-          "title": "Rank 4: Magmaquake",
-          "text": "Both arms raised over a warning ring, then lava bursting up along six cracks. All 8 directions.",
-          "date": "2026-11-25"
-        },
-        {
           "id": "dragon_r4b",
           "file": "clips/dragon_rank4-eruption.mp4",
           "title": "Eruption",
           "text": "Cinderfall and Infernal Rush leave burning ground, and Magmaquake makes it erupt. Then the quake at half and full First Flame.",
-          "date": "2026-11-25"
-        },
-        {
-          "id": "dragon_r4c",
-          "file": "clips/dragon_rank4-rending-inferno.mp4",
-          "title": "Rank 4: Rending Inferno",
-          "text": "Four sweeps of burning claws, left and right, then a burst of fire. All 8 directions.",
           "date": "2026-11-25"
         },
         {
@@ -1293,24 +1403,10 @@
           "date": "2026-11-25"
         },
         {
-          "id": "dragon_r5a",
-          "file": "clips/dragon_rank5-calderafall.mp4",
-          "title": "Rank 5: Calderafall",
-          "text": "A leap on wings of fire and a landing on both fists that leaves a pool of lava. All 8 directions.",
-          "date": "2026-11-25"
-        },
-        {
           "id": "dragon_r5b",
           "file": "clips/dragon_rank5-caldera-burst.mp4",
           "title": "Caldera Burst",
           "text": "The lava pool burns for a while, then bursts. Magmaquake can set one off early.",
-          "date": "2026-11-25"
-        },
-        {
-          "id": "dragon_r5c",
-          "file": "clips/dragon_rank5-infernal-devastation.mp4",
-          "title": "Rank 5: Infernal Devastation",
-          "text": "A river of fire poured out along the aim, hotter on whoever stays in it. All 8 directions.",
           "date": "2026-11-25"
         },
         {
@@ -1321,24 +1417,10 @@
           "date": "2026-11-25"
         },
         {
-          "id": "dragon_r6a",
-          "file": "clips/dragon_rank6-ancient-wakes.mp4",
-          "title": "Rank 6: The Ancient Wakes",
-          "text": "The body cracks open in flame and the dragon charges out, leaving the ground burning. All 8 directions.",
-          "date": "2026-11-25"
-        },
-        {
           "id": "dragon_r6b",
           "file": "clips/dragon_rank6-dragon.mp4",
           "title": "The dragon",
           "text": "The dragon walks, claws and bites in all 8 directions, uses its own greater Arts, and ends in a final eruption.",
-          "date": "2026-11-25"
-        },
-        {
-          "id": "dragon_r6c",
-          "file": "clips/dragon_rank6-extinction-flame.mp4",
-          "title": "Rank 6: Extinction Flame",
-          "text": "A great breath over a marked cone, then one blast that fills it and leaves it all burning. All 8 directions.",
           "date": "2026-11-25"
         },
         {
@@ -1461,88 +1543,88 @@
       ],
       "clips": [
         {
-          "id": "force_r1a",
-          "file": "clips/force_rank1-crushing-fist.mp4",
+          "id": "arts_force_01",
+          "file": "clips/arts_force_01.mp4",
           "title": "Rank 1: Crushing Fist",
-          "text": "A heavy punch into a dummy with a shockwave round the fist. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "Step in and drive a heavy punch into the enemy in front. Its shockwave staggers everyone within 3 tiles of the fist. Gives Force. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r1b",
-          "file": "clips/force_rank1-groundbreaker.mp4",
+          "id": "arts_force_02",
+          "file": "clips/arts_force_02.mp4",
           "title": "Rank 1: Groundbreaker",
-          "text": "A knee raised and a stamp, sending a ring out across the ground. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "Stamp the ground: a shockwave rolls out 3 tiles, slowing everyone it passes. Gives Force for each enemy hit. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r2a",
-          "file": "clips/force_rank2-relentless-charge.mp4",
+          "id": "arts_force_03",
+          "file": "clips/arts_force_03.mp4",
           "title": "Rank 2: Relentless Charge",
-          "text": "Shoulder down, a charge straight through the dummies, knocking each aside. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "Shoulder down and charge up to 10 tiles through everyone in your way, knocking them aside. Hits harder with more Force. A wall stops you and staggers you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r2b",
-          "file": "clips/force_rank2-seismic-impact.mp4",
+          "id": "arts_force_04",
+          "file": "clips/arts_force_04.mp4",
           "title": "Rank 2: Seismic Impact",
-          "text": "A leap and both fists into the ground, throwing the dummies back. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "Leap and crash both fists into the ground, knocking everyone near 2 tiles away. Wider with more Force. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r3a",
-          "file": "clips/force_rank3-unstoppable-engine.mp4",
+          "id": "arts_force_05",
+          "file": "clips/arts_force_05.mp4",
           "title": "Rank 3: Unstoppable Engine",
-          "text": "Wound up, the Force bar climbs twice as fast as he runs.",
-          "date": "2026-11-26"
+          "text": "Wind yourself up: for 6 s, Force builds twice as fast and doesn't drop while you move, and slows on you last half as long. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r3b",
-          "file": "clips/force_rank3-immovable-object.mp4",
+          "id": "arts_force_06",
+          "file": "clips/arts_force_06.mp4",
           "title": "Rank 3: Immovable Object",
-          "text": "Feet planted, nothing moves him, then a shockwave as he lets go. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "Plant your feet for up to 3 s: take 40% less damage and nothing can move you. Press again to let go with a shockwave. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r4a",
-          "file": "clips/force_rank4-wrecking-ball.mp4",
+          "id": "arts_force_07",
+          "file": "clips/arts_force_07.mp4",
           "title": "Rank 4: Wrecking Ball",
-          "text": "A charge that speeds up and bends toward the aim, bowling the dummies over. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "A charge that speeds up as it goes and bends toward your aim, knocking everyone away, or down with lots of Force. A wall stops you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r4b",
-          "file": "clips/force_rank4-world-shaker.mp4",
+          "id": "arts_force_08",
+          "file": "clips/arts_force_08.mp4",
           "title": "Rank 4: World Shaker",
-          "text": "A jump straight up and a landing on both feet that knocks everything down. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "Jump and land on both feet: everyone within 8 tiles is knocked down and away. Your next blow on anyone near hits harder. Wider with more Force. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r5a",
-          "file": "clips/force_rank5-unstoppable-cataclysm.mp4",
+          "id": "arts_force_09",
+          "file": "clips/arts_force_09.mp4",
           "title": "Rank 5: Unstoppable Cataclysm",
-          "text": "A long charge that shoves everything aside and explodes at its end. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "A long charge that shoves everyone aside, then explodes when it ends, hits a wall or meets a boss, knocking everyone down. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r5b",
-          "file": "clips/force_rank5-tremor-barrage.mp4",
+          "id": "arts_force_10",
+          "file": "clips/arts_force_10.mp4",
           "title": "Rank 5: Tremor Barrage",
-          "text": "Four stomps, each ring wider than the last, the final one knocking everyone down.",
-          "date": "2026-11-26"
+          "text": "Stomp four times, each shockwave wider and harder than the last. The last knocks everyone down. Force doesn't drop while you stomp. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r6a",
-          "file": "clips/force_rank6-unstoppable-form.mp4",
+          "id": "arts_force_11",
+          "file": "clips/arts_force_11.mp4",
           "title": "Rank 6: The Unstoppable Form",
-          "text": "He swells into the iron-skinned juggernaut, and every blow becomes a shockwave.",
-          "date": "2026-11-26"
+          "text": "Swell into the Unstoppable Form for 15 s: no one can lock on to you or stop you, and every blow is a shockwave. At full speed nothing can hurt you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "force_r6b",
-          "file": "clips/force_rank6-continental-collision.mp4",
+          "id": "arts_force_12",
+          "file": "clips/arts_force_12.mp4",
           "title": "Rank 6: Continental Collision",
-          "text": "A huge leap with the landing marked for everyone, then a fall like a mountain. All 8 directions.",
-          "date": "2026-11-26"
+          "text": "Leap up to 20 tiles, unstoppable in the air, and land like a falling mountain: everyone within 10 tiles is knocked down, and three aftershocks roll out after it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
           "id": "force_f1",
@@ -1664,67 +1746,88 @@
           "date": "2026-11-21"
         },
         {
-          "id": "kraken_r1",
-          "file": "clips/kraken_rank1.mp4",
-          "title": "Rank 1: Abyssal Strike and Wrath of the Deep",
-          "text": "A tentacle sweeps the ground and drags the dummies in, then another bursts up at a target and slams down.",
-          "date": "2026-11-21"
+          "id": "arts_kraken_01",
+          "file": "clips/arts_kraken_01.mp4",
+          "title": "Rank 1: Abyssal Strike",
+          "text": "A tentacle sweeps the ground in front of you out to 3 tiles, slowing everyone it hits and dragging them 2 tiles toward you. Each hit heals you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "kraken_r2",
-          "file": "clips/kraken_rank2.mp4",
-          "title": "Rank 2: Undertow Grasp and Crushing Undertow",
-          "text": "A ring of tentacles drags the dummies to its centre, then every tentacle nearby slams at once.",
-          "date": "2026-11-21"
+          "id": "arts_kraken_02",
+          "file": "clips/arts_kraken_02.mp4",
+          "title": "Rank 1: Wrath of the Deep",
+          "text": "A tentacle bursts up at your target up to 5 tiles away and slams down after a warning, slowing everyone near and pushing them back. It stays for 6 s for your other Arts to use. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "kraken_r3",
-          "file": "clips/kraken_rank3.mp4",
-          "title": "Rank 3: Spawn of the Deep and Abyssal Reprisal",
-          "text": "Great tentacles raised round the ground to hold it, then guard tentacles coil round the user and strike back.",
-          "date": "2026-11-21"
+          "id": "arts_kraken_03",
+          "file": "clips/arts_kraken_03.mp4",
+          "title": "Rank 2: Undertow Grasp",
+          "text": "Tentacles burst up in a ring round a spot up to 4 tiles away, dragging everyone in toward the middle. The one in the middle can't move for a moment; the rest are slowed. Every hit heals you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "kraken_r4a",
-          "file": "clips/kraken_rank4_embrace.mp4",
+          "id": "arts_kraken_04",
+          "file": "clips/arts_kraken_04.mp4",
+          "title": "Rank 2: Crushing Undertow",
+          "text": "Every tentacle you have nearby slams at once. For 4 s you take less damage for each enemy hit, and the tentacles that slammed stay longer. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_kraken_05",
+          "file": "clips/arts_kraken_05.mp4",
+          "title": "Rank 3: Spawn of the Deep",
+          "text": "Raise a great tentacle up to 6 tiles away that stands for 15 s for your other Arts to command. Holds up to five charges. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_kraken_06",
+          "file": "clips/arts_kraken_06.mp4",
+          "title": "Rank 3: Abyssal Reprisal",
+          "text": "Plant your feet for up to 4 s while tentacles coil round you: take 35% less damage, and anyone who hits you up close is struck back and slowed. When it ends, the tentacles lash out at everyone near. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_kraken_07",
+          "file": "clips/arts_kraken_07.mp4",
           "title": "Rank 4: Leviathan's Embrace",
-          "text": "A ripple burrows to a dummy, a huge tentacle seizes it, tows it in and smashes it down.",
-          "date": "2026-11-21"
+          "text": "A huge tentacle bursts up under an enemy up to 6 tiles away, drags it 6 tiles toward you and smashes it down, hitting everyone near it too. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "kraken_r4b",
-          "file": "clips/kraken_rank4_cataclysm.mp4",
+          "id": "arts_kraken_08",
+          "file": "clips/arts_kraken_08.mp4",
           "title": "Rank 4: Tidal Cataclysm",
-          "text": "Four huge tentacles sweep across a marked band one after another, pulling the dummies to its middle.",
-          "date": "2026-11-21"
+          "text": "Four huge tentacles sweep one after another across a strip 8 tiles ahead, pulling everyone in and slowing them. Anyone hit three times is knocked down. Every hit heals you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "kraken_r5a",
-          "file": "clips/kraken_rank5_judgment.mp4",
+          "id": "arts_kraken_09",
+          "file": "clips/arts_kraken_09.mp4",
           "title": "Rank 5: Judgment of the Abyss",
-          "text": "Every standing tentacle leans over and slams down on one marked area.",
-          "date": "2026-11-21"
+          "text": "Every tentacle within 8 tiles slams down on one area 10 tiles across. Each picks its own enemy, and anyone struck twice can't move for a second. Needs at least one tentacle near. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "kraken_r5b",
-          "file": "clips/kraken_rank5_bulwark.mp4",
+          "id": "arts_kraken_10",
+          "file": "clips/arts_kraken_10.mp4",
           "title": "Rank 5: Abyssal Bulwark",
-          "text": "A ring of tentacles rises round the user and moves with them, striking whatever crosses it.",
-          "date": "2026-11-21"
+          "text": "A ring of eight tentacles rises round you for 8 s and moves with you. You take 40% less damage and nothing can push you, and any enemy crossing the ring is struck and slowed. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "kraken_r6a",
-          "file": "clips/kraken_rank6_wrath.mp4",
+          "id": "arts_kraken_11",
+          "file": "clips/arts_kraken_11.mp4",
           "title": "Rank 6: Wrath of the Kraken",
-          "text": "A huge leap under a warning ring and a crash down that throws everything back, the tentacles slamming with it.",
-          "date": "2026-11-25"
+          "text": "Leap up to 20 tiles and crash down: everyone within 20 tiles is knocked down and pushed away, and all your tentacles slam. Then for 6 s your tentacles strike enemies on their own and heal you more. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "kraken_r6b",
-          "file": "clips/kraken_rank6_maelstrom.mp4",
+          "id": "arts_kraken_12",
+          "file": "clips/arts_kraken_12.mp4",
           "title": "Rank 6: Maelstrom of the Abyss",
-          "text": "Arms raised, and a great whirlpool of water opens and drags everything toward its centre.",
-          "date": "2026-11-22"
+          "text": "Raise your arms and open a whirlpool 40 tiles across up to 20 tiles away. For 6 s it drags enemies to its centre, slowing and hurting them, then collapses with a huge final blow. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
           "id": "kraken_o1",
@@ -1853,88 +1956,88 @@
           "date": "2026-11-13"
         },
         {
-          "id": "hound_r1a",
-          "file": "clips/hound_fang_strike.mp4",
+          "id": "arts_hound_01",
+          "file": "clips/arts_hound_01.mp4",
           "title": "Rank 1: Fang Strike",
-          "text": "A lunge and a strike, the hound springing at the same dummy. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Lunge up to 5 tiles and strike while your hound springs at the same enemy, copying the blow at half strength. Marks it with Hunter's Scent and pushes it a tile away. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r1b",
-          "file": "clips/hound_double_fang_rush.mp4",
+          "id": "arts_hound_02",
+          "file": "clips/arts_hound_02.mp4",
           "title": "Rank 1: Double Fang Rush",
-          "text": "A dash with the hound running alongside, three strikes on the way. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Dash 5 tiles with your hound running beside you, striking three times on the way. The hound copies each hit at half strength, and the last pushes the enemy back a tile. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r2a",
-          "file": "clips/hound_crossbite.mp4",
+          "id": "arts_hound_03",
+          "file": "clips/arts_hound_03.mp4",
           "title": "Rank 2: Crossbite",
-          "text": "A strike from the front while the hound bites from the side. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Strike the enemy in front while your hound bites from the side, staggering it. The bite hits harder if your strike landed too, and a scented enemy can't slip away from it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r2b",
-          "file": "clips/hound_pack_guard.mp4",
+          "id": "arts_hound_04",
+          "file": "clips/arts_hound_04.mp4",
           "title": "Rank 2: Pack Guard",
-          "text": "A brace while the hound steps in, takes the hit and bites back. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Brace for up to 2.5 s while your hound stands guard. The next close hit on you is mostly soaked by the two of you, then the hound bites back. Press again to let go. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r3a",
-          "file": "clips/hound_twin_formation.mp4",
+          "id": "arts_hound_05",
+          "file": "clips/arts_hound_05.mp4",
           "title": "Rank 3: Twin Formation",
-          "text": "The hound switches sides in a flash, pouncing or returning to guard. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Your hound switches formation at once. Predator: it leaps behind your enemy and pulls it 2 tiles toward you. Guardian: it jumps back to your side and softens the next hit. Its copies hit harder for 3 s after. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r3b",
-          "file": "clips/hound_guardians_howl.mp4",
+          "id": "arts_hound_06",
+          "file": "clips/arts_hound_06.mp4",
           "title": "Rank 3: Guardian's Howl",
-          "text": "The hound howls at its partner's side, shielding them. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Your hound howls at your side: for 4 s you take 60% less damage from Arts and elements. Weaker enemies within 4 tiles are interrupted and pushed back. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r4a",
-          "file": "clips/hound_fang_cyclone.mp4",
+          "id": "arts_hound_07",
+          "file": "clips/arts_hound_07.mp4",
           "title": "Rank 4: Fang Cyclone",
-          "text": "A spinning vortex with the hound, striking every dummy around again and again. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Spin with your hound for about a second, hitting everyone within 8 tiles six times while you move slowly. The hound copies each hit at half strength. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r4b",
-          "file": "clips/hound_hunting_grounds.mp4",
+          "id": "arts_hound_08",
+          "file": "clips/arts_hound_08.mp4",
           "title": "Rank 4: Hunting Grounds",
-          "text": "A point, and the hound sprints out and tackles the target down. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Your hound sprints up to 8 tiles, knocking aside everyone near its path, and tackles the enemy there to the ground. For 2 s your hits on it land 15% harder. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r5a",
-          "file": "clips/hound_beast_fang_barrage.mp4",
+          "id": "arts_hound_09",
+          "file": "clips/arts_hound_09.mp4",
           "title": "Rank 5: Beast Fang Barrage",
-          "text": "A flurry of blows with the hound, then a finisher that launches the dummy. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Lay into the enemy in front with your hound: eight quick blows, each copied by the hound, then a finishing strike that launches it 3 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r5b",
-          "file": "clips/hound_alphas_command.mp4",
+          "id": "arts_hound_10",
+          "file": "clips/arts_hound_10.mp4",
           "title": "Rank 5: Alpha's Command",
-          "text": "The hound is sent after a marked enemy, runs it down and bites. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Send your hound after a scented enemy up to 10 tiles away, seen or not. It runs it down and holds it with its bite, while you move 30% faster toward it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r6a",
-          "file": "clips/hound_bloodfang_frenzy.mp4",
+          "id": "arts_hound_11",
+          "file": "clips/arts_hound_11.mp4",
           "title": "Rank 6: Bloodfang Frenzy",
-          "text": "A roar together, then partner and hound fight as a frenzied pack. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Roar with your hound and fight as a frenzied pack for 12 s: you hit 30% harder and faster and run 20% faster, and your hound bites harder and more often. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "hound_r6b",
-          "file": "clips/hound_twin_fang_execution.mp4",
+          "id": "arts_hound_12",
+          "file": "clips/arts_hound_12.mp4",
           "title": "Rank 6: Twin Fang Execution",
-          "text": "A rush from the front while the hound comes from behind, then a finishing blow. All 8 directions.",
-          "date": "2026-11-13"
+          "text": "Mark an enemy up to 20 tiles away, then rush it while your hound comes from behind. It's staggered and held while you land a finishing blow that launches it 4 tiles, with a shockwave out to 10 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -2039,87 +2142,94 @@
           "date": "2026-11-10"
         },
         {
-          "id": "serp_r1a",
-          "file": "clips/serp_r1_serpent_fang.mp4",
+          "id": "arts_serp_01",
+          "file": "clips/arts_serp_01.mp4",
           "title": "Rank 1: Serpent Fang",
-          "text": "A serpent darts out of the arm and bites the dummy. All 8 directions.",
-          "date": "2026-11-10"
+          "text": "A serpent darts out of your arm and bites the first enemy within 2 tiles, poisoning it with Serpent Venom and pushing it a tile away. Quick to recover. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "serp_r1b",
-          "file": "clips/serp_r1_coiling_lash.mp4",
+          "id": "arts_serp_02",
+          "file": "clips/arts_serp_02.mp4",
           "title": "Rank 1: Coiling Lash",
-          "text": "The arm becomes a long serpent and whips across the dummies in front. All 8 directions.",
-          "date": "2026-11-10"
+          "text": "Your arm becomes a long serpent and whips across a wide arc out to 2 tiles, biting up to four enemies. Each is staggered, poisoned and pushed 2 tiles away. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "serp_r2a",
-          "file": "clips/serp_r2_barrage.mp4",
+          "id": "arts_serp_03",
+          "file": "clips/arts_serp_03.mp4",
           "title": "Rank 2: Venom Serpent Barrage",
-          "text": "Three snakes shoot out and hunt down a dummy each, coiling round them. All 8 directions.",
-          "date": "2026-11-10"
+          "text": "Three snakes shoot from your sleeves and hunt enemies up to 5 tiles ahead. Each bite poisons, and the first on each enemy coils round it so it can't move for a moment. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "serp_r2b",
-          "file": "clips/serp_r2_constrictor.mp4",
+          "id": "arts_serp_04",
+          "file": "clips/arts_serp_04.mp4",
           "title": "Rank 2: Constrictor's Embrace",
-          "text": "A large serpent bursts up and wraps round the dummy, squeezing twice. All 8 directions.",
-          "date": "2026-11-10"
+          "text": "A ring marks a spot up to 5 tiles away, then a large serpent bursts up and wraps round the enemy there, squeezing twice and poisoning it. It can't move until your next hit breaks it free for extra damage. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "serp_r3a",
-          "file": "clips/serp_r3_shed_skin.mp4",
+          "id": "arts_serp_05",
+          "file": "clips/arts_serp_05.mp4",
           "title": "Rank 3: Shed Skin",
-          "text": "A pale second skin grows over the body, then it's shed and left behind. All 8 directions.",
-          "date": "2026-11-10"
+          "text": "Grow a second skin for up to 6 s that soaks 60% of every hit. Press again to shed it and slip a tile back, free of any hold, throwing the soaked damage away. If time runs out first, it all lands at once. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "serp_r3b",
-          "file": "clips/serp_r3_saboteurs_bite.mp4",
+          "id": "arts_serp_06",
+          "file": "clips/arts_serp_06.mp4",
           "title": "Rank 3: Saboteur's Bite",
-          "text": "A small dark serpent darts low along the ground and marks the dummy.",
-          "date": "2026-11-10"
+          "text": "A small dark serpent darts along the ground at an enemy up to 5 tiles away. For 8 s it's poisoned, hits 15% softer and heals 30% less. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "serp_r4a",
-          "file": "clips/serp_r4_buried_predator.mp4",
+          "id": "arts_serp_07",
+          "file": "clips/arts_serp_07.mp4",
           "title": "Rank 4: Buried Predator",
-          "text": "A dive into the ground, a serpent's shadow travelling below, then an eruption of huge snakes. All 8 directions.",
-          "date": "2026-11-10"
+          "text": "Dive underground for up to 3 s, where nothing can hit you. Press again to erupt: huge snakes burst up within 6 tiles, hitting, poisoning and holding up to five enemies. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "serp_r4b",
-          "file": "clips/serp_r4_serpent_pit.mp4",
+          "id": "arts_serp_08",
+          "file": "clips/arts_serp_08.mp4",
           "title": "Rank 4: Serpent Pit",
-          "text": "A slam that opens a poisonous pit full of biting snakes. All 8 directions.",
-          "date": "2026-11-10"
+          "text": "Open a poison pit 8 tiles round a spot up to 8 tiles away for 3 s. Snakes keep biting everyone inside, poisoning and slowing them, and anyone bitten three times is dragged to the middle and held. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_serp_09",
+          "file": "clips/arts_serp_09.mp4",
+          "title": "Rank 5: Hidden Fang Execution",
+          "text": "A serpent shoots from your hand up to 10 tiles and latches onto an enemy; you leap along it and bite deep, knocking it 6 tiles back through anyone in its way. Venom splashes everyone near where it lands. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_serp_10",
+          "file": "clips/arts_serp_10.mp4",
+          "title": "Rank 5: Venomous Dominion",
+          "text": "A massive serpent sweeps a wide arc 10 tiles in front of you, crushing and poisoning up to eight enemies, then lies along the edge as a wall no one can cross for a moment. Poison mist hangs over the ground after. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_serp_11",
+          "file": "clips/arts_serp_11.mp4",
+          "title": "Rank 6: True Serpent Form",
+          "text": "Burst out as an enormous serpent for 12 s, throwing everyone near 7 tiles. You have more health, take less damage and move faster; your head bites up to three enemies at a time, and you can grab and crush them. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_serp_12",
+          "file": "clips/arts_serp_12.mp4",
+          "title": "Rank 6: Eight-Headed Cataclysm",
+          "text": "Hands in the ground, a ring 20 tiles round you warns everyone off, then a gigantic eight-headed serpent rises. Each head bites its own part of the ring, then all eight strike the middle, holding and poisoning everyone. A poison cloud stays for 6 s. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
           "id": "serp_r4c",
           "file": "clips/serp_r4_pit_and_predator.mp4",
           "title": "The pit and the predator together",
           "text": "Serpent Pit holds the dummies while Buried Predator erupts under them.",
-          "date": "2026-11-10"
-        },
-        {
-          "id": "serp_r5a",
-          "file": "clips/serp_r5_hidden_fang.mp4",
-          "title": "Rank 5: Hidden Fang Execution",
-          "text": "A serpent shoots out and latches on, and the user leaps along it for a deep bite. All 8 directions.",
-          "date": "2026-11-10"
-        },
-        {
-          "id": "serp_r5b",
-          "file": "clips/serp_r5_dominion.mp4",
-          "title": "Rank 5: Venomous Dominion",
-          "text": "A massive serpent bursts up and sweeps a wide arc, bowling the dummies away and leaving a venom-stained trench.",
-          "date": "2026-11-10"
-        },
-        {
-          "id": "serp_r6a",
-          "file": "clips/serp_r6_true_form.mp4",
-          "title": "Rank 6: True Serpent Form",
-          "text": "The skin shatters in a column of light and an enormous serpent bursts out, throwing everyone near. All 8 directions.",
           "date": "2026-11-10"
         },
         {
@@ -2134,13 +2244,6 @@
           "file": "clips/serp_r6_ground_crush.mp4",
           "title": "The serpent's ground crush",
           "text": "The serpent rears up and slams down, leaving a crater.",
-          "date": "2026-11-10"
-        },
-        {
-          "id": "serp_r6d",
-          "file": "clips/serp_r6_cataclysm.mp4",
-          "title": "Rank 6: Eight-Headed Cataclysm",
-          "text": "Eight great serpent heads rise from the ground, each lunging out on its long neck at its own target.",
           "date": "2026-11-10"
         }
       ]
@@ -2246,88 +2349,88 @@
           "date": "2026-11-09"
         },
         {
-          "id": "floe_01",
-          "file": "clips/floe_01_glacial_swipe.mp4",
+          "id": "arts_floe_01",
+          "file": "clips/arts_floe_01.mp4",
           "title": "Rank 1: Glacial Swipe",
-          "text": "A huge swipe sending a wave of freezing air across the dummies.",
-          "date": "2026-11-09"
+          "text": "A huge claw swipe that sends a wave of freezing air across a wide arc in front of you, slowing everyone it hits. Builds a Glacial Shield for each enemy hit. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_02",
-          "file": "clips/floe_02_frostbite_maul.mp4",
+          "id": "arts_floe_02",
+          "file": "clips/arts_floe_02.mp4",
           "title": "Rank 1: Frostbite Maul",
-          "text": "A lunge, a seize and a crushing bite.",
-          "date": "2026-11-09"
+          "text": "Lunge up to 3 tiles, seize an enemy with both hands and bite down, holding it a moment and slowing it. Hits harder if it's already slowed. Builds a Glacial Shield. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_03",
-          "file": "clips/floe_03_avalanche_charge.mp4",
+          "id": "arts_floe_03",
+          "file": "clips/arts_floe_03.mp4",
           "title": "Rank 2: Avalanche Charge",
-          "text": "Down on all fours and straight through the dummies.",
-          "date": "2026-11-09"
+          "text": "Drop to all fours and charge 4 tiles like a bear, throwing aside everyone in your path. The one you drive into at the end is knocked down. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_04",
-          "file": "clips/floe_04_permafrost_prison.mp4",
+          "id": "arts_floe_04",
+          "file": "clips/arts_floe_04.mp4",
           "title": "Rank 2: Permafrost Prison",
-          "text": "Both paws slam down and a ring of ice walls erupts round the dummies.",
-          "date": "2026-11-09"
+          "text": "Slam both paws down and raise a ring of ice walls round a spot up to 4 tiles away. Everyone inside is slowed hard, and nobody gets through for 4 s unless they break a wall. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_05",
-          "file": "clips/floe_05_predators_pursuit.mp4",
+          "id": "arts_floe_05",
+          "file": "clips/arts_floe_05.mp4",
           "title": "Rank 3: Predator's Pursuit",
-          "text": "A snarl to start the hunt, then a faster run into a harder hit.",
-          "date": "2026-11-09"
+          "text": "Start the hunt: run 25% faster for 10 s, and your next hit lands 30% harder and slows for longer. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_06",
-          "file": "clips/floe_06_glacial_hibernation.mp4",
+          "id": "arts_floe_06",
+          "file": "clips/arts_floe_06.mp4",
           "title": "Rank 3: Glacial Hibernation",
-          "text": "Ice armour closes round the body and soaks up the blows.",
-          "date": "2026-11-09"
+          "text": "Brace in ice armour for up to 6 s: a shield worth 15% of your health, and stuns and slows on you last half as long. You move slower and can't use items or bows. Press again to end it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_07",
-          "file": "clips/floe_07_tundra_breaker.mp4",
+          "id": "arts_floe_07",
+          "file": "clips/arts_floe_07.mp4",
           "title": "Rank 4: Tundra Breaker",
-          "text": "Rearing up and slamming down, with a freezing shockwave across the ground.",
-          "date": "2026-11-09"
+          "text": "Rear up and slam both paws down: everyone within 3 tiles is knocked down, and a freezing shockwave out to 6 tiles slows and pushes everyone else. A Glacial Shield for each enemy hit. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_08",
-          "file": "clips/floe_08_whiteout_maelstrom.mp4",
+          "id": "arts_floe_08",
+          "file": "clips/arts_floe_08.mp4",
           "title": "Rank 4: Whiteout Maelstrom",
-          "text": "Spinning claw swipes inside a swirling ice storm.",
-          "date": "2026-11-09"
+          "text": "Four spinning claw swipes in an ice storm round you, hitting everyone within 6 tiles while you move slowly. Each hit slows longer, and the last throws everyone 2 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_09",
-          "file": "clips/floe_09_glacierfall.mp4",
+          "id": "arts_floe_09",
+          "file": "clips/arts_floe_09.mp4",
           "title": "Rank 5: Glacierfall",
-          "text": "A leap and a crash down that bursts the ground into ice crystals.",
-          "date": "2026-11-09"
+          "text": "Leap up to 10 tiles over anyone in the way and crash down with both paws: everyone within 5 tiles is knocked down, and everyone out to 10 is slowed hard. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_10",
-          "file": "clips/floe_10_white_fang_rampage.mp4",
+          "id": "arts_floe_10",
+          "file": "clips/arts_floe_10.mp4",
           "title": "Rank 5: White Fang Rampage",
-          "text": "Six wide swipes, arms alternating, the last knocking the dummies down.",
-          "date": "2026-11-09"
+          "text": "Six wide claw swipes, arms alternating, each slowing longer. The last one hits twice as hard and knocks down. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_11",
-          "file": "clips/floe_11_wrath_of_the_ancient_bear.mp4",
+          "id": "arts_floe_11",
+          "file": "clips/arts_floe_11.mp4",
           "title": "Rank 6: Wrath of the Ancient Bear",
-          "text": "A leap that comes down as an enormous ancient polar bear with an icy back, on frozen ground.",
-          "date": "2026-11-09"
+          "text": "Leap up to 10 tiles and crash down as an enormous ancient polar bear, knocking down everyone near. For 12 s you are the bear: more health, a freezing aura round you and huge paw swipes. When it ends you heal 25% of your health. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "floe_12",
-          "file": "clips/floe_12_absolute_zero_dominion.mp4",
+          "id": "arts_floe_12",
+          "file": "clips/arts_floe_12.mp4",
           "title": "Rank 6: Absolute Zero Dominion",
-          "text": "A roar and a blizzard that freezes the whole area round the user.",
-          "date": "2026-11-09"
+          "text": "Roar and loose a blizzard 20 tiles round you for 8 s. Everyone inside is slowed while they stay, and slowed again when they try to leave. Each enemy caught adds to your Glacial Shield. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -2421,60 +2524,88 @@
       ],
       "clips": [
         {
-          "id": "frost_01",
-          "file": "clips/frost_f01_frost_needle.mp4",
+          "id": "arts_frost_01",
+          "file": "clips/arts_frost_01.mp4",
           "title": "Rank 1: Frost Needle",
-          "text": "Needle after needle into a dummy, the Cold building with each.",
-          "date": "2026-11-08"
+          "text": "Flick a fast needle of ice at the first enemy in its path. Quick to fire again and again to build Cold. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "frost_03",
-          "file": "clips/frost_f03_glacial_spear.mp4",
+          "id": "arts_frost_02",
+          "file": "clips/arts_frost_02.mp4",
+          "title": "Rank 1: Ice Shard Volley",
+          "text": "Three shards of ice in quick succession. Each adds Cold and passes through to an enemy behind. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_frost_03",
+          "file": "clips/arts_frost_03.mp4",
           "title": "Rank 2: Glacial Spear",
-          "text": "A great spear of ice flies out and shatters the dummy's Cold.",
-          "date": "2026-11-08"
+          "text": "Launch a large spear of ice that shatters the enemy's Cold for extra damage, then leaves fresh Cold behind and flies on to one more enemy. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "frost_04",
-          "file": "clips/frost_f04_frostburst.mp4",
+          "id": "arts_frost_04",
+          "file": "clips/arts_frost_04.mp4",
           "title": "Rank 2: Frostburst",
-          "text": "A ball of ice bursts into sharp fragments among the dummies.",
-          "date": "2026-11-08"
+          "text": "Throw a ball of ice that bursts into sharp fragments, hurting and chilling everyone close by. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "frost_07",
-          "file": "clips/frost_f07_piercing_glacier.mp4",
+          "id": "arts_frost_05",
+          "file": "clips/arts_frost_05.mp4",
+          "title": "Rank 3: Crystal Ice Mirrors",
+          "text": "Raise an ice mirror round you with each press, up to six. Weaker shots that hit a mirror fly back at whoever threw them. Each mirror lasts 8 s or three hits. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_frost_06",
+          "file": "clips/arts_frost_06.mp4",
+          "title": "Rank 3: Mirror Passage",
+          "text": "Place a mirror at your feet and another up to 5 tiles away. Press again, or step back in, to come out of the far one. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_frost_07",
+          "file": "clips/arts_frost_07.mp4",
           "title": "Rank 4: Piercing Glacier",
-          "text": "A huge lance of ice forms overhead and pierces everything in its line.",
-          "date": "2026-11-08"
+          "text": "An enormous lance of ice forms over you, then pierces everything in a long line. The first enemy has its Cold shattered. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "frost_08",
-          "file": "clips/frost_f08_frozen_execution.mp4",
+          "id": "arts_frost_08",
+          "file": "clips/arts_frost_08.mp4",
           "title": "Rank 4: Frozen Execution",
-          "text": "Shadows warn on the ground, then ice spikes drive down onto the dummy.",
-          "date": "2026-11-08"
+          "text": "Ice spikes gather over your target, their shadows warning, then five drive down. Each hits harder on an enemy already very Cold. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "frost_09",
-          "file": "clips/frost_f09_endless_blizzard.mp4",
+          "id": "arts_frost_09",
+          "file": "clips/arts_frost_09.mp4",
           "title": "Rank 5: Endless Blizzard",
-          "text": "A huge cone of shards and freezing wind pours over the dummies.",
-          "date": "2026-11-08"
+          "text": "Stand and pour out a huge cone of shards and freezing wind for up to 3 s, building Cold fast on everyone in it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "frost_10",
-          "file": "clips/frost_f10_frost_dragon.mp4",
+          "id": "arts_frost_10",
+          "file": "clips/arts_frost_10.mp4",
           "title": "Rank 5: Frost Dragon",
-          "text": "A great dragon of ice surges out across the ground through the dummies.",
-          "date": "2026-11-08"
+          "text": "Send a huge dragon of ice surging 14 tiles through everything in its path. It bursts where it ends, and you can move as soon as it's away. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "frost_12",
-          "file": "clips/frost_f12_ice_age.mp4",
+          "id": "arts_frost_11",
+          "file": "clips/arts_frost_11.mp4",
+          "title": "Rank 6: Glacial Ascension",
+          "text": "Take a winged form of ice for 15 s: faster, Frost Needle ready almost at once, your punches throw icicles, and every Art adds extra Cold. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_frost_12",
+          "file": "clips/arts_frost_12.mp4",
           "title": "Rank 6: Ice Age",
-          "text": "A marked ring spreads, then a wave of freezing energy freezes everything solid.",
-          "date": "2026-11-08"
+          "text": "A ring spreads round you, then a wave of freezing energy freezes every enemy within 20 tiles solid for 3 s. You and your allies are untouched. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -2579,88 +2710,88 @@
           "date": "2026-11-08"
         },
         {
-          "id": "iron_01",
-          "file": "clips/iron_i01_breakneck_jab.mp4",
+          "id": "arts_iron_01",
+          "file": "clips/arts_iron_01.mp4",
           "title": "Rank 1: Breakneck Jab",
-          "text": "A burst forward into a straight punch that throws the dummy.",
-          "date": "2026-11-08"
+          "text": "Charge up to 10 tiles into a fast straight punch that throws the enemy. Landing it builds Adrenaline and lets you use it again sooner. Press again to stop the charge early. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_02",
-          "file": "clips/iron_i02_iron_rhythm.mp4",
+          "id": "arts_iron_02",
+          "file": "clips/arts_iron_02.mp4",
           "title": "Rank 1: Iron Rhythm",
-          "text": "A charge in and a three-punch combination, each bigger than the last.",
-          "date": "2026-11-08"
+          "text": "Charge up to 10 tiles, then three quick punches, each bigger than the last, ending in a heavy body shot that throws the enemy. Builds Adrenaline. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_03",
-          "file": "clips/iron_i03_dragon_step.mp4",
+          "id": "arts_iron_03",
+          "file": "clips/arts_iron_03.mp4",
           "title": "Rank 2: Dragon Step",
-          "text": "An advancing step into a heavy punch that sends the dummy skidding back.",
-          "date": "2026-11-08"
+          "text": "Charge up to 10 tiles into a heavy straight punch that throws the enemy 3 tiles and hits anyone just behind it too. A straight line, so it can be sidestepped. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_04",
-          "file": "clips/iron_i04_hammerfall_combination.mp4",
+          "id": "arts_iron_04",
+          "file": "clips/arts_iron_04.mp4",
           "title": "Rank 2: Hammerfall Combination",
-          "text": "Two body punches and a hammer fist down into the ground.",
-          "date": "2026-11-08"
+          "text": "Charge up to 10 tiles, two body punches, then a hammer fist that drives the enemy into the ground. Its shockwave staggers everyone close. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_05",
-          "file": "clips/iron_i05_slipstream.mp4",
+          "id": "arts_iron_05",
+          "file": "clips/arts_iron_05.mp4",
           "title": "Rank 3: Slipstream",
-          "text": "A quick dash that slips round an attack.",
-          "date": "2026-11-08"
+          "text": "A quick 4-tile dash that slips round an attack, taking half damage. Slipping a hit staggers the attacker, and your next charging Art within 3 s hits 25% harder. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_06",
-          "file": "clips/iron_i06_fighting_spirit.mp4",
+          "id": "arts_iron_06",
+          "file": "clips/arts_iron_06.mp4",
           "title": "Rank 3: Fighting Spirit",
-          "text": "A determined stance and a roar that shoves everyone back.",
-          "date": "2026-11-08"
+          "text": "Roar and turn up to half your stamina into Adrenaline, pushing everyone near you back a tile. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_07",
-          "file": "clips/iron_i07_ground_zero.mp4",
+          "id": "arts_iron_07",
+          "file": "clips/arts_iron_07.mp4",
           "title": "Rank 4: Ground Zero",
-          "text": "A leap and both gauntlets slammed into the ground.",
-          "date": "2026-11-08"
+          "text": "Leap up to 6 tiles and slam both fists into the ground: those in the middle are staggered and thrown 4 tiles, those further out 2. An aftershock strikes again a moment later. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_08",
-          "file": "clips/iron_i08_whirlwind_barrage.mp4",
+          "id": "arts_iron_08",
+          "file": "clips/arts_iron_08.mp4",
           "title": "Rank 4: Whirlwind Barrage",
-          "text": "Spinning strikes in a cyclone that pulls the dummies in.",
-          "date": "2026-11-08"
+          "text": "Charge up to 10 tiles, then five spinning strikes that pull everyone near you in. The last throws everyone 4 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_09",
-          "file": "clips/iron_i09_worldbreaker_drive.mp4",
+          "id": "arts_iron_09",
+          "file": "clips/arts_iron_09.mp4",
           "title": "Rank 5: Worldbreaker Drive",
-          "text": "A crouch, an explosive charge and a punch that sends the dummy flying.",
-          "date": "2026-11-08"
+          "text": "Crouch, then charge up to 10 tiles into a punch that sends the enemy flying 6 tiles, shoving aside anyone in your path. A miss leaves you open. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_10",
-          "file": "clips/iron_i10_hundred_fist_overdrive.mp4",
+          "id": "arts_iron_10",
+          "file": "clips/arts_iron_10.mp4",
           "title": "Rank 5: Hundred-Fist Overdrive",
-          "text": "A storm of rapid jabs.",
-          "date": "2026-11-08"
+          "text": "Charge up to 10 tiles, then ten rapid jabs that drive the enemy back, finished by a heavy cross that throws it 5 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_11",
-          "file": "clips/iron_i11_unbreakable_will.mp4",
+          "id": "arts_iron_11",
+          "file": "clips/arts_iron_11.mp4",
           "title": "Rank 6: Unbreakable Will",
-          "text": "A golden roar throws everyone back, then nothing brings him down.",
-          "date": "2026-11-08"
+          "text": "Needs full Adrenaline. A golden roar throws everyone within 5 tiles away, then for 10 s nothing can hurt you, stagger you or move you, and anyone who hits you is thrown back. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "iron_12",
-          "file": "clips/iron_i12_king_of_the_last_stand.mp4",
+          "id": "arts_iron_12",
+          "file": "clips/arts_iron_12.mp4",
           "title": "Rank 6: King of the Last Stand",
-          "text": "Rooted, he winds up one colossal punch that blasts through a huge cone.",
-          "date": "2026-11-08"
+          "text": "Needs full Adrenaline. All the damage you've taken becomes a shield, then you throw a colossal punch that hits everything 20 tiles ahead, hardest down the middle. The more damage you'd taken, the harder it hits. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -2758,88 +2889,88 @@
       ],
       "clips": [
         {
-          "id": "ce_01",
-          "file": "clips/ce_01.mp4",
+          "id": "arts_ce_01",
+          "file": "clips/arts_ce_01.mp4",
           "title": "Rank 1: Quickdraw Chamber",
-          "text": "Dash forward into a burst palm strike that pushes the enemy a tile away.",
-          "date": "2026-12-01"
+          "text": "Dash forward into a burst palm strike that pushes the enemy a tile away. Hitting someone or a wall gives you one follow-up strike. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_02",
-          "file": "clips/ce_02.mp4",
+          "id": "arts_ce_02",
+          "file": "clips/arts_ce_02.mp4",
           "title": "Rank 1: Twin Trigger",
-          "text": "Two quick two-finger strikes to pressure points.",
-          "date": "2026-12-01"
+          "text": "Two quick two-finger strikes to pressure points. The second staggers. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_03",
-          "file": "clips/ce_03.mp4",
+          "id": "arts_ce_03",
+          "file": "clips/arts_ce_03.mp4",
           "title": "Rank 2: Focused Barrage",
-          "text": "A flurry of five close-range punches and palm strikes.",
-          "date": "2026-12-01"
+          "text": "A flurry of five close-range punches and palm strikes. Every one that lands builds Precision. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_04",
-          "file": "clips/ce_04.mp4",
+          "id": "arts_ce_04",
+          "file": "clips/arts_ce_04.mp4",
           "title": "Rank 2: Point Blank",
-          "text": "Step in and drive a palm thrust of concentrated energy into the enemy.",
-          "date": "2026-12-01"
+          "text": "Step in and drive a palm thrust of concentrated energy into the enemy. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_05",
-          "file": "clips/ce_05.mp4",
+          "id": "arts_ce_05",
+          "file": "clips/arts_ce_05.mp4",
           "title": "Rank 3: Predictive Step",
-          "text": "Time it right as an attack comes in and you slip out of the way, 3 tiles to safety.",
-          "date": "2026-12-01"
+          "text": "Time it right as an attack comes in and you slip out of the way, 3 tiles to safety. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_06",
-          "file": "clips/ce_06.mp4",
+          "id": "arts_ce_06",
+          "file": "clips/arts_ce_06.mp4",
           "title": "Rank 3: Rotational Holster",
-          "text": "Spin inside a dome of chakra for up to 3 s: anyone who comes in is pushed back out, and most projectiles that hit it are sent back where they came from.",
-          "date": "2026-12-01"
+          "text": "Spin inside a dome of chakra for up to 3 s: anyone who comes in is pushed back out, and most projectiles that hit it are sent back where they came from. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_07",
-          "file": "clips/ce_07.mp4",
+          "id": "arts_ce_07",
+          "file": "clips/arts_ce_07.mp4",
           "title": "Rank 4: Caliber Breaker",
-          "text": "A crushing palm strike up close that staggers the enemy hard.",
-          "date": "2026-12-01"
+          "text": "A crushing palm strike up close that staggers the enemy hard. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_08",
-          "file": "clips/ce_08.mp4",
+          "id": "arts_ce_08",
+          "file": "clips/arts_ce_08.mp4",
           "title": "Rank 4: Point-Blank Detonation",
-          "text": "A palm strike that plants a charge on the enemy.",
-          "date": "2026-12-01"
+          "text": "A palm strike that plants a charge on the enemy. Two seconds later it explodes, stunning them and knocking them 2 tiles away. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_09",
-          "file": "clips/ce_09.mp4",
+          "id": "arts_ce_09",
+          "file": "clips/arts_ce_09.mp4",
           "title": "Rank 5: Deadeye Combination",
-          "text": "A fast chain of six pressure-point strikes that stagger, ending in a finisher that hits harder with more Precision.",
-          "date": "2026-12-01"
+          "text": "A fast chain of six pressure-point strikes that stagger, ending in a finisher that hits harder with more Precision. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_10",
-          "file": "clips/ce_10.mp4",
+          "id": "arts_ce_10",
+          "file": "clips/arts_ce_10.mp4",
           "title": "Rank 5: Critical Chamber",
-          "text": "Spend all your Precision on one huge punch.",
-          "date": "2026-12-01"
+          "text": "Spend all your Precision on one huge punch. It hits harder for every point spent, and much harder on a stunned enemy. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_11",
-          "file": "clips/ce_11.mp4",
+          "id": "arts_ce_11",
+          "file": "clips/arts_ce_11.mp4",
           "title": "Rank 6: Firing Squad",
-          "text": "Five afterimages of you strike an enemy from every side, then all close in for a finishing blow.",
-          "date": "2026-12-01"
+          "text": "Five afterimages of you strike an enemy from every side, then all close in for a finishing blow. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "ce_12",
-          "file": "clips/ce_12.mp4",
+          "id": "arts_ce_12",
+          "file": "clips/arts_ce_12.mp4",
           "title": "Rank 6: Point Blank Verdict",
-          "text": "A palm at point blank drives a huge blast of light through the enemy and everyone behind them.",
-          "date": "2026-12-01"
+          "text": "A palm at point blank drives a huge blast of light through the enemy and everyone behind them. The blast keeps burning anyone who stays in it, and walls give no cover. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -2937,88 +3068,88 @@
       ],
       "clips": [
         {
-          "id": "bf_01",
-          "file": "clips/bf_01.mp4",
+          "id": "arts_bf_01",
+          "file": "clips/arts_bf_01.mp4",
           "title": "Rank 1: Bone Fang",
-          "text": "Form a bone sword in your hand, and press again for a second one in your other hand.",
-          "date": "2026-12-01"
+          "text": "Form a bone sword in your hand, and press again for a second one in your other hand. Your punches become sword cuts that hit much harder. Press a third time to shatter them. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_02",
-          "file": "clips/bf_02.mp4",
+          "id": "arts_bf_02",
+          "file": "clips/arts_bf_02.mp4",
           "title": "Rank 1: Bone Darts",
-          "text": "Launch six bone darts side by side across a strip 6 tiles wide.",
-          "date": "2026-12-01"
+          "text": "Launch six bone darts side by side across a strip 6 tiles wide. Each flies until it hits someone or something solid. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_03",
-          "file": "clips/bf_03.mp4",
+          "id": "arts_bf_03",
+          "file": "clips/arts_bf_03.mp4",
           "title": "Rank 2: Ribcage Guard",
-          "text": "Ribs of bone close round you: hits from the front do 40% less, and anyone who lands one is shoved back.",
-          "date": "2026-12-01"
+          "text": "Ribs of bone close round you: hits from the front do 40% less, and anyone who lands one is shoved back. It breaks after soaking 40% of your health. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_04",
-          "file": "clips/bf_04.mp4",
+          "id": "arts_bf_04",
+          "file": "clips/arts_bf_04.mp4",
           "title": "Rank 2: Spine Lash",
-          "text": "Swing a whip made of spine in a wide sweep out to 4 tiles.",
-          "date": "2026-12-01"
+          "text": "Swing a whip made of spine in a wide sweep out to 4 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_05",
-          "file": "clips/bf_05.mp4",
+          "id": "arts_bf_05",
+          "file": "clips/arts_bf_05.mp4",
           "title": "Rank 3: Ossuary Step",
-          "text": "Kick off a bone spur and leap 3 tiles.",
-          "date": "2026-12-01"
+          "text": "Kick off a bone spur and leap 3 tiles. The spur stays standing for 2.5 s, blocking anyone chasing you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_06",
-          "file": "clips/bf_06.mp4",
+          "id": "arts_bf_06",
+          "file": "clips/arts_bf_06.mp4",
           "title": "Rank 3: Bone Snare",
-          "text": "Bone spikes burst from a marked patch of ground and cage everyone caught there for 1.5 s.",
-          "date": "2026-12-01"
+          "text": "Bone spikes burst from a marked patch of ground and cage everyone caught there for 1.5 s. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_07",
-          "file": "clips/bf_07.mp4",
+          "id": "arts_bf_07",
+          "file": "clips/arts_bf_07.mp4",
           "title": "Rank 4: Skeletal Barrage",
-          "text": "Fire nine bone spears across a strip 8 tiles wide.",
-          "date": "2026-12-01"
+          "text": "Fire nine bone spears across a strip 8 tiles wide. The third spear to hit someone throws them into the people beside them. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_08",
-          "file": "clips/bf_08.mp4",
+          "id": "arts_bf_08",
+          "file": "clips/arts_bf_08.mp4",
           "title": "Rank 4: Ivory Juggernaut",
-          "text": "Cover yourself in bone armour: slower, but your punches throw people and you shove through crowds.",
-          "date": "2026-12-01"
+          "text": "Cover yourself in bone armour: slower, but your punches throw people and you shove through crowds. It breaks after soaking 30% of your health. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_09",
-          "file": "clips/bf_09.mp4",
+          "id": "arts_bf_09",
+          "file": "clips/arts_bf_09.mp4",
           "title": "Rank 5: Grave Spire",
-          "text": "Huge bone spires burst out of the ground 10 tiles round a spot, throwing everyone 6 tiles.",
-          "date": "2026-12-01"
+          "text": "Huge bone spires burst out of the ground 10 tiles round a spot, throwing everyone 6 tiles. Whoever is nearest the middle is impaled for a moment first. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_10",
-          "file": "clips/bf_10.mp4",
+          "id": "arts_bf_10",
+          "file": "clips/arts_bf_10.mp4",
           "title": "Rank 5: Marrow Dominion",
-          "text": "Raise a field of bone ridges 10 tiles round that blocks most ways out, but not all of them.",
-          "date": "2026-12-01"
+          "text": "Raise a field of bone ridges 10 tiles round that blocks most ways out, but not all of them. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_11",
-          "file": "clips/bf_11.mp4",
+          "id": "arts_bf_11",
+          "file": "clips/arts_bf_11.mp4",
           "title": "Rank 6: Cathedral of Bones",
-          "text": "Raise a vast cathedral of bones 20 tiles round.",
-          "date": "2026-12-01"
+          "text": "Raise a vast cathedral of bones 20 tiles round. Bones erupt along marked rows, throwing those they strike 9 tiles. When it collapses, anyone still inside and away from the exits is knocked down. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "bf_12",
-          "file": "clips/bf_12.mp4",
+          "id": "arts_bf_12",
+          "file": "clips/arts_bf_12.mp4",
           "title": "Rank 6: Boneforge Ascendant",
-          "text": "Transform for 10 s: bone Arts hit 20% harder, you move 50% faster gliding on bone wings, and your punch becomes a drilling lunge that strikes everything in front of you.",
-          "date": "2026-12-01"
+          "text": "Transform for 10 s: bone Arts hit 20% harder, you move 50% faster gliding on bone wings, and your punch becomes a drilling lunge that strikes everything in front of you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -3116,88 +3247,88 @@
       ],
       "clips": [
         {
-          "id": "eb_01",
-          "file": "clips/eb_01.mp4",
+          "id": "arts_eb_01",
+          "file": "clips/arts_eb_01.mp4",
           "title": "Rank 1: Earthsplitter",
-          "text": "Slam your warhammer down in front of you: whoever it hits is thrown 2 tiles and left Vulnerable, and a ripple runs 3 tiles on along the ground.",
-          "date": "2026-12-01"
+          "text": "Slam your warhammer down in front of you: whoever it hits is thrown 2 tiles and left Vulnerable, and a ripple runs 3 tiles on along the ground. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_02",
-          "file": "clips/eb_02.mp4",
+          "id": "arts_eb_02",
+          "file": "clips/arts_eb_02.mp4",
           "title": "Rank 1: Seismic Swing",
-          "text": "Spin the warhammer round you, hitting everyone within 3 tiles, then slam it down for a shockwave 4 tiles round.",
-          "date": "2026-12-01"
+          "text": "Spin the warhammer round you, hitting everyone within 3 tiles, then slam it down for a shockwave 4 tiles round. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_03",
-          "file": "clips/eb_03.mp4",
+          "id": "arts_eb_03",
+          "file": "clips/arts_eb_03.mp4",
           "title": "Rank 2: Faultline Charge",
-          "text": "Charge up to 5 tiles dragging the hammer through the ground, then swing it up to throw your target 3 tiles.",
-          "date": "2026-12-01"
+          "text": "Charge up to 5 tiles dragging the hammer through the ground, then swing it up to throw your target 3 tiles. The earth ruptures on ahead. A straight line, so it can be dodged. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_04",
-          "file": "clips/eb_04.mp4",
+          "id": "arts_eb_04",
+          "file": "clips/arts_eb_04.mp4",
           "title": "Rank 2: Mountain's Grasp",
-          "text": "Drive the hammer into the ground: after a moment, stone erupts 5 tiles round you, staggering those close and pushing everyone away.",
-          "date": "2026-12-01"
+          "text": "Drive the hammer into the ground: after a moment, stone erupts 5 tiles round you, staggering those close and pushing everyone away. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_05",
-          "file": "clips/eb_05.mp4",
+          "id": "arts_eb_05",
+          "file": "clips/arts_eb_05.mp4",
           "title": "Rank 3: Mantle of the Mountain",
-          "text": "Stone armour rises over you: take 20% less damage and move 15% faster, but no items or bows.",
-          "date": "2026-12-01"
+          "text": "Stone armour rises over you: take 20% less damage and move 15% faster, but no items or bows. It drains stamina while it lasts. Press again to drop it. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_06",
-          "file": "clips/eb_06.mp4",
+          "id": "arts_eb_06",
+          "file": "clips/arts_eb_06.mp4",
           "title": "Rank 3: Seismic Advance",
-          "text": "Plant the hammer: a shockwave staggers those round you, and the blast throws you 5 tiles along your aim, over anyone in the way.",
-          "date": "2026-12-01"
+          "text": "Plant the hammer: a shockwave staggers those round you, and the blast throws you 5 tiles along your aim, over anyone in the way. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_07",
-          "file": "clips/eb_07.mp4",
+          "id": "arts_eb_07",
+          "file": "clips/arts_eb_07.mp4",
           "title": "Rank 4: Continental Breaker",
-          "text": "Lift the hammer high and smash it down: whoever it hits is thrown 4 tiles, and a huge crack tears 10 tiles forward along the ground.",
-          "date": "2026-12-01"
+          "text": "Lift the hammer high and smash it down: whoever it hits is thrown 4 tiles, and a huge crack tears 10 tiles forward along the ground. You're open while you recover. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_08",
-          "file": "clips/eb_08.mp4",
+          "id": "arts_eb_08",
+          "file": "clips/arts_eb_08.mp4",
           "title": "Rank 4: Landslide",
-          "text": "Drive the hammer into the ground and the earth ahead collapses in a chain of six stone explosions, from near to far.",
-          "date": "2026-12-01"
+          "text": "Drive the hammer into the ground and the earth ahead collapses in a chain of six stone explosions, from near to far. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_09",
-          "file": "clips/eb_09.mp4",
+          "id": "arts_eb_09",
+          "file": "clips/arts_eb_09.mp4",
           "title": "Rank 5: Heavenfall Hammer",
-          "text": "Raise the hammer to the sky as stone gathers round it, then bring it crashing down: massive damage 10 tiles round, double close to the hammer, with echoes racing out.",
-          "date": "2026-12-01"
+          "text": "Raise the hammer to the sky as stone gathers round it, then bring it crashing down: massive damage 10 tiles round, double close to the hammer, with echoes racing out. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_10",
-          "file": "clips/eb_10.mp4",
+          "id": "arts_eb_10",
+          "file": "clips/arts_eb_10.mp4",
           "title": "Rank 5: Worldquake",
-          "text": "Hold the hammer in the ground for 3 s while six shockwaves roll out 12 tiles round you.",
-          "date": "2026-12-01"
+          "text": "Hold the hammer in the ground for 3 s while six shockwaves roll out 12 tiles round you. Anyone caught by several is slowed more and more, and staggered on the fourth. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_11",
-          "file": "clips/eb_11.mp4",
+          "id": "arts_eb_11",
+          "file": "clips/arts_eb_11.mp4",
           "title": "Rank 6: Twentyfold Ruination",
-          "text": "Twenty furious slams, faster and faster, each shockwave bigger than the last.",
-          "date": "2026-12-01"
+          "text": "Twenty furious slams, faster and faster, each shockwave bigger than the last. The twentieth reaches 20 tiles and throws everyone 10 tiles. A stagger before then loses the finish. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "eb_12",
-          "file": "clips/eb_12.mp4",
+          "id": "arts_eb_12",
+          "file": "clips/arts_eb_12.mp4",
           "title": "Rank 6: Twenty Values: Final Judgment",
-          "text": "Gather the earth round the hammer, then one colossal strike that leaves a crater 20 tiles round.",
-          "date": "2026-12-01"
+          "text": "Gather the earth round the hammer, then one colossal strike that leaves a crater 20 tiles round. With five Echoes built up, a wave fills the crater and knocks everyone down. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -3295,88 +3426,88 @@
       ],
       "clips": [
         {
-          "id": "mb_01",
-          "file": "clips/mb_01.mp4",
+          "id": "arts_mb_01",
+          "file": "clips/arts_mb_01.mp4",
           "title": "Rank 1: Gutcheck",
-          "text": "Hop up to 4 tiles to your enemy's side and drive a body shot that throws it 2 tiles, up to 4 with more Momentum spent.",
-          "date": "2026-12-01"
+          "text": "Hop up to 4 tiles to your enemy's side and drive a body shot that throws it 2 tiles, up to 4 with more Momentum spent. Hits harder from the side or behind. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_02",
-          "file": "clips/mb_02.mp4",
+          "id": "arts_mb_02",
+          "file": "clips/arts_mb_02.mp4",
           "title": "Rank 1: Cheap Shot",
-          "text": "A feint into a sharp elbow that cancels an attack still winding up.",
-          "date": "2026-12-01"
+          "text": "A feint into a sharp elbow that cancels an attack still winding up. With Momentum, a heavy second blow follows. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_03",
-          "file": "clips/mb_03.mp4",
+          "id": "arts_mb_03",
+          "file": "clips/arts_mb_03.mp4",
           "title": "Rank 2: Joint Ruiner",
-          "text": "Hop up to 4 tiles to your enemy's side, grab its arm and drive a knee in, throwing it 3 tiles.",
-          "date": "2026-12-01"
+          "text": "Hop up to 4 tiles to your enemy's side, grab its arm and drive a knee in, throwing it 3 tiles. Spending Momentum cripples it so it hits 20% softer. The grab can be escaped. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_04",
-          "file": "clips/mb_04.mp4",
+          "id": "arts_mb_04",
+          "file": "clips/arts_mb_04.mp4",
           "title": "Rank 2: Ankle Breaker",
-          "text": "A fast sliding sweep that trips everyone it slides through.",
-          "date": "2026-12-01"
+          "text": "A fast sliding sweep that trips everyone it slides through. If it connects, a lunging punch follows and throws the enemy 3 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_05",
-          "file": "clips/mb_05.mp4",
+          "id": "arts_mb_05",
+          "file": "clips/arts_mb_05.mp4",
           "title": "Rank 3: False Opening",
-          "text": "Drop your guard on purpose.",
-          "date": "2026-12-01"
+          "text": "Drop your guard on purpose. If an enemy attacks into it, you slip aside untouched, gain Momentum, and it stumbles past you, taking 30% more from your next Art. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_06",
-          "file": "clips/mb_06.mp4",
+          "id": "arts_mb_06",
+          "file": "clips/arts_mb_06.mp4",
           "title": "Rank 3: Blindside",
-          "text": "Dash round your enemy to its back.",
-          "date": "2026-12-01"
+          "text": "Dash round your enemy to its back. Ending behind it staggers it, gives Momentum, and your next Art within 3 s hits 20% harder. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_07",
-          "file": "clips/mb_07.mp4",
+          "id": "arts_mb_07",
+          "file": "clips/arts_mb_07.mp4",
           "title": "Rank 4: Rupture Knee",
-          "text": "A short windup, a hop of up to 4 tiles and a crushing knee that throws the enemy 4 tiles.",
-          "date": "2026-12-01"
+          "text": "A short windup, a hop of up to 4 tiles and a crushing knee that throws the enemy 4 tiles. Spending Momentum throws it 5 and cripples it. A miss leaves you open. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_08",
-          "file": "clips/mb_08.mp4",
+          "id": "arts_mb_08",
+          "file": "clips/arts_mb_08.mp4",
           "title": "Rank 4: Scythe Sweep",
-          "text": "A low spinning kick knocks down everyone within 6 tiles, then a rising heel throws the enemy in front 4 tiles.",
-          "date": "2026-12-01"
+          "text": "A low spinning kick knocks down everyone within 6 tiles, then a rising heel throws the enemy in front 4 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_09",
-          "file": "clips/mb_09.mp4",
+          "id": "arts_mb_09",
+          "file": "clips/arts_mb_09.mp4",
           "title": "Rank 5: Heartstopper",
-          "text": "Crouch, then dash 6 tiles into one strike to the chest that throws the enemy 6 tiles.",
-          "date": "2026-12-01"
+          "text": "Crouch, then dash 6 tiles into one strike to the chest that throws the enemy 6 tiles. It carries through to anyone in a line behind. Hits harder on a crippled or staggered enemy. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_10",
-          "file": "clips/mb_10.mp4",
+          "id": "arts_mb_10",
+          "file": "clips/arts_mb_10.mp4",
           "title": "Rank 5: Ground Sentence",
-          "text": "Hop up to 6 tiles behind your enemy, hook its leg and drive it into the ground, knocking it down longer with Momentum spent.",
-          "date": "2026-12-01"
+          "text": "Hop up to 6 tiles behind your enemy, hook its leg and drive it into the ground, knocking it down longer with Momentum spent. The aftershock knocks down everyone within 4 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_11",
-          "file": "clips/mb_11.mp4",
+          "id": "arts_mb_11",
+          "file": "clips/arts_mb_11.mp4",
           "title": "Rank 6: No Witnesses",
-          "text": "Mark the nearest enemy within 8 tiles, vanish to its back, then strike five times.",
-          "date": "2026-12-01"
+          "text": "Mark the nearest enemy within 8 tiles, vanish to its back, then strike five times. The last blow spends all your Momentum, hitting up to four times as hard and throwing it 9 tiles. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         },
         {
-          "id": "mb_12",
-          "file": "clips/mb_12.mp4",
+          "id": "arts_mb_12",
+          "file": "clips/arts_mb_12.mp4",
           "title": "Rank 6: House of Pain",
-          "text": "Trap everyone within 20 tiles in a flurry of dirty strikes; no one can walk out while it lasts.",
-          "date": "2026-12-01"
+          "text": "Trap everyone within 20 tiles in a flurry of dirty strikes; no one can walk out while it lasts. It ends in a takedown that spends all your Momentum and throws everyone 3 tiles out. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
         }
       ]
     },
