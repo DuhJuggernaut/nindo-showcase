@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "light",
+      "text": "Light: Halo Ward, Sunstride and Blinding Flare are in the game."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "smithing",
       "text": "New page: Smithing, the forging system: metals, the blade designer, shaping, clay and quench, parts, marks and carried blades."
     },
@@ -4244,7 +4249,7 @@
       "colour": "#f0c060",
       "status": "Being built",
       "progress": [
-        1,
+        2,
         5
       ],
       "intro": "Light keeps its team standing and blinds whatever threatens it. It isn't a pure healer: it fights, and its hits are what heal. Every light hit leaves Radiance on the enemy, and while it shines, you and your allies heal each time you hit it.",
@@ -4268,6 +4273,13 @@
           "file": "clips/r1_radiance_dazzle.mp4",
           "title": "Radiance, Sunshaft and Radiant Palm",
           "text": "A shaft of light hits a training dummy and leaves it shining. A palm of light fans out across two dummies; one more shaft and the first is Dazzled, blinking under a burst of light. Every hit on a shining enemy heals you a little, so the hurt fighter's health bar creeps back up. Then the two team-ups: light meeting shadow goes off in a blinding flash, and light meeting poison burns all of it out in one hit.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "r2",
+          "file": "clips/r2_ward_stride_flare.mp4",
+          "title": "Halo Ward, Sunstride and Blinding Flare",
+          "text": "A ring of light wraps two fighters; it flashes as it soaks up a blow and breaks into sparks once it is used up. Then a streak of light runs 5 tiles straight through an injured ally, healing them as it passes, in all eight directions. Last, a sun swells over three training dummies and bursts: the two looking at it are Dazzled, the one facing away only starts to shine.",
           "date": "2026-12-02"
         }
       ],
