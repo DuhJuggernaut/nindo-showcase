@@ -115,7 +115,7 @@ const box = document.getElementById('box'), big = document.getElementById('big')
 box.addEventListener('click', () => { box.hidden = true; big.pause(); big.removeAttribute('src'); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) box.click(); });
 window.addEventListener('hashchange', route);
-fetch('data.json').then(r => r.json()).then(j => { data = j; route(); })
+fetch('data.json', {cache: 'no-store'}).then(r => r.json()).then(j => { data = j; route(); })
   .catch(() => { app.innerHTML = '<p>The showcase data could not load. Refresh the page to try again.</p>'; });
 </script>
 
