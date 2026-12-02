@@ -1,24 +1,294 @@
 {
   "updated": "2026-12-02",
   "news": [
-    {"date": "2026-12-02", "feature": "light", "text": "Light: step 1 is in. Radiance heals your team as you fight, and three of it Dazzles"},
-    {"date": "2026-12-02", "feature": "light", "text": "Light: work has started on step 1, the shining mark that heals your team, Sunshaft and Radiant Palm"},
-    {"date": "2026-12-02", "feature": "light", "text": "Light's plan is settled: healing on every hit, the blinding Dazzle, and the Dawn ultimate"},
-    {"date": "2026-12-02", "feature": "light", "text": "Coming next: Light, the last element"},
-    {"date": "2026-12-01", "feature": "poison", "text": "Poison is complete: learn techniques by tracing their glyphs, unlock effects with mastery and Glyph Tablets, and hunt two rare finds"},
-    {"date": "2026-12-01", "feature": "poison", "text": "Poison: three named combos, Rot Bloom, Death Fog and Black Garden"},
-    {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the cloud, the acid, the flowers and the Plague Tide"},
-    {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the senbon, the rake, Venom Skin and Mist Slip"},
-    {"date": "2026-12-01", "feature": "poison", "text": "Poison: twelve effects to fit on your techniques, like poison that stacks to four or spreads to two enemies at once"},
-    {"date": "2026-12-01", "feature": "poison", "text": "Poison: Acid Spray, Blightbloom and the Plague Tide ultimate added. All eight techniques are in"},
-    {"date": "2026-12-01", "feature": "poison", "text": "Poison: Venom Skin, Mist Slip and Choking Cloud added"},
-    {"date": "2026-12-01", "feature": "poison", "text": "Poison: the first two techniques, and poison that spreads"},
-    {"date": "2026-12-01", "feature": "poison", "text": "New element: Poison"}
+    {
+      "date": "2026-12-02",
+      "feature": "wolfborn",
+      "text": "New family page: Wolfborn, the Bloodhunters, with all twelve Arts"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
+      "text": "Light: step 1 is in. Radiance heals your team as you fight, and three of it Dazzles"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
+      "text": "Light: work has started on step 1, the shining mark that heals your team, Sunshaft and Radiant Palm"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
+      "text": "Light's plan is settled: healing on every hit, the blinding Dazzle, and the Dawn ultimate"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
+      "text": "Coming next: Light, the last element"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "Poison is complete: learn techniques by tracing their glyphs, unlock effects with mastery and Glyph Tablets, and hunt two rare finds"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "Poison: three named combos, Rot Bloom, Death Fog and Black Garden"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "Poison: special upgrades for the cloud, the acid, the flowers and the Plague Tide"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "Poison: special upgrades for the senbon, the rake, Venom Skin and Mist Slip"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "Poison: twelve effects to fit on your techniques, like poison that stacks to four or spreads to two enemies at once"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "Poison: Acid Spray, Blightbloom and the Plague Tide ultimate added. All eight techniques are in"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "Poison: Venom Skin, Mist Slip and Choking Cloud added"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "Poison: the first two techniques, and poison that spreads"
+    },
+    {
+      "date": "2026-12-01",
+      "feature": "poison",
+      "text": "New element: Poison"
+    }
   ],
   "groups": [
-    {"id": "elements", "name": "Elements", "blurb": "Every character is born with one element. Each element has its own way to fight and eight techniques to learn."}
+    {
+      "id": "families",
+      "name": "Families",
+      "blurb": "Every character is born into a family of their village. Each family has its own way to fight, a partner or a passive that sets it apart, and twelve Arts to learn over six ranks."
+    },
+    {
+      "id": "elements",
+      "name": "Elements",
+      "blurb": "Every character is born with one element. Each element has its own way to fight and eight techniques to learn."
+    }
   ],
   "features": [
+    {
+      "id": "wolfborn",
+      "group": "families",
+      "name": "Wolfborn",
+      "title": "The Bloodhunters",
+      "colour": "#dc2626",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A Northern Village family that hunts like a wolf. Wolfborn get faster as their prey gets weaker, heal through every claw that lands, scare enemies into running, and fight harder when their pack falls. At the top rank they turn into a towering werewolf.",
+      "how": [
+        [
+          "Bloodtrail",
+          "A blood-red trail leads you to the most wounded enemy within 15 tiles, and you run up to 60% faster toward it. Enemies below half health can't hide from you, even in stealth. Your strikes heal you for part of the damage they deal."
+        ],
+        [
+          "Pack Unity",
+          "Each ally fighting near you, your wolf pup included, takes a little off every hit you take."
+        ],
+        [
+          "Pack Vengeance",
+          "When an ally falls near you, a red heartbeat bursts out and you hit 3% harder for 20 seconds, stacking up to four times."
+        ],
+        [
+          "Fear",
+          "A feared enemy turns and runs away from you and can't attack until it wears off. Tough fighters are feared for less time; bosses are only slowed."
+        ],
+        [
+          "Wounds",
+          "Several Arts leave a Wound. A Wounded enemy always shows up for you, and some Arts hit it harder."
+        ]
+      ],
+      "techniques": [
+        [
+          "Rending Claws",
+          "1",
+          "Lunge in and rake the enemies in front with two claws. Heals you and Wounds them. Cooldown 4 s."
+        ],
+        [
+          "Savage Mauling",
+          "1",
+          "Maul everyone within 2 tiles four times, then bite your target, slowing it. Cooldown 7 s."
+        ],
+        [
+          "Bloodseeker's Charge",
+          "2",
+          "Charge 4 tiles on all fours, tearing through everyone in your path and knocking them aside."
+        ],
+        [
+          "Carving Frenzy",
+          "2",
+          "Spin through five claw strikes on everyone around you, then knock them back. You can walk while spinning."
+        ],
+        [
+          "Primal Terror",
+          "3",
+          "Hunch into a guard that halves the damage you take, then howl to fear everyone within 6 tiles."
+        ],
+        [
+          "Blood Scent",
+          "3",
+          "A low howl that reveals every badly hurt enemy within 12 tiles through walls, and Wounds them."
+        ],
+        [
+          "Feral Rampage",
+          "4",
+          "Dash into a group, maul them six times, each hit harder than the last, then slam the ground."
+        ],
+        [
+          "Packbreaker",
+          "4",
+          "Leap up to 8 tiles and crash down on everyone within 5 tiles, gaining a shield for each one hit."
+        ],
+        [
+          "Feast of the Fallen",
+          "5",
+          "6 seconds of feeding frenzy: faster claw strikes that heal you, and longer with every kill."
+        ],
+        [
+          "Howl of the Pack",
+          "5",
+          "A huge howl that speeds up your partner, slows every enemy within 10 tiles, and gets a fallen partner back up."
+        ],
+        [
+          "Blood Moon Pounce",
+          "6",
+          "A huge leap of up to 20 tiles that pins an enemy for six mauls, then throws them 8 tiles."
+        ],
+        [
+          "Blood Moon Ascendance",
+          "6",
+          "Tear free as a towering werewolf for 15 seconds: more health, harder and faster claws, and a howl that fears."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "wolf_01",
+          "file": "clips/wolf_01_bloodtrail.mp4",
+          "title": "Bloodtrail",
+          "text": "As the dummy weakens, the blood-red trail toward it thickens and it gets a crimson outline. Then the Wolfborn follows the trail, running faster toward it.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_02",
+          "file": "clips/wolf_02_heart_pulse.mp4",
+          "title": "Pack Vengeance",
+          "text": "The wolf pup is knocked out, and a red heartbeat bursts out for everyone nearby to see. The Wolfborn now hits harder.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_03",
+          "file": "clips/wolf_03_fear.mp4",
+          "title": "Fear",
+          "text": "A wild wolf is feared: a mark shows over its head and it turns and runs, unable to bite.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r1a",
+          "file": "clips/wolf_r1_rending_claws.mp4",
+          "title": "Rank 1: Rending Claws",
+          "text": "A lunge and two claws, right then left, raking the dummies in front. Claw marks stay on the ground. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r1b",
+          "file": "clips/wolf_r1_savage_mauling.mp4",
+          "title": "Rank 1: Savage Mauling",
+          "text": "Standing their ground, the Wolfborn mauls every dummy around four times, then bites the one ahead. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r2a",
+          "file": "clips/wolf_r2_bloodseekers_charge.mp4",
+          "title": "Rank 2: Bloodseeker's Charge",
+          "text": "Down on all fours and straight through the dummies in the way, knocking each aside. A torn furrow stays behind. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r2b",
+          "file": "clips/wolf_r2_carving_frenzy.mp4",
+          "title": "Rank 2: Carving Frenzy",
+          "text": "A spinning run of claws on every dummy around, then a final strike that knocks them out. A ring of claw marks stays. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r3a",
+          "file": "clips/wolf_r3_primal_terror.mp4",
+          "title": "Rank 3: Primal Terror",
+          "text": "A bristling crimson guard soaks the hits, then the howl sends out red rings and fears everyone near. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r3b",
+          "file": "clips/wolf_r3_blood_scent.mp4",
+          "title": "Rank 3: Blood Scent",
+          "text": "A low howl, and a red pulse spreads over the ground, showing every wounded enemy around. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r4a",
+          "file": "clips/wolf_r4_feral_rampage.mp4",
+          "title": "Rank 4: Feral Rampage",
+          "text": "A dash into the dummies, six savage hits, then a slam that leaves a crater. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r4b",
+          "file": "clips/wolf_r4_packbreaker.mp4",
+          "title": "Rank 4: Packbreaker",
+          "text": "A crouch, a high leap, and a clawed slam that throws the dummies back. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r5a",
+          "file": "clips/wolf_r5_feast_of_the_fallen.mp4",
+          "title": "Rank 5: Feast of the Fallen",
+          "text": "A snarl, then fast claw strikes that heal with every hit. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r5b",
+          "file": "clips/wolf_r5_howl_of_the_pack.mp4",
+          "title": "Rank 5: Howl of the Pack",
+          "text": "A huge howl with a blood-moon flash, slowing every enemy around. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r6a",
+          "file": "clips/wolf_r6_blood_moon_pounce.mp4",
+          "title": "Rank 6: Blood Moon Pounce",
+          "text": "A huge leap onto the target, a flurry of mauls while it's pinned, then a release that throws it far. All 8 directions.",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "wolf_r6b",
+          "file": "clips/wolf_r6_blood_moon_ascendance.mp4",
+          "title": "Rank 6: Blood Moon Ascendance",
+          "text": "The body tears apart and the werewolf breaks out under a crimson moon, then fights with sweeping claws. All 8 directions.",
+          "date": "2026-11-15"
+        }
+      ]
+    },
     {
       "id": "poison",
       "group": "elements",
@@ -26,12 +296,24 @@
       "title": "The Blight kit",
       "colour": "#b26ad8",
       "status": "Complete",
-      "progress": [5, 5],
+      "progress": [
+        5,
+        5
+      ],
       "intro": "Poison keeps hurting after you stop hitting. Every poison hit leaves a Toxin on the enemy, and each Toxin keeps eating away at their health every second. Stack three and the enemy starts Festering: their healing is cut in half, and the poison starts jumping to anyone standing next to them.",
       "how": [
-        ["Toxin", "Each poison hit adds one, up to three. Every Toxin hurts the enemy once a second for 6 seconds, and blocking or dodging can't stop it. Hitting them again resets the clock."],
-        ["Festering", "At three Toxin the enemy breaks out in blisters. Healing does half as much, and every second a drop of poison jumps to the nearest enemy within 2 tiles."],
-        ["Teamwork", "With a Dark ally, Shaded enemies take poison damage twice as fast (Nightshade). With a Wind ally, a gust blows the poison into a cloud that poisons everyone nearby (Miasma)."]
+        [
+          "Toxin",
+          "Each poison hit adds one, up to three. Every Toxin hurts the enemy once a second for 6 seconds, and blocking or dodging can't stop it. Hitting them again resets the clock."
+        ],
+        [
+          "Festering",
+          "At three Toxin the enemy breaks out in blisters. Healing does half as much, and every second a drop of poison jumps to the nearest enemy within 2 tiles."
+        ],
+        [
+          "Teamwork",
+          "With a Dark ally, Shaded enemies take poison damage twice as fast (Nightshade). With a Wind ally, a gust blows the poison into a cloud that poisons everyone nearby (Miasma)."
+        ]
       ],
       "clips": [
         {
@@ -92,14 +374,46 @@
         }
       ],
       "techniques": [
-        ["Viper Senbon", "1", "Throw a poisoned needle up to 8 tiles. Three throws before it needs to recharge."],
-        ["Venom Rake", "1", "A claw swipe in front of you that poisons everyone it hits twice."],
-        ["Venom Skin", "2", "For 4 seconds, hits hurt you less and anyone who hits you up close is poisoned."],
-        ["Mist Slip", "2", "Dash 4 tiles as mist, passing through enemies and poisoning them."],
-        ["Choking Cloud", "3", "A poison cloud 3 tiles wide: enemies inside are poisoned every second and can't throw kunai."],
-        ["Acid Spray", "3", "Spray acid 4 tiles ahead. Everyone it hits is poisoned and starts melting: for 4 seconds they take 15% more damage from everything."],
-        ["Blightbloom", "5", "Grow a patch of poison flowers 4 tiles wide for 8 seconds. Enemies in it are poisoned every second, and their poison won't wear off while they stay."],
-        ["Plague Tide", "6", "Ultimate. A purple fog 8 tiles around you for 6 seconds: every enemy in it is hit and starts Festering at once, and inside the fog poison hurts twice as fast and spreads twice as far."]
+        [
+          "Viper Senbon",
+          "1",
+          "Throw a poisoned needle up to 8 tiles. Three throws before it needs to recharge."
+        ],
+        [
+          "Venom Rake",
+          "1",
+          "A claw swipe in front of you that poisons everyone it hits twice."
+        ],
+        [
+          "Venom Skin",
+          "2",
+          "For 4 seconds, hits hurt you less and anyone who hits you up close is poisoned."
+        ],
+        [
+          "Mist Slip",
+          "2",
+          "Dash 4 tiles as mist, passing through enemies and poisoning them."
+        ],
+        [
+          "Choking Cloud",
+          "3",
+          "A poison cloud 3 tiles wide: enemies inside are poisoned every second and can't throw kunai."
+        ],
+        [
+          "Acid Spray",
+          "3",
+          "Spray acid 4 tiles ahead. Everyone it hits is poisoned and starts melting: for 4 seconds they take 15% more damage from everything."
+        ],
+        [
+          "Blightbloom",
+          "5",
+          "Grow a patch of poison flowers 4 tiles wide for 8 seconds. Enemies in it are poisoned every second, and their poison won't wear off while they stay."
+        ],
+        [
+          "Plague Tide",
+          "6",
+          "Ultimate. A purple fog 8 tiles around you for 6 seconds: every enemy in it is hit and starts Festering at once, and inside the fog poison hurts twice as fast and spreads twice as far."
+        ]
       ]
     },
     {
@@ -109,7 +423,10 @@
       "title": "The Dawn kit",
       "colour": "#f0c060",
       "status": "Being built",
-      "progress": [1, 5],
+      "progress": [
+        1,
+        5
+      ],
       "intro": "Light keeps its team standing and blinds whatever threatens it. It isn't a pure healer: it fights, and its hits are what heal. Every light hit leaves Radiance on the enemy, and while it shines, you and your allies heal each time you hit it.",
       "how": [
         [
