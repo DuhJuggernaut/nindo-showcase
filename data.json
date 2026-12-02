@@ -3,6 +3,36 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "fire",
+      "text": "New element page: Fire, which Brands enemies and sets them all off at once"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "water",
+      "text": "New element page: Water, which soaks enemies and drains their stamina"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "earth",
+      "text": "New element page: Earth, which weighs enemies down until they're pinned"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "lightning",
+      "text": "New element page: Lightning, which jumps from enemy to enemy"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "wind",
+      "text": "New element page: Wind, which pushes, pulls and sweeps enemies away"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "dark",
+      "text": "New element page: Dark, which steps through shadows and silences enemies"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "momentumborn",
       "text": "New family page: Momentumborn, the dirty fighters who cripple, then finish"
     },
@@ -3258,6 +3288,790 @@
           "text": "Trap everyone within 20 tiles in a flurry of dirty strikes; no one can walk out while it lasts.",
           "date": "2026-12-01"
         }
+      ]
+    },
+    {
+      "id": "fire",
+      "group": "elements",
+      "name": "Fire",
+      "title": "The Brand kit",
+      "colour": "#f97316",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Fire is the set-up-and-pay-off element. Your fire marks enemies with glowing ember Brands, which do nothing on their own, until you snap your fingers and every Brand erupts at once. The more Brands you've spread, the bigger the blast.",
+      "how": [
+        [
+          "Brand",
+          "Fire hits mark the enemy with an ember Brand, up to three, for 6 seconds. Your allies hit a Branded enemy a little harder for every Brand on it."
+        ],
+        [
+          "Ignite",
+          "Snap your fingers: every enemy within 8 tiles carrying your Brands erupts, harder for each Brand, and the Brands are used up."
+        ],
+        [
+          "Teamwork",
+          "Wind spreads Brands to everyone near. Water puts a Brand out in a burst of blinding steam. Earth makes a Branded enemy molten and slow. Lightning makes Ignite's blast arc on to another marked enemy."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "fire_01",
+          "file": "clips/el_fire_c1_spark_flick_ignite.mp4",
+          "title": "Spark Flick and Ignite",
+          "text": "Sparks Brand a ring of training dummies one by one, each ember sigil glowing over its head. One snap of Ignite and every Branded dummy erupts at once.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_02",
+          "file": "clips/el_fire_c2_step_thread_swarm.mp4",
+          "title": "Kindling Step, Ember Thread and Firefly Swarm",
+          "text": "An Ember Thread ties a dummy to you with a line of flame. Kindling Step leaves an afterimage that bursts a moment later. Then a swarm of fireflies circles you and darts out, Branding every dummy nearby.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_03",
+          "file": "clips/el_fire_c3_haze_seal_sun.mp4",
+          "title": "Heat Haze, Wildfire Seal and Crimson Sun",
+          "text": "Heat Haze throws up two mirages at your sides. A Wildfire Seal is drawn on the ground and Brands spread across it. Then the ultimate: a crimson sun rises, Brands everything in its reach, and collapses in one huge eruption.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_04",
+          "file": "clips/el_fire_c4a_workshop_effects.mp4",
+          "title": "Changing your fire in the Technique Workshop",
+          "text": "Every Fire technique can take extra effects in the Technique Workshop, and every effect is a trade: more Brands for a longer wait, a faster cast for less damage.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_05",
+          "file": "clips/el_fire_c4b_burn_blue_afterblast_smoke.mp4",
+          "title": "Lingering Burn, Blue Flame and Afterblast",
+          "text": "Lingering Burn makes Brands burn on their own. Blue Flame, for players who only use Fire, turns the Brands blue so Ignite hits much harder. Afterblast erupts a second time, and the smoke left behind hangs in the air.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_06",
+          "file": "clips/el_fire_c4c1_uniques.mp4",
+          "title": "Special upgrades for the first four techniques",
+          "text": "Each technique has upgrades of its own: three sparks in a fan, a spark that bounces on to a second enemy, a thread that roots instead of tugging, a step you can take twice.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_07",
+          "file": "clips/el_fire_c4c2_uniques.mp4",
+          "title": "Special upgrades for the last four techniques",
+          "text": "Fireflies that guard you instead of hunting, an Ignite that leaves a fierce slow burn, a seal that slows everyone inside it, and a sun that follows you as you walk.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_08",
+          "file": "clips/el_fire_c4d_combos.mp4",
+          "title": "Combos: Azure Detonation, Wildfire and Supernova",
+          "text": "Put the right two effects on one technique and they become a named combo. A blue second eruption that Brands again, eruptions that leave burning Brands on everyone near, and a Crimson Sun that collapses even harder.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_09",
+          "file": "clips/el_fire_c5_mastery_tracing.mp4",
+          "title": "Earning Fire",
+          "text": "Fire is earned, not handed out. New techniques unlock as your Fire mastery grows, and you learn each one by tracing its glyph stroke by stroke in ember ink. The neater the trace, the better the grade.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "fire_10",
+          "file": "clips/el_fire_c5e_rare_finds.mp4",
+          "title": "Rare finds",
+          "text": "Two rare finds wait out in the world. Ashen Shroud, found in ruins, hides you in Kindling Step's smoke until you attack. Sunfire, from a world boss, reveals Branded enemies even through smoke.",
+          "date": "2026-12-01"
+        }
+      ],
+      "techniques": [
+        [
+          "Spark Flick",
+          "1",
+          "Flick a fast spark up to 6 tiles that Brands the first enemy it hits. Two uses before it recharges."
+        ],
+        [
+          "Ember Thread",
+          "1",
+          "Tie a thread of flame to an enemy up to 6 tiles away for 3 seconds. It burns them and tugs them back as they walk away; if it snaps, they're Branded."
+        ],
+        [
+          "Kindling Step",
+          "2",
+          "Step 4 tiles. The afterimage you leave behind bursts a second later, Branding anyone next to it."
+        ],
+        [
+          "Heat Haze",
+          "2",
+          "For 2 seconds the air shimmers round you: shots passing close bend away, and two mirages stand at your sides."
+        ],
+        [
+          "Firefly Swarm",
+          "3",
+          "Six fireflies circle you for 3 seconds, then dart at enemies up to 6 tiles away, each one adding a Brand."
+        ],
+        [
+          "Ignite",
+          "3",
+          "Snap: every enemy within 8 tiles carrying your Brands erupts, harder for each Brand."
+        ],
+        [
+          "Wildfire Seal",
+          "5",
+          "A seal 3 tiles round for 8 seconds. Brands spread from enemy to enemy inside it, and Igniting it erupts them all 25% harder."
+        ],
+        [
+          "Crimson Sun",
+          "6",
+          "A crimson sun rises over you for 4 seconds, Branding everything within 8 tiles every second, then collapses and erupts every Brand at double strength."
+        ]
+      ]
+    },
+    {
+      "id": "water",
+      "group": "elements",
+      "name": "Water",
+      "title": "The Flow kit",
+      "colour": "#3b82f6",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Water wears enemies down. Its hits mostly drain stamina rather than health, so a soaked enemy soon can't attack, block or dodge. Chain different Water techniques together to build Flow, and they get cheaper and faster the longer you keep it going.",
+      "how": [
+        [
+          "Soak",
+          "Every water hit Soaks the enemy, up to three times, for 6 seconds. Each Soak slows them a little and slows how fast their stamina comes back. At three they're Drenched, and your water splashes onto anyone beside them."
+        ],
+        [
+          "Flow",
+          "Use a different Water technique within 2 seconds of the last to gain Flow, up to three. Each Flow makes Water cheaper and faster to cast."
+        ],
+        [
+          "Draining",
+          "Water mostly hits stamina. An enemy with no stamina left can't attack or block until it recovers, and once the bar is empty, water hits land on health in full."
+        ],
+        [
+          "Teamwork",
+          "A Soaked enemy hit by fire bursts into blinding steam. With Lightning, the shock leaps between Soaked enemies and stuns them. With Earth, they're stuck in mud."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "water_01",
+          "file": "clips/el_w1b_water_soak_sigil.mp4",
+          "title": "Rain Needle, Water Whip and Steam",
+          "text": "Rain Needles Soak a training dummy and a water-drop sigil appears over it. A Water Whip lashes it again. Then a fire hit on the Soaked dummy bursts into a cloud of steam.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "water_02",
+          "file": "clips/el_w2_water_wave_veil_step.mp4",
+          "title": "Water Veil, Current Step and Rolling Wave",
+          "text": "A curtain of water rises in front of you. Current Step slides you along a stream that stays on the ground, and a Rolling Wave washes over the dummy.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "water_03",
+          "file": "clips/el_w3_water_jet_pool_flood.mp4",
+          "title": "Pressure Jet, Spring Pool and Great Flood",
+          "text": "A Pressure Jet holds a beam of water on a dummy. A Spring Pool spreads out round you. Then the ultimate: the Great Flood rises and covers the ground all around, Drenching everything in it.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "water_04",
+          "file": "clips/el_w4a_water_effects.mp4",
+          "title": "Changing your water in the Technique Workshop",
+          "text": "Each Water technique can take extra effects in the Technique Workshop, and every one is a trade. Heavy Water Soaks twice with each hit, but takes longer to come back.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "water_05",
+          "file": "clips/el_w4b_water_uniques.mp4",
+          "title": "Special upgrades for the first four techniques",
+          "text": "Needles fan out in a storm, and Seeking Needles bend toward a Soaked enemy. A whip can lash further, a veil can throw a shot back, and a step can slide you back to where you started.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "water_06",
+          "file": "clips/el_w4c_water_uniques.mp4",
+          "title": "Special upgrades for the last four techniques",
+          "text": "A jet that sweeps with your aim, a second wave rolling behind the first, a still pool that slows everyone inside, and a flood that follows you as you walk.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "water_07",
+          "file": "clips/el_w4d_water_combos.mp4",
+          "title": "Combos: Monsoon, High Tide and Endless Flow",
+          "text": "Put the right two effects on one technique and they become a named combo. In Monsoon the second wave hits at full strength and Drenches at once; High Tide adds a third wave.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "water_08",
+          "file": "clips/el_w5_water_earned.mp4",
+          "title": "Earning Water",
+          "text": "Water is earned: techniques unlock as your Water mastery grows, and you learn each one by tracing its glyph in blue ink. Then a rare find, Rainmaker's Seal: after a Spring Pool, a light rain follows you and Soaks enemies near you.",
+          "date": "2026-12-01"
+        }
+      ],
+      "techniques": [
+        [
+          "Rain Needle",
+          "1",
+          "Three water needles one after another, up to 7 tiles, each Soaking the first enemy it hits. Two uses before it recharges."
+        ],
+        [
+          "Water Whip",
+          "1",
+          "Two lashes of a water whip across the space in front of you, each Soaking everyone it hits."
+        ],
+        [
+          "Water Veil",
+          "2",
+          "A curtain of water 3 tiles wide stands in front of you for 3 seconds. Thrown weapons through it lose power and slow down, and enemies walking through are Soaked."
+        ],
+        [
+          "Current Step",
+          "2",
+          "Slide 5 tiles on a stream of water. You and your allies move faster on it, and enemies standing in it are Soaked."
+        ],
+        [
+          "Rolling Wave",
+          "3",
+          "A wave 4 tiles wide rolls 6 tiles forward, Soaking everyone it hits and pushing them back."
+        ],
+        [
+          "Pressure Jet",
+          "3",
+          "Hold a jet of water 7 tiles long on an enemy for up to 2.5 seconds, Soaking it again and again. A Drenched enemy attacks more slowly while it's hit."
+        ],
+        [
+          "Spring Pool",
+          "5",
+          "A spring pool 3 tiles round for 8 seconds. Enemies inside are Soaked and lose stamina; you and your allies inside are put out, cured of poison and recover Life Force."
+        ],
+        [
+          "Great Flood",
+          "6",
+          "Water rises round you, then floods 8 tiles round for 6 seconds, Drenching and slowing every enemy inside, and ends in one crashing wave."
+        ]
+      ]
+    },
+    {
+      "id": "earth",
+      "group": "elements",
+      "name": "Earth",
+      "title": "The Anchor kit",
+      "colour": "#b45309",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Earth pins enemies down. Every earth hit piles a stone Weight onto the enemy, slowing them, and at five Weight they're Pinned in place. Walls, spires and falling mountains shape the ground into a fight on your terms.",
+      "how": [
+        [
+          "Weight",
+          "Every earth hit adds a Weight, up to five. Each one slows the enemy and shortens its dodges and lunges."
+        ],
+        [
+          "Pinned",
+          "At five Weight the enemy is Pinned: stone grips its legs and it can't move for a moment, and your earth hits on it land 20% harder."
+        ],
+        [
+          "Teamwork",
+          "A Weighted enemy hit by fire turns molten, slow and burning. Water traps it in mud. Lightning makes a Charged enemy a magnet that pulls Weighted enemies in."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "earth_01",
+          "file": "clips/el_e1_stomp_stone_pin.mp4",
+          "title": "Quake Stomp, Stone Shot and Pinned",
+          "text": "A Quake Stomp cracks the ground and Weights the three dummies round you. Stone Shots pile Weight onto one dummy until stone spikes grip its legs and it's Pinned. Last, a Lightning team-up turns a dummy magnetic and pulls the Weighted ones in.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "earth_02",
+          "file": "clips/el_e2_wall_rush_spires.mp4",
+          "title": "Stone Wall, Landslide Rush and Spire Line",
+          "text": "A Stone Wall rises in front of you, solid enough to block walking and shots. A Landslide Rush rides a strip of stone straight through two dummies. Then a Spire Line: the line is marked, and stone spires burst up along it.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "earth_03",
+          "file": "clips/el_e3_skin_sink_mountain.mp4",
+          "title": "Granite Skin, Sinking Ground and Mountain Fall",
+          "text": "Granite Skin covers you in plates of stone. Sinking Ground turns the earth soft, and a Pinned dummy sinks to the knees. Then the ultimate: a ring of walls rises and a mountain crashes down inside it.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "earth_04",
+          "file": "clips/el_e4a_earth_pool.mp4",
+          "title": "Changing your earth in the Technique Workshop",
+          "text": "With the right effects, Sinking Ground Pins a dummy at four Weight instead of five, gives you Life Force back, and sets stones circling your feet so hits land softer. Stone Shots can glance on to a second dummy.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "earth_05",
+          "file": "clips/el_e4b_stone_stomp_wall_rush.mp4",
+          "title": "Special upgrades for the first four techniques",
+          "text": "Three stones in a fan, a big slow boulder, a stomp that cracks the ground again, a spiked wall, a longer wall, a rush that leaves rubble behind, and one that rushes out and back.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "earth_06",
+          "file": "clips/el_e4c_spires_skin_sink_peaks.mp4",
+          "title": "Special upgrades for the last four techniques",
+          "text": "Spires in a fan, spires that stay as a low wall, skin that bursts off in shards, quicksand that drags enemies in, twin mountains side by side, and an avalanche that rolls on after landing.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "earth_07",
+          "file": "clips/el_e4d_rockfall_fortress_sinkhole.mp4",
+          "title": "Combos: Rockfall, Living Fortress and Sinkhole",
+          "text": "Put the right two effects on one technique and they become a named combo. One boulder Pins a dummy outright; stone roots keep you from being knocked back; and quicksand gives way to a pit that swallows whoever is Pinned in it.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "earth_08",
+          "file": "clips/el_e5_earning_earth.mp4",
+          "title": "Earning Earth",
+          "text": "Earth is earned: techniques unlock with mastery, and you learn each one by tracing its glyph in brown ink. Then two rare finds: Ancestral Stone walls carved with glowing spirals that give you Life Force, and a Mountain Fall of star-seamed Meteor Iron.",
+          "date": "2026-12-01"
+        }
+      ],
+      "techniques": [
+        [
+          "Stone Shot",
+          "1",
+          "Fling a stone up to 7 tiles; the first enemy it hits gains a Weight. Two uses before it recharges."
+        ],
+        [
+          "Quake Stomp",
+          "1",
+          "A stomp that cracks the ground 2 tiles round you, adding a Weight to everyone in it."
+        ],
+        [
+          "Stone Wall",
+          "2",
+          "Raise a solid wall of stone 3 tiles long for 6 seconds. It blocks walking and shots; enemies must go round or break it down."
+        ],
+        [
+          "Landslide Rush",
+          "2",
+          "Ride a rush of stone 5 tiles, shoving aside and Weighting everyone in the way."
+        ],
+        [
+          "Spire Line",
+          "3",
+          "Mark a line 6 tiles long; stone spires erupt along it a moment later, adding 2 Weight to everyone on it."
+        ],
+        [
+          "Granite Skin",
+          "3",
+          "Stone skin for 6 seconds: hits on you land 25% softer, and whoever hits you gains a Weight."
+        ],
+        [
+          "Sinking Ground",
+          "5",
+          "The ground 3 tiles round turns soft for 8 seconds, hurting and Weighting everyone inside. A Pinned enemy sinks to the knees."
+        ],
+        [
+          "Mountain Fall",
+          "6",
+          "A mountain of stone crashes down on a spot 4 tiles round, Pinning every enemy it hits, with a ring of stone walls left round the crater."
+        ]
+      ]
+    },
+    {
+      "id": "lightning",
+      "group": "elements",
+      "name": "Lightning",
+      "title": "The Arc kit",
+      "colour": "#facc15",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Lightning jumps from enemy to enemy. Every bolt Charges whoever it hits and leaps on to the next, and at five Charge an enemy Overloads: a flash, a stun, and sparks that Charge everyone round it. Fights against groups chain into one long storm.",
+      "how": [
+        [
+          "Charge",
+          "Every lightning hit adds a Charge, up to five. Each one makes the enemy's hits a little weaker."
+        ],
+        [
+          "Overload",
+          "At five Charge the enemy Overloads: it's stunned, and the shock jumps a Charge onto everyone within 2 tiles."
+        ],
+        [
+          "Teamwork",
+          "A Charged enemy who is also Soaked passes the shock to every Soaked enemy near, stunning them. With Fire, Ignite's blast arcs on to another marked enemy."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "lightning_01",
+          "file": "clips/el_l1_lightning_arc_overload.mp4",
+          "title": "Arc Dart, Static Palm and Overload",
+          "text": "An Arc Dart strikes a dummy and arcs on to the one beside it, Charging both. Static Palm cracks in a flash for two Charge at once. At five Charge the dummy Overloads in a white flash and the shock jumps to its neighbours.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "lightning_02",
+          "file": "clips/el_l2_rod_flash_chain.mp4",
+          "title": "Lightning Rod, Flash Step and Chain Lightning",
+          "text": "A Lightning Rod is driven into the ground and zaps the dummies beside it every second. Flash Step streaks straight through a dummy and Overloads it. Chain Lightning jumps through four dummies in a row.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "lightning_03",
+          "file": "clips/el_l3_coil_tempest_crown.mp4",
+          "title": "Storm Coil, Tempest Field and Stormcrown",
+          "text": "Storm Coil gathers a cloud over you and drops bolts on the nearest dummy. A Tempest Field strikes the most Charged dummy each second. Then the Stormcrown: every hit arcs on to two more dummies, and they Overload at three Charge.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "lightning_04",
+          "file": "clips/el_l4a_fork_storm_heart.mp4",
+          "title": "Changing your lightning in the Technique Workshop",
+          "text": "Fork makes each Arc Dart arc on twice. A Tempest Field with the right effects Overloads a dummy at four Charge, gives you Life Force back for each Overload, and speeds you up while you stand beside it.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "lightning_05",
+          "file": "clips/el_l4b_dart_palm_rod_flash.mp4",
+          "title": "Special upgrades for the first four techniques",
+          "text": "Two darts side by side, a thunder clap that Charges three dummies at once, a second rod, a rod that tolls an Overload as it ends, a crackling trail behind a Flash Step, and a flash there and back.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "lightning_06",
+          "file": "clips/el_l4c_chain_coil_tempest_crown.mp4",
+          "title": "Special upgrades for the last four techniques",
+          "text": "A longer chain with a bolt that comes back, a coil that strikes two at once or focuses on your target, a storm that walks with you, and a crown that lasts longer.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "lightning_07",
+          "file": "clips/el_l4d_lightning_combos.mp4",
+          "title": "Combos: Ball Lightning, Superconductor and Eye of God",
+          "text": "Put the right two effects on one technique and they become a named combo. Four darts at once; a chain that never weakens as it jumps; and a storm that follows you and Overloads at four Charge.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "lightning_08",
+          "file": "clips/el_l5_earning_lightning.mp4",
+          "title": "Earning Lightning",
+          "text": "Lightning is earned: techniques unlock with mastery, and you learn each one by tracing its glyph in storm-yellow ink. Then a rare find, Storm Glass: every Flash Step leaves a crackling decoy that enemies strike instead of you.",
+          "date": "2026-12-01"
+        }
+      ],
+      "techniques": [
+        [
+          "Arc Dart",
+          "1",
+          "A bolt up to 8 tiles that Charges the first enemy it hits and arcs on to one more nearby. Three uses before it recharges."
+        ],
+        [
+          "Static Palm",
+          "1",
+          "A crackling palm strike right in front of you that adds 2 Charge at once."
+        ],
+        [
+          "Lightning Rod",
+          "2",
+          "Plant a rod for 4 seconds. Thrown weapons aimed at you near it strike the rod instead, and enemies beside it are Charged every second."
+        ],
+        [
+          "Flash Step",
+          "2",
+          "Become a bolt and flash 5 tiles straight through enemies, Charging each one you pass."
+        ],
+        [
+          "Chain Lightning",
+          "3",
+          "A bolt strikes an enemy up to 6 tiles away and jumps on through up to five enemies, Charging each."
+        ],
+        [
+          "Storm Coil",
+          "3",
+          "Stand still for up to 3 seconds while bolts drop on the nearest enemy within 6 tiles twice a second."
+        ],
+        [
+          "Tempest Field",
+          "5",
+          "A storm 3 tiles round for 8 seconds. A bolt strikes an enemy inside every second, the most Charged first."
+        ],
+        [
+          "Stormcrown",
+          "6",
+          "Crowned in lightning for 8 seconds: every hit arcs on to two more enemies, your techniques recharge twice as fast, and enemies Overload at three Charge."
+        ]
+      ]
+    },
+    {
+      "id": "wind",
+      "group": "elements",
+      "name": "Wind",
+      "title": "The Gale kit",
+      "colour": "#34d399",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Wind moves people. Blades, gusts and whirlwinds push, pull and throw enemies around the battlefield, and every Gust on an enemy makes the next push carry further, until the wind sweeps them off their feet.",
+      "how": [
+        [
+          "Gust",
+          "Every wind hit adds a Gust, up to four. Each one makes your wind push and pull that enemy further."
+        ],
+        [
+          "Swept",
+          "At four Gust the enemy is Swept: lifted in a whirl, thrown 2 tiles and unable to act for a moment. If it lands on someone, both take a knock."
+        ],
+        [
+          "Teamwork",
+          "Wind blows a Brand onto everyone near, carries a Charge to everyone near, and whips up a sandstorm round a Weighted enemy that blinds everyone close by."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "wind_01",
+          "file": "clips/el_g1_blade_palm_swept.mp4",
+          "title": "Wind Blade, Palm Gust and Swept",
+          "text": "A Wind Blade cuts through both dummies in its line. A Palm Gust blasts a dummy back, further with each Gust it carries. At four Gust it's Swept up in a whirl. Last, one gust across three marked dummies sets off three team-ups: embers blown on, a Charge carried on the wind, and a blinding sandstorm.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "wind_02",
+          "file": "clips/el_g2_whirl_slip_vortex.mp4",
+          "title": "Whirl Guard, Slipstream and Vortex",
+          "text": "Whirl Guard spins wind round you and throws the dummies beside you out. Slipstream dashes on the wind and leaves a lane that speeds you and your allies up. A Vortex rises and draws two dummies toward its middle.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "wind_03",
+          "file": "clips/el_g3_cuts_prevailing_typhoon.mp4",
+          "title": "Thousand Cuts, Prevailing Wind and Typhoon",
+          "text": "Thousand Cuts sends three waves of small blades across a cone. A Prevailing Wind pushes the dummies along it, and a Wind Blade cast inside flies twice as fast. Then the ultimate: a Typhoon marches out, carries each dummy inside it and throws them out at its end.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "wind_04",
+          "file": "clips/el_g4a_wind_pool.mp4",
+          "title": "Changing your wind in the Technique Workshop",
+          "text": "With the right effects, Thousand Cuts Sweeps a dummy at three Gust and a light wind at your heels speeds you up. A Palm Gust can push sideways instead of back, or push a tile further.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "wind_05",
+          "file": "clips/el_g4b_blade_palm_whirl_slip.mp4",
+          "title": "Special upgrades for the first four techniques",
+          "text": "Two crescents in a row, a longer blade, a palm that pulls in instead of pushing, a wider palm, a whirl that blows thrown weapons aside, and a dash you can take twice.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "wind_06",
+          "file": "clips/el_g4c_vortex_cuts_winds_typhoon.mp4",
+          "title": "Special upgrades for the last four techniques",
+          "text": "A vortex that drifts, one that bursts and throws everyone out, longer and lingering cuts, a headwind that holds enemies still, twin typhoons, and a storm with a calm eye where no hits land on you.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "wind_07",
+          "file": "clips/el_g4d_cyclone_eye_maelstrom.mp4",
+          "title": "Combos: Cyclone Blade, Eye of the Wind and Maelstrom Draw",
+          "text": "Put the right two effects on one technique and they become a named combo. A second crescent that Sweeps outright; a whirl that blows thrown weapons aside and gives you Life Force; and a vortex that pulls everyone in, then Sweeps them all out.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "wind_08",
+          "file": "clips/el_g5_earning_wind.mp4",
+          "title": "Earning Wind",
+          "text": "Wind is earned: techniques unlock with mastery, and you learn each one by tracing its glyph in jade ink. Then two rare finds: a paper kite that lifts your Slipstream over walls, and blue ribbons that wind through your Typhoon.",
+          "date": "2026-12-01"
+        }
+      ],
+      "techniques": [
+        [
+          "Wind Blade",
+          "1",
+          "A crescent of wind up to 8 tiles that cuts through the first two enemies, Gusting each. Two uses before it recharges."
+        ],
+        [
+          "Palm Gust",
+          "1",
+          "A blast of air from your palm that pushes everyone in front of you 2 tiles back."
+        ],
+        [
+          "Whirl Guard",
+          "2",
+          "Wind spins round you for 4 seconds, throwing anyone who comes close 2 tiles away."
+        ],
+        [
+          "Slipstream",
+          "2",
+          "Dash 5 tiles on the wind, through people. The path stays for 3 seconds, and you and your allies run 30% faster along it."
+        ],
+        [
+          "Vortex",
+          "3",
+          "A whirlwind up to 6 tiles away for 3 seconds, drawing everyone within 3 tiles toward its middle."
+        ],
+        [
+          "Thousand Cuts",
+          "3",
+          "Three waves of small blades across a cone 4 tiles long, Gusting everyone in it."
+        ],
+        [
+          "Prevailing Wind",
+          "5",
+          "A wind 4 tiles round for 8 seconds, blowing enemies along the way you aim. Your Wind Blades fly twice as fast inside it."
+        ],
+        [
+          "Typhoon",
+          "6",
+          "A great storm rises where you stand and marches 8 tiles, sweeping up every enemy it touches and throwing them out at the end."
+        ]
+      ]
+    },
+    {
+      "id": "dark",
+      "group": "elements",
+      "name": "Dark",
+      "title": "The Umbra kit",
+      "colour": "#a78bfa",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Dark steps through shadows and takes away what an enemy can do. It never makes you invisible: Dark makes enemies lose sight of you, so they can't pick you as a target or aim at you, and Smothers them so they can only throw plain punches.",
+      "how": [
+        [
+          "Shade",
+          "Every dark hit adds a Shade, up to three, for 6 seconds. Each one makes the enemy's hits a little weaker."
+        ],
+        [
+          "Smothered",
+          "At three Shade the enemy is Smothered for 2 seconds: no Arts, no thrown weapons, no special moves, just plain hits, and it loses sight of you."
+        ],
+        [
+          "Shadow steps",
+          "Shadow Step takes you into a Shaded enemy's shadow, arriving right behind it."
+        ],
+        [
+          "Teamwork",
+          "A Shade on a Soaked enemy bursts into an ink cloud that leaves everyone near unable to see past a tile."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "dark_01",
+          "file": "clips/el_d1_shade_smother_ink.mp4",
+          "title": "Shade Needle, Night Palm and Smothered",
+          "text": "A Shade Needle strikes the first dummy in its line and leaves a lilac Shade sigil. A Night Palm drives darkness out of the hand for two more, and at three Shade a hood of shadow closes over the dummy: it's Smothered. Last, an ink cloud bursts from a Soaked dummy.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "dark_02",
+          "file": "clips/el_d2_cloak_step_hollow.mp4",
+          "title": "Shadow Cloak, Shadow Step and Dark Hollow",
+          "text": "Shadow Cloak wraps you in a mantle that swallows the next hit whole. Shadow Step sinks you into a shadow pool and raises you behind a Shaded dummy; with no Shaded enemy near, it steps 4 tiles but stops at a wall. Last, a Dark Hollow pools darkness over two dummies.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "dark_03",
+          "file": "clips/el_d3_gloom_night_eclipse.mp4",
+          "title": "Gloom Wave, Nightfall and Total Eclipse",
+          "text": "A Gloom Wave rolls a wall of dark smoke forward. Nightfall drops night round you, and Shadow Step inside it is ready again almost at once. Then the ultimate: under a black sun, every dummy is Smothered and you step from shadow to shadow.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "dark_04",
+          "file": "clips/el_d4a_dark_pool.mp4",
+          "title": "Changing your darkness in the Technique Workshop",
+          "text": "With Heart of Night, one Night Palm Smothers a dummy at once. With Hush, a Smother lasts 3 seconds instead of 2. With Long Shadow, Shadow Step reaches 2 tiles further.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "dark_05",
+          "file": "clips/el_d4b_needle_palm_cloak_step.mp4",
+          "title": "Special upgrades for the first four techniques",
+          "text": "A needle that splits into three shards, a palm whose shadow strikes again, a cloak that swallows two hits, a step you can take back, and a step that strikes as it arrives.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "dark_06",
+          "file": "clips/el_d4c_hollow_wave_night_eclipse.mp4",
+          "title": "Special upgrades for the last four techniques",
+          "text": "Two waves in a row, a longer wave, a silent hollow where enemies can only throw plain punches, a dome that hides your allies, a starless night that slows enemies, and an eclipse whose every step echoes.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "dark_07",
+          "file": "clips/el_d4d_dark_combos.mp4",
+          "title": "Combos: Night Cut, Unseen Blade and Endless Night",
+          "text": "Put the right two effects on one technique and they become a named combo. A palm and its echo that Smother twice; a step that strikes and makes the enemy lose sight of you; and a night that keeps everyone inside Smothered.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "dark_08",
+          "file": "clips/el_d5_earning_dark.mp4",
+          "title": "Earning Dark",
+          "text": "Dark is earned: techniques unlock with mastery, and you learn each one by tracing its glyph in violet ink. Then two rare finds: a Gatekeeper's Shadow that steps through walls, and a Moonless Pearl that makes every Eclipse step strike.",
+          "date": "2026-12-01"
+        }
+      ],
+      "techniques": [
+        [
+          "Shade Needle",
+          "1",
+          "Fling a sliver of shadow up to 8 tiles that Shades the first enemy it hits. Two uses before it recharges."
+        ],
+        [
+          "Night Palm",
+          "1",
+          "A palm strike that drives darkness into everyone in front of you, adding 2 Shade."
+        ],
+        [
+          "Shadow Cloak",
+          "2",
+          "Shadow wraps you for 3 seconds and swallows the next hit or thrown weapon whole. Whoever threw it is Shaded."
+        ],
+        [
+          "Shadow Step",
+          "2",
+          "Step into a Shaded enemy's shadow up to 6 tiles away, arriving right behind it. With no Shaded enemy near, step 4 tiles."
+        ],
+        [
+          "Dark Hollow",
+          "3",
+          "A pool of darkness 3 tiles round for 4 seconds. Enemies inside can't see or target anyone outside it, and are Shaded every second."
+        ],
+        [
+          "Gloom Wave",
+          "3",
+          "A wall of darkness rolls 4 tiles forward. Everyone it hits is Shaded and loses sight of you for a second."
+        ],
+        [
+          "Nightfall",
+          "5",
+          "Night falls 4 tiles round for 8 seconds. You and your allies inside are hidden from enemies outside, and Shadow Step is ready again almost at once."
+        ],
+        [
+          "Total Eclipse",
+          "6",
+          "The sky goes dark 8 tiles round you for 6 seconds. Every enemy inside is Smothered, and you can Shadow Step between them as often as you like, striking each one you arrive beside."
+        ]
       ]
     },
     {
