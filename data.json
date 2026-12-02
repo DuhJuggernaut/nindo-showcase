@@ -3,6 +3,16 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "ironfist",
+      "text": "New family page: Ironfist, who close in and never let go"
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "frostveil",
+      "text": "New family page: Frostveil, the Frozen Dominion, who build up Cold and shatter it"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "floeborn",
       "text": "New family page: Floeborn, the Frostbound Colossus, and the ancient polar bear"
     },
@@ -2178,6 +2188,339 @@
           "title": "Rank 6: Absolute Zero Dominion",
           "text": "A roar and a blizzard that freezes the whole area round the user.",
           "date": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "id": "frostveil",
+      "group": "families",
+      "name": "Frostveil",
+      "title": "The Frozen Dominion",
+      "colour": "#93c5fd",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A Northern Village family who fight from range with ice. Frostveil take over a battlefield the longer a fight runs: needles and shards slow their enemies, mirrors of ice let them strike from unexpected places, and a heavy ice attack shatters everything they've built up for a burst of damage.",
+      "how": [
+        [
+          "Cold",
+          "Every Frostveil hit adds Cold to the enemy. Each layer slows it more, up to 70% slower. Cold fades quickly once you stop hitting."
+        ],
+        [
+          "Shatter",
+          "A heavy ice attack breaks all the Cold on an enemy for bonus damage. The more layers it breaks, the bigger the burst, so waiting for full Cold pays off."
+        ],
+        [
+          "Mirrors",
+          "Ice mirrors can catch your shots and send them on from a new angle, or carry you from one mirror to another."
+        ]
+      ],
+      "techniques": [
+        [
+          "Frost Needle",
+          "1",
+          "Flick a fast needle of ice. Low damage and quick to fire again and again to build Cold."
+        ],
+        [
+          "Ice Shard Volley",
+          "1",
+          "Three small shards in quick succession, each passing through to an enemy behind."
+        ],
+        [
+          "Glacial Spear",
+          "2",
+          "Launch a large spear of ice that shatters the target's Cold, then leaves fresh Cold behind."
+        ],
+        [
+          "Frostburst",
+          "2",
+          "Throw a ball of ice that bursts into sharp fragments, chilling everyone close."
+        ],
+        [
+          "Crystal Ice Mirrors",
+          "3",
+          "Raise ice mirrors round you that catch your shots and fire them on."
+        ],
+        [
+          "Mirror Passage",
+          "3",
+          "Open an entrance mirror at your feet and an exit up to 5 tiles away, and step through."
+        ],
+        [
+          "Piercing Glacier",
+          "4",
+          "An enormous lance of ice forms over you and pierces everything in a long line."
+        ],
+        [
+          "Frozen Execution",
+          "4",
+          "Ice spikes gather over a target, their shadows warning, then five drive down."
+        ],
+        [
+          "Endless Blizzard",
+          "5",
+          "Channel a huge cone of shards and freezing wind for up to 3 seconds."
+        ],
+        [
+          "Frost Dragon",
+          "5",
+          "Raise a huge dragon of ice and send it surging through everything in its path."
+        ],
+        [
+          "Glacial Ascension",
+          "6",
+          "Take a winged form of ice for 15 seconds: faster, with needles ready almost at once."
+        ],
+        [
+          "Ice Age",
+          "6",
+          "A wave of freezing energy freezes every enemy within 20 tiles solid for 3 seconds."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "frost_01",
+          "file": "clips/frost_f01_frost_needle.mp4",
+          "title": "Rank 1: Frost Needle",
+          "text": "Needle after needle into a dummy, the Cold building with each.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "frost_03",
+          "file": "clips/frost_f03_glacial_spear.mp4",
+          "title": "Rank 2: Glacial Spear",
+          "text": "A great spear of ice flies out and shatters the dummy's Cold.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "frost_04",
+          "file": "clips/frost_f04_frostburst.mp4",
+          "title": "Rank 2: Frostburst",
+          "text": "A ball of ice bursts into sharp fragments among the dummies.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "frost_07",
+          "file": "clips/frost_f07_piercing_glacier.mp4",
+          "title": "Rank 4: Piercing Glacier",
+          "text": "A huge lance of ice forms overhead and pierces everything in its line.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "frost_08",
+          "file": "clips/frost_f08_frozen_execution.mp4",
+          "title": "Rank 4: Frozen Execution",
+          "text": "Shadows warn on the ground, then ice spikes drive down onto the dummy.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "frost_09",
+          "file": "clips/frost_f09_endless_blizzard.mp4",
+          "title": "Rank 5: Endless Blizzard",
+          "text": "A huge cone of shards and freezing wind pours over the dummies.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "frost_10",
+          "file": "clips/frost_f10_frost_dragon.mp4",
+          "title": "Rank 5: Frost Dragon",
+          "text": "A great dragon of ice surges out across the ground through the dummies.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "frost_12",
+          "file": "clips/frost_f12_ice_age.mp4",
+          "title": "Rank 6: Ice Age",
+          "text": "A marked ring spreads, then a wave of freezing energy freezes everything solid.",
+          "date": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "id": "ironfist",
+      "group": "families",
+      "name": "Ironfist",
+      "title": "Relentless Hand-to-Hand",
+      "colour": "#f59e0b",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A Northern Village family of pure hand-to-hand fighters. No weapons, no projectiles: just punches, elbows, shoulders and gauntlets. Ironfist close the distance, overwhelm you with relentless combinations, and get more dangerous the longer they stay in your face. Their straight-line charges can be sidestepped, though, and a miss is punished.",
+      "how": [
+        [
+          "Relentless Pursuit",
+          "You run faster toward an enemy who is stunned, staggered or knocked back, so once you've hit someone, they can't easily get away."
+        ],
+        [
+          "Adrenaline",
+          "Landing attacks fills your Adrenaline meter. Both ultimates need a full meter and drain it."
+        ],
+        [
+          "Grit",
+          "Damage you take is stored as Grit, which King of the Last Stand turns into a shield."
+        ],
+        [
+          "Charges",
+          "Most Arts charge up to 10 tiles to reach their target first. Press the Art again to stop early."
+        ]
+      ],
+      "techniques": [
+        [
+          "Breakneck Jab",
+          "1",
+          "Burst forward into a fast straight punch that cracks the air and throws the target."
+        ],
+        [
+          "Iron Rhythm",
+          "1",
+          "Charge in, then a rapid three-punch combination finishing with a heavy body shot."
+        ],
+        [
+          "Dragon Step",
+          "2",
+          "A rapid advancing step into a heavy punch that drives through the guard and throws the target back."
+        ],
+        [
+          "Hammerfall Combination",
+          "2",
+          "Two body punches, then a hammer fist that drives the target into the ground."
+        ],
+        [
+          "Slipstream",
+          "3",
+          "A quick dash that slips round an incoming attack, taking half damage for a moment."
+        ],
+        [
+          "Fighting Spirit",
+          "3",
+          "A determined stance that turns stamina into Adrenaline, and a roar that shoves everyone back."
+        ],
+        [
+          "Ground Zero",
+          "4",
+          "Leap to a spot and slam both gauntlets into the ground."
+        ],
+        [
+          "Whirlwind Barrage",
+          "4",
+          "Five spinning strikes round you, a cyclone pulling those nearby in."
+        ],
+        [
+          "Worldbreaker Drive",
+          "5",
+          "An explosive charge into a devastating punch that sends the target flying."
+        ],
+        [
+          "Hundred-Fist Overdrive",
+          "5",
+          "Ten rapid jabs, a storm of fists that also hits everyone just in front."
+        ],
+        [
+          "Unbreakable Will",
+          "6",
+          "A golden roar, then for 10 seconds nothing can bring you down."
+        ],
+        [
+          "King of the Last Stand",
+          "6",
+          "Turn the damage you've taken into a shield, then one colossal punch through a huge cone."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "iron_00",
+          "file": "clips/iron_i00_adrenaline_full.mp4",
+          "title": "A full Adrenaline meter",
+          "text": "Landed blows fill the meter until both ultimates are ready.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_01",
+          "file": "clips/iron_i01_breakneck_jab.mp4",
+          "title": "Rank 1: Breakneck Jab",
+          "text": "A burst forward into a straight punch that throws the dummy.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_02",
+          "file": "clips/iron_i02_iron_rhythm.mp4",
+          "title": "Rank 1: Iron Rhythm",
+          "text": "A charge in and a three-punch combination, each bigger than the last.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_03",
+          "file": "clips/iron_i03_dragon_step.mp4",
+          "title": "Rank 2: Dragon Step",
+          "text": "An advancing step into a heavy punch that sends the dummy skidding back.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_04",
+          "file": "clips/iron_i04_hammerfall_combination.mp4",
+          "title": "Rank 2: Hammerfall Combination",
+          "text": "Two body punches and a hammer fist down into the ground.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_05",
+          "file": "clips/iron_i05_slipstream.mp4",
+          "title": "Rank 3: Slipstream",
+          "text": "A quick dash that slips round an attack.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_06",
+          "file": "clips/iron_i06_fighting_spirit.mp4",
+          "title": "Rank 3: Fighting Spirit",
+          "text": "A determined stance and a roar that shoves everyone back.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_07",
+          "file": "clips/iron_i07_ground_zero.mp4",
+          "title": "Rank 4: Ground Zero",
+          "text": "A leap and both gauntlets slammed into the ground.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_08",
+          "file": "clips/iron_i08_whirlwind_barrage.mp4",
+          "title": "Rank 4: Whirlwind Barrage",
+          "text": "Spinning strikes in a cyclone that pulls the dummies in.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_09",
+          "file": "clips/iron_i09_worldbreaker_drive.mp4",
+          "title": "Rank 5: Worldbreaker Drive",
+          "text": "A crouch, an explosive charge and a punch that sends the dummy flying.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_10",
+          "file": "clips/iron_i10_hundred_fist_overdrive.mp4",
+          "title": "Rank 5: Hundred-Fist Overdrive",
+          "text": "A storm of rapid jabs.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_11",
+          "file": "clips/iron_i11_unbreakable_will.mp4",
+          "title": "Rank 6: Unbreakable Will",
+          "text": "A golden roar throws everyone back, then nothing brings him down.",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "iron_12",
+          "file": "clips/iron_i12_king_of_the_last_stand.mp4",
+          "title": "Rank 6: King of the Last Stand",
+          "text": "Rooted, he winds up one colossal punch that blasts through a huge cone.",
+          "date": "2026-11-08"
         }
       ]
     },
