@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "light",
+      "text": "Light: three named combos, and step 4 of 5 is done."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
       "text": "Light: unique effects for Blinding Flare, Dawnbreak, Sanctuary and Dawn."
     },
     {
@@ -4269,7 +4274,7 @@
       "colour": "#f0c060",
       "status": "Being built",
       "progress": [
-        3,
+        4,
         5
       ],
       "intro": "Light keeps its team standing and blinds whatever threatens it. It isn't a pure healer: it fights, and its hits are what heal. Every light hit leaves Radiance on the enemy, and while it shines, you and your allies heal each time you hit it.",
@@ -4328,6 +4333,13 @@
           "file": "clips/r4c_light_uniques.mp4",
           "title": "Uniques: Blinding Flare, Dawnbreak, Sanctuary, Dawn",
           "text": "The last four techniques get their unique effects. A Lingering Flare keeps glowing, and a dummy that turns to look at it is Dazzled. A Wide Flare bursts bigger. Twin Dawn sends a second wave of light just behind the first, and Long Dawn rolls further in a narrower band. Inside a Hallowed Ground circle a burning ally is put out; under Sun's Judgement enemies are Dazzled after only two hits. Last, a Long Day sun stays up longer, and with High Noon every enemy it Dazzles heals the allies standing near it.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "r4d",
+          "file": "clips/r4d_light_combos.mp4",
+          "title": "Combos: Prism Storm, Solar Shield, Eternal Noon",
+          "text": "Fit the right two effects on one technique and they make a named combo. The Workshop shows each one found. Prism Storm: every split shaft leaves two Radiance at once. Solar Shield: each blow the ring of light soaks up heals the one wearing it. Eternal Noon: inside the circle of light, enemies are Dazzled after a single hit, so a whole group blinks at once.",
           "date": "2026-12-02"
         }
       ],
