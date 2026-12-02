@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "light",
+      "text": "Light is complete: earn its effects with mastery and Glyph Tablets, trace its glyphs in gold, and hunt two rare finds. All eight elements are done."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
       "text": "Light: three named combos, and step 4 of 5 is done."
     },
     {
@@ -4272,9 +4277,9 @@
       "name": "Light",
       "title": "The Dawn kit",
       "colour": "#f0c060",
-      "status": "Being built",
+      "status": "Complete",
       "progress": [
-        4,
+        5,
         5
       ],
       "intro": "Light keeps its team standing and blinds whatever threatens it. It isn't a pure healer: it fights, and its hits are what heal. Every light hit leaves Radiance on the enemy, and while it shines, you and your allies heal each time you hit it.",
@@ -4340,6 +4345,13 @@
           "file": "clips/r4d_light_combos.mp4",
           "title": "Combos: Prism Storm, Solar Shield, Eternal Noon",
           "text": "Fit the right two effects on one technique and they make a named combo. The Workshop shows each one found. Prism Storm: every split shaft leaves two Radiance at once. Solar Shield: each blow the ring of light soaks up heals the one wearing it. Eternal Noon: inside the circle of light, enemies are Dazzled after a single hit, so a whole group blinks at once.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "r5",
+          "file": "clips/r5_light_earning.mp4",
+          "title": "Earning Light: mastery, glyphs and rare finds",
+          "text": "Light is now earned like every other element. The Workshop shows which effects your Light mastery has unlocked and which still need more. You learn a technique by tracing its glyph in gold. Then the two rare finds: a Mirror of Day shaft hits a training dummy and bounces on to the nearest one, and a Sunstone Dawn glows with a deeper gold sun.",
           "date": "2026-12-02"
         }
       ],
