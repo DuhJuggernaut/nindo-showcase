@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "light",
+      "text": "Light: its twelve Art effects are in the Technique Workshop."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
       "text": "Light: Dawnbreak, Sanctuary and the Dawn ultimate are in the game."
     },
     {
@@ -4292,6 +4297,13 @@
           "file": "clips/r3_dawnbreak_sanctuary_dawn.mp4",
           "title": "Dawnbreak, Sanctuary and Dawn",
           "text": "A crescent wave of light rolls through three training dummies in all eight directions, leaving each one shining. Then a circle of light settles over two dummies and a hurt ally: every second the ally heals and the dummies glow brighter, until they are Dazzled. Last, the ultimate: the sun rises over the fighter, a warm dawn light sweeps out across 8 tiles, and every dummy within 8 tiles is Dazzled at once, while the one further out is left alone.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "r4a",
+          "file": "clips/r4a_light_effects.mp4",
+          "title": "Light's Art effects",
+          "text": "The Technique Workshop now takes Light: each technique gets effects to fit, every one a trade. Then a few in action on training dummies: a Brilliant shaft leaves two Radiance at once, a Blinding flare keeps its target Dazzled half a second longer, a Shared Light palm heals the fighter and spills onto the allies beside them, a Revealing shaft marks its target so it can't hide, and Heart of the Sun Dazzles at two Radiance instead of three.",
           "date": "2026-12-02"
         }
       ],
