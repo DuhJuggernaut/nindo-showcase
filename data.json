@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "light",
+      "text": "Light: unique effects for Blinding Flare, Dawnbreak, Sanctuary and Dawn."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "light",
       "text": "Light: unique effects for Sunshaft, Radiant Palm, Halo Ward and Sunstride."
     },
     {
@@ -4316,6 +4321,13 @@
           "file": "clips/r4b_light_uniques.mp4",
           "title": "Uniques: Sunshaft, Radiant Palm, Halo Ward, Sunstride",
           "text": "Each technique now has two unique effects to choose from. A Prism Shaft splits into three on impact and lights up the dummies behind, straight ahead and on the diagonal. A Searing Palm Dazzles at once. A Mending Palm sends its healing to the two hurt allies beside the fighter. A Reflecting Halo throws Radiance back at whoever strikes it. Last, a Long Stride crosses 7 tiles and a Shining Trail stays on the ground, healing an ally who walks across it.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "r4c",
+          "file": "clips/r4c_light_uniques.mp4",
+          "title": "Uniques: Blinding Flare, Dawnbreak, Sanctuary, Dawn",
+          "text": "The last four techniques get their unique effects. A Lingering Flare keeps glowing, and a dummy that turns to look at it is Dazzled. A Wide Flare bursts bigger. Twin Dawn sends a second wave of light just behind the first, and Long Dawn rolls further in a narrower band. Inside a Hallowed Ground circle a burning ally is put out; under Sun's Judgement enemies are Dazzled after only two hits. Last, a Long Day sun stays up longer, and with High Noon every enemy it Dazzles heals the allies standing near it.",
           "date": "2026-12-02"
         }
       ],
