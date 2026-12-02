@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "krakenborn",
+      "text": "New family page: Krakenborn, the Abyssal Covenant, who hold the ground with tentacles"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "forceborn",
       "text": "New family page: ForceBorn, the Unstoppable, who get stronger the faster they move"
     },
@@ -1394,6 +1399,174 @@
           "title": "The brawler vest: the Arts",
           "text": "The family's Arts in the brawler vest.",
           "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "krakenborn",
+      "group": "families",
+      "name": "Krakenborn",
+      "title": "The Abyssal Covenant",
+      "colour": "#a855f7",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "An Eastern Village family bound to the kraken of the deep. Krakenborn don't chase: they raise tentacles round the ground they mean to hold and make enemies fight inside their reach. The tentacles are their weapon, their shield and their healing, and every one they set makes the ground around them more dangerous.",
+      "how": [
+        [
+          "Abyssal Devourer",
+          "Every tentacle hit heals you for a share of the health you're missing, so the more hurt you are, the more each hit heals. A sea-green thread of light runs back to you along the tentacle."
+        ],
+        [
+          "The tentacles",
+          "Many Arts raise tentacles from the ground that stay where they rise. They only slam when an Art commands them, and a ring on the ground shows where each will strike, so a quick enemy can step out in time. Up to six can stand at once."
+        ],
+        [
+          "Holding ground",
+          "Several Arts drag enemies toward you or toward your tentacles, so the fight happens where you want it."
+        ]
+      ],
+      "techniques": [
+        [
+          "Abyssal Strike",
+          "1",
+          "A tentacle sweeps the ground in front of you, slowing enemies and dragging them 2 tiles toward you."
+        ],
+        [
+          "Wrath of the Deep",
+          "1",
+          "A tentacle bursts up at your target and slams down, pushing everyone near it away."
+        ],
+        [
+          "Undertow Grasp",
+          "2",
+          "Five tentacles burst up in a ring round your target and drag everyone inside toward the middle."
+        ],
+        [
+          "Crushing Undertow",
+          "2",
+          "Every tentacle near you slams at once, and you take less damage for each enemy they hit."
+        ],
+        [
+          "Spawn of the Deep",
+          "3",
+          "Raise a great tentacle that stands for 15 seconds for your other Arts to command."
+        ],
+        [
+          "Abyssal Reprisal",
+          "3",
+          "Plant your feet while guard tentacles coil round you: take 35% less, and strike back at anyone who hits you."
+        ],
+        [
+          "Leviathan's Embrace",
+          "4",
+          "A huge tentacle bursts up under your target, tows it 6 tiles toward you and smashes it down."
+        ],
+        [
+          "Tidal Cataclysm",
+          "4",
+          "Four huge tentacles sweep across a wide band in front of you, pulling everyone to its middle."
+        ],
+        [
+          "Judgment of the Abyss",
+          "5",
+          "Every tentacle near you leans over and slams down on one area at your target."
+        ],
+        [
+          "Abyssal Bulwark",
+          "5",
+          "A ring of eight tentacles moves with you for 8 seconds: take 40% less, and anyone crossing it is struck."
+        ],
+        [
+          "Wrath of the Kraken",
+          "6",
+          "Leap up to 20 tiles and crash down, knocking down everyone near while your tentacles slam."
+        ],
+        [
+          "Maelstrom of the Abyss",
+          "6",
+          "Open a huge whirlpool for 6 seconds that drags every enemy inside toward its centre."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "kraken_01",
+          "file": "clips/kraken_phase1_tentacles.mp4",
+          "title": "The tentacles and Abyssal Devourer",
+          "text": "Tentacles rise from the ground, rear up over a warning ring and slam down, and a thread of light carries the healing back.",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "kraken_r1",
+          "file": "clips/kraken_rank1.mp4",
+          "title": "Rank 1: Abyssal Strike and Wrath of the Deep",
+          "text": "A tentacle sweeps the ground and drags the dummies in, then another bursts up at a target and slams down.",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "kraken_r2",
+          "file": "clips/kraken_rank2.mp4",
+          "title": "Rank 2: Undertow Grasp and Crushing Undertow",
+          "text": "A ring of tentacles drags the dummies to its centre, then every tentacle nearby slams at once.",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "kraken_r3",
+          "file": "clips/kraken_rank3.mp4",
+          "title": "Rank 3: Spawn of the Deep and Abyssal Reprisal",
+          "text": "Great tentacles raised round the ground to hold it, then guard tentacles coil round the user and strike back.",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "kraken_r4a",
+          "file": "clips/kraken_rank4_embrace.mp4",
+          "title": "Rank 4: Leviathan's Embrace",
+          "text": "A ripple burrows to a dummy, a huge tentacle seizes it, tows it in and smashes it down.",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "kraken_r4b",
+          "file": "clips/kraken_rank4_cataclysm.mp4",
+          "title": "Rank 4: Tidal Cataclysm",
+          "text": "Four huge tentacles sweep across a marked band one after another, pulling the dummies to its middle.",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "kraken_r5a",
+          "file": "clips/kraken_rank5_judgment.mp4",
+          "title": "Rank 5: Judgment of the Abyss",
+          "text": "Every standing tentacle leans over and slams down on one marked area.",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "kraken_r5b",
+          "file": "clips/kraken_rank5_bulwark.mp4",
+          "title": "Rank 5: Abyssal Bulwark",
+          "text": "A ring of tentacles rises round the user and moves with them, striking whatever crosses it.",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "kraken_r6a",
+          "file": "clips/kraken_rank6_wrath.mp4",
+          "title": "Rank 6: Wrath of the Kraken",
+          "text": "A huge leap under a warning ring and a crash down that throws everything back, the tentacles slamming with it.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "kraken_r6b",
+          "file": "clips/kraken_rank6_maelstrom.mp4",
+          "title": "Rank 6: Maelstrom of the Abyss",
+          "text": "Arms raised, and a great whirlpool of water opens and drags everything toward its centre.",
+          "date": "2026-11-22"
+        },
+        {
+          "id": "kraken_o1",
+          "file": "clips/kraken_outfit_gripped_coat.mp4",
+          "title": "The family gripped coat",
+          "text": "A coat gripped by tentacles, with the family symbol on the back. Walking, running and the Arts.",
+          "date": "2026-11-22"
         }
       ]
     },
