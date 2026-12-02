@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "professions",
+      "text": "Professions & jobs: all nine professions, how ranks work, and the walk-in job buildings, with clips."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "fire",
       "text": "New element page: Fire, which Brands enemies and sets them all off at once"
     },
@@ -187,6 +192,11 @@
       "id": "elements",
       "name": "Elements",
       "blurb": "Every character is born with one element. Each element has its own way to fight and eight techniques to learn."
+    },
+    {
+      "id": "professions",
+      "name": "Professions & jobs",
+      "blurb": "What you make of yourself between fights. Choose a main profession and a side one, rise from Novice to Grandmaster, and work the village's jobs."
     }
   ],
   "features": [
@@ -4339,6 +4349,1171 @@
           "For players who only use Light: enemies are Dazzled at two Radiance, and heals are stronger.",
           "Costs a lot more Life Force."
         ]
+      ]
+    },
+    {
+      "id": "professions",
+      "group": "professions",
+      "name": "Professions",
+      "title": "How they work",
+      "colour": "#d8b45a",
+      "status": "Complete",
+      "progress": [
+        1,
+        1
+      ],
+      "intro": "Professions are what you make of yourself between fights. Everyone can try every profession up to Rank 1. Then you choose a main profession, which climbs all the way to Grandmaster, and a side profession, which stops at Adept. Every profession needs the others: smiths need ore and oils, cooks need hunters' meat, scribes need ink, and merchants carry it all from town to town.",
+      "how": [
+        [
+          "Main and side",
+          "Your main goes to Rank 5 and can never be changed. Your side goes to Rank 3; swap it and the old one drops back to Rank 1."
+        ],
+        [
+          "Ranks and trials",
+          "Novice, Journeyman, Adept, Master and Grandmaster. From Adept up, each rank ends in a trial: a set task that proves you can do what the rank opens."
+        ],
+        [
+          "Titles",
+          "Your title shows under your name for everyone to see, coloured by rank: grey, white, green, gold, and a slow shimmer for a Grandmaster."
+        ],
+        [
+          "Town boards",
+          "Every town's profession board lists its best players in each profession, and the names of anyone who was first in the world to discover something."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "menu",
+          "file": "clips/pro_profession_menu.mp4",
+          "title": "The Professions tab",
+          "text": "Choosing a main and a side on the Professions tab, with each profession's rank, progress and next trial.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "titles",
+          "file": "clips/pro_profession_titles.mp4",
+          "title": "Titles on name cards",
+          "text": "Another player's title rises from Novice to Grandmaster on their name card.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "board",
+          "file": "clips/pro_profession_board.mp4",
+          "title": "The town board",
+          "text": "A town's profession board: its top players for every profession.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Anyone, in every profession. Unchosen professions stop here."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Main or side."
+        ],
+        [
+          "3",
+          "Adept",
+          "Main or side; the side stops here. First trial."
+        ],
+        [
+          "4",
+          "Master",
+          "Main only. Trial."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "Main only. Final trial."
+        ]
+      ]
+    },
+    {
+      "id": "blacksmith",
+      "group": "professions",
+      "name": "Blacksmith",
+      "title": "Your name on the blade",
+      "colour": "#e08a3c",
+      "status": "Complete",
+      "progress": [
+        14,
+        14
+      ],
+      "intro": "A Blacksmith makes the weapons other players fight with, and keeps them fighting. Every blade is shaped by hand on the anvil from the metal and outline you choose, so the weapon that comes out is exactly what you hammered. The best carry the smith's name, and a Grandmaster tempers steel to one element.",
+      "how": [
+        [
+          "Seven metals",
+          "Iron to start; Tamahagane smelted in the forge yard's furnace; Folded Steel, Ashen Steel and more as you rank up. Iron Sand is panned at rivers, rare ores come from regional rocks, and one fallen star a day holds Skyfall Ore for the whole world."
+        ],
+        [
+          "Design, then shape",
+          "Pick the metal and the blade's outline, width, length and curve. Then shape it on the anvil with heavy blows, light ones and taps. Hot steel moves further; mistakes leave stress in the metal."
+        ],
+        [
+          "Quench and clay",
+          "Paint clay along the spine (thin for a hard edge, thick for a tough blade), then quench in water or oil. The blade carries its hamon, a pattern that shows how it was made."
+        ],
+        [
+          "Grades",
+          "Plain, Fine, Masterwork, and the rare Heirloom: a flawless piece by a Grandmaster at full mastery of its metal."
+        ],
+        [
+          "Wear and repair",
+          "Weapons wear with every hit. Smiths repair them, sharpen them, and fit handles, wraps and guards at the bench."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "yard",
+          "file": "clips/pro_blacksmith_forge_yard.mp4",
+          "title": "The village forge yard",
+          "text": "Every village has a forge yard where weapons are made, and each one is listed in its maker's registry.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "metals",
+          "file": "clips/pro_metals_tatara_skyfall_panning.mp4",
+          "title": "Seven metals",
+          "text": "Smelting at the furnace, panning Iron Sand at the river, and the fallen star's Skyfall Ore.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "shape",
+          "file": "clips/pro_shaping_game.mp4",
+          "title": "Shaping on the anvil",
+          "text": "Roughing a blank out with heavy blows, then finishing with light blows and taps. An Iron sword comes out Fine, then a long, curved Ashen Steel sword a Masterwork.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "quench",
+          "file": "clips/pro_quench_clay.mp4",
+          "title": "Clay and quench",
+          "text": "Painting clay along the spine, bringing the steel to heat, and quenching it inside the window.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "bench",
+          "file": "clips/pro_assembly_bench.mp4",
+          "title": "Handles, wraps and guards",
+          "text": "Fitting a forged blade with a horn handle, a scale wrap and a guard of its own metal at the bench.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "tools",
+          "file": "clips/pro_hammer_wheel_careful.mp4",
+          "title": "Hammers, the grinding wheel and careful repair",
+          "text": "Forging a smith's own hammer, grinding an edge keen at the wheel, and a Master's careful repair that hammers out every dent in time.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "engrave",
+          "file": "clips/pro_engrave_name.mp4",
+          "title": "Engraving and naming",
+          "text": "Engraving a village crest, a family symbol or a mark of your own, and naming a Masterwork.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "repair",
+          "file": "clips/pro_blacksmith_repair.mp4",
+          "title": "Weapon repair",
+          "text": "Worn and broken weapons repaired at the forge.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "services",
+          "file": "clips/pro_blacksmith_services.mp4",
+          "title": "Services for other players",
+          "text": "Offering a sharpen or a repair to another player from their player card.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Plain iron weapons at the forge yard."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "More weapons, Fine grade, handles, wraps and guards, the grinding wheel."
+        ],
+        [
+          "3",
+          "Adept",
+          "Engraving, sharpening for other players. Trial: a Fine Tamahagane blade from your own outline."
+        ],
+        [
+          "4",
+          "Master",
+          "Masterworks signed with your name and a trait you choose, careful repair. Trial: a Masterwork in Folded Steel."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "Heirlooms and Art-tempering: a Masterwork tempered to one element sings in the hands of a fighter of that element."
+        ]
+      ]
+    },
+    {
+      "id": "herbalist",
+      "group": "professions",
+      "name": "Herbalist",
+      "title": "You see what others walk past",
+      "colour": "#7cc46a",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A Herbalist reads the land. Hidden plants show only to them, the rarest grow in one region or at one hour, and once a day a legendary bloom opens somewhere in the wilds for the first Grandmaster to reach it. Everyone who brews, cooks or writes seals needs what they bring back.",
+      "how": [
+        [
+          "One patch for everyone",
+          "Every patch is shared. The first to pick it gets it, and it stays bare for everyone until it regrows."
+        ],
+        [
+          "The careful harvest",
+          "Press as the ring meets the root: one more plant, and the patch regrows a day sooner."
+        ],
+        [
+          "Hidden plants",
+          "Bitterroot, Inkleaf and Riverreed appear only to Journeymen. Moonpetal, Frostbloom, Sunscale and Tidegrass grow only in their own region, some only at night or midday."
+        ],
+        [
+          "Where they go",
+          "Antidotes, blade oils, seal ink, element vials, hearty meals and the smith's quench oil all start with a Herbalist."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "harvest",
+          "file": "clips/pro_herbalist_careful_harvest.mp4",
+          "title": "The careful harvest",
+          "text": "Pressing as the ring meets the root, for one more plant.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "patch",
+          "file": "clips/pro_herbalist_shared_patch.mp4",
+          "title": "One patch for everyone",
+          "text": "One player picks a patch, and it shows bare for the other player too.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "rare",
+          "file": "clips/pro_herbalist_rare_sunscale.mp4",
+          "title": "Hidden and rare plants",
+          "text": "Sunscale grows only in the desert at midday, and only an Adept can see it. Herb sense marks it on the minimap.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "garden",
+          "file": "clips/pro_herbalist_garden.mp4",
+          "title": "Village gardens",
+          "text": "A Master rents a plot, plants a seed saved from a rare pick and harvests it once it's ripe. Everyone can see whose plot it is.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "lotus",
+          "file": "clips/pro_herbalist_spirit_lotus.mp4",
+          "title": "The Spirit Lotus",
+          "text": "Once a day a Spirit Lotus opens somewhere in the wilds. Grandmasters are told the region, not the spot, and the first to pick it gets it.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "The common plants, with the careful harvest."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Uncommon plants appear for you: Bitterroot, Inkleaf, Riverreed."
+        ],
+        [
+          "3",
+          "Adept",
+          "Rare plants by region and hour, and herb sense marks them within 10 tiles. Trial: five uncommon plants in one night."
+        ],
+        [
+          "4",
+          "Master",
+          "Your own garden plot, grown from seeds you save. Trial: rare plants of three kinds in one day."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "The Spirit Lotus. Trial: grow a rare plant from seed to harvest."
+        ]
+      ]
+    },
+    {
+      "id": "apothecary",
+      "group": "professions",
+      "name": "Apothecary",
+      "title": "Your brew changes the fight",
+      "colour": "#b98ae0",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "An Apothecary turns the Herbalist's plants into things that decide fights: a draught that drags a downed friend back up, a flask that heals everyone it splashes, an oil that makes a blade bite with venom, a vial that wakes one element. The best recipes are hidden, and the first player in the world to find one gets their name on it.",
+      "how": [
+        [
+          "The brew game",
+          "Hold to keep the simmer, drop each ingredient in on its ring, and lift the brew when it's bright. Better brewing makes Fine and Masterwork brews."
+        ],
+        [
+          "Hidden recipes",
+          "Some brews aren't listed anywhere. Experiment to find them; the first in the world to find one is named on its recipe card and on every town board."
+        ],
+        [
+          "Element Vials",
+          "A vial brewed from a rare plant wakes one element: stronger and longer for a drinker of that element. Smiths need them for Art-tempering."
+        ],
+        [
+          "Splash brews",
+          "A Master throws a flask that heals or shields everyone in the burst."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "brew",
+          "file": "clips/pro_apothecary_brew_game.mp4",
+          "title": "The brew game",
+          "text": "Holding the simmer, dropping each ingredient in on its ring, and lifting the brew at its brightest. Pushing the boil makes a Masterwork, with a chance it bursts.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "discovery",
+          "file": "clips/pro_apothecary_discovery.mp4",
+          "title": "Hidden recipes and Element Vials",
+          "text": "Experimenting finds the Nightsight Draught, named for its first finder, and a Fine Fire Element Vial. The night's darkness lifts.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "splash",
+          "file": "clips/pro_apothecary_splash.mp4",
+          "title": "Splash brews",
+          "text": "A thrown flask heals a hurt fighter by a quarter and wards them: less damage for 8 seconds.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "lotus",
+          "file": "clips/pro_apothecary_lotus_elixir.mp4",
+          "title": "The Lotus Elixir",
+          "text": "Poured beside a downed ally, the Lotus Elixir stands them up at once with half their health, and everyone nearby sees the lotus open.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Tonics and salves at a brewing stall, with the brew game."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Antidote, Bitter Oil for blades, Quench Oil for smiths, Seal Ink for scribes; Fine brews."
+        ],
+        [
+          "3",
+          "Adept",
+          "Element Vials and hidden recipes, and dosing other players."
+        ],
+        [
+          "4",
+          "Master",
+          "Splash brews that heal or shield allies; Masterwork brews."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "The Lotus Elixir: a downed ally back on their feet at once."
+        ]
+      ]
+    },
+    {
+      "id": "hunters",
+      "group": "professions",
+      "name": "Hunter's Guild",
+      "title": "You find what nobody else can",
+      "colour": "#c0683a",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "A Hunter takes a contract at the Guild Board, reads the trail out in the wilds, and brings the quarry in: an outlaw dragged back alive for the bounty, a rare beast taken for its trophy. Anyone can fight. Only a Hunter knows where the fight is.",
+      "how": [
+        [
+          "Reading the trail",
+          "Each sign has a fresh track and a stale one. The stale one goes cold; the fresh one leads on."
+        ],
+        [
+          "Your Familymon helps",
+          "Your Familymon sniffs out the way to an outlaw."
+        ],
+        [
+          "Trophies",
+          "Rare beasts give hides, horns, fangs and scales that smiths and apothecaries need."
+        ],
+        [
+          "Hunt together",
+          "Up to three other Hunters can join a Master's contract. Everyone gets the full reward and the Embers are split."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "tracking",
+          "file": "clips/pro_hunters_guild_tracking.mp4",
+          "title": "Tracking contracts",
+          "text": "Following fresh tracks to a lost find and turning it in at the board.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "outlaw",
+          "file": "clips/pro_hunters_guild_outlaw.mp4",
+          "title": "Outlaw bounties",
+          "text": "The Familymon sniffs out the trail of footprints, blood and ash to an outlaw who fights back. Knocked out and bound, he's brought in for the bounty.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "beast",
+          "file": "clips/pro_hunters_guild_beast.mp4",
+          "title": "Beast hunts",
+          "text": "A rare beast twice its kind's size roams round its den, bites, mauls and pounces. Brought down, it gives up its trophy.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "mark",
+          "file": "clips/pro_hunters_guild_mark.mp4",
+          "title": "Named marks and the Hall",
+          "text": "An Elite outlaw boss and his gang. The town's best hunts go up in the Hall.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "legend",
+          "file": "clips/pro_hunters_guild_legend.mp4",
+          "title": "The Legendary Hunt",
+          "text": "Once a week one legend roams its home region, three times its kind's size and glowing. Every Hunter chases the same beast, and the first to take its trophy has their name at the top of every town's Hall.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Tracking contracts: follow a trail to a snare, a lost pack, a smuggler's stash."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Outlaw bounties, brought in alive."
+        ],
+        [
+          "3",
+          "Adept",
+          "Beast hunts for rare beasts and their trophies. Choose the Hunter's or the Pathfinder's path."
+        ],
+        [
+          "4",
+          "Master",
+          "Named marks: an Elite outlaw boss or a beast pack's alpha. Group contracts."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "The Legendary Hunt."
+        ]
+      ]
+    },
+    {
+      "id": "pathfinder",
+      "group": "professions",
+      "name": "Pathfinder",
+      "title": "You leave a road behind you",
+      "colour": "#5fa8a0",
+      "status": "Complete",
+      "progress": [
+        4,
+        4
+      ],
+      "intro": "The Hunter's Guild's second path. A Hunter finds the quarry; a Pathfinder finds the place. They chart ruins nobody has entered in an age, lead travellers safely down raided roads, wake shrines that bless everyone who passes, and at the top raise new waystones the whole world travels by, each with their name on it.",
+      "how": [
+        [
+          "Choosing the path",
+          "At Rank 3 a Hunter chooses the Hunter's or the Pathfinder's path, and can change once a week."
+        ],
+        [
+          "First in the world",
+          "The first Pathfinder to chart a ruin puts their name on everyone's world map."
+        ],
+        [
+          "Shrines",
+          "Light the lanterns in the order carved on the stones. A wrong one puts them all out."
+        ],
+        [
+          "Waystones",
+          "A Grandmaster raises a waystone anyone can travel to, built from stone, timber and a seal others make."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "chart",
+          "file": "clips/pro_pathfinder_chart.mp4",
+          "title": "Charting ruins",
+          "text": "Standing at each survey stake to chart a ruin. The first to chart it is named on the world map, and the ruin flies the Guild's pennant.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "escort",
+          "file": "clips/pro_pathfinder_escort.mp4",
+          "title": "Escorts",
+          "text": "A traveller follows your steps to another town. Raiders spring out on the road; if the traveller goes down, the escort fails.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "shrine",
+          "file": "clips/pro_pathfinder_shrine.mp4",
+          "title": "Shrines",
+          "text": "Following old cairns to a lost shrine and lighting its lanterns in the day's order. Woken, it blesses everyone resting nearby for a week.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "waystone",
+          "file": "clips/pro_pathfinder_waystone.mp4",
+          "title": "Waystones",
+          "text": "Lighting five braziers in the order they flared. The stone rises, named for its Pathfinder on the world map.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Tracking contracts, shared with Hunters."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Outlaw bounties, shared with Hunters."
+        ],
+        [
+          "3",
+          "Adept",
+          "Charting ruins and escorting travellers."
+        ],
+        [
+          "4",
+          "Master",
+          "Waking lost shrines."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "Raising waystones."
+        ]
+      ]
+    },
+    {
+      "id": "sealscribe",
+      "group": "professions",
+      "name": "Seal Scribe",
+      "title": "The seals the world runs on",
+      "colour": "#d0c090",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Every jump between Transit Seals, every Familymon caught in a sealing tag, every recipe passed from hand to hand and every waystone comes off a Scribe's brush. A Scribe's run at the desk is a short, tense run of brush strokes, and a cleaner run makes a stronger seal with the Scribe's name on it.",
+      "how": [
+        [
+          "The scribe's run",
+          "Grind the ink, press each stroke's arrow as its ring meets the mark, and stamp the seal at the top of the pulse. A wrong or late stroke blots the sheet."
+        ],
+        [
+          "Travel Tags",
+          "Travelling from a Transit Seal you've woken is free; from anywhere else outdoors it burns a Travel Tag. Finer tags sometimes survive."
+        ],
+        [
+          "Signed seals",
+          "Fine and Masterwork seals carry their Scribe's name."
+        ],
+        [
+          "Grand Seals",
+          "A Grandmaster turns a Pathfinder's waystone into a Transit Seal for good, named for both of them."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "run",
+          "file": "clips/pro_seal_scribe_run.mp4",
+          "title": "The scribe's run",
+          "text": "Grinding the ink, catching each stroke, and stamping the seal. Travel Tags come three to a sheet.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "travel",
+          "file": "clips/pro_seal_travel.mp4",
+          "title": "Transit Seal travel",
+          "text": "Travelling between woken Transit Seals, and from anywhere outdoors with a Travel Tag.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "seals",
+          "file": "clips/pro_scribe_seals.mp4",
+          "title": "Sealing tags, copied scrolls and trap seals",
+          "text": "Fine sealing tags give more time to catch a Familymon. Copied recipe scrolls carry their copier's name, and trap seals root the first beast or outlaw to cross them.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "master",
+          "file": "clips/pro_scribe_master.mp4",
+          "title": "Waystone Seals and warding seals",
+          "text": "A Master writes the Waystone Seal a Pathfinder needs. Warding seals keep raiders and outlaws out of their ring for a minute.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "grand",
+          "file": "clips/pro_scribe_grand.mp4",
+          "title": "Grand Seals",
+          "text": "A Grand Seal makes a waystone a Transit Seal for good, named for the Pathfinder who raised it and the Scribe who sealed it.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Paper, ink, explosive and flash tags, and Travel Tags."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Sealing tags for catching Familymons; signed seals."
+        ],
+        [
+          "3",
+          "Adept",
+          "Copying recipe scrolls and trap seals. Trial: three different seals at Fine or better in a day."
+        ],
+        [
+          "4",
+          "Master",
+          "Waystone Seals and warding seals; Masterwork. Trial: a Masterwork Waystone Seal."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "Grand Seals. Trial: a Grand Seal with no spoiled sheet that day."
+        ]
+      ]
+    },
+    {
+      "id": "merchant",
+      "group": "professions",
+      "name": "Merchant",
+      "title": "Goods where they're wanted",
+      "colour": "#e0b040",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Frostbloom grows in the North but the Desert's Apothecaries pay for it. A Merchant reads the towns' prices, buys where things are cheap and sells where they're dear, keeps a stall that sells while they're away, and at the top runs caravans down the raided roads for the big margins.",
+      "how": [
+        [
+          "Living prices",
+          "Every town's prices are shared by everyone. A region's own goods are cheap there and dear elsewhere; selling lowers a price, buying raises it, and prices drift back each day."
+        ],
+        [
+          "Your stall",
+          "Set out goods at your own prices. They sell while you're away, and signed goods keep their maker's name."
+        ],
+        [
+          "Consignment",
+          "Sell other players' goods for a cut you both agree."
+        ],
+        [
+          "Caravans",
+          "Walk a loaded wagon to another town. Raiders strike on the road, so hire Hunters and Pathfinders to guard it."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "market",
+          "file": "clips/pro_merchant_market.mp4",
+          "title": "Town markets",
+          "text": "Buying Moonpetal cheap in the South and selling it dear in the Desert.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "stall",
+          "file": "clips/pro_merchant_stall.mp4",
+          "title": "Your stall",
+          "text": "Setting out goods at your own asking prices, and a ledger of the other towns' prices as you last saw them.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "consign",
+          "file": "clips/pro_merchant_consign.mp4",
+          "title": "Consignment",
+          "text": "Another player offers goods, a price and a cut. Either side can counter, and the goods leave their bag only once it's agreed.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "caravan",
+          "file": "clips/pro_merchant_caravan.mp4",
+          "title": "Caravans",
+          "text": "An ox and covered wagon follow their Merchant down the road. Raiders spring out to wreck it and take part of the load.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "charter",
+          "file": "clips/pro_merchant_charter.mp4",
+          "title": "Town charters",
+          "text": "A town's bulk order for what it's shortest of. The first Grandmaster to fill it gets the market named for them for a week.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Buying and selling at the town markets."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Your own stall, the other towns' prices, a better rate."
+        ],
+        [
+          "3",
+          "Adept",
+          "Consignment and stalls in two towns. Trial: 500 Embers of profit across two towns in a day."
+        ],
+        [
+          "4",
+          "Master",
+          "Caravans and escort contracts. Trial: a caravan sold for more than it cost."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "Town charters, your name over a market, stalls in every town. Trial: fill a charter."
+        ]
+      ]
+    },
+    {
+      "id": "chef",
+      "group": "professions",
+      "name": "Chef",
+      "title": "A good meal sets you up for the night",
+      "colour": "#e07050",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Before a hunt, a raid, a caravan run or a night patrol, you eat. A Chef's meal lasts the whole outing, stacks with an Apothecary's tonic, and gets better the better it was cooked. The best Chefs invent dishes that carry their name, keep a food stall, and at the top feed a whole town.",
+      "how": [
+        [
+          "The cook game",
+          "Chop on the beat, keep the pan sizzling and flip it when the edge turns golden, then drop each pinch of seasoning on the sweet spot. Left too hot, it burns."
+        ],
+        [
+          "Well Fed",
+          "One meal at a time, lasting 20 to 30 minutes: more health, faster stamina, harder blows, stronger element hits."
+        ],
+        [
+          "Signature dishes",
+          "A Master names their own dishes, which only they can cook. The plate carries the name."
+        ],
+        [
+          "Familymon feed",
+          "Treats, kibble and feasts that build your Familymon's bond."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "cookfire",
+          "file": "clips/pro_chef_cookfire.mp4",
+          "title": "Village cookfires",
+          "text": "Every village has an outdoor cookfire with a joint on the spit and a pot steaming on a tripod.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "cook",
+          "file": "clips/pro_chef_cook_game.mp4",
+          "title": "The cook game and Well Fed",
+          "text": "Chopping, sizzling and seasoning a Hunter's Stew, then eating it for more health on the next outing.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "stall",
+          "file": "clips/pro_chef_food_stall.mp4",
+          "title": "Regional dishes and food stalls",
+          "text": "Moonpetal Dumplings and other dishes from rare plants, sold from a food stall at the town market.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "signature",
+          "file": "clips/pro_chef_signature.mp4",
+          "title": "Signature dishes and shared pots",
+          "text": "A Chef names a dish of their own, and a shared pot feeds everyone near the cookfire at once.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "banquet",
+          "file": "clips/pro_chef_banquet.mp4",
+          "title": "The banquet",
+          "text": "Once a day a Grandmaster lays a banquet: a long table, lanterns and their banner. Up to 20 guests eat the dish at Masterwork.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "feed",
+          "file": "clips/pro_chef_familymon_feed.mp4",
+          "title": "Familymon feed",
+          "text": "Cooking Hunter's Kibble and feeding it to a summoned Familymon partner.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "The hearth's recipes at a village cookfire."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Hearty meals from Game Meat and uncommon plants; Fine dishes."
+        ],
+        [
+          "3",
+          "Adept",
+          "Regional dishes from the rare plants, and your food stall. Trial: three different Fine meals in one day."
+        ],
+        [
+          "4",
+          "Master",
+          "Signature dishes and shared pots; Masterwork. Trial: a Fine pot that feeds four other players."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "The banquet. Trial: ten players eat your signature dish in one day."
+        ]
+      ]
+    },
+    {
+      "id": "trapsmith",
+      "group": "professions",
+      "name": "Trapsmith",
+      "title": "The fight starts before they arrive",
+      "colour": "#a0a8b0",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "A Trapsmith builds snares, spike pits, alarm wires and pressure plates, and sets them in the world: round a beast's den before the hunt, along a caravan road before the ambush, across the South Gate before the raid. At the top they build a clockwork sentry that fights on its own.",
+      "how": [
+        [
+          "The assembly game",
+          "Press as each part slides over its slot, wind the spring into the gold band without snapping it, and set the trigger as its catch clicks over."
+        ],
+        [
+          "Setting traps",
+          "Traps are set at your feet and catch hostile fighters and beasts, never players. Everyone nearby sees them go off."
+        ],
+        [
+          "Linked rigs",
+          "One tripwire sets off up to three of your traps at once."
+        ],
+        [
+          "Gate defences",
+          "Masters mount barricades, alarm bells and bolt turrets on the South Gate road that fight on the guards' side in raids."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "pit",
+          "file": "clips/pro_trapsmith_spike_pit.mp4",
+          "title": "The assembly game and spike pits",
+          "text": "Fitting the parts and winding the spring of a Spike Pit, then a hostile steps in.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "rig",
+          "file": "clips/pro_trapsmith_rig.mp4",
+          "title": "Linked rigs and bolt traps",
+          "text": "A linked rig sets off three traps at once, and a bolt trap fires one heavy bolt down its line.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "gate",
+          "file": "clips/pro_trapsmith_gate.mp4",
+          "title": "Gate defences",
+          "text": "A spiked barricade, an alarm bell and a bolt turret mounted on the South Gate road fight off a raid.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "sentry",
+          "file": "clips/pro_trapsmith_sentry.mp4",
+          "title": "The clockwork sentry",
+          "text": "Set down, the sentry strikes the nearest hostile within 4 tiles once a second for 2 minutes.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "snare",
+          "file": "clips/pro_trapsmith_snare.mp4",
+          "title": "The Great Snare",
+          "text": "The Great Snare holds even an Elite for 4 seconds.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Snares and tripwire bells; 3 set at once."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "Spike pits, smoke and flash plates; Fine traps; 4 set."
+        ],
+        [
+          "3",
+          "Adept",
+          "Linked rigs, bolt traps, seal-loaded snares; 5 set. Trial: three kinds of trap catch a hostile in one day."
+        ],
+        [
+          "4",
+          "Master",
+          "Gate defences; Masterwork; 6 set. Trial: mounted defences hurt two raiders of one raid."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "The clockwork sentry and the Great Snare; 8 set. Trial: a Masterwork sentry knocks out an Elite."
+        ]
+      ]
+    },
+    {
+      "id": "jobs",
+      "group": "professions",
+      "name": "Jobs",
+      "title": "Work in full-size buildings",
+      "colour": "#8fb0d8",
+      "status": "Complete",
+      "progress": [
+        4,
+        4
+      ],
+      "intro": "Jobs pay a wage for shifts at the village's workplaces: the clinic, the diner, the courier depot and the watch. Each job building is full size: you walk straight in through the front door with no loading, the roof fades away, and staff doors lead to the back rooms. At night their lamps light the street.",
+      "how": [
+        [
+          "The jobs",
+          "Nurse, Pharmacist and Doctor at the clinic; Cook at the diner; Courier; Guard at the South Gate. Guards can send outlaws to the jail and the Central Prison."
+        ],
+        [
+          "Teamwork",
+          "Jobs feed each other, and a shift goes better with others on it. Villagers fill in where players are missing."
+        ],
+        [
+          "Walk-in buildings",
+          "Southside General clinic, the Ember & Egg diner, the South Gate Watchtower and the Central Prison. Each opens round you as you step inside."
+        ],
+        [
+          "Night lighting",
+          "Lamps by the doors and light across the ground outside, on all four buildings."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "clinic",
+          "file": "clips/pro_southside_general_walk_in.mp4",
+          "title": "Southside General",
+          "text": "Walking straight into the clinic: the roof fades and the rooms open round you.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "clinic_door",
+          "file": "clips/pro_southside_general_wooden_door.mp4",
+          "title": "Staff doors",
+          "text": "Through a wooden staff door inside the clinic.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "elevator",
+          "file": "clips/pro_southside_general_elevator.mp4",
+          "title": "Upstairs",
+          "text": "The clinic's elevator up to the second floor.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "diner",
+          "file": "clips/pro_ember_and_egg_walk_in.mp4",
+          "title": "Ember & Egg",
+          "text": "The village diner, a New York style diner with a checkered floor.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "kitchen",
+          "file": "clips/pro_ember_and_egg_kitchen_door.mp4",
+          "title": "The kitchen door",
+          "text": "Through to the diner's kitchen.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "watch",
+          "file": "clips/pro_south_gate_watchtower_walk_in.mp4",
+          "title": "South Gate Watchtower",
+          "text": "The watch station by the South Gate.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "watch_back",
+          "file": "clips/pro_south_gate_watchtower_back_door.mp4",
+          "title": "The back door",
+          "text": "Out through the watchtower's back door.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "prison",
+          "file": "clips/pro_central_prison_walk_in.mp4",
+          "title": "Central Prison",
+          "text": "Walking into the Central Prison.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "prison_staff",
+          "file": "clips/pro_central_prison_staff_door.mp4",
+          "title": "Staff only",
+          "text": "Through the prison's staff door.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "night_clinic",
+          "file": "clips/pro_southside_general_night.mp4",
+          "title": "Southside General at night",
+          "text": "Lamps by the door and light on the ground outside.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "night_diner",
+          "file": "clips/pro_ember_and_egg_night.mp4",
+          "title": "Ember & Egg at night",
+          "text": "The diner's lamps at night.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "night_watch",
+          "file": "clips/pro_south_gate_watchtower_night.mp4",
+          "title": "The watchtower at night",
+          "text": "The watchtower's lamps at night.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "night_prison",
+          "file": "clips/pro_central_prison_night.mp4",
+          "title": "The prison at night",
+          "text": "The prison's lamps at night.",
+          "date": "2026-12-02"
+        }
       ]
     }
   ]

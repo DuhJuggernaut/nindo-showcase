@@ -80,7 +80,12 @@ function page(f) {
   const how = f.how.map(([k, v]) => `<div><strong>${esc(k)}</strong><span>${esc(v)}</span></div>`).join('');
   const clips = f.clips.map(c => `<article class="clip"><video src="${esc(c.file)}" autoplay muted loop playsinline tabindex="0" aria-label="${esc(c.title)}"></video>
     <div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="muted">${esc(c.date)}</span></div></article>`).join('');
-  const rows = f.techniques.map(([n, r, w]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(r)}</td><td>${esc(w)}</td></tr>`).join('');
+  // The table is "Techniques" by default; a profession or system page can
+  // relabel it (e.g. Ranks) with table: {title, cols}, or leave it out.
+  const tbl = f.table || {title: 'Techniques', cols: ['Technique', 'Rank', 'What it does']};
+  const rows = (f.techniques || []).map(([n, r, w]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(r)}</td><td>${esc(w)}</td></tr>`).join('');
+  const tablePart = rows ? `<section style="display:flex;flex-direction:column;gap:12px"><h2>${esc(tbl.title)}</h2><div class="tablewrap"><table>
+    <tr>${tbl.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${rows}</table></div></section>` : '';
   // Optional parts: a feature still being designed has no clips yet, and
   // may list its effects and the choices still open.
   const clipsPart = clips || `<p class="muted">Clips appear here as each step is built.</p>`;
@@ -95,8 +100,7 @@ function page(f) {
     <section style="display:flex;flex-direction:column;gap:12px;--c:${f.colour}"><h2>How it works</h2><div class="how">${how}</div></section>
     ${choicesPart}
     <section style="display:flex;flex-direction:column;gap:14px"><h2>In the game</h2>${clipsPart}</section>
-    <section style="display:flex;flex-direction:column;gap:12px"><h2>Techniques</h2><div class="tablewrap"><table>
-    <tr><th>Technique</th><th>Rank</th><th>What it does</th></tr>${rows}</table></div></section>${effectsPart}`;
+    ${tablePart}${effectsPart}`;
   app.querySelectorAll('.clip video').forEach(v => {
     const open = () => { big.src = v.src; box.hidden = false; big.play().catch(() => {}); };
     v.addEventListener('click', open);
