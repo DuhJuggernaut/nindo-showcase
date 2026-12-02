@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "dragonkinborn",
+      "text": "New family page: Dragonkinborn, the Scions of the First Flame, who become the dragon"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "angerborn",
       "text": "New family page: AngerBorn, the Unbound, and the Behemoth inside them"
     },
@@ -911,6 +916,283 @@
           "title": "The arena harness (store outfit)",
           "text": "Leather straps, a cracked iron shoulder plate and a war-kilt. An outfit for the store, coming later.",
           "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "dragonkinborn",
+      "group": "families",
+      "name": "Dragonkinborn",
+      "title": "The Scions of the First Flame",
+      "colour": "#fb923c",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A Nomadic Tribe family, heirs of a flame older than the villages. Dragonkinborn land a few heavy blows, leave the ground burning, and grow tougher the longer they fight, until the First Flame is full and they become the dragon.",
+      "how": [
+        [
+          "The First Flame",
+          "A bar from 0 to 100 under your health. It fills as you deal and take damage, and from anyone you set burning. The hotter it runs, the less damage you take, up to 20% less at full. It cools when you stop fighting, and at 0 you take 15% more."
+        ],
+        [
+          "You can see it",
+          "Embers rise off you at 30, molten cracks open over your body at 60, flames pour off your shoulders at 90, and heat ripples round you at 100."
+        ],
+        [
+          "Dragon's Blood",
+          "You take 20% less from fire and 10% less from the other elements, but 15% more from swords, axes and other blades."
+        ],
+        [
+          "Burning",
+          "Many Arts set enemies alight or leave the ground burning. Several Arts grow bigger and stronger at 50 and 100 First Flame."
+        ]
+      ],
+      "techniques": [
+        [
+          "Scorchclaw",
+          "1",
+          "Step in and tear one burning claw across an enemy, setting it alight. Hitting an enemy standing in your fire spreads it to those around."
+        ],
+        [
+          "Cinderfall",
+          "1",
+          "Stamp and break the ground open in fire, with a burning crack running along your aim."
+        ],
+        [
+          "Dragon's Breath",
+          "2",
+          "Pour out a cone of fire for 1.5 seconds, longer and hotter the higher your First Flame."
+        ],
+        [
+          "Infernal Rush",
+          "2",
+          "Charge up to 6 tiles wrapped in flame, slamming your target back and leaving a burning path."
+        ],
+        [
+          "Ashen Wings",
+          "3",
+          "Wings of fire lift you over walls, water and trees for 2 seconds, then dive down onto the ground below."
+        ],
+        [
+          "Basalt Scales",
+          "3",
+          "Glowing rock scales shield you for 6 seconds and burn whoever strikes you, then burst."
+        ],
+        [
+          "Magmaquake",
+          "4",
+          "Drive both fists into the ground: a huge blow that knocks down those close, with molten cracks bursting outward."
+        ],
+        [
+          "Rending Inferno",
+          "4",
+          "Four great sweeps of burning claws, stepping forward each time, then a burst of fire."
+        ],
+        [
+          "Calderafall",
+          "5",
+          "Leap on wings of fire and fall like a dragon up to 10 tiles away, leaving a molten pool that bursts."
+        ],
+        [
+          "Infernal Devastation",
+          "5",
+          "Plant your feet and pour out a river of fire that burns hotter on anyone who stays in it."
+        ],
+        [
+          "The Ancient Wakes",
+          "6",
+          "At full First Flame, become the dragon for 15 seconds, bursting out in a charge that leaves the ground burning."
+        ],
+        [
+          "Extinction Flame",
+          "6",
+          "Draw a great breath, then one blast of fire 40 tiles long that leaves the whole cone burning."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "dragon_01",
+          "file": "clips/dragon_first-flame-stages.mp4",
+          "title": "The First Flame, from cold to full",
+          "text": "Embers, then molten cracks, then flames off the shoulders, then rising heat as the bar fills. Then walking all 8 ways at full.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_02",
+          "file": "clips/dragon_first-flame-fight.mp4",
+          "title": "Built by fighting",
+          "text": "Punches on a practice dummy and a burn build the First Flame up from nothing.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_03",
+          "file": "clips/dragon_phase1-burning.mp4",
+          "title": "Burning",
+          "text": "Flames lick over a dummy, then the ground burns under it: a circle, a trail, a star of molten cracks and a wide cone.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r1a",
+          "file": "clips/dragon_rank1-scorchclaw.mp4",
+          "title": "Rank 1: Scorchclaw",
+          "text": "A burning hand raised, then three lines of fire torn across a dummy, which burns. All 8 directions, the First Flame rising.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r1b",
+          "file": "clips/dragon_rank1-cinderfall.mp4",
+          "title": "Rank 1: Cinderfall",
+          "text": "A stamp that breaks the ground open in fire, with a burning crack along the aim. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r1c",
+          "file": "clips/dragon_rank1-fanned-flames.mp4",
+          "title": "Fanned Flames",
+          "text": "Scorchclaw on a dummy standing in the burning crack sets three dummies near it alight too.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r2a",
+          "file": "clips/dragon_rank2-dragons-breath.mp4",
+          "title": "Rank 2: Dragon's Breath",
+          "text": "A crouched breath in, then a roaring cone of fire over two dummies, which burn. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r2b",
+          "file": "clips/dragon_rank2-infernal-rush.mp4",
+          "title": "Rank 2: Infernal Rush",
+          "text": "A burning charge that shoves one dummy aside and slams the next one back, leaving the path on fire. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r2c",
+          "file": "clips/dragon_rank2-combo.mp4",
+          "title": "A walking breath, then Ignition",
+          "text": "At full First Flame the breath turns as the user walks. Then Cinderfall, and a Rush started in its fire that goes much farther.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r3a",
+          "file": "clips/dragon_rank3-ashen-wings.mp4",
+          "title": "Rank 3: Ashen Wings",
+          "text": "A burst of ash, a flight on wings of fire, then a dive that burns the ground and leaves the shadow of two wings. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r3b",
+          "file": "clips/dragon_rank3-basalt-scales.mp4",
+          "title": "Rank 3: Basalt Scales",
+          "text": "Rock plates harden over the coat, their seams glowing brighter as blows wear them down, then they burst.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r4a",
+          "file": "clips/dragon_rank4-magmaquake.mp4",
+          "title": "Rank 4: Magmaquake",
+          "text": "Both arms raised over a warning ring, then lava bursting up along six cracks. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r4b",
+          "file": "clips/dragon_rank4-eruption.mp4",
+          "title": "Eruption",
+          "text": "Cinderfall and Infernal Rush leave burning ground, and Magmaquake makes it erupt. Then the quake at half and full First Flame.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r4c",
+          "file": "clips/dragon_rank4-rending-inferno.mp4",
+          "title": "Rank 4: Rending Inferno",
+          "text": "Four sweeps of burning claws, left and right, then a burst of fire. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r4d",
+          "file": "clips/dragon_rank4-unbroken.mp4",
+          "title": "Unbroken",
+          "text": "Started with a hot First Flame, Rending Inferno keeps going through four staggers to the final burst.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r5a",
+          "file": "clips/dragon_rank5-calderafall.mp4",
+          "title": "Rank 5: Calderafall",
+          "text": "A leap on wings of fire and a landing on both fists that leaves a pool of lava. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r5b",
+          "file": "clips/dragon_rank5-caldera-burst.mp4",
+          "title": "Caldera Burst",
+          "text": "The lava pool burns for a while, then bursts. Magmaquake can set one off early.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r5c",
+          "file": "clips/dragon_rank5-infernal-devastation.mp4",
+          "title": "Rank 5: Infernal Devastation",
+          "text": "A river of fire poured out along the aim, hotter on whoever stays in it. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r5d",
+          "file": "clips/dragon_rank5-meltdown.mp4",
+          "title": "Meltdown",
+          "text": "The river held on one dummy until it melts, molten drops showing it now takes more, then turned slowly away.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r6a",
+          "file": "clips/dragon_rank6-ancient-wakes.mp4",
+          "title": "Rank 6: The Ancient Wakes",
+          "text": "The body cracks open in flame and the dragon charges out, leaving the ground burning. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r6b",
+          "file": "clips/dragon_rank6-dragon.mp4",
+          "title": "The dragon",
+          "text": "The dragon walks, claws and bites in all 8 directions, uses its own greater Arts, and ends in a final eruption.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_r6c",
+          "file": "clips/dragon_rank6-extinction-flame.mp4",
+          "title": "Rank 6: Extinction Flame",
+          "text": "A great breath over a marked cone, then one blast that fills it and leaves it all burning. All 8 directions.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_o1",
+          "file": "clips/dragon_outfit-moves.mp4",
+          "title": "The family dragonhide jacket",
+          "text": "Walking, running and flying in all 8 directions, with the dragon-mask crest on the back.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_o2",
+          "file": "clips/dragon_outfit-arts.mp4",
+          "title": "The dragonhide jacket: the Arts",
+          "text": "The family's Arts in the jacket.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_o3",
+          "file": "clips/dragon_skin-ember-coat-arts.mp4",
+          "title": "The ember coat (store outfit)",
+          "text": "An outfit for the store, coming later, shown on the family's Arts.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dragon_o4",
+          "file": "clips/dragon_skin-cinder-mantle-arts.mp4",
+          "title": "The cinder mantle (store outfit)",
+          "text": "An outfit for the store, coming later, shown on the family's Arts.",
+          "date": "2026-11-25"
         }
       ]
     },
