@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-01",
   "news": [
+    {"date": "2026-12-01", "feature": "poison", "text": "Poison is complete: learn techniques by tracing their glyphs, unlock effects with mastery and Glyph Tablets, and hunt two rare finds"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: three named combos, Rot Bloom, Death Fog and Black Garden"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the cloud, the acid, the flowers and the Plague Tide"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the senbon, the rake, Venom Skin and Mist Slip"},
@@ -20,8 +21,8 @@
       "name": "Poison",
       "title": "The Blight kit",
       "colour": "#b26ad8",
-      "status": "Being built",
-      "progress": [4, 5],
+      "status": "Complete",
+      "progress": [5, 5],
       "intro": "Poison keeps hurting after you stop hitting. Every poison hit leaves a Toxin on the enemy, and each Toxin keeps eating away at their health every second. Stack three and the enemy starts Festering: their healing is cut in half, and the poison starts jumping to anyone standing next to them.",
       "how": [
         ["Toxin", "Each poison hit adds one, up to three. Every Toxin hurts the enemy once a second for 6 seconds, and blocking or dodging can't stop it. Hitting them again resets the clock."],
@@ -76,6 +77,13 @@
           "file": "clips/p4d_poison_combos.mp4",
           "title": "Combos: Rot Bloom, Death Fog and Black Garden",
           "text": "Put the right two effects on one technique and they become a named combo. Rot Bloom: the rake spreads poison from a Festering enemy, and everyone it spreads to starts Festering too. Death Fog: the choking cloud hunts down the most poisoned enemy inside it and follows them. Black Garden: anyone standing in the poison flowers starts Festering at two Toxin instead of three.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "p5",
+          "file": "clips/p5_earning_poison.mp4",
+          "title": "Earning Poison",
+          "text": "Poison is earned, not handed out. You start with the senbon and the rake; the rest unlock as your Poison mastery grows, and you learn each one by tracing its glyph stroke by stroke in purple ink. The neater the trace, the better the grade. Some effects come from mastery, others from Glyph Tablets found in the world. Two are rare finds: the Hollow Needle, hidden in ruins, lets one senbon pierce a whole line of enemies; the Bile Pearl, from the Rimecrown Wyrm's hoard, makes the Plague Tide poison a world boss three times as fast.",
           "date": "2026-12-01"
         }
       ],
