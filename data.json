@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-01",
   "news": [
+    {"date": "2026-12-01", "feature": "poison", "text": "Poison: three named combos, Rot Bloom, Death Fog and Black Garden"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the cloud, the acid, the flowers and the Plague Tide"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the senbon, the rake, Venom Skin and Mist Slip"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: twelve effects to fit on your techniques, like poison that stacks to four or spreads to two enemies at once"},
@@ -20,7 +21,7 @@
       "title": "The Blight kit",
       "colour": "#b26ad8",
       "status": "Being built",
-      "progress": [3, 5],
+      "progress": [4, 5],
       "intro": "Poison keeps hurting after you stop hitting. Every poison hit leaves a Toxin on the enemy, and each Toxin keeps eating away at their health every second. Stack three and the enemy starts Festering: their healing is cut in half, and the poison starts jumping to anyone standing next to them.",
       "how": [
         ["Toxin", "Each poison hit adds one, up to three. Every Toxin hurts the enemy once a second for 6 seconds, and blocking or dodging can't stop it. Hitting them again resets the clock."],
@@ -68,6 +69,13 @@
           "file": "clips/p4c_poison_uniques_2.mp4",
           "title": "Special upgrades for the last four techniques",
           "text": "Drifting Cloud makes the poison cloud roll slowly forward, catching a whole row of dummies. Melting Spray melts deeper: enemies take 25% more damage for 6 seconds. Splashing Spray leaves a fizzing puddle of acid where the spray ends, poisoning anyone standing in it. Thorned Bloom strikes any enemy that tries to leave the poison flowers. Last, Bursting Tide: when the Plague Tide's fog lifts, all the poison left on each enemy goes off at once in one big hit.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "p4d",
+          "file": "clips/p4d_poison_combos.mp4",
+          "title": "Combos: Rot Bloom, Death Fog and Black Garden",
+          "text": "Put the right two effects on one technique and they become a named combo. Rot Bloom: the rake spreads poison from a Festering enemy, and everyone it spreads to starts Festering too. Death Fog: the choking cloud hunts down the most poisoned enemy inside it and follows them. Black Garden: anyone standing in the poison flowers starts Festering at two Toxin instead of three.",
           "date": "2026-12-01"
         }
       ],
