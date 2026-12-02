@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "floeborn",
+      "text": "New family page: Floeborn, the Frostbound Colossus, and the ancient polar bear"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "serpentborn",
       "text": "New family page: Serpentborn, the Venomous Serpent, and the eight-headed serpent"
     },
@@ -1987,6 +1992,192 @@
           "title": "Rank 6: Eight-Headed Cataclysm",
           "text": "Eight great serpent heads rise from the ground, each lunging out on its long neck at its own target.",
           "date": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "floeborn",
+      "group": "families",
+      "name": "Floeborn",
+      "title": "The Frostbound Colossus",
+      "colour": "#bae6fd",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A Northern Village family bonded with polar bears. Floeborn are enormous predators who refuse to be moved: they close the distance, soak up punishment behind layers of ice armour, slow anyone trying to escape and tear through groups with huge bear swipes. You can run from the polar bear, but you can't easily get away.",
+      "how": [
+        [
+          "Glacial Shields",
+          "Several Arts build layers of ice armour that stack into one shield and soak up damage before your health does."
+        ],
+        [
+          "Glacial Fortitude",
+          "While any shield is left you resist more damage and receive more healing, and some Arts gain extra effects. When the shield breaks, it takes a moment before you can build it again."
+        ],
+        [
+          "Slows",
+          "Almost every Art slows, and many hit slowed enemies harder, so once a Floeborn reaches you it's hard to get away."
+        ],
+        [
+          "The polar bear cub",
+          "Every Floeborn starts with a polar bear cub that fights at their side and grows with them."
+        ]
+      ],
+      "techniques": [
+        [
+          "Glacial Swipe",
+          "1",
+          "A huge claw swipe that sends a wave of freezing air across a wide arc."
+        ],
+        [
+          "Frostbite Maul",
+          "1",
+          "Lunge, seize an enemy with both hands and bite down, harder if it's already slowed."
+        ],
+        [
+          "Avalanche Charge",
+          "2",
+          "Drop to all fours and charge like a bear through anyone in your way, throwing them aside."
+        ],
+        [
+          "Permafrost Prison",
+          "2",
+          "Slam both paws down and raise a ring of ice walls round a spot: nobody gets in or out for 4 seconds."
+        ],
+        [
+          "Predator's Pursuit",
+          "3",
+          "Start the hunt: move faster for 10 seconds, and your next hit lands harder and slows longer."
+        ],
+        [
+          "Glacial Hibernation",
+          "3",
+          "Brace in ice armour for up to 6 seconds, gaining a big shield and shrugging off crowd control."
+        ],
+        [
+          "Tundra Breaker",
+          "4",
+          "Rear up and slam both paws down, knocking down those close and freezing those farther out."
+        ],
+        [
+          "Whiteout Maelstrom",
+          "4",
+          "Four spinning claw swipes in a swirling ice storm round you."
+        ],
+        [
+          "Glacierfall",
+          "5",
+          "Leap over anyone in the way and crash down with both paws up to 10 tiles away."
+        ],
+        [
+          "White Fang Rampage",
+          "5",
+          "Six wide claw swipes, the last one twice as hard and knocking everyone down."
+        ],
+        [
+          "Wrath of the Ancient Bear",
+          "6",
+          "Leap and crash down as an enormous ancient polar bear, and stay the bear for 12 seconds."
+        ],
+        [
+          "Absolute Zero Dominion",
+          "6",
+          "Roar and loose a blizzard 20 tiles round you for 8 seconds that slows everyone trying to leave."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "floe_o",
+          "file": "clips/floe_outfit.mp4",
+          "title": "The family polar bear pelt",
+          "text": "A polar bear's pelt worn as a hooded cloak, with the family symbol on the back.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_01",
+          "file": "clips/floe_01_glacial_swipe.mp4",
+          "title": "Rank 1: Glacial Swipe",
+          "text": "A huge swipe sending a wave of freezing air across the dummies.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_02",
+          "file": "clips/floe_02_frostbite_maul.mp4",
+          "title": "Rank 1: Frostbite Maul",
+          "text": "A lunge, a seize and a crushing bite.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_03",
+          "file": "clips/floe_03_avalanche_charge.mp4",
+          "title": "Rank 2: Avalanche Charge",
+          "text": "Down on all fours and straight through the dummies.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_04",
+          "file": "clips/floe_04_permafrost_prison.mp4",
+          "title": "Rank 2: Permafrost Prison",
+          "text": "Both paws slam down and a ring of ice walls erupts round the dummies.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_05",
+          "file": "clips/floe_05_predators_pursuit.mp4",
+          "title": "Rank 3: Predator's Pursuit",
+          "text": "A snarl to start the hunt, then a faster run into a harder hit.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_06",
+          "file": "clips/floe_06_glacial_hibernation.mp4",
+          "title": "Rank 3: Glacial Hibernation",
+          "text": "Ice armour closes round the body and soaks up the blows.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_07",
+          "file": "clips/floe_07_tundra_breaker.mp4",
+          "title": "Rank 4: Tundra Breaker",
+          "text": "Rearing up and slamming down, with a freezing shockwave across the ground.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_08",
+          "file": "clips/floe_08_whiteout_maelstrom.mp4",
+          "title": "Rank 4: Whiteout Maelstrom",
+          "text": "Spinning claw swipes inside a swirling ice storm.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_09",
+          "file": "clips/floe_09_glacierfall.mp4",
+          "title": "Rank 5: Glacierfall",
+          "text": "A leap and a crash down that bursts the ground into ice crystals.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_10",
+          "file": "clips/floe_10_white_fang_rampage.mp4",
+          "title": "Rank 5: White Fang Rampage",
+          "text": "Six wide swipes, arms alternating, the last knocking the dummies down.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_11",
+          "file": "clips/floe_11_wrath_of_the_ancient_bear.mp4",
+          "title": "Rank 6: Wrath of the Ancient Bear",
+          "text": "A leap that comes down as an enormous ancient polar bear with an icy back, on frozen ground.",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "floe_12",
+          "file": "clips/floe_12_absolute_zero_dominion.mp4",
+          "title": "Rank 6: Absolute Zero Dominion",
+          "text": "A roar and a blizzard that freezes the whole area round the user.",
+          "date": "2026-11-09"
         }
       ]
     },
