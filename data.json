@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "wilderness",
+      "text": "The world: the Living Wilderness, wildlife in every region, the Oni Wardens and the Rimecrown Wyrm, with clips."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "professions",
       "text": "Professions & jobs: all nine professions, how ranks work, and the walk-in job buildings, with clips."
     },
@@ -197,6 +202,11 @@
       "id": "professions",
       "name": "Professions & jobs",
       "blurb": "What you make of yourself between fights. Choose a main profession and a side one, rise from Novice to Grandmaster, and work the village's jobs."
+    },
+    {
+      "id": "world",
+      "name": "The world",
+      "blurb": "One shared world for everyone: living wildlife in every region, oni that rise at night, and world bosses any number of players can fight together."
     }
   ],
   "features": [
@@ -5514,6 +5524,603 @@
           "text": "The prison's lamps at night.",
           "date": "2026-12-02"
         }
+      ]
+    },
+    {
+      "id": "wilderness",
+      "group": "world",
+      "name": "Living Wilderness",
+      "title": "The Southern Forests",
+      "colour": "#6fae5a",
+      "status": "Complete",
+      "progress": [
+        12,
+        12
+      ],
+      "intro": "The wilds are alive. Every creature has its own habits, warnings and hiding places, and every player sees the same animals in the same places, because where each one lives comes from the world itself. Most leave you alone if you read their warnings. Some are ambushers waiting for you to walk past.",
+      "how": [
+        [
+          "Warnings first",
+          "Dangerous creatures warn you before they attack: a growl, a stamp, a red badge overhead. Back off and nothing happens."
+        ],
+        [
+          "The same for everyone",
+          "Herds, packs and dens are in the same place for every player, and wander back home when nobody is near."
+        ],
+        [
+          "The Bestiary",
+          "Press O. Each creature's page fills in as you get to know it: Sighted, then Observed, then Studied, with field notes and a tip."
+        ],
+        [
+          "See-through canopies",
+          "Trees right round you fade, so you can always see yourself and a fight under the leaves."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "deer",
+          "file": "clips/wo_wilderness_deer_fox.mp4",
+          "title": "Deer and foxes",
+          "text": "Herds of deer graze the clearings and bolt when you come within about 5 tiles. A red fox watches from 6 tiles off and darts away when you get close.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "wolves",
+          "file": "clips/wo_wolf_pack.mp4",
+          "title": "The gray wolf pack",
+          "text": "A pack stops, faces you and growls, a red badge over each wolf. Keep your distance and nothing happens; step closer and the whole pack attacks from all sides.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "monkey",
+          "file": "clips/wo_dandelion_monkey.mp4",
+          "title": "The Dandelion Monkey",
+          "text": "It hides as the seed head of a giant dandelion. Come near and its eyes open in the fluff, then it dives at you in a burst of seeds and clings, biting, until you throw it off.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "tortoise",
+          "file": "clips/wo_tortoise_rootlurker.mp4",
+          "title": "The Hollowback Tortoise and the Rootlurker",
+          "text": "A mossy boulder stands up and plods away when you walk into it. A gnarled stump's roots writhe, then one seizes your ankle and squeezes.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "small",
+          "file": "clips/wo_rabbit_squirrel_hedgehog_raccoon.mp4",
+          "title": "Rabbit, squirrel, hedgehog and raccoon",
+          "text": "A rabbit thumps and its warren dives underground. A squirrel chatters a warning when something dangerous lives nearby. At night a hedgehog curls up and a raccoon creeps over to sniff at you.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "big",
+          "file": "clips/wo_wilderness_step3_boar_bear_badger_hawk.mp4",
+          "title": "Wild boar, black bear, badger and hawk",
+          "text": "A sow charges in a straight line while her piglets bolt; a black bear bluff-charges and stops short; a badger guards its sett; a hawk circles overhead.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "river",
+          "file": "clips/wo_wilderness_step4_riverbanks.mp4",
+          "title": "The riverbanks",
+          "text": "Otters play along the bank and slip into the river. A heron fishes at the water's edge and lifts off. The Mirebubble Frog bursts a mud bubble that slows you.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "night",
+          "file": "clips/wo_wilderness_step5_night.mp4",
+          "title": "Night creatures",
+          "text": "A great horned owl swoops from its nest tree, glowing moths circle you if you stand still, and the violet Gloamstep Fox fades like mist back into its den.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "stag",
+          "file": "clips/wo_wilderness_step6_briarcrown_stag.mp4",
+          "title": "The Briarcrown Stag",
+          "text": "The forest's first elite never attacks first. Cut a bloom from its briars and it bellows a challenge and fights with heavy blows and an antler charge, while its grove's briars snare your ankles.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "canopy",
+          "file": "clips/wo_canopy_fade.mp4",
+          "title": "See-through canopies",
+          "text": "Every canopy close to you turns see-through, so a fight among the trees is never hidden.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "journal",
+          "file": "clips/wo_bestiary_journal.mp4",
+          "title": "The Bestiary",
+          "text": "A creature's page fills in as you see it, watch what it does, and study it. Creatures you haven't met are dark silhouettes.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "dens",
+          "file": "clips/wo_familymon_dens.mp4",
+          "title": "Wild Familymon dens",
+          "text": "Wild Familymons live in dens, the same for everyone. The first player to catch one gets it, and the den is empty for everyone until it fills again.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Creatures",
+        "cols": [
+          "Creature",
+          "Where",
+          "What it does"
+        ]
+      },
+      "techniques": [
+        [
+          "White-tailed deer",
+          "Forest clearings",
+          "Graze in herds and bolt together."
+        ],
+        [
+          "Red fox",
+          "Forests",
+          "Watches you, then darts off."
+        ],
+        [
+          "Gray wolf pack",
+          "Forests",
+          "Growls a warning, then attacks together if you come closer."
+        ],
+        [
+          "Dandelion Monkey",
+          "Forest clearings",
+          "Dives from a giant dandelion and clings, biting."
+        ],
+        [
+          "Hollowback Tortoise",
+          "Open forest",
+          "Sits as a boulder; harmless."
+        ],
+        [
+          "Rootlurker",
+          "Forests",
+          "A stump whose roots seize your ankle."
+        ],
+        [
+          "Wild boar",
+          "Forests",
+          "Charges in a straight line to guard her piglets."
+        ],
+        [
+          "Black bear",
+          "Forests",
+          "Bluff-charges first; the second charge is real."
+        ],
+        [
+          "Mirebubble Frog",
+          "Riverbanks",
+          "Mud that slows you for 2 seconds."
+        ],
+        [
+          "Great horned owl",
+          "Forests, at night",
+          "Swoops at anyone near its nest."
+        ],
+        [
+          "Gloamstep Fox",
+          "Forests, at night",
+          "Leaves glowing pawprints back to its hidden den."
+        ],
+        [
+          "Briarcrown Stag",
+          "A rare briar grove",
+          "An elite that fights only when challenged."
+        ]
+      ]
+    },
+    {
+      "id": "regions",
+      "group": "world",
+      "name": "The regions",
+      "title": "Wildlife across the world",
+      "colour": "#c8a060",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Each region has its own wildlife, fitted to its land: animals that hide in snow, sand, surf or long grass, and a few creatures found nowhere else.",
+      "how": [
+        [
+          "Frozen North",
+          "Arctic hares, foxes, mountain goats, reindeer herds, the near-invisible Frostveil Hare and the Hailspine Marmot colony."
+        ],
+        [
+          "Western Desert",
+          "Camels on long dry routes, scorpions, rattlesnakes, tortoises, fennec foxes at night, the Dunecap Tortoise and the Glasssand Viper."
+        ],
+        [
+          "Government Territory",
+          "Pheasants hidden in long grass and herds of wild horses."
+        ],
+        [
+          "Coasts, Frontier and Highlands",
+          "Crabs, crocodiles and capybaras on the shore; the Thistleback Grazer, the Bellpetal Hare and mountain goats inland."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "north",
+          "file": "clips/wo_wilderness_phase3_north.mp4",
+          "title": "The Frozen North",
+          "text": "An arctic hare freezes, then bolts. Mountain goats stamp and butt you away from their salt lick. A Hailspine Marmot rears up and whistles, and the whole colony dives into its burrow.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "desert",
+          "file": "clips/wo_wilderness_phase3_desert.mp4",
+          "title": "The Western Desert",
+          "text": "Camels rest at old wells, a scorpion raises its tail, a rattlesnake rattles before it strikes, and the Glasssand Viper's zigzag trail gives it away.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "government",
+          "file": "clips/wo_wilderness_phase3_government.mp4",
+          "title": "Government Territory",
+          "text": "A pheasant bursts out of the long grass on loud wings, and wild horses gallop off as a herd.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "coast",
+          "file": "clips/wo_wilderness_phase3_coast.mp4",
+          "title": "The Eastern Ocean's coasts",
+          "text": "Ghost crabs dash into the surf, the Tidewhistle Crab whistles them all under, and a crocodile hisses, then lunges if you keep coming.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "highlands",
+          "file": "clips/wo_wilderness_phase3_highlands.mp4",
+          "title": "The Nomad Frontier and Central Highlands",
+          "text": "The Thistleback Grazer raises its spines, then shoves. The Bellpetal Hare dives into its bell flower, ears ringing.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Creatures",
+        "cols": [
+          "Creature",
+          "Where",
+          "What it does"
+        ]
+      },
+      "techniques": [
+        [
+          "Frostveil Hare",
+          "Frozen North",
+          "All but invisible on fresh snow until it moves."
+        ],
+        [
+          "Hailspine Marmot",
+          "Frozen North",
+          "Whistles a warning and the colony dives underground."
+        ],
+        [
+          "Reindeer",
+          "Frozen North",
+          "Travel in herds and bolt as one."
+        ],
+        [
+          "Dunecap Tortoise",
+          "Western Desert",
+          "A small dune until you walk into it."
+        ],
+        [
+          "Glasssand Viper",
+          "Western Desert",
+          "Nearly see-through; its trail gives it away."
+        ],
+        [
+          "Deathstalker scorpion",
+          "Western Desert",
+          "Stings only if you step right on it."
+        ],
+        [
+          "Common pheasant",
+          "Government Territory",
+          "Bursts out of the grass when you come close."
+        ],
+        [
+          "Tidewhistle Crab",
+          "Coasts",
+          "Whistles every crab nearby under the sand."
+        ],
+        [
+          "Crocodile",
+          "Coasts",
+          "Hisses, then lunges."
+        ],
+        [
+          "Thistleback Grazer",
+          "Frontier and Highlands",
+          "Spines up as a warning, then a thorny shove."
+        ],
+        [
+          "Bellpetal Hare",
+          "Frontier and Highlands",
+          "Sleeps in a bell flower and dives into it."
+        ]
+      ]
+    },
+    {
+      "id": "oniwardens",
+      "group": "world",
+      "name": "Oni Wardens",
+      "title": "The night layer",
+      "colour": "#9a6ad8",
+      "status": "Complete",
+      "progress": [
+        5,
+        5
+      ],
+      "intro": "Every night rifts crack open across the wilderness and oni climb out. The Oni Wardens are the order that seals them: the hardest profession to enter, with techniques of their own, Blood Moon nights at the gate, and a great oni that walks the wilds once a week.",
+      "how": [
+        [
+          "The oni",
+          "Cinderlings are quick, weak embers. The Hornback is slow and heavy with a ground slam. The Veilshade can't be hurt until it's warded."
+        ],
+        [
+          "Joining",
+          "A Hunter's Guild Adept is inducted on asking. Anyone else wins the Initiation Night by knocking out five oni before dawn."
+        ],
+        [
+          "Sealing rifts",
+          "Clear a rift's oni, then seal it with a run of hand seals: no more oni from it tonight, for everyone."
+        ],
+        [
+          "Blood Moon",
+          "Every seventh night a great rift opens on the South Gate road and waves of oni march on the gate. Oni never get past it."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "night",
+          "file": "clips/wo_oni_step1_night.mp4",
+          "title": "Night rifts and the first oni",
+          "text": "Rifts crack open at night. Three Cinderlings and a Hornback come at you together; knocked out, they leave Rift Ash.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "seal",
+          "file": "clips/wo_oni_step2_seal.mp4",
+          "title": "Sealing rifts and the Veilshade",
+          "text": "A Veilshade can only be hurt once it's warded. With the rift's oni cleared, a Warden seals it with five hand seals.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "techniques",
+          "file": "clips/wo_oni_step3_techniques.mp4",
+          "title": "Warden techniques",
+          "text": "Chain of Seals binds the nearest oni in place; Lantern Burst flares and stuns the Cinderlings round you.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "bloodmoon",
+          "file": "clips/wo_oni_step4_bloodmoon.mp4",
+          "title": "Blood Moon at the South Gate",
+          "text": "Waves of oni march on the gate under a red moon. A Master seals the great rift with seven hand seals, and the Ward Line throws five warding rings across the road.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "lantern",
+          "file": "clips/wo_oni_step5_lantern_eater.mp4",
+          "title": "The Lantern-Eater",
+          "text": "Once a week the great oni walks one region's wilds. A fight for a party, with heavy blows and a chain slam. When it falls a Warden has 20 seconds to bind it with a warding seal.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "hunter",
+          "file": "clips/wo_regalia_armoured_hunter.mp4",
+          "title": "The hunter's armour (Rank 3)",
+          "text": "Black lacquered shoulder plates rimmed in gold, a violet half-cape, a glowing stone lantern on the chest and a fanged half-mask, in all eight directions.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "shrine",
+          "file": "clips/wo_regalia_shrine_grandmaster.mp4",
+          "title": "The shrine grandmaster's robes (Rank 4)",
+          "text": "A charcoal haori with gold seal-script hems, a rope belt hung with paper seals, and a white horned oni mask pushed up on the head.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "grand",
+          "file": "clips/wo_regalia_grand_warden.mp4",
+          "title": "The Grand Warden's mantle (Rank 5)",
+          "text": "The order's top regalia: a charcoal mantle to the ankles with violet lining and gold trim, red-inked seals down the front and a white horned oni half-mask.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Ranks",
+        "cols": [
+          "Rank",
+          "Title",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "1",
+          "Novice",
+          "Sealing small rifts and the Brand."
+        ],
+        [
+          "2",
+          "Journeyman",
+          "The Warden's Lantern at night, night patrols, larger rifts."
+        ],
+        [
+          "3",
+          "Adept",
+          "Chain of Seals and Lantern Burst; the hunter's armour. Trial: three rifts sealed in one night."
+        ],
+        [
+          "4",
+          "Master",
+          "Blood Moon nights, the Ward Line, vouching for new Wardens; the shrine grandmaster's robes. Trial: seal the great rift before any oni reaches the gate."
+        ],
+        [
+          "5",
+          "Grandmaster",
+          "The Lantern-Eater and the Grand Warden's mantle. Trial: the final binding."
+        ]
+      ]
+    },
+    {
+      "id": "rimecrown",
+      "group": "world",
+      "name": "Rimecrown Wyrm",
+      "title": "World boss of the Frozen North",
+      "colour": "#7fc8e8",
+      "status": "Complete",
+      "progress": [
+        1,
+        1
+      ],
+      "intro": "An original ice dragon, about eight times your height, asleep in its lair on the Frozen North's far edge. It wakes only in a blizzard. Any number of players can fight it in the shared world, and the more who fight, the more it aims at once, but never with a bigger blow. It's the first of six world bosses.",
+      "how": [
+        [
+          "Every attack is marked",
+          "Each attack shows on the ground before it lands. Most hit hard; a few are one-shots, and they're marked in crimson."
+        ],
+        [
+          "Escape",
+          "It never follows you more than 25 tiles from its den. Get that far and stay away 5 seconds."
+        ],
+        [
+          "The Whiteout",
+          "At half health a storm sweeps the whole lair. Only the eye of the storm close to it, and the shelter of its ice pillars, are safe."
+        ],
+        [
+          "In a crowd",
+          "Bigger crowds unlock more moves: Frost Breath at three groups, Shardfall on far groups, ice beams at marked prey, and the Avalanche Cataclysm."
+        ],
+        [
+          "Rewards",
+          "Rimecrown Scales and Embers; the first group in the world goes up in every Hunter's Guild Hall."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "lair",
+          "file": "clips/wo_wilderness_phase4_wyrm.mp4",
+          "title": "The Rimecrown Wyrm in its lair",
+          "text": "It rises when you come into its lair, and every attack is marked on the ground first: Frost Breath, Icefall and its tail sweep. The camera steps out so it stays on screen.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "moves",
+          "file": "clips/wo_wilderness_phase4_wyrm_moves.mp4",
+          "title": "Every move it makes",
+          "text": "Asleep in the snow, it rises with its Waking Roar and freezes the ground 20 tiles round it. Then claws, Frost Breath, Icefall, the tail sweep, Glacier Dive, and the Whiteout at half health.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "fx",
+          "file": "clips/wo_wilderness_phase4_wyrm_fx.mp4",
+          "title": "Its attacks, up close",
+          "text": "Each attack has its own body animation and landing effect: it rears and rakes, pours a frost-blue stream, crashes down as ice spikes burst up, and whips its tail round in a wave of frost.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "crowd",
+          "file": "clips/wo_wilderness_phase4_wyrm_crowd.mp4",
+          "title": "In a crowd",
+          "text": "With more fighters, Frost Breath fans out at three groups and Shardfall drops on far ones. A crowd packed round it gets the tail sweep.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "hundred",
+          "file": "clips/wo_wilderness_phase4_wyrm_hundred.mp4",
+          "title": "A hundred fighting it",
+          "text": "A hundred players round the Wyrm, with its great health bar. At half health the bar turns to the Whiteout and the crowd runs for the eye of the storm.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "prey",
+          "file": "clips/wo_wilderness_phase4_wyrm_prey.mp4",
+          "title": "Marked Prey and the ice pillars",
+          "text": "A crimson lane follows a marked player, locks with a flash, and an ice beam fires down it. Three hits from anyone else break its focus. It shatters one ice pillar at a time, never more than half.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "prison",
+          "file": "clips/wo_wilderness_phase4_wyrm_prison.mp4",
+          "title": "Frozen Prison and Exposed Wing",
+          "text": "It encases players in ice; friends break them out faster. After Glacier Dive its wing joint glows: five hits and it reels.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "avalanche",
+          "file": "clips/wo_wilderness_phase4_wyrm_avalanche.mp4",
+          "title": "The Avalanche Cataclysm",
+          "text": "Below 30% health a lair-wide avalanche is shown 6 seconds ahead. Only the eye of the storm and the shelter behind each pillar are safe, unless enough hits on its glowing chest call it off.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Moves",
+        "cols": [
+          "Move",
+          "When",
+          "What it does"
+        ]
+      },
+      "techniques": [
+        [
+          "Waking Roar",
+          "When it wakes",
+          "Freezes the ground 20 tiles round it; everyone caught is frozen 2 seconds."
+        ],
+        [
+          "Frost Breath",
+          "Always",
+          "An 11-tile cone that freezes your feet."
+        ],
+        [
+          "Icefall",
+          "Always",
+          "A ring of spikes with one safe gap, leaving 6 ice pillars for 20 seconds."
+        ],
+        [
+          "Tail sweep",
+          "Always",
+          "All round it; throws you 4 tiles."
+        ],
+        [
+          "Glacier Dive",
+          "Always",
+          "It flies over and crashes down on its target; the crimson core is a one-shot."
+        ],
+        [
+          "Whiteout",
+          "Half health",
+          "A storm over the whole lair; shelter in the eye or behind a pillar."
+        ],
+        [
+          "Marked Prey",
+          "5 or more fighting",
+          "An ice beam down a lane that follows its target; a one-shot."
+        ],
+        [
+          "Frozen Prison",
+          "5 or more fighting",
+          "Encases players in ice until they struggle or are broken free."
+        ],
+        [
+          "Shardfall",
+          "50 or more fighting",
+          "Circles of ice from its wings on far groups."
+        ],
+        [
+          "Avalanche Cataclysm",
+          "Below 30% health",
+          "A lair-wide avalanche; only the shelter survives."
+        ]
       ]
     }
   ]
