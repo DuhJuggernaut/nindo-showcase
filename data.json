@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-01",
   "news": [
+    {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the cloud, the acid, the flowers and the Plague Tide"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: special upgrades for the senbon, the rake, Venom Skin and Mist Slip"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: twelve effects to fit on your techniques, like poison that stacks to four or spreads to two enemies at once"},
     {"date": "2026-12-01", "feature": "poison", "text": "Poison: Acid Spray, Blightbloom and the Plague Tide ultimate added. All eight techniques are in"},
@@ -60,6 +61,13 @@
           "file": "clips/p4b_poison_uniques_1.mp4",
           "title": "Special upgrades for the first four techniques",
           "text": "Each technique has two special upgrades of its own. Senbon Fan throws three needles at once. Deep Rake poisons so deeply that one swipe makes an enemy Fester straight away. Infecting Rake, used on an enemy that is already Festering, spreads its poison to everyone standing close by; the dummy further away is untouched. Long Slip drifts further, and Lingering Mist leaves a trail that keeps poisoning anyone standing in it. Purging Skin bursts off any burning, soaking or poison on you.",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "p4c",
+          "file": "clips/p4c_poison_uniques_2.mp4",
+          "title": "Special upgrades for the last four techniques",
+          "text": "Drifting Cloud makes the poison cloud roll slowly forward, catching a whole row of dummies. Melting Spray melts deeper: enemies take 25% more damage for 6 seconds. Splashing Spray leaves a fizzing puddle of acid where the spray ends, poisoning anyone standing in it. Thorned Bloom strikes any enemy that tries to leave the poison flowers. Last, Bursting Tide: when the Plague Tide's fog lifts, all the poison left on each enemy goes off at once in one big hit.",
           "date": "2026-12-01"
         }
       ],
