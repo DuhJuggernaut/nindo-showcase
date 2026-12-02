@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "familymons",
+      "text": "Familymons: the forms web, Surge and duels, with clips. Every family, element, profession and world feature is now on the site."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "wilderness",
       "text": "The world: the Living Wilderness, wildlife in every region, the Oni Wardens and the Rimecrown Wyrm, with clips."
     },
@@ -207,6 +212,11 @@
       "id": "world",
       "name": "The world",
       "blurb": "One shared world for everyone: living wildlife in every region, oni that rise at night, and world bosses any number of players can fight together."
+    },
+    {
+      "id": "familymons",
+      "name": "Familymons",
+      "blurb": "Partners you catch, raise and ride: a web of forms for each beast-bond animal, a Surge that grows them mid-fight, and duels you play as your Familymon."
     }
   ],
   "features": [
@@ -6120,6 +6130,366 @@
           "Avalanche Cataclysm",
           "Below 30% health",
           "A lair-wide avalanche; only the shelter survives."
+        ]
+      ]
+    },
+    {
+      "id": "familymons",
+      "group": "familymons",
+      "name": "Familymons",
+      "title": "Partners you raise",
+      "colour": "#e8a85a",
+      "status": "Being built",
+      "progress": [
+        6,
+        7
+      ],
+      "intro": "Every Familymon is one of the beast-bond animals, and each animal has a web of 11 forms. A single Hatchling can become any of ten later forms depending on how you raise it, growing from something that fits in your arms to a monster you can ride. Everyone can catch and raise them; the mightiest forms belong to the animal's own family.",
+      "how": [
+        [
+          "One web per animal",
+          "Hatchling, two Young, three Adults, three Primes and two Ascended forms. How you raise it, fierce or steady, decides which way it grows."
+        ],
+        [
+          "Catching",
+          "Win a Hatchling's or Young's trust with food. Wear an Adult or Prime down, then tame it. Or hatch an egg."
+        ],
+        [
+          "Training",
+          "A Familymon earns its own training points from fights, drills and feeding. Its ratings can't go above its owner's OVR + 10."
+        ],
+        [
+          "Bloodline forms",
+          "Prime and Ascended forms are for the animal's own family and its cousins. Everyone else's Familymons stop at Adult but train a little higher."
+        ],
+        [
+          "Who fights people",
+          "A bond family's Familymon fights people. Anyone else's falls back behind its owner and can't be hit, but fights wild beasts and duels as normal."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "forms",
+          "file": "clips/fm_howlcrest_in_game.mp4",
+          "title": "The wolf's forms",
+          "text": "The wolf web's forms side by side, from its small Hatchling to its towering Primes.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "wolfbond",
+          "file": "clips/fm_wolfbond_growth.mp4",
+          "title": "Wolf: Hatchling to Adult",
+          "text": "The wolf's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "felinebond",
+          "file": "clips/fm_felinebond_growth.mp4",
+          "title": "Wildcat: Hatchling to Adult",
+          "text": "The wildcat's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "ursabond",
+          "file": "clips/fm_ursabond_growth.mp4",
+          "title": "Brown bear: Hatchling to Adult",
+          "text": "The brown bear's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "floebond",
+          "file": "clips/fm_floebond_growth.mp4",
+          "title": "Polar bear: Hatchling to Adult",
+          "text": "The polar bear's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "skybond",
+          "file": "clips/fm_skybond_growth.mp4",
+          "title": "Hawk: Hatchling to Adult",
+          "text": "The hawk's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "boarbond",
+          "file": "clips/fm_boarbond_growth.mp4",
+          "title": "Boar: Hatchling to Adult",
+          "text": "The boar's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "scalebond",
+          "file": "clips/fm_scalebond_growth.mp4",
+          "title": "Crocodile: Hatchling to Adult",
+          "text": "The crocodile's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "stingbond",
+          "file": "clips/fm_stingbond_growth.mp4",
+          "title": "Scorpion: Hatchling to Adult",
+          "text": "The scorpion's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "serpentbond",
+          "file": "clips/fm_serpentbond_growth.mp4",
+          "title": "Viper: Hatchling to Adult",
+          "text": "The viper's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "houndbond",
+          "file": "clips/fm_houndbond_growth.mp4",
+          "title": "Hound: Hatchling to Adult",
+          "text": "The hound's Hatchling grows into its Young form, then its Adult, each change with a column of light and a banner naming the new form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "radiant",
+          "file": "clips/fm_radiant_trial.mp4",
+          "title": "The radiant trial",
+          "text": "A glowing Trial Spirit of the same animal rises. Bring it down within 2 minutes, with your Prime still standing, to unlock its radiant Ascended form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "redemption",
+          "file": "clips/fm_redemption_trial.mp4",
+          "title": "The redemption trial",
+          "text": "Your own Prime turns on you. Wear it down without knocking it out, then seal it back with a sealing tag and hand seals to unlock its redeemed Ascended form.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "fallsback",
+          "file": "clips/fm_non_bond_familymon_falls_back.mp4",
+          "title": "Falling back from people",
+          "text": "A Familymon owned outside a bond family steps back behind its owner when a fight with people starts.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Stages",
+        "cols": [
+          "Stage",
+          "Size",
+          "Forms"
+        ]
+      },
+      "techniques": [
+        [
+          "Hatchling",
+          "Under half a tile",
+          "One. Anyone can catch it."
+        ],
+        [
+          "Young",
+          "Half a tile to 1 tile",
+          "Fierce or steady. Anyone."
+        ],
+        [
+          "Adult",
+          "1.5 to 2 tiles",
+          "Power, skill, or elemental (family only). Big enough to ride."
+        ],
+        [
+          "Prime",
+          "2.5 to 3 tiles",
+          "True, feral or elemental. Family only."
+        ],
+        [
+          "Ascended",
+          "4 to 5 tiles",
+          "Radiant or redeemed, earned through a trial. Family only, never wild."
+        ]
+      ]
+    },
+    {
+      "id": "surge",
+      "group": "familymons",
+      "name": "Surge",
+      "title": "Rest small, fight big",
+      "colour": "#f0d070",
+      "status": "Complete",
+      "progress": [
+        4,
+        4
+      ],
+      "intro": "A Familymon rests in its small base form and climbs in a fight. As it lands and takes blows its gauge fills, and each time it's full it Surges one stage up, all the way to the highest form you've raised it to. After the fight it shrinks back.",
+      "how": [
+        [
+          "The gauge",
+          "Fills as it fights, faster for hits it lands. Each step takes longer: a full climb only happens in a long, hard fight."
+        ],
+        [
+          "Surging",
+          "A ring of light closes in, a burst, and the bigger body grows out of the light, in its family's colours. It heals a little as it grows."
+        ],
+        [
+          "A trade, not a free upgrade",
+          "Each step up takes less damage and can't be pushed, but moves slower and winds up its blows longer. Mid-Surge it takes more damage."
+        ],
+        [
+          "Riding",
+          "Climb on and it Surges to its grown form to carry you. Get off and it shrinks back after 3 seconds."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "dirs",
+          "file": "clips/fm_surge_8_directions.mp4",
+          "title": "The Surge",
+          "text": "The Surge's light, burst and settle, with the aura it keeps while Surged, in all eight directions.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "duel",
+          "file": "clips/fm_climb_in_a_duel.mp4",
+          "title": "Climbing in a duel",
+          "text": "Both Familymons start small and climb as the duel goes on.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "ride",
+          "file": "clips/fm_climb_rest_young_ride_prime.mp4",
+          "title": "Rest Young, ride the Prime",
+          "text": "It rests as a Young wolf, Surges to its Prime to be ridden, and shrinks back after.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "mount",
+          "file": "clips/fm_surge_to_mount_and_back.mp4",
+          "title": "Mounting and back",
+          "text": "Surging to carry a rider, riding, and the reverse Surge once its rider gets off.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "top",
+          "file": "clips/fm_fenwarden_walk_8_directions.mp4",
+          "title": "At its top form",
+          "text": "A Prime wolf at its top form, walking in all eight directions.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Surge steps",
+        "cols": [
+          "Step",
+          "Gauge",
+          "The trade"
+        ]
+      },
+      "techniques": [
+        [
+          "Young",
+          "About 15 seconds of fighting",
+          "The quick base; no trade."
+        ],
+        [
+          "Adult",
+          "About 25 seconds",
+          "6% less damage taken; 8% slower; blows wind up 10% longer."
+        ],
+        [
+          "Prime",
+          "About 40 seconds",
+          "12% less damage, can't be pushed; 16% slower; 20% longer wind-up."
+        ],
+        [
+          "Ascended",
+          "About 60 seconds",
+          "18% less damage, can't be pushed; 24% slower; 30% longer wind-up."
+        ]
+      ]
+    },
+    {
+      "id": "duels",
+      "group": "familymons",
+      "name": "Familymon duels",
+      "title": "You fight as your Familymon",
+      "colour": "#d07a5a",
+      "status": "Complete",
+      "progress": [
+        4,
+        4
+      ],
+      "intro": "Two owners stand at their marks outside a ring and their Familymons fight it out in real time. You don't command from the side: your own controls drive your Familymon, as if you were the one fighting. Each village has a duel keeper with five ranks of tamers to beat.",
+      "how": [
+        [
+          "1v1 or 3v3",
+          "One against one, or teams of three with swaps between them."
+        ],
+        [
+          "The ring",
+          "Familymons can't leave it. Nobody can attack the owners while a duel runs."
+        ],
+        [
+          "Winning",
+          "Knock out the other side. After 3 minutes, the side with more health left wins. Afterwards everyone is back at full health."
+        ],
+        [
+          "Rewards",
+          "Bond and training points for every Familymon that fought, and a village duel crest for beating its top rank."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "played",
+          "file": "clips/fm_duel_played_by_you.mp4",
+          "title": "Played by you",
+          "text": "Walking, biting, swiping and guarding as your Familymon, with its four moves on the bar.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "team",
+          "file": "clips/fm_duel_3v3_played.mp4",
+          "title": "A 3v3 duel",
+          "text": "Three against three, sending the next Familymon in as each one goes down.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Controls",
+        "cols": [
+          "Key",
+          "Move",
+          "What it does"
+        ]
+      },
+      "techniques": [
+        [
+          "WASD or click",
+          "Move",
+          "Walk, or click the ground to run there."
+        ],
+        [
+          "Q",
+          "Bite",
+          "A quick strike with a short lunge."
+        ],
+        [
+          "F",
+          "Swipe",
+          "Slower and harder, and knocks the foe back."
+        ],
+        [
+          "Z (hold)",
+          "Guard",
+          "Takes less from each blow, moves at half pace."
+        ],
+        [
+          "1-4",
+          "Moves",
+          "Its four equipped moves."
+        ],
+        [
+          "J (hold)",
+          "Surge",
+          "Climb a stage when its gauge is full."
+        ],
+        [
+          "K (hold)",
+          "Swap",
+          "Send in your next Familymon (3v3)."
         ]
       ]
     }
