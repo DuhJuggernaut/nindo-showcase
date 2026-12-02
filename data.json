@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "dactylborn",
+      "text": "New family page: Dactylborn, the Sky Reavers, flying with their pterosaur partners"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "wolfborn",
       "text": "New family page: Wolfborn, the Bloodhunters, with all twelve Arts"
     },
@@ -286,6 +291,216 @@
           "title": "Rank 6: Blood Moon Ascendance",
           "text": "The body tears apart and the werewolf breaks out under a crimson moon, then fights with sweeping claws. All 8 directions.",
           "date": "2026-11-15"
+        }
+      ]
+    },
+    {
+      "id": "dactylborn",
+      "group": "families",
+      "name": "Dactylborn",
+      "title": "The Sky Reavers",
+      "colour": "#2dd4bf",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "A Nomadic Tribe family that learned to fly from the great pterosaurs of the high cliffs. Dactylborn strike from the sky, never stay where a blade can reach them, and lift their allies above the fight. Their pterosaur partner grows big enough to carry the whole team.",
+      "how": [
+        [
+          "Spirit wings",
+          "Pterosaur wings of spirit open from your back whenever you fly. In the air, sword swings and claws pass under you, but arrows and thrown weapons still reach you. A knockdown, freeze or hold brings you down."
+        ],
+        [
+          "Aerial Superiority",
+          "Every ranged hit makes you a little faster for a moment, and breaking away right after gives a short burst of speed. Shots fired from the air hit 10% harder."
+        ],
+        [
+          "The pterosaur",
+          "Every Dactylborn starts with a baby pterosaur. It grows into a great flyer you can ride, and online it carries a friend on each wing, two on each wing once it reaches its Prime."
+        ]
+      ],
+      "techniques": [
+        [
+          "Razorfeather Volley",
+          "1",
+          "Fling a fan of five sharpened feathers that slow whoever they hit. Works in the air."
+        ],
+        [
+          "Talon Dive",
+          "1",
+          "Dive talons-first up to 4 tiles onto a target, stagger it and spring back out of reach."
+        ],
+        [
+          "Gale Piercer",
+          "2",
+          "Fire a spear of air 10 tiles that passes through everyone in a line, extra hard on anyone already down or flying."
+        ],
+        [
+          "Cyclone Sweep",
+          "2",
+          "Spin and throw a ring of wind that pushes everyone within 4 tiles away, then run faster."
+        ],
+        [
+          "Tailwind",
+          "3",
+          "A wind current 16 tiles long: your team runs faster along it and your shots fly faster and hit harder."
+        ],
+        [
+          "Aerial Reposition",
+          "3",
+          "Fly for up to 3 seconds, faster, over walls, water and trees, shooting as you go."
+        ],
+        [
+          "Storm Talon",
+          "4",
+          "Climb high, then drive down onto a target, knocking it down and pushing everyone around away."
+        ],
+        [
+          "Wingstorm Barrage",
+          "4",
+          "Fly backwards while raining seven feathers and a final gust along your facing."
+        ],
+        [
+          "Skyfall Barrage",
+          "5",
+          "Hang in the air and rain twelve feathers into a huge ring, hitting anyone who stays inside again and again."
+        ],
+        [
+          "Sovereign Winds",
+          "5",
+          "A storm of wind wraps you for 8 seconds: faster movement, faster shots, and every ranged hit slows."
+        ],
+        [
+          "Sky Sovereign's Abduction",
+          "6",
+          "Streak along the ground, snatch an enemy in your talons and drop them from the sky, or carry an ally to safety."
+        ],
+        [
+          "Cataclysmic Dive",
+          "6",
+          "Shoot up out of reach, then fall like a spear on a spot up to 20 tiles away, knocking down everyone near."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "dact_01",
+          "file": "clips/dact_phase1-flight-and-wings.mp4",
+          "title": "Flight and the spirit wings",
+          "text": "The wings unfurl, the body lifts off, an arrow is fired from the air with a gust off the wing tips, then a landing and a burst of speed breaking away.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_02",
+          "file": "clips/dact_flying-body.mp4",
+          "title": "Taking off, hovering and gliding",
+          "text": "A spring off the ground, a hover with legs dangling, a glide with arms swept back, and a landing on bent knees. All 8 directions.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_03",
+          "file": "clips/dact_partner-hatchling.mp4",
+          "title": "The pterosaur: Cragpip, the hatchling",
+          "text": "Every Dactylborn starts with one. It flutters after you, sits when you stop, and pecks at your target.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_04",
+          "file": "clips/dact_partner-young.mp4",
+          "title": "Squallbeak, the young pterosaur",
+          "text": "Two wing beats, then a glide. It perches when you stand still and dives into its strikes.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_05",
+          "file": "clips/dact_partner-adult.mp4",
+          "title": "Stormlance, the adult",
+          "text": "Nearly two tiles tall, with wings about 3 tiles across.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_06",
+          "file": "clips/dact_partner-ride.mp4",
+          "title": "Riding the adult",
+          "text": "Grown, it carries you skimming over the ground at 7 tiles a second.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_07",
+          "file": "clips/dact_partner-wings.mp4",
+          "title": "Three riders",
+          "text": "Online, a friend can climb onto each wing: a Wolfborn on the left and a Krakenborn on the right.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_08",
+          "file": "clips/dact_partner-wings-prime.mp4",
+          "title": "Five on the Prime",
+          "text": "Grown to its Prime, the pterosaur carries two friends on each wing: five riders in all.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_09",
+          "file": "clips/dact_outfit-wing-jacket.mp4",
+          "title": "The family wing jacket",
+          "text": "A slate flight jacket with wing panels that spread with the arms, the tribe's emblem on the breast and the family crest on the back. Walking, running, flying and eight Arts.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_r1",
+          "file": "clips/dact_rank1-volley-and-dive.mp4",
+          "title": "Rank 1: Razorfeather Volley and Talon Dive",
+          "text": "A fan of crimson-tipped feathers into a dummy, then a dive feet first onto it and a spring back. Feathers that miss stick in the ground.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dact_r2",
+          "file": "clips/dact_rank2-gale-and-cyclone.mp4",
+          "title": "Rank 2: Gale Piercer and Cyclone Sweep",
+          "text": "A spear of wind through two dummies in a line, tearing a furrow, then a spin that throws a ring of wind and pushes everyone away.",
+          "date": "2026-11-23"
+        },
+        {
+          "id": "dact_r3",
+          "file": "clips/dact_rank3-tailwind-and-reposition.mp4",
+          "title": "Rank 3: Tailwind and Aerial Reposition",
+          "text": "A current of wind lays the grass flat and a volley flies down it harder. Then a spring into the air, a flight across and a volley from above.",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "dact_r4",
+          "file": "clips/dact_rank4-storm-and-barrage.mp4",
+          "title": "Rank 4: Storm Talon and Wingstorm Barrage",
+          "text": "A climb, then a drive down onto a dummy that knocks it down and leaves a crater. Then flying backwards, raining feathers and a final gust.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_r5",
+          "file": "clips/dact_rank5-skyfall-and-sovereign.mp4",
+          "title": "Rank 5: Skyfall Barrage and Sovereign Winds",
+          "text": "Feathers rain down into a marked ring again and again, then a burst of wind. Then a storm wraps the user and they fire volley after volley.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_r6a",
+          "file": "clips/dact_rank6-abduction-enemy.mp4",
+          "title": "Rank 6: Sky Sovereign's Abduction, on an enemy",
+          "text": "Talons of wind snatch a dummy and carry it into the sky, then drop it. It hits the ground hard and knocks down the dummy beside it.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_r6b",
+          "file": "clips/dact_rank6-abduction-ally.mp4",
+          "title": "Rank 6: Sky Sovereign's Abduction, on an ally",
+          "text": "The same talons close gently round an ally's shoulders and carry them across the sky to safety.",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "dact_r6c",
+          "file": "clips/dact_rank6-dive.mp4",
+          "title": "Rank 6: Cataclysmic Dive",
+          "text": "The user shoots up out of sight, a great swirl of wind marks the ground, and they fall onto it, tearing a huge ring into the ground.",
+          "date": "2026-11-25"
         }
       ]
     },
