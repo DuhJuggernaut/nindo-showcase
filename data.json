@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "smithing",
+      "text": "New page: Smithing, the forging system: metals, the blade designer, shaping, clay and quench, parts, marks and carried blades."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "familymons",
       "text": "Familymons: the forms web, Surge and duels, with clips. Every family, element, profession and world feature is now on the site."
     },
@@ -4592,6 +4597,183 @@
           "5",
           "Grandmaster",
           "Heirlooms and Art-tempering: a Masterwork tempered to one element sings in the hands of a fighter of that element."
+        ]
+      ]
+    },
+    {
+      "id": "smithing",
+      "group": "professions",
+      "name": "Smithing",
+      "title": "Forged by design",
+      "colour": "#d0703a",
+      "status": "Complete",
+      "progress": [
+        8,
+        8
+      ],
+      "intro": "Every weapon in the world is made by a player, and every blade is exactly what its smith hammered. Pick a metal and an outline, shape it on the anvil blow by blow, clay and quench it, fit its handle, wrap and guard, and put your mark on it. The weapon is drawn from its design everywhere: in the bag, in your hand, on your back, and on other players' screens.",
+      "how": [
+        [
+          "Design",
+          "Pick the metal and the outline. Iron takes the preset outlines; finer metals open your own widths, the length and the curve. Heavier hits harder and lasts longer but swings slower; a Long blade reaches 1 tile further; a curve sweeps 20 degrees wider."
+        ],
+        [
+          "Shape",
+          "Every piece starts as a chunk of steel. Rough it out with heavy blows, finish with light ones and taps, draw it out, cut it back or bend it. Hot steel moves further; blows outside the metal's working heat leave stress in it."
+        ],
+        [
+          "Clay and quench",
+          "Paint clay along the spine (thin for a hard edge, thick for a tough blade), bring the steel into the quench window and plunge it into water or oil. Quenched with no clay, it's brittle."
+        ],
+        [
+          "Mastery",
+          "Each metal has its own mastery, 0 to 100%. It steadies your blows and opens the metal's top grades. You can master Folded Steel and still be a beginner at Onigane."
+        ],
+        [
+          "Your mark",
+          "Engrave your village's crest, your family's symbol or a mark of your own, and name a Masterwork once."
+        ],
+        [
+          "Seen by everyone",
+          "Other players see your forged blade, carried on your back or drawn in your hand."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "metals",
+          "file": "clips/pro_metals_tatara_skyfall_panning.mp4",
+          "title": "Seven metals",
+          "text": "Smelting Tamahagane in the forge yard's tatara, panning Iron Sand at the river, and the fallen star that holds Skyfall Ore for the whole world.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "design",
+          "file": "clips/sm_blade_design.mp4",
+          "title": "The blade designer",
+          "text": "Picking the metal, the outline, the widths, the length and the curve. The numbers beside the blade show what each choice changes.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "shape",
+          "file": "clips/pro_shaping_game.mp4",
+          "title": "The shaping game",
+          "text": "Roughing out a chunk of steel with heavy blows and finishing with light blows and taps. An Iron sword comes out Fine, then a long, curved Ashen Steel sword a Masterwork.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "quench",
+          "file": "clips/pro_quench_clay.mp4",
+          "title": "Clay and quench",
+          "text": "Painting the clay, bringing the steel to heat and quenching it inside the window.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "hamon",
+          "file": "clips/sm_hamon.png",
+          "title": "The hamon",
+          "text": "A quenched blade carries its hamon. Left to right: not quenched, oil with thin, balanced and thick clay, quenched with no clay (brittle), and an Heirloom.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "bench",
+          "file": "clips/pro_assembly_bench.mp4",
+          "title": "Handles, wraps and guards",
+          "text": "Fitting parts at the forge yard's bench. Every weapon comes with plain parts, so the bench is a choice.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "parts",
+          "file": "clips/sm_parts.png",
+          "title": "The parts, drawn",
+          "text": "Left to right: plain, Beast Horn and Oni Horn handles, the five wraps, and a guard of the blade's own metal.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "tools",
+          "file": "clips/pro_hammer_wheel_careful.mp4",
+          "title": "Hammers, the grinding wheel and careful repair",
+          "text": "A smith's own hammer steadies their blows. The grinding wheel makes an edge keen or full, and a Master's careful repair hammers out every dent within 45 seconds.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "engrave",
+          "file": "clips/pro_engrave_name.mp4",
+          "title": "Engraving and naming",
+          "text": "Engraving a crest, a family symbol or an own mark by the guard, and naming a Masterwork.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "marks",
+          "file": "clips/sm_marks.png",
+          "title": "Crests, symbols and own marks",
+          "text": "Left to right: plain, two village crests, two family symbols, and the Ring, Plus, Moon and Wave marks.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "carried",
+          "file": "clips/sm_carried_designs.mp4",
+          "title": "Forged blades on the back",
+          "text": "A greatsword, spear and glaive carried as plain art, then as forged Ashen Steel designs: broad, long and curved.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "carried8",
+          "file": "clips/sm_carried_8.png",
+          "title": "All eight directions",
+          "text": "In pairs: each weapon as plain art, then as a forged design, carried in all eight directions.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "seen",
+          "file": "clips/sm_seen.png",
+          "title": "Everyone sees your blade",
+          "text": "Another player's forged greatsword on their back, then drawn in hand, seen on someone else's screen.",
+          "date": "2026-12-02"
+        }
+      ],
+      "table": {
+        "title": "Metals",
+        "cols": [
+          "Metal",
+          "Where it comes from",
+          "What it opens"
+        ]
+      },
+      "techniques": [
+        [
+          "Iron",
+          "Iron Ore from rocks, smelted at a furnace",
+          "The preset outlines"
+        ],
+        [
+          "Tamahagane",
+          "Iron Sand panned at rivers, smelted in a tatara",
+          "Your own widths"
+        ],
+        [
+          "Folded Steel",
+          "Tamahagane folded at the forge",
+          "Length, quench and clay"
+        ],
+        [
+          "Ashen Steel",
+          "Folded Steel with volcanic glass",
+          "Curves"
+        ],
+        [
+          "Rimesteel",
+          "Folded Steel with Rimecrown Scale or northern ice ore",
+          "A narrow, fast-cooling heat band"
+        ],
+        [
+          "Onigane",
+          "Folded Steel with Oni Horn, worked only at night",
+          "Stress builds faster; a Masterwork is rare"
+        ],
+        [
+          "Skyfall Iron",
+          "One fallen star a day, for the whole world",
+          "The strongest metal"
         ]
       ]
     },
