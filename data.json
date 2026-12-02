@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "serpentborn",
+      "text": "New family page: Serpentborn, the Venomous Serpent, and the eight-headed serpent"
+    },
+    {
+      "date": "2026-12-02",
       "feature": "houndborn",
       "text": "New family page: Houndborn, the Fang Pack, who fight as one with their hound"
     },
@@ -1775,6 +1780,213 @@
           "title": "Rank 6: Twin Fang Execution",
           "text": "A rush from the front while the hound comes from behind, then a finishing blow. All 8 directions.",
           "date": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "serpentborn",
+      "group": "families",
+      "name": "Serpentborn",
+      "title": "The Venomous Serpent",
+      "colour": "#22c55e",
+      "status": "Complete",
+      "progress": [
+        6,
+        6
+      ],
+      "intro": "An Eastern Village family of sinister, unpredictable fighters. Serpentborn win through poison, binds and sabotage: every bite makes the enemy weaker, and once they're weak enough the serpent coils round them and doesn't let go. At the top rank they burst out of their skin as an enormous serpent.",
+      "how": [
+        [
+          "Serpent Venom",
+          "Most Arts poison. The poison hurts over time, and every new bite refreshes it and makes it stronger, up to a limit."
+        ],
+        [
+          "Saboteur's Venom",
+          "A few Arts add a nastier poison: the enemy deals less damage, heals less, and is easier to stun and bind."
+        ],
+        [
+          "Binds",
+          "Several Arts coil a serpent round an enemy so it can't move. Poisoned enemies are easier to bind, and binding them sets up extra damage."
+        ],
+        [
+          "The viper",
+          "Every Serpentborn starts with a viper hatchling that slithers at their side and grows with them."
+        ]
+      ],
+      "techniques": [
+        [
+          "Serpent Fang",
+          "1",
+          "A serpent darts out of your arm and bites the first enemy in a line, poisoning it. A quick combo starter."
+        ],
+        [
+          "Coiling Lash",
+          "1",
+          "Your arm becomes a long serpent and whips across a wide arc, biting up to four enemies."
+        ],
+        [
+          "Venom Serpent Barrage",
+          "2",
+          "Three snakes shoot from your sleeves and hunt the enemies ahead, poisoning and binding them."
+        ],
+        [
+          "Constrictor's Embrace",
+          "2",
+          "A large serpent bursts out of the ground and wraps round an enemy, binding it."
+        ],
+        [
+          "Shed Skin",
+          "3",
+          "Grow a second skin that soaks up most of the hits you take, then shed it and slip away."
+        ],
+        [
+          "Saboteur's Bite",
+          "3",
+          "A small dark serpent darts along the ground and weakens the enemy with Saboteur's Venom."
+        ],
+        [
+          "Buried Predator",
+          "4",
+          "Dive into the ground and travel unseen, then erupt with huge snakes around you."
+        ],
+        [
+          "Serpent Pit",
+          "4",
+          "Open a poisonous pit where snakes keep biting everyone inside, dragging the weakest down."
+        ],
+        [
+          "Hidden Fang Execution",
+          "5",
+          "A serpent shoots out up to 10 tiles and latches on, and you leap along it for a deep bite."
+        ],
+        [
+          "Venomous Dominion",
+          "5",
+          "A massive serpent bursts up and sweeps a huge arc in front of you, crushing up to eight enemies."
+        ],
+        [
+          "True Serpent Form",
+          "6",
+          "Burst out of your skin as an enormous serpent for 12 seconds, biting, grabbing and slamming."
+        ],
+        [
+          "Eight-Headed Cataclysm",
+          "6",
+          "A gigantic eight-headed serpent rises round you, each head striking its own part of a huge ring."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "serp_01",
+          "file": "clips/serp_viper.mp4",
+          "title": "The viper",
+          "text": "The viper hatchling slithers and flicks its tongue in all 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r1a",
+          "file": "clips/serp_r1_serpent_fang.mp4",
+          "title": "Rank 1: Serpent Fang",
+          "text": "A serpent darts out of the arm and bites the dummy. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r1b",
+          "file": "clips/serp_r1_coiling_lash.mp4",
+          "title": "Rank 1: Coiling Lash",
+          "text": "The arm becomes a long serpent and whips across the dummies in front. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r2a",
+          "file": "clips/serp_r2_barrage.mp4",
+          "title": "Rank 2: Venom Serpent Barrage",
+          "text": "Three snakes shoot out and hunt down a dummy each, coiling round them. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r2b",
+          "file": "clips/serp_r2_constrictor.mp4",
+          "title": "Rank 2: Constrictor's Embrace",
+          "text": "A large serpent bursts up and wraps round the dummy, squeezing twice. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r3a",
+          "file": "clips/serp_r3_shed_skin.mp4",
+          "title": "Rank 3: Shed Skin",
+          "text": "A pale second skin grows over the body, then it's shed and left behind. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r3b",
+          "file": "clips/serp_r3_saboteurs_bite.mp4",
+          "title": "Rank 3: Saboteur's Bite",
+          "text": "A small dark serpent darts low along the ground and marks the dummy.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r4a",
+          "file": "clips/serp_r4_buried_predator.mp4",
+          "title": "Rank 4: Buried Predator",
+          "text": "A dive into the ground, a serpent's shadow travelling below, then an eruption of huge snakes. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r4b",
+          "file": "clips/serp_r4_serpent_pit.mp4",
+          "title": "Rank 4: Serpent Pit",
+          "text": "A slam that opens a poisonous pit full of biting snakes. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r4c",
+          "file": "clips/serp_r4_pit_and_predator.mp4",
+          "title": "The pit and the predator together",
+          "text": "Serpent Pit holds the dummies while Buried Predator erupts under them.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r5a",
+          "file": "clips/serp_r5_hidden_fang.mp4",
+          "title": "Rank 5: Hidden Fang Execution",
+          "text": "A serpent shoots out and latches on, and the user leaps along it for a deep bite. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r5b",
+          "file": "clips/serp_r5_dominion.mp4",
+          "title": "Rank 5: Venomous Dominion",
+          "text": "A massive serpent bursts up and sweeps a wide arc, bowling the dummies away and leaving a venom-stained trench.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r6a",
+          "file": "clips/serp_r6_true_form.mp4",
+          "title": "Rank 6: True Serpent Form",
+          "text": "The skin shatters in a column of light and an enormous serpent bursts out, throwing everyone near. All 8 directions.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r6b",
+          "file": "clips/serp_r6_form_bites.mp4",
+          "title": "The serpent's bites",
+          "text": "As the serpent, every bite snaps its great jaws shut.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r6c",
+          "file": "clips/serp_r6_ground_crush.mp4",
+          "title": "The serpent's ground crush",
+          "text": "The serpent rears up and slams down, leaving a crater.",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "serp_r6d",
+          "file": "clips/serp_r6_cataclysm.mp4",
+          "title": "Rank 6: Eight-Headed Cataclysm",
+          "text": "Eight great serpent heads rise from the ground, each lunging out on its long neck at its own target.",
+          "date": "2026-11-10"
         }
       ]
     },
