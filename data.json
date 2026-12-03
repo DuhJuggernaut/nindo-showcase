@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Absolute Wave and Celestial Offering get new looks: a heavier beam whose end blast knocks everyone 2 tiles back, and a ringed sun that throws everyone 2 tiles out as it lands. Heaven's Piercer's beam is solid gold again, and every Ascendantborn Art clip has been re-recorded with the new looks."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Heaven's Piercer and Falling Star get new looks: a see-through beam that burns a trench and pushes everyone it hit 2 tiles when it ends, and a star that pulls everyone a tile toward the middle just before it lands."
     },
     {
@@ -3645,12 +3650,12 @@
         [
           "Absolute Wave",
           "5",
-          "Plant your feet wide and fire a beam 32 tiles long for up to 3 s, widening from 8 to 12 tiles and hitting harder the longer you hold it; it explodes 8 tiles round where it ends. You can't move while firing. Ascended: 36 tiles long, 10 to 14 wide, a 10-tile explosion."
+          "Plant your feet wide and fire a beam 32 tiles long for up to 3 s, widening from 8 to 12 tiles and hitting harder the longer you hold it; it explodes 8 tiles round where it ends, knocking everyone in the blast 2 tiles back. You can't move while firing. Ascended: 36 tiles long, 10 to 14 wide, a 10-tile explosion."
         ],
         [
           "Celestial Offering",
           "5",
-          "Raise both hands and gather an enormous sphere for up to 4 s, open to attack, then send it up to 24 tiles. It falls slowly over 4 s with its circle on the ground, so enemies can run, then bursts 12 tiles round (16 fully charged), hardest in the middle, knocking everyone down for 1 s. Ascended: 2 tiles bigger."
+          "Raise both hands and gather an enormous sphere for up to 4 s, open to attack, then send it up to 24 tiles. It falls slowly over 4 s with its circle on the ground, so enemies can run, then bursts 12 tiles round (16 fully charged), hardest in the middle, throwing everyone 2 tiles out and knocking them down for 1 s. Ascended: 2 tiles bigger."
         ],
         [
           "Ascendant Awakening",
@@ -3759,7 +3764,7 @@
           "id": "asc_o2",
           "file": "clips/asc_outfit-arts.mp4",
           "title": "The training gi: all 12 Arts",
-          "text": "Every Ascendantborn Art, Rank 1 to Rank 6, in the gi.",
+          "text": "Every Ascendantborn Art, Rank 1 to Rank 6, in the gi, with the new looks.",
           "date": "2026-12-03"
         },
         {
@@ -3836,13 +3841,27 @@
           "id": "asc_l8",
           "file": "clips/asc_looks-rank4.mp4",
           "title": "Rank 4: new looks for Heaven's Piercer and Falling Star",
-          "text": "Heaven's Piercer now cracks the ground under his feet as he braces, and its beam is see-through so you can still see who is in it: bright rippling edges, two white threads twisting down it and a white-hot core that grows thicker and whiter the longer he holds it. It burns a glowing trench, throws stones off both sides and slides his heels back; when it ends the far half goes off in a chain of blasts, smoke hangs in the air and everyone it hit is pushed 2 tiles along it. Falling Star's sphere drinks in light from the ground and his hands, its landing circle turns and tightens, and it arcs high with a long trail. Just before it lands it pulls everyone in the circle a tile toward the middle, then lands in a flash and a dome of light with flying rocks, rolling dust and a crater whose cracks glow and cool. Everyone slowed sparkles gold for 3 seconds.",
+          "text": "Heaven's Piercer now cracks the ground under his feet as he braces, and its solid gold beam has bright rippling edges, two white threads twisting down it and a white-hot core that grows thicker and whiter the longer he holds it. It burns a glowing trench, throws stones off both sides and slides his heels back; when it ends the far half goes off in a chain of blasts, smoke hangs in the air and everyone it hit is pushed 2 tiles along it. Falling Star's sphere drinks in light from the ground and his hands, its landing circle turns and tightens, and it arcs high with a long trail. Just before it lands it pulls everyone in the circle a tile toward the middle, then lands in a flash and a dome of light with flying rocks, rolling dust and a crater whose cracks glow and cool. Everyone slowed sparkles gold for 3 seconds.",
           "date": "2026-12-03"
         },
         {
           "id": "asc_l9",
           "file": "clips/asc_looks-rank4-8dirs.mp4",
           "title": "Heaven's Piercer and Falling Star in all 8 directions",
+          "text": "Both Arts facing every way.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l10",
+          "file": "clips/asc_looks-rank5.mp4",
+          "title": "Rank 5: new looks for Absolute Wave and Celestial Offering",
+          "text": "Absolute Wave now gathers a swirl of light as he plants his feet, and its heavy solid beam sends shock rings off both edges with every strike. Where it ends it blows a glowing crater, a column of smoke rises, a shockwave runs back up the beam and embers glow along the trench, while the view glances toward the blast; everyone caught in it is knocked 2 tiles back from its middle. Celestial Offering cracks the ground as he gathers it, and the sun wears a ring and flares with rocks and bolts circling it. It falls in a rush of wind with a last bright glow, lands in a racing ring of light and rolling dust, and leaves cracks that glow and cool. Everyone hit is thrown 2 tiles out from the middle and knocked down, with a gold ring under them.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l11",
+          "file": "clips/asc_looks-rank5-8dirs.mp4",
+          "title": "Absolute Wave and Celestial Offering in all 8 directions",
           "text": "Both Arts facing every way.",
           "date": "2026-12-03"
         }
