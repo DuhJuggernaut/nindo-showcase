@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Ascendant Awakening and Genesis Bomb get new looks: a pillar of light, shockwaves of air and glowing cracks for each change, with a burst that knocks enemies 2 tiles back, and a crowned sun that pulls everyone 2 tiles in before landing under a mushroom cloud. Falling Star and Celestial Offering now land with shockwaves of air too. Every Ascendantborn Art now has its new look."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Energy Guard's gold shards now always show when the guard breaks; before, some of them blinked out."
     },
     {
@@ -3665,12 +3670,12 @@
         [
           "Ascendant Awakening",
           "6",
-          "Once Ascended, fill Awakening again (it builds at half speed) and change once more: 2 s untouchable, a quarter of your health back, then the Ascendant State until the fight ends: +35% damage, +25% attack speed, +20% movement, 25% less damage taken, beams and spheres a tile bigger again, and lightning crackling round your body."
+          "Once Ascended, fill Awakening again (it builds at half speed) and change once more: a burst knocks every enemy within 3 tiles 2 tiles back, then 2 s untouchable, a quarter of your health back, then the Ascendant State until the fight ends: +35% damage, +25% attack speed, +20% movement, 25% less damage taken, beams and spheres a tile bigger again, and lightning crackling round your body."
         ],
         [
           "Genesis Bomb",
           "6",
-          "Stand completely still while a gigantic sphere gathers above you for up to 5 s, open to attack the whole time, then send it up to 28 tiles. It falls for 5 s onto its circle and explodes 16 tiles round (20 fully charged), hardest in the middle and half as hard at the edge, knocking everyone down. Ascended it reaches 22 tiles and a second shockwave rolls out to 28, pushing everyone back 2 tiles; Ascendant, 24 and 32."
+          "Stand completely still while a gigantic sphere gathers above you for up to 5 s, open to attack the whole time, then send it up to 28 tiles. It falls for 5 s, pulls everyone in its circle 2 tiles toward the middle just before it lands, then explodes 16 tiles round (20 fully charged), hardest in the middle and half as hard at the edge, knocking everyone down. Ascended it reaches 22 tiles and a second shockwave rolls out to 28, pushing everyone back 2 tiles; Ascendant, 24 and 32."
         ]
       ],
       "clips": [
@@ -3725,10 +3730,10 @@
         },
         {
           "id": "arts_ab_08",
-          "file": "clips/arts_ab_08-v2.mp4",
+          "file": "clips/arts_ab_08-v3.mp4",
           "title": "Rank 4: Falling Star",
-          "text": "Both hands raised: a swirling, crackling sphere grows overhead for 2 seconds, stirring dust and lifting rocks off the ground. Thrown up to 20 tiles, its landing circle shows where it will fall. It bursts 10 tiles round fully charged, harder in the middle, slows everyone caught for 3 seconds and leaves a crater.",
-          "date": "2026-12-02"
+          "text": "Both hands raised: a swirling, crackling sphere grows overhead for 2 seconds, stirring dust and lifting rocks off the ground. Thrown up to 20 tiles, its landing circle shows where it will fall. It bursts 10 tiles round fully charged, harder in the middle, slows everyone caught for 3 seconds pulls everyone 1 tile toward the middle just before it lands, then lands with a shockwave of air and leaves a crater.",
+          "date": "2026-12-03"
         },
         {
           "id": "arts_ab_09",
@@ -3739,23 +3744,23 @@
         },
         {
           "id": "arts_ab_10",
-          "file": "clips/arts_ab_10-v2.mp4",
+          "file": "clips/arts_ab_10-v3.mp4",
           "title": "Rank 5: Celestial Offering",
-          "text": "Both hands raised for 4 seconds while the world darkens and streams of light pour into an enormous sphere overhead, open to attack the whole time. Sent 12 tiles off, it falls slowly for 4 seconds onto its circle, long enough to run out of it, while a bright ring closes from the circle's edge to the middle, showing exactly when it lands. Fully charged it bursts 16 tiles round with a column of light, a dome and two shockwaves, hardest in the middle, knocking everyone down for a second. Cracks run across the whole circle, wind rushes outward and the crater smoulders with embers.",
+          "text": "Both hands raised for 4 seconds while the world darkens and streams of light pour into an enormous sphere overhead, open to attack the whole time. Sent 12 tiles off, it falls slowly for 4 seconds onto its circle, long enough to run out of it, while a bright ring closes from the circle's edge to the middle, showing exactly when it lands. Fully charged it bursts 16 tiles round with a column of light, a dome and two shockwaves of air kicking up dust, hardest in the middle, knocking everyone down for a second. Cracks run across the whole circle, wind rushes outward and the crater smoulders with embers.",
           "date": "2026-12-03"
         },
         {
           "id": "arts_ab_11",
-          "file": "clips/arts_ab_11.mp4",
+          "file": "clips/arts_ab_11-v2.mp4",
           "title": "Rank 6: Ascendant Awakening",
-          "text": "Already Ascended with Awakening full again, they change once more: a column of light bursts up around them, the ground cracks in a ring and stones lift. In the Ascendant State the white-gold glow burns hotter and jagged bolts of lightning crackle around the body, in front and behind, now and then one snapping down to the ground. Shown in all 8 directions.",
+          "text": "Already Ascended with Awakening full again, they change once more. A pillar of light bursts up round them to the top of the screen, two shockwaves of air race out, glowing cracks run from their feet and stones circle them for 2 seconds while they can't be hurt, and the burst knocks every enemy within 3 tiles 2 tiles back. In the Ascendant State white-gold flames lick up round the body, sparks skip at their feet and jagged bolts of lightning crackle round them until the fight ends.",
           "date": "2026-12-03"
         },
         {
           "id": "arts_ab_12",
-          "file": "clips/arts_ab_12.mp4",
+          "file": "clips/arts_ab_12-v2.mp4",
           "title": "Rank 6: Genesis Bomb",
-          "text": "Cast from the Ascendant State. The camera closes in as a gigantic living sphere gathers overhead for 5 seconds, flares licking off its edge. Thrown 14 tiles, it's lobbed high and falls for 5 seconds onto a circle of light 24 tiles round while its shadow darkens and stones lift off the ground, and the camera pulls back to take it all in. It lands in a white flash: a column of light, a dome, rolling clouds, then a second shockwave sweeps out 32 tiles with a wall of dirt and grass, leaving a crater whose cracks cool from white to orange. Shown in all 8 directions.",
+          "text": "Cast from the Ascendant State. The ground cracks under their feet as a gigantic sphere gathers overhead for 5 seconds, wearing a crown of light rays and bolts. Thrown 14 tiles, it falls for 5 seconds onto a circle of light while wind and dust stream in toward it, and just before it lands it pulls everyone in the circle 2 tiles toward the middle. It lands in a white flash: three shockwaves of air roll out, a mushroom cloud rises, a second shockwave sweeps out with a wall of dirt, and embers drift over a crater whose cracks cool from white to orange.",
           "date": "2026-12-03"
         },
         {
@@ -3767,7 +3772,7 @@
         },
         {
           "id": "asc_o2",
-          "file": "clips/asc_outfit-arts-v3.mp4",
+          "file": "clips/asc_outfit-arts-v4.mp4",
           "title": "The training gi: all 12 Arts",
           "text": "Every Ascendantborn Art, Rank 1 to Rank 6, in the gi, with the new looks.",
           "date": "2026-12-03"
@@ -3868,6 +3873,27 @@
           "file": "clips/asc_looks-rank5-8dirs-v2.mp4",
           "title": "Absolute Wave and Celestial Offering in all 8 directions",
           "text": "Both Arts facing every way.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l12",
+          "file": "clips/asc_looks-rank6.mp4",
+          "title": "Rank 6: new looks for Ascendant Awakening and Genesis Bomb",
+          "text": "Each change now sends a pillar of light up to the top of the screen, two shockwaves of air race out, glowing cracks run from the feet and stones circle the body; the second change adds lightning striking the ground, and its burst knocks every enemy within 3 tiles 2 tiles back. In the Ascendant State white-gold flames lick up round the body. Genesis Bomb cracks the ground as it gathers, wears a crown of light, pulls wind and dust in as it falls, pulls everyone in its circle 2 tiles toward the middle just before it lands, then lands with three shockwaves of air and a mushroom cloud.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l13",
+          "file": "clips/asc_looks-rank6-8dirs.mp4",
+          "title": "Ascendant Awakening and Genesis Bomb in all 8 directions",
+          "text": "Both Arts facing every way (Genesis Bomb at double speed).",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l14",
+          "file": "clips/asc_looks-suns.mp4",
+          "title": "Falling Star and Celestial Offering: shockwaves of air",
+          "text": "The falling suns now land with shockwaves of air instead of thin rings: one for Falling Star, two for Celestial Offering and three for Genesis Bomb. The warning circle stays, so you can still see where each one will land.",
           "date": "2026-12-03"
         }
       ]
