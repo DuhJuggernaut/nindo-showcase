@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Ascendantborn's twelve Arts have new painted icons in gold and white-gold light."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Ascendantborn have their own family outfit: an amber-gold training gi with a white sash, the Northern Village emblem on the chest and a raised fist in a flaring aura on the back."
     },
     {
@@ -3742,6 +3747,20 @@
           "file": "clips/asc_outfit-beam.mp4",
           "title": "The training gi: Heaven's Piercer",
           "text": "Hands cupped at the hip, then both palms pushed forward, with the beam pouring from the hands. Shown in all 8 directions.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_i1",
+          "file": "clips/asc_icons-all.png",
+          "title": "The painted Art icons",
+          "text": "All twelve Arts have painted icons now, in the family's gold and white-gold light: the fist, the bolts, the beams, the spheres, the meditation, the guard and both changes.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_i2",
+          "file": "clips/asc_icons-hotbar.png",
+          "title": "The icons on the hotbar",
+          "text": "The twelve icons on the hotbar in the game, with the two changes on Shift+9 and Shift+0.",
           "date": "2026-12-03"
         }
       ]
