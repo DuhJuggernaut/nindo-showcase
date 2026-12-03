@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Heaven's Piercer and Falling Star get new looks: a see-through beam that burns a trench and pushes everyone it hit 2 tiles when it ends, and a star that pulls everyone a tile toward the middle just before it lands."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Ki Restoration and Energy Guard get new looks: a column of light with a filling clock ring, and a shield that ripples, cracks and shatters. A full Ki Restoration and a broken Energy Guard both knock nearby enemies back a tile."
     },
     {
@@ -3630,12 +3635,12 @@
         [
           "Heaven's Piercer",
           "4",
-          "Plant your feet and fire a beam 24 tiles long and 8 wide for up to 2 s; it hits harder the longer you hold it, and the far half bursts when it ends. You can't move while firing. Ascended: 28 tiles long, 10 wide."
+          "Plant your feet and fire a beam 24 tiles long and 8 wide for up to 2 s; it hits harder the longer you hold it. When it ends, the far half bursts and everyone it hit is pushed 2 tiles along it. You can't move while firing. Ascended: 28 tiles long, 10 wide."
         ],
         [
           "Falling Star",
           "4",
-          "Raise both hands and grow a sphere above your head for up to 2 s, then throw it up to 20 tiles; its landing circle shows on the ground. It bursts 6 tiles round, 10 when fully charged, and slows everyone caught for 3 s. Ascended: 2 tiles bigger."
+          "Raise both hands and grow a sphere above your head for up to 2 s, then throw it up to 20 tiles; its landing circle shows on the ground. Just before it lands, it pulls everyone in the circle a tile toward the middle. It bursts 6 tiles round, 10 when fully charged, and slows everyone caught for 3 s. Ascended: 2 tiles bigger."
         ],
         [
           "Absolute Wave",
@@ -3824,6 +3829,20 @@
           "id": "asc_l7",
           "file": "clips/asc_looks-rank3-8dirs.mp4",
           "title": "Ki Restoration and Energy Guard in all 8 directions",
+          "text": "Both Arts facing every way.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l8",
+          "file": "clips/asc_looks-rank4.mp4",
+          "title": "Rank 4: new looks for Heaven's Piercer and Falling Star",
+          "text": "Heaven's Piercer now cracks the ground under his feet as he braces, and its beam is see-through so you can still see who is in it: bright rippling edges, two white threads twisting down it and a white-hot core that grows thicker and whiter the longer he holds it. It burns a glowing trench, throws stones off both sides and slides his heels back; when it ends the far half goes off in a chain of blasts, smoke hangs in the air and everyone it hit is pushed 2 tiles along it. Falling Star's sphere drinks in light from the ground and his hands, its landing circle turns and tightens, and it arcs high with a long trail. Just before it lands it pulls everyone in the circle a tile toward the middle, then lands in a flash and a dome of light with flying rocks, rolling dust and a crater whose cracks glow and cool. Everyone slowed sparkles gold for 3 seconds.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l9",
+          "file": "clips/asc_looks-rank4-8dirs.mp4",
+          "title": "Heaven's Piercer and Falling Star in all 8 directions",
           "text": "Both Arts facing every way.",
           "date": "2026-12-03"
         }
