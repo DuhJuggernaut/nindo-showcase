@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "news": [
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
+      "text": "Ascendantborn Rank 5 is playable: Absolute Wave (a beam 32 tiles long that widens as you hold it and explodes where it ends) and Celestial Offering (an enormous sphere that falls for 4 seconds onto a 12 to 16 tile circle and knocks everyone down)."
+    },
     {
       "date": "2026-12-02",
       "feature": "ascendantborn",
@@ -3534,7 +3539,7 @@
       "colour": "#e0a526",
       "status": "Being built",
       "progress": [
-        4,
+        5,
         6
       ],
       "intro": "A Northern Village family of martial artists who train until their bodies break their limits. An Ascendantborn soaks up punishment early in a fight, and every blow they take fills their Awakening. Once it's full they change, and for the rest of the fight they plant their feet and fire pure energy: beams, bolts and great spheres of light. No element touches it, so nothing resists it but plain toughness.",
@@ -3600,12 +3605,12 @@
         [
           "Absolute Wave",
           "5",
-          "Plant your feet wide and fire a beam 14 tiles long for up to 3 s, widening from 2 to 4 tiles and hitting harder the longer you hold it; it explodes 3 tiles round where it ends. You can't move while firing. Ascended: 16 tiles, 3 to 5 wide, a 4-tile explosion."
+          "Plant your feet wide and fire a beam 32 tiles long for up to 3 s, widening from 8 to 12 tiles and hitting harder the longer you hold it; it explodes 8 tiles round where it ends. You can't move while firing. Ascended: 36 tiles long, 10 to 14 wide, a 10-tile explosion."
         ],
         [
           "Celestial Offering",
           "5",
-          "Raise both hands and gather an enormous sphere for up to 4 s, open to attack, then send it up to 12 tiles. It falls slowly over 1.5 s with its circle on the ground, bursting 5 tiles round (8 fully charged) and knocking everyone down. Ascended: 2 tiles bigger."
+          "Raise both hands and gather an enormous sphere for up to 4 s, open to attack, then send it up to 24 tiles. It falls slowly over 4 s with its circle on the ground, so enemies can run, then bursts 12 tiles round (16 fully charged), hardest in the middle, knocking everyone down for 1 s. Ascended: 2 tiles bigger."
         ],
         [
           "Ascendant Awakening",
@@ -3674,6 +3679,20 @@
           "title": "Rank 4: Falling Star",
           "text": "Both hands raised: a swirling, crackling sphere grows overhead for 2 seconds, stirring dust and lifting rocks off the ground. Thrown up to 20 tiles, its landing circle shows where it will fall. It bursts 10 tiles round fully charged, harder in the middle, slows everyone caught for 3 seconds and leaves a crater.",
           "date": "2026-12-02"
+        },
+        {
+          "id": "arts_ab_09",
+          "file": "clips/arts_ab_09.mp4",
+          "title": "Rank 5: Absolute Wave",
+          "text": "Feet planted wide, hands drawn back while light and dust rush in, then a beam 32 tiles long for 3 seconds. It widens from 8 to 12 tiles as it's held, so someone just beside it gets caught later on, and strikes twelve times, each harder than the last. When it ends, it explodes 8 tiles round, leaving a crater.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "arts_ab_10",
+          "file": "clips/arts_ab_10.mp4",
+          "title": "Rank 5: Celestial Offering",
+          "text": "Both hands raised for 4 seconds while an enormous sphere grows overhead, open to attack the whole time. Sent 12 tiles off, it falls slowly for 4 seconds onto its circle, long enough to run out of it. Fully charged it bursts 16 tiles round, hardest in the middle, knocking everyone down for a second and leaving a crater.",
+          "date": "2026-12-03"
         }
       ]
     },
