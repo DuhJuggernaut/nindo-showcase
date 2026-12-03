@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-02",
+      "feature": "ascendantborn",
+      "text": "New family: Ascendantborn, The Limitless. Ranks 1 and 2 are playable: Ki Breaker, Ki Barrage, Piercing Wave and Nova Burst."
+    },
+    {
+      "date": "2026-12-02",
       "feature": "wolfborn",
       "text": "Every family's Arts re-recorded at today's ranges, with the practice dummies standing right on each Art's edges: Wolfborn, Dactylborn, Gatorborn, AngerBorn, Dragonkinborn, ForceBorn, Krakenborn, Houndborn, Serpentborn, Floeborn, Frostveil, Ironfist, Clear-Eye, Boneforge, Earthbreaker, Momentumborn."
     },
@@ -3507,6 +3512,129 @@
           "file": "clips/arts_mb_12.mp4",
           "title": "Rank 6: House of Pain",
           "text": "Trap everyone within 20 tiles in a flurry of dirty strikes; no one can walk out while it lasts. It ends in a takedown that spends all your Momentum and throws everyone 3 tiles out. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "ascendantborn",
+      "group": "families",
+      "name": "Ascendantborn",
+      "title": "The Limitless",
+      "colour": "#e0a526",
+      "status": "Being built",
+      "progress": [
+        2,
+        6
+      ],
+      "intro": "A Northern Village family of martial artists who train until their bodies break their limits. An Ascendantborn soaks up punishment early in a fight, and every blow they take fills their Awakening. Once it's full they change, and for the rest of the fight they plant their feet and fire pure energy: beams, bolts and great spheres of light. No element touches it, so nothing resists it but plain toughness.",
+      "how": [
+        [
+          "Awakening",
+          "A bar under your health that fills mostly from the damage you take, faster when several enemies pile on you, and a little from the blows you land. In a fight it never falls; once the fight is over it cools down."
+        ],
+        [
+          "The change",
+          "At full Awakening, press R. For 2 seconds nothing can touch you, a column of light bursts up round you and a quarter of your health comes back."
+        ],
+        [
+          "The Ascended State",
+          "Your hair turns white-gold, a gold light rims your body and your eyes glow. You deal 20% more, attack and move 15% faster and take 15% less, and every energy Art grows. It lasts until the fight ends, with no timer."
+        ],
+        [
+          "Standing your ground",
+          "The strongest Arts plant you where you stand while you gather or fire them. That's the price of their power, so pick your moment."
+        ]
+      ],
+      "techniques": [
+        [
+          "Ki Breaker",
+          "1",
+          "Gather energy in your fist and step in with a straight punch at the first enemy within a tile in front, staggering them for 0.3 s. A burst of energy goes off a tile round your fist, hitting everyone in it. Ascended: 25% more damage and the burst reaches 2 tiles."
+        ],
+        [
+          "Ki Barrage",
+          "1",
+          "Stand still and fire five energy bolts from alternating palms toward your aim, 7 tiles. Each bolt goes through the first enemy it hits and stops at the second. Ascended: seven bolts, 9 tiles."
+        ],
+        [
+          "Piercing Wave",
+          "2",
+          "Thrust one palm out and fire a thin beam 10 tiles straight ahead, hitting everyone in it once. A wall stops it. Ascended: 12 tiles long and 2 wide."
+        ],
+        [
+          "Nova Burst",
+          "2",
+          "Hold to grow a sphere of energy between your hands for up to 1.5 s, then throw it up to 8 tiles. It bursts 2 tiles round where it lands, 3 tiles when fully charged, and harder within a tile of the middle. Ascended: a tile bigger."
+        ],
+        [
+          "Ki Restoration",
+          "3",
+          "Sit and gather yourself for up to 4 s: get back 20% of your max health and 25 Awakening over the 4 s. After a full channel, take 20% less from Arts for 4 s. A stun, knockdown or stagger breaks it."
+        ],
+        [
+          "Energy Guard",
+          "3",
+          "Wrap yourself in energy for 5 s: it soaks up to 15% of your max health, and once broken still takes 15% off every hit. You can move and fight. Ascended: it soaks 20%."
+        ],
+        [
+          "Heaven's Piercer",
+          "4",
+          "Plant your feet and fire a beam 12 tiles long and 2 wide for up to 2 s; it hits harder the longer you hold it, and the far half bursts when it ends. You can't move while firing. Ascended: 14 tiles long, 3 wide."
+        ],
+        [
+          "Falling Star",
+          "4",
+          "Raise both hands and grow a sphere above your head for up to 2 s, then throw it up to 10 tiles; its landing circle shows on the ground. It bursts 3 tiles round, 5 when fully charged, and slows everyone caught for 3 s. Ascended: a tile bigger."
+        ],
+        [
+          "Absolute Wave",
+          "5",
+          "Plant your feet wide and fire a beam 14 tiles long for up to 3 s, widening from 2 to 4 tiles and hitting harder the longer you hold it; it explodes 3 tiles round where it ends. You can't move while firing. Ascended: 16 tiles, 3 to 5 wide, a 4-tile explosion."
+        ],
+        [
+          "Celestial Offering",
+          "5",
+          "Raise both hands and gather an enormous sphere for up to 4 s, open to attack, then send it up to 12 tiles. It falls slowly over 1.5 s with its circle on the ground, bursting 5 tiles round (8 fully charged) and knocking everyone down. Ascended: 2 tiles bigger."
+        ],
+        [
+          "Ascendant Awakening",
+          "6",
+          "Once Ascended, fill Awakening again and change once more: 2 s untouchable, a quarter of your health back, then the Ascendant State (+35% damage, +25% attack speed, +20% movement, 25% less taken) until the fight ends."
+        ],
+        [
+          "Genesis Bomb",
+          "6",
+          "Stand completely still and gather a gigantic sphere for up to 5 s, then send it up to 14 tiles. It falls over 2 s and explodes 6 tiles round (10 fully charged), hardest at the middle, knocking everyone down. Ascended: 12 tiles, and a second wave rolls out to 16."
+        ]
+      ],
+      "clips": [
+        {
+          "id": "arts_ab_01",
+          "file": "clips/arts_ab_01.mp4",
+          "title": "Rank 1: Ki Breaker",
+          "text": "Ascended: light gathers in the fist, a half-tile step in, and a straight punch staggers the dummy in front. A gold burst goes off round the fist, 2 tiles across when Ascended, hitting everyone in it.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_ab_02",
+          "file": "clips/arts_ab_02.mp4",
+          "title": "Rank 1: Ki Barrage",
+          "text": "Ascended: standing still, seven energy bolts from alternating palms, each flying 9 tiles. Each bolt goes through the first enemy it meets and stops at the second.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_ab_03",
+          "file": "clips/arts_ab_03.mp4",
+          "title": "Rank 2: Piercing Wave",
+          "text": "Ascended: one palm thrust out, and a beam 12 tiles long and 2 wide is drawn straight ahead, hitting everyone in it once. Not Ascended, it's 10 tiles long and 1 wide. A wall cuts it short.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_ab_04",
+          "file": "clips/arts_ab_04.mp4",
+          "title": "Rank 2: Nova Burst",
+          "text": "Ascended: holding the key, a sphere grows between the hands; let go and it's thrown up to 8 tiles. It bursts where it lands, bigger and harder the longer it was held, and hardest of all in the middle.",
           "date": "2026-12-02"
         }
       ]
