@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Absolute Wave and Celestial Offering got their own look: twisting ribbons, flying rocks and a blinding finish for the beam; a darkened sky, a closing ring and a column of light for the falling sphere."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Ascendantborn Rank 5 is playable: Absolute Wave (a beam 32 tiles long that widens as you hold it and explodes where it ends) and Celestial Offering (an enormous sphere that falls for 4 seconds onto a 12 to 16 tile circle and knocks everyone down)."
     },
     {
@@ -3684,14 +3689,14 @@
           "id": "arts_ab_09",
           "file": "clips/arts_ab_09.mp4",
           "title": "Rank 5: Absolute Wave",
-          "text": "Feet planted wide, hands drawn back while light and dust rush in, then a beam 32 tiles long for 3 seconds. It widens from 8 to 12 tiles as it's held, so someone just beside it gets caught later on, and strikes twelve times, each harder than the last. When it ends, it explodes 8 tiles round, leaving a crater.",
+          "text": "Feet planted wide, hands drawn back while light and dust rush in, then a beam 32 tiles long for 3 seconds. It widens from 8 to 12 tiles as it's held, so someone just beside it gets caught later on, and strikes twelve times, each harder than the last. Two gold ribbons twist round the beam, a ring of light rolls down it with every strike, rocks fly off its edges and it digs a trench, while the caster's heels dig into the ground. When it ends, a white flash fills the screen, a dome of light swells up 8 tiles round and rocks rain down into the crater.",
           "date": "2026-12-03"
         },
         {
           "id": "arts_ab_10",
           "file": "clips/arts_ab_10.mp4",
           "title": "Rank 5: Celestial Offering",
-          "text": "Both hands raised for 4 seconds while an enormous sphere grows overhead, open to attack the whole time. Sent 12 tiles off, it falls slowly for 4 seconds onto its circle, long enough to run out of it. Fully charged it bursts 16 tiles round, hardest in the middle, knocking everyone down for a second and leaving a crater.",
+          "text": "Both hands raised for 4 seconds while the world darkens and streams of light pour into an enormous sphere overhead, open to attack the whole time. Sent 12 tiles off, it falls slowly for 4 seconds onto its circle, long enough to run out of it, while a bright ring closes from the circle's edge to the middle, showing exactly when it lands. Fully charged it bursts 16 tiles round with a column of light, a dome and two shockwaves, hardest in the middle, knocking everyone down for a second. Cracks run across the whole circle, wind rushes outward and the crater smoulders with embers.",
           "date": "2026-12-03"
         }
       ]
