@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "ascendantborn",
+      "text": "Ascendantborn Rank 3 is playable: Ki Restoration (sit to heal and fill Awakening) and Energy Guard (a shell of energy that soaks blows)."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "ascendantborn",
       "text": "New family: Ascendantborn, The Limitless. Ranks 1 and 2 are playable: Ki Breaker, Ki Barrage, Piercing Wave and Nova Burst."
     },
     {
@@ -3524,7 +3529,7 @@
       "colour": "#e0a526",
       "status": "Being built",
       "progress": [
-        2,
+        3,
         6
       ],
       "intro": "A Northern Village family of martial artists who train until their bodies break their limits. An Ascendantborn soaks up punishment early in a fight, and every blow they take fills their Awakening. Once it's full they change, and for the rest of the fight they plant their feet and fire pure energy: beams, bolts and great spheres of light. No element touches it, so nothing resists it but plain toughness.",
@@ -3635,6 +3640,20 @@
           "file": "clips/arts_ab_04.mp4",
           "title": "Rank 2: Nova Burst",
           "text": "Ascended: holding the key, a sphere grows between the hands; let go and it's thrown up to 8 tiles. It bursts where it lands, bigger and harder the longer it was held, and hardest of all in the middle.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_ab_05",
+          "file": "clips/arts_ab_05.mp4",
+          "title": "Rank 3: Ki Restoration",
+          "text": "Sitting low, hands on the knees, for 4 seconds: a ring of light on the ground and motes rising into the chest while health comes back. Before it's Ascended it also fills Awakening. A full sit leaves a faint glow: 20% less from Arts for 4 seconds. A stun, knockdown or stagger breaks it off.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_ab_06",
+          "file": "clips/arts_ab_06.mp4",
+          "title": "Rank 3: Energy Guard",
+          "text": "Ascended: a quick brace, then a shell of energy for 5 seconds while you move freely. It flashes as it soaks each blow, up to a fifth of your health when Ascended, then thins to a flicker and still takes 15% off every hit. What it soaks fills Awakening twice as fast.",
           "date": "2026-12-02"
         }
       ]
