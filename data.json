@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Ki Breaker and Ki Barrage hit harder to the eye: a gold shockwave, comet-tailed bolts, gold scorch marks, and everyone struck slides a tile back."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Ascendantborn's twelve Arts have new painted icons in gold and white-gold light."
     },
     {
@@ -3585,12 +3590,12 @@
         [
           "Ki Breaker",
           "1",
-          "Gather energy in your fist and step in with a straight punch at the first enemy within a tile in front, staggering them for 0.3 s. A burst of energy goes off a tile round your fist, hitting everyone in it. Ascended: 25% more damage and the burst reaches 2 tiles."
+          "Gather energy in your fist and step in with a straight punch at the first enemy within a tile in front, staggering them for 0.3 s. A burst of energy goes off a tile round your fist, hitting everyone in it, and everyone struck slides a tile back. Ascended: 25% more damage and the burst reaches 2 tiles."
         ],
         [
           "Ki Barrage",
           "1",
-          "Stand still and fire five energy bolts from alternating palms toward your aim, 7 tiles. Each bolt goes through the first enemy it hits and stops at the second. Ascended: seven bolts, 9 tiles."
+          "Stand still and fire five energy bolts from alternating palms toward your aim, 7 tiles. Each bolt goes through the first enemy it hits and stops at the second, rocking them back, and once the volley has passed everyone struck slides a tile back. Ascended: seven bolts, 9 tiles."
         ],
         [
           "Piercing Wave",
@@ -3761,6 +3766,20 @@
           "file": "clips/asc_icons-hotbar.png",
           "title": "The icons on the hotbar",
           "text": "The twelve icons on the hotbar in the game, with the two changes on Shift+9 and Shift+0.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l1",
+          "file": "clips/asc_looks-rank1.mp4",
+          "title": "Rank 1: new looks for Ki Breaker and Ki Barrage",
+          "text": "Ki Breaker now pulls light into the fist, flashes at the knuckles and bursts in a thick gold shockwave that flings sparks, and everyone it hits slides a tile back. Ki Barrage's bolts trail gold like comets, flare on every hit and pop at the end of their range, and everyone struck slides a tile back once the volley has passed. Both leave gold scorch marks on the ground.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l2",
+          "file": "clips/asc_looks-rank1-8dirs.mp4",
+          "title": "Ki Breaker in all 8 directions",
+          "text": "The shockwave and the slide back, facing every way.",
           "date": "2026-12-03"
         }
       ]
