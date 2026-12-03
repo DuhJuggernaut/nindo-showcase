@@ -4,6 +4,11 @@
     {
       "date": "2026-12-02",
       "feature": "ascendantborn",
+      "text": "Ascendantborn Rank 4 is playable: Heaven's Piercer (a beam 24 tiles long and 8 wide that burns the ground) and Falling Star (a huge sphere thrown up to 20 tiles that leaves a crater). Other players see every bit of both."
+    },
+    {
+      "date": "2026-12-02",
+      "feature": "ascendantborn",
       "text": "Ascendantborn Rank 3 is playable: Ki Restoration (sit to heal and fill Awakening) and Energy Guard (a shell of energy that soaks blows)."
     },
     {
@@ -3529,7 +3534,7 @@
       "colour": "#e0a526",
       "status": "Being built",
       "progress": [
-        3,
+        4,
         6
       ],
       "intro": "A Northern Village family of martial artists who train until their bodies break their limits. An Ascendantborn soaks up punishment early in a fight, and every blow they take fills their Awakening. Once it's full they change, and for the rest of the fight they plant their feet and fire pure energy: beams, bolts and great spheres of light. No element touches it, so nothing resists it but plain toughness.",
@@ -3585,12 +3590,12 @@
         [
           "Heaven's Piercer",
           "4",
-          "Plant your feet and fire a beam 12 tiles long and 2 wide for up to 2 s; it hits harder the longer you hold it, and the far half bursts when it ends. You can't move while firing. Ascended: 14 tiles long, 3 wide."
+          "Plant your feet and fire a beam 24 tiles long and 8 wide for up to 2 s; it hits harder the longer you hold it, and the far half bursts when it ends. You can't move while firing. Ascended: 28 tiles long, 10 wide."
         ],
         [
           "Falling Star",
           "4",
-          "Raise both hands and grow a sphere above your head for up to 2 s, then throw it up to 10 tiles; its landing circle shows on the ground. It bursts 3 tiles round, 5 when fully charged, and slows everyone caught for 3 s. Ascended: a tile bigger."
+          "Raise both hands and grow a sphere above your head for up to 2 s, then throw it up to 20 tiles; its landing circle shows on the ground. It bursts 6 tiles round, 10 when fully charged, and slows everyone caught for 3 s. Ascended: 2 tiles bigger."
         ],
         [
           "Absolute Wave",
@@ -3654,6 +3659,20 @@
           "file": "clips/arts_ab_06.mp4",
           "title": "Rank 3: Energy Guard",
           "text": "Ascended: a quick brace, then a shell of energy for 5 seconds while you move freely. It flashes as it soaks each blow, up to a fifth of your health when Ascended, then thins to a flicker and still takes 15% off every hit. What it soaks fills Awakening twice as fast.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_ab_07",
+          "file": "clips/arts_ab_07.mp4",
+          "title": "Rank 4: Heaven's Piercer",
+          "text": "Feet planted, hands drawn back to the hip while light and dust rush in, then both palms thrust forward: a beam 24 tiles long and 8 wide for 2 seconds. It strikes eight times, each harder than the last, and scorches the ground under it. When it ends, the beam pulls back into its tip and the far half bursts, with a shockwave rolling along the ground.",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "arts_ab_08",
+          "file": "clips/arts_ab_08.mp4",
+          "title": "Rank 4: Falling Star",
+          "text": "Both hands raised: a swirling, crackling sphere grows overhead for 2 seconds, stirring dust and lifting rocks off the ground. Thrown up to 20 tiles, its landing circle shows where it will fall. It bursts 10 tiles round fully charged, harder in the middle, slows everyone caught for 3 seconds and leaves a crater.",
           "date": "2026-12-02"
         }
       ]
