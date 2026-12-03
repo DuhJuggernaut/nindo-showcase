@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Ascendantborn is complete. Rank 6 brings Ascendant Awakening (a second change, with lightning crackling round the body) and Genesis Bomb (a gigantic sphere that falls for 5 seconds and explodes up to 24 tiles round, with a second shockwave out to 32)."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Absolute Wave and Celestial Offering got their own look: twisting ribbons, flying rocks and a blinding finish for the beam; a darkened sky, a closing ring and a column of light for the falling sphere."
     },
     {
@@ -3542,9 +3547,9 @@
       "name": "Ascendantborn",
       "title": "The Limitless",
       "colour": "#e0a526",
-      "status": "Being built",
+      "status": "Complete",
       "progress": [
-        5,
+        6,
         6
       ],
       "intro": "A Northern Village family of martial artists who train until their bodies break their limits. An Ascendantborn soaks up punishment early in a fight, and every blow they take fills their Awakening. Once it's full they change, and for the rest of the fight they plant their feet and fire pure energy: beams, bolts and great spheres of light. No element touches it, so nothing resists it but plain toughness.",
@@ -3620,12 +3625,12 @@
         [
           "Ascendant Awakening",
           "6",
-          "Once Ascended, fill Awakening again and change once more: 2 s untouchable, a quarter of your health back, then the Ascendant State (+35% damage, +25% attack speed, +20% movement, 25% less taken) until the fight ends."
+          "Once Ascended, fill Awakening again (it builds at half speed) and change once more: 2 s untouchable, a quarter of your health back, then the Ascendant State until the fight ends: +35% damage, +25% attack speed, +20% movement, 25% less damage taken, beams and spheres a tile bigger again, and lightning crackling round your body."
         ],
         [
           "Genesis Bomb",
           "6",
-          "Stand completely still and gather a gigantic sphere for up to 5 s, then send it up to 14 tiles. It falls over 2 s and explodes 6 tiles round (10 fully charged), hardest at the middle, knocking everyone down. Ascended: 12 tiles, and a second wave rolls out to 16."
+          "Stand completely still while a gigantic sphere gathers above you for up to 5 s, open to attack the whole time, then send it up to 28 tiles. It falls for 5 s onto its circle and explodes 16 tiles round (20 fully charged), hardest in the middle and half as hard at the edge, knocking everyone down. Ascended it reaches 22 tiles and a second shockwave rolls out to 28, pushing everyone back 2 tiles; Ascendant, 24 and 32."
         ]
       ],
       "clips": [
@@ -3697,6 +3702,20 @@
           "file": "clips/arts_ab_10.mp4",
           "title": "Rank 5: Celestial Offering",
           "text": "Both hands raised for 4 seconds while the world darkens and streams of light pour into an enormous sphere overhead, open to attack the whole time. Sent 12 tiles off, it falls slowly for 4 seconds onto its circle, long enough to run out of it, while a bright ring closes from the circle's edge to the middle, showing exactly when it lands. Fully charged it bursts 16 tiles round with a column of light, a dome and two shockwaves, hardest in the middle, knocking everyone down for a second. Cracks run across the whole circle, wind rushes outward and the crater smoulders with embers.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "arts_ab_11",
+          "file": "clips/arts_ab_11.mp4",
+          "title": "Rank 6: Ascendant Awakening",
+          "text": "Already Ascended with Awakening full again, they change once more: a column of light bursts up around them, the ground cracks in a ring and stones lift. In the Ascendant State the white-gold glow burns hotter and jagged bolts of lightning crackle around the body, in front and behind, now and then one snapping down to the ground. Shown in all 8 directions.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "arts_ab_12",
+          "file": "clips/arts_ab_12.mp4",
+          "title": "Rank 6: Genesis Bomb",
+          "text": "Cast from the Ascendant State. The camera closes in as a gigantic living sphere gathers overhead for 5 seconds, flares licking off its edge. Thrown 14 tiles, it's lobbed high and falls for 5 seconds onto a circle of light 24 tiles round while its shadow darkens and stones lift off the ground, and the camera pulls back to take it all in. It lands in a white flash: a column of light, a dome, rolling clouds, then a second shockwave sweeps out 32 tiles with a wall of dirt and grass, leaving a crater whose cracks cool from white to orange. Shown in all 8 directions.",
           "date": "2026-12-03"
         }
       ]
