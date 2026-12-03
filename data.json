@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Ascendantborn have their own family outfit: an amber-gold training gi with a white sash, the Northern Village emblem on the chest and a raised fist in a flaring aura on the back."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Ascendantborn is complete. Rank 6 brings Ascendant Awakening (a second change, with lightning crackling round the body) and Genesis Bomb (a gigantic sphere that falls for 5 seconds and explodes up to 24 tiles round, with a second shockwave out to 32)."
     },
     {
@@ -3716,6 +3721,27 @@
           "file": "clips/arts_ab_12.mp4",
           "title": "Rank 6: Genesis Bomb",
           "text": "Cast from the Ascendant State. The camera closes in as a gigantic living sphere gathers overhead for 5 seconds, flares licking off its edge. Thrown 14 tiles, it's lobbed high and falls for 5 seconds onto a circle of light 24 tiles round while its shadow darkens and stones lift off the ground, and the camera pulls back to take it all in. It lands in a white flash: a column of light, a dome, rolling clouds, then a second shockwave sweeps out 32 tiles with a wall of dirt and grass, leaving a crater whose cracks cool from white to orange. Shown in all 8 directions.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_o1",
+          "file": "clips/asc_outfit-moves.mp4",
+          "title": "The family training gi",
+          "text": "Walking and running in all 8 directions in the amber-gold training gi: a white sash and wristbands, the Northern Village emblem on the chest and the family crest, a raised fist in a flaring aura, on the back.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_o2",
+          "file": "clips/asc_outfit-arts.mp4",
+          "title": "The training gi: all 12 Arts",
+          "text": "Every Ascendantborn Art, Rank 1 to Rank 6, in the gi.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_o3",
+          "file": "clips/asc_outfit-beam.mp4",
+          "title": "The training gi: Heaven's Piercer",
+          "text": "Hands cupped at the hip, then both palms pushed forward, with the beam pouring from the hands. Shown in all 8 directions.",
           "date": "2026-12-03"
         }
       ]
