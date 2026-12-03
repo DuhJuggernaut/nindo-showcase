@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Ki Restoration and Energy Guard get new looks: a column of light with a filling clock ring, and a shield that ripples, cracks and shatters. A full Ki Restoration and a broken Energy Guard both knock nearby enemies back a tile."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Piercing Wave and Nova Burst get new looks and knock people back 2 tiles; the beam sets off a small burst round each one it hits, and a full Nova Burst staggers the middle. Ki Barrage, Piercing Wave and Nova Burst now come from the hands."
     },
     {
@@ -3615,12 +3620,12 @@
         [
           "Ki Restoration",
           "3",
-          "Sit and gather yourself for up to 4 s: get back 20% of your max health and 25 Awakening over the 4 s. After a full channel, take 20% less from Arts for 4 s. A stun, knockdown or stagger breaks it."
+          "Crouch and gather yourself for up to 4 s: get back 20% of your max health and 25 Awakening over the 4 s. A full channel ends in a pulse that knocks enemies within a tile back a tile, then you take 20% less from Arts for 4 s. A stun, knockdown or stagger breaks it."
         ],
         [
           "Energy Guard",
           "3",
-          "Wrap yourself in energy for 5 s: it soaks up to 15% of your max health, and once broken still takes 15% off every hit. You can move and fight. Ascended: it soaks 20%."
+          "Wrap yourself in energy for 5 s: it soaks up to 15% of your max health, and once broken still takes 15% off every hit. When it breaks, it shatters and knocks enemies within a tile back a tile. You can move and fight. Ascended: it soaks 20%."
         ],
         [
           "Heaven's Piercer",
@@ -3806,6 +3811,20 @@
           "file": "clips/asc_looks-hands-8dirs.mp4",
           "title": "From the hands",
           "text": "Ki Barrage's bolts, Piercing Wave's beam and Nova Burst's sphere now start at his hands, in all 8 directions (half speed).",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l6",
+          "file": "clips/asc_looks-rank3.mp4",
+          "title": "Rank 3: new looks for Ki Restoration and Energy Guard",
+          "text": "Ki Restoration now crouches in a breathing column of light while stones and dust lift around him, a ring at his feet fills like a clock and a pulse ring goes out each second. A full channel ends in a flash and a pulse that knocks enemies within a tile back a tile, then a gold sheen shows the protection; a broken one shatters the ring into sparks. Energy Guard unfolds out of the chest with light running up it; each hit ripples from where it landed and cracks spread as it soaks damage. When it breaks, gold shards fly and enemies within a tile are knocked back a tile; if it lasts the full 5 seconds, it folds back into the chest.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l7",
+          "file": "clips/asc_looks-rank3-8dirs.mp4",
+          "title": "Ki Restoration and Energy Guard in all 8 directions",
+          "text": "Both Arts facing every way.",
           "date": "2026-12-03"
         }
       ]
