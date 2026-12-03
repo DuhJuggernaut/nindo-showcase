@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Energy Guard's gold shards now always show when the guard breaks; before, some of them blinked out."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Absolute Wave and Celestial Offering get new looks: a heavier beam whose end blast knocks everyone 2 tiles back, and a ringed sun that throws everyone 2 tiles out as it lands. Heaven's Piercer's beam is solid gold again, and every Ascendantborn Art clip has been re-recorded with the new looks."
     },
     {
@@ -3706,7 +3711,7 @@
         },
         {
           "id": "arts_ab_06",
-          "file": "clips/arts_ab_06-v2.mp4",
+          "file": "clips/arts_ab_06-v3.mp4",
           "title": "Rank 3: Energy Guard",
           "text": "Ascended: a quick brace, then a shell of energy for 5 seconds while you move freely. It flashes as it soaks each blow, up to a fifth of your health when Ascended, then thins to a flicker and still takes 15% off every hit. What it soaks fills Awakening twice as fast.",
           "date": "2026-12-02"
@@ -3762,7 +3767,7 @@
         },
         {
           "id": "asc_o2",
-          "file": "clips/asc_outfit-arts-v2.mp4",
+          "file": "clips/asc_outfit-arts-v3.mp4",
           "title": "The training gi: all 12 Arts",
           "text": "Every Ascendantborn Art, Rank 1 to Rank 6, in the gi, with the new looks.",
           "date": "2026-12-03"
