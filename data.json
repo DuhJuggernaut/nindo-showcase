@@ -4,6 +4,11 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
+      "text": "Piercing Wave and Nova Burst get new looks and knock people back 2 tiles; the beam sets off a small burst round each one it hits, and a full Nova Burst staggers the middle. Ki Barrage, Piercing Wave and Nova Burst now come from the hands."
+    },
+    {
+      "date": "2026-12-03",
+      "feature": "ascendantborn",
       "text": "Ki Breaker and Ki Barrage hit harder to the eye: a gold shockwave, comet-tailed bolts, gold scorch marks, and everyone struck slides a tile back."
     },
     {
@@ -3595,17 +3600,17 @@
         [
           "Ki Barrage",
           "1",
-          "Stand still and fire five energy bolts from alternating palms toward your aim, 7 tiles. Each bolt goes through the first enemy it hits and stops at the second, rocking them back, and once the volley has passed everyone struck slides a tile back. Ascended: seven bolts, 9 tiles."
+          "Stand still and fire five energy bolts from your hand toward your aim, 7 tiles. Each bolt goes through the first enemy it hits and stops at the second, rocking them back, and once the volley has passed everyone struck slides a tile back. Ascended: seven bolts, 9 tiles."
         ],
         [
           "Piercing Wave",
           "2",
-          "Thrust one palm out and fire a thin beam 10 tiles straight ahead, hitting everyone in it once. A wall stops it. Ascended: 12 tiles long and 2 wide."
+          "Thrust one palm out and fire a thin beam 10 tiles straight ahead, hitting everyone in it once and sliding them 2 tiles back. Each one it hits sets off a small burst a tile round them that strikes anyone beside them. A wall stops it. Ascended: 12 tiles long and 2 wide."
         ],
         [
           "Nova Burst",
           "2",
-          "Hold to grow a sphere of energy between your hands for up to 1.5 s, then throw it up to 8 tiles. It bursts 2 tiles round where it lands, 3 tiles when fully charged, and harder within a tile of the middle. Ascended: a tile bigger."
+          "Hold to grow a sphere of energy between your hands for up to 1.5 s, then throw it up to 8 tiles. It bursts 2 tiles round where it lands, 3 tiles when fully charged, and harder within a tile of the middle, sliding everyone it hits 2 tiles out from where it burst. Fully charged, it also staggers those within a tile of the middle for half a second. Ascended: a tile bigger."
         ],
         [
           "Ki Restoration",
@@ -3780,6 +3785,27 @@
           "file": "clips/asc_looks-rank1-8dirs.mp4",
           "title": "Ki Breaker in all 8 directions",
           "text": "The shockwave and the slide back, facing every way.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l3",
+          "file": "clips/asc_looks-rank2.mp4",
+          "title": "Rank 2: new looks for Piercing Wave and Nova Burst",
+          "text": "Piercing Wave now gathers light into the palm, fires a beam with a white spiral through it, flares on everyone it hits and sends them sliding 2 tiles back, with a small burst round each one that catches anyone beside them. It bursts where it stops and burns a gold line into the ground. Nova Burst's sphere swirls in the hands, spins as it flies and lands in a flash, a shockwave and a ring of dust that slides everyone 2 tiles outward. Fully charged it throws up rocks, leaves a cracked crater and staggers those in the middle.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l4",
+          "file": "clips/asc_looks-rank2-8dirs.mp4",
+          "title": "Piercing Wave and Nova Burst in all 8 directions",
+          "text": "Both Arts facing every way.",
+          "date": "2026-12-03"
+        },
+        {
+          "id": "asc_l5",
+          "file": "clips/asc_looks-hands-8dirs.mp4",
+          "title": "From the hands",
+          "text": "Ki Barrage's bolts, Piercing Wave's beam and Nova Burst's sphere now start at his hands, in all 8 directions (half speed).",
           "date": "2026-12-03"
         }
       ]
