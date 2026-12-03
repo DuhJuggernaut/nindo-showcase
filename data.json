@@ -3671,70 +3671,70 @@
       "clips": [
         {
           "id": "arts_ab_01",
-          "file": "clips/arts_ab_01.mp4",
+          "file": "clips/arts_ab_01-v2.mp4",
           "title": "Rank 1: Ki Breaker",
           "text": "Ascended: light gathers in the fist, a half-tile step in, and a straight punch staggers the dummy in front. A gold burst goes off round the fist, 2 tiles across when Ascended, hitting everyone in it.",
           "date": "2026-12-02"
         },
         {
           "id": "arts_ab_02",
-          "file": "clips/arts_ab_02.mp4",
+          "file": "clips/arts_ab_02-v2.mp4",
           "title": "Rank 1: Ki Barrage",
           "text": "Ascended: standing still, seven energy bolts from alternating palms, each flying 9 tiles. Each bolt goes through the first enemy it meets and stops at the second.",
           "date": "2026-12-02"
         },
         {
           "id": "arts_ab_03",
-          "file": "clips/arts_ab_03.mp4",
+          "file": "clips/arts_ab_03-v2.mp4",
           "title": "Rank 2: Piercing Wave",
           "text": "Ascended: one palm thrust out, and a beam 12 tiles long and 2 wide is drawn straight ahead, hitting everyone in it once. Not Ascended, it's 10 tiles long and 1 wide. A wall cuts it short.",
           "date": "2026-12-02"
         },
         {
           "id": "arts_ab_04",
-          "file": "clips/arts_ab_04.mp4",
+          "file": "clips/arts_ab_04-v2.mp4",
           "title": "Rank 2: Nova Burst",
           "text": "Ascended: holding the key, a sphere grows between the hands; let go and it's thrown up to 8 tiles. It bursts where it lands, bigger and harder the longer it was held, and hardest of all in the middle.",
           "date": "2026-12-02"
         },
         {
           "id": "arts_ab_05",
-          "file": "clips/arts_ab_05.mp4",
+          "file": "clips/arts_ab_05-v2.mp4",
           "title": "Rank 3: Ki Restoration",
           "text": "Sitting low, hands on the knees, for 4 seconds: a ring of light on the ground and motes rising into the chest while health comes back. Before it's Ascended it also fills Awakening. A full sit leaves a faint glow: 20% less from Arts for 4 seconds. A stun, knockdown or stagger breaks it off.",
           "date": "2026-12-02"
         },
         {
           "id": "arts_ab_06",
-          "file": "clips/arts_ab_06.mp4",
+          "file": "clips/arts_ab_06-v2.mp4",
           "title": "Rank 3: Energy Guard",
           "text": "Ascended: a quick brace, then a shell of energy for 5 seconds while you move freely. It flashes as it soaks each blow, up to a fifth of your health when Ascended, then thins to a flicker and still takes 15% off every hit. What it soaks fills Awakening twice as fast.",
           "date": "2026-12-02"
         },
         {
           "id": "arts_ab_07",
-          "file": "clips/arts_ab_07.mp4",
+          "file": "clips/arts_ab_07-v2.mp4",
           "title": "Rank 4: Heaven's Piercer",
           "text": "Feet planted, hands drawn back to the hip while light and dust rush in, then both palms thrust forward: a beam 24 tiles long and 8 wide for 2 seconds. It strikes eight times, each harder than the last, and scorches the ground under it. When it ends, the beam pulls back into its tip and the far half bursts, with a shockwave rolling along the ground.",
           "date": "2026-12-02"
         },
         {
           "id": "arts_ab_08",
-          "file": "clips/arts_ab_08.mp4",
+          "file": "clips/arts_ab_08-v2.mp4",
           "title": "Rank 4: Falling Star",
           "text": "Both hands raised: a swirling, crackling sphere grows overhead for 2 seconds, stirring dust and lifting rocks off the ground. Thrown up to 20 tiles, its landing circle shows where it will fall. It bursts 10 tiles round fully charged, harder in the middle, slows everyone caught for 3 seconds and leaves a crater.",
           "date": "2026-12-02"
         },
         {
           "id": "arts_ab_09",
-          "file": "clips/arts_ab_09.mp4",
+          "file": "clips/arts_ab_09-v2.mp4",
           "title": "Rank 5: Absolute Wave",
           "text": "Feet planted wide, hands drawn back while light and dust rush in, then a beam 32 tiles long for 3 seconds. It widens from 8 to 12 tiles as it's held, so someone just beside it gets caught later on, and strikes twelve times, each harder than the last. Two gold ribbons twist round the beam, a ring of light rolls down it with every strike, rocks fly off its edges and it digs a trench, while the caster's heels dig into the ground. When it ends, a white flash fills the screen, a dome of light swells up 8 tiles round and rocks rain down into the crater.",
           "date": "2026-12-03"
         },
         {
           "id": "arts_ab_10",
-          "file": "clips/arts_ab_10.mp4",
+          "file": "clips/arts_ab_10-v2.mp4",
           "title": "Rank 5: Celestial Offering",
           "text": "Both hands raised for 4 seconds while the world darkens and streams of light pour into an enormous sphere overhead, open to attack the whole time. Sent 12 tiles off, it falls slowly for 4 seconds onto its circle, long enough to run out of it, while a bright ring closes from the circle's edge to the middle, showing exactly when it lands. Fully charged it bursts 16 tiles round with a column of light, a dome and two shockwaves, hardest in the middle, knocking everyone down for a second. Cracks run across the whole circle, wind rushes outward and the crater smoulders with embers.",
           "date": "2026-12-03"
@@ -3762,14 +3762,14 @@
         },
         {
           "id": "asc_o2",
-          "file": "clips/asc_outfit-arts.mp4",
+          "file": "clips/asc_outfit-arts-v2.mp4",
           "title": "The training gi: all 12 Arts",
           "text": "Every Ascendantborn Art, Rank 1 to Rank 6, in the gi, with the new looks.",
           "date": "2026-12-03"
         },
         {
           "id": "asc_o3",
-          "file": "clips/asc_outfit-beam.mp4",
+          "file": "clips/asc_outfit-beam-v2.mp4",
           "title": "The training gi: Heaven's Piercer",
           "text": "Hands cupped at the hip, then both palms pushed forward, with the beam pouring from the hands. Shown in all 8 directions.",
           "date": "2026-12-03"
@@ -3839,28 +3839,28 @@
         },
         {
           "id": "asc_l8",
-          "file": "clips/asc_looks-rank4.mp4",
+          "file": "clips/asc_looks-rank4-v2.mp4",
           "title": "Rank 4: new looks for Heaven's Piercer and Falling Star",
           "text": "Heaven's Piercer now cracks the ground under his feet as he braces, and its solid gold beam has bright rippling edges, two white threads twisting down it and a white-hot core that grows thicker and whiter the longer he holds it. It burns a glowing trench, throws stones off both sides and slides his heels back; when it ends the far half goes off in a chain of blasts, smoke hangs in the air and everyone it hit is pushed 2 tiles along it. Falling Star's sphere drinks in light from the ground and his hands, its landing circle turns and tightens, and it arcs high with a long trail. Just before it lands it pulls everyone in the circle a tile toward the middle, then lands in a flash and a dome of light with flying rocks, rolling dust and a crater whose cracks glow and cool. Everyone slowed sparkles gold for 3 seconds.",
           "date": "2026-12-03"
         },
         {
           "id": "asc_l9",
-          "file": "clips/asc_looks-rank4-8dirs.mp4",
+          "file": "clips/asc_looks-rank4-8dirs-v2.mp4",
           "title": "Heaven's Piercer and Falling Star in all 8 directions",
           "text": "Both Arts facing every way.",
           "date": "2026-12-03"
         },
         {
           "id": "asc_l10",
-          "file": "clips/asc_looks-rank5.mp4",
+          "file": "clips/asc_looks-rank5-v2.mp4",
           "title": "Rank 5: new looks for Absolute Wave and Celestial Offering",
           "text": "Absolute Wave now gathers a swirl of light as he plants his feet, and its heavy solid beam sends shock rings off both edges with every strike. Where it ends it blows a glowing crater, a column of smoke rises, a shockwave runs back up the beam and embers glow along the trench, while the view glances toward the blast; everyone caught in it is knocked 2 tiles back from its middle. Celestial Offering cracks the ground as he gathers it, and the sun wears a ring and flares with rocks and bolts circling it. It falls in a rush of wind with a last bright glow, lands in a racing ring of light and rolling dust, and leaves cracks that glow and cool. Everyone hit is thrown 2 tiles out from the middle and knocked down, with a gold ring under them.",
           "date": "2026-12-03"
         },
         {
           "id": "asc_l11",
-          "file": "clips/asc_looks-rank5-8dirs.mp4",
+          "file": "clips/asc_looks-rank5-8dirs-v2.mp4",
           "title": "Absolute Wave and Celestial Offering in all 8 directions",
           "text": "Both Arts facing every way.",
           "date": "2026-12-03"
