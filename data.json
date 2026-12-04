@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
+      "text": "Chocolateborn Rank 3 is in: Chocolate Tempering snaps all your chocolate between boiling (it burns) and hardened (it traps anyone in it), and Chocolate Bar Creation hands healing bars to teammates or leaves them on the ground. Cocoa Colossus now burns or traps whoever it hits, depending on your chocolate. Watch both new Arts in White and Dark"
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "chocolateborn",
       "text": "Chocolateborn Rank 2 is in: Molten Chocolate rolls a widening wave that leaves its whole path as chocolate, and Cocoa Colossus slams a giant fist down that knocks everyone back. Cocoa Lash and Chocolate Burst now come out of the hand. Watch all four Arts in White and Dark"
     },
     {
@@ -3944,11 +3949,8 @@
       "name": "Chocolateborn",
       "title": "The Cocoa Conquerors",
       "colour": "#b5653a",
-      "status": "Building step 4: Rank 2 is in",
-      "progress": [
-        2,
-        6
-      ],
+      "status": "Building step 4: Rank 3 is in",
+      "progress": 3,
       "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate. A Southern Village family.",
       "how": [
         [
@@ -4034,6 +4036,34 @@
           "file": "clips/arts_cb_cocoa-colossus-dark-v1.mp4",
           "title": "Rank 2: Cocoa Colossus (Dark)",
           "text": "The same slam in dark chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-tempering-white",
+          "file": "clips/arts_cb_chocolate-tempering-white-v1.mp4",
+          "title": "Rank 3: Chocolate Tempering (White)",
+          "text": "A wave of chocolate lays a path through three dummies, then a snap of the fingers hardens every bit of it at once. Anyone standing in it is trapped, longer the more chocolate is on them. A second snap turns it back to boiling, which burns anyone in it. It doesn't stop you: it works while walking, even in the middle of another Art.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-tempering-dark",
+          "file": "clips/arts_cb_chocolate-tempering-dark-v1.mp4",
+          "title": "Rank 3: Chocolate Tempering (Dark)",
+          "text": "The same switch in dark chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-bar-creation-white",
+          "file": "clips/arts_cb_chocolate-bar-creation-white-v1.mp4",
+          "title": "Rank 3: Chocolate Bar Creation (White)",
+          "text": "Three chocolate bars dropped in a row while walking. With a teammate within 2 tiles, the bar is tossed to them and heals 12% of their health at once; otherwise it waits on the ground for 30 s until a teammate walks over it. You get 5, and one comes back every 12 s. You can't eat your own.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-bar-creation-dark",
+          "file": "clips/arts_cb_chocolate-bar-creation-dark-v1.mp4",
+          "title": "Rank 3: Chocolate Bar Creation (Dark)",
+          "text": "The same bars in dark chocolate.",
           "date": "2026-12-04"
         }
       ],
