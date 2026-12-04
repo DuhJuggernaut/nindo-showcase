@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "news": [
+    {
+      "date": "2026-12-04",
+      "feature": "chocolateborn",
+      "text": "Coming next: Chocolateborn, a family that floods the ground with chocolate, switches it boiling or hard, and lets the team eat whoever gets trapped. Choose White or Dark. See the plan and the choices still open"
+    },
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
@@ -3900,6 +3905,156 @@
           "title": "Falling Star and Celestial Offering: shockwaves of air",
           "text": "The falling suns now land with shockwaves of air instead of thin rings: one for Falling Star, two for Celestial Offering and three for Genesis Bomb. The warning circle stays, so you can still see where each one will land.",
           "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "chocolateborn",
+      "group": "families",
+      "name": "Chocolateborn",
+      "title": "The Cocoa Conquerors",
+      "colour": "#b5653a",
+      "status": "Being designed",
+      "progress": [
+        0,
+        6
+      ],
+      "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate.",
+      "how": [
+        [
+          "Chocolate on the ground",
+          "Every Art leaves pools of chocolate. Enemies standing in it get coated, and the more coated they are, the worse what comes next."
+        ],
+        [
+          "Boiling or Hardened",
+          "From rank 3, one switch changes all your chocolate at once. Boiling burns enemies standing in it, harder the longer they stay. Hardening traps everyone in it on the spot: up to 3 seconds for the most coated."
+        ],
+        [
+          "Eat them",
+          "A trapped enemy can be eaten: punches, kicks and close-range Arts from you or any ally hit much harder and heal the one who bit. You never heal from your own chocolate."
+        ],
+        [
+          "White or Dark",
+          "Choose your chocolate when you make your character. Dark burns harder when boiling; White's bars and bites heal more."
+        ],
+        [
+          "Chocolate Body",
+          "On your own chocolate you move faster, and now and then a blow just splashes through you."
+        ]
+      ],
+      "clips": [],
+      "techniques": [
+        [
+          "Cocoa Lash",
+          "1",
+          "Whip a tendril of chocolate 5 tiles straight ahead. It hits everyone in the line, slows them and coats them."
+        ],
+        [
+          "Chocolate Burst",
+          "1",
+          "Throw a ball of chocolate up to 7 tiles. It bursts 2 tiles round and leaves a puddle."
+        ],
+        [
+          "Molten Chocolate",
+          "2",
+          "Send a chocolate wave rolling 8 tiles forward, widening as it goes. Everyone it reaches is slowed, and its whole path stays chocolate."
+        ],
+        [
+          "Cocoa Colossus",
+          "2",
+          "A giant chocolate fist slams down 3 tiles round, knocking enemies back. Boiling burns them after; Hardened traps them for a moment."
+        ],
+        [
+          "Chocolate Tempering",
+          "3",
+          "Snap your fingers: all your chocolate switches between Boiling and Hardened."
+        ],
+        [
+          "Chocolate Bar Creation",
+          "3",
+          "Make a chocolate bar for the nearest ally, or drop it for them to pick up. It heals them. You hold up to 5, and can't eat your own."
+        ],
+        [
+          "Chocolate Tsunami",
+          "4",
+          "A huge wave of chocolate crashes 10 tiles forward and 6 wide, carrying enemies along and flooding the ground behind it."
+        ],
+        [
+          "Cocoa Cataclysm",
+          "4",
+          "Hard chocolate spikes burst up 5 tiles round a spot, launching whoever's in the middle. Anyone standing in your chocolate nearby gets a spike too."
+        ],
+        [
+          "Chocolate Titan",
+          "5",
+          "A giant chocolate figure rises from the ground and swings at everyone near it for 15 seconds, then melts into a pool."
+        ],
+        [
+          "Fluid Form",
+          "5",
+          "Melt into a puddle and flow up to 10 tiles, through enemies and small gaps. Aimed attacks can't touch you while you flow."
+        ],
+        [
+          "Chocolate Domination",
+          "6",
+          "Ultimate. A torrent of chocolate pours out in a wide cone 8 tiles long, turning everyone it hits into a chocolate statue. Statues can be eaten for even bigger damage and healing."
+        ],
+        [
+          "The Chocolate Flood",
+          "6",
+          "Ultimate. Chocolate bursts out of the ground 14 tiles round you and stays for 20 seconds. Switch it to boiling or hard and the whole field is yours."
+        ]
+      ],
+      "choices": [
+        {
+          "title": "Which village?",
+          "pick": "The Southern Village: warm, wealthy and fond of comfort.",
+          "other": "The World Government, whose odd research fits a chocolate alchemist."
+        },
+        {
+          "title": "White or Dark: when do you choose?",
+          "pick": "When you make your character, with one free change later.",
+          "other": "Change any time outside a fight, or never change."
+        },
+        {
+          "title": "White or Dark: what changes?",
+          "pick": "The look, plus Dark boils 15% harder and White heals 15% more.",
+          "other": "The look only."
+        },
+        {
+          "title": "How much does eating heal?",
+          "pick": "Half the extra damage the bite did, up to a limit each bite.",
+          "other": "The same amount every bite."
+        },
+        {
+          "title": "How long are statues stuck?",
+          "pick": "2.5 seconds, fully helpless, and four bites free them early.",
+          "other": "Stuck the whole time, however many bites."
+        },
+        {
+          "title": "Fluid Form: dodge or travel?",
+          "pick": "Flow up to 3 seconds and 10 tiles.",
+          "other": "A quick half-second dodge."
+        },
+        {
+          "title": "Before rank 3",
+          "pick": "Your chocolate only slows and coats.",
+          "other": "It does nothing until rank 3."
+        },
+        {
+          "title": "How long can traps hold?",
+          "pick": "Half a second to 3 seconds by how coated you are, and only once every 6 seconds.",
+          "other": "No limit on how often."
+        },
+        {
+          "title": "Chocolate bars",
+          "pick": "Heal 12%, each ally eats one every 5 seconds, one comes back every 12 seconds.",
+          "other": "Bigger, rarer bars: 20%, one every 20 seconds."
+        },
+        {
+          "title": "The rank 5 giant's name",
+          "pick": "Chocolate Titan.",
+          "other": "Chocolate Behemoth, the name in the plan, which another family's giant already uses."
         }
       ]
     },
