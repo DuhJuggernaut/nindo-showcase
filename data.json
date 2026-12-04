@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
+      "text": "Chocolateborn Rank 4 is in: Chocolate Tsunami crashes an 8-tile-wide wall of chocolate 18 tiles forward and carries everyone along with it, and Cocoa Cataclysm erupts a field of chocolate spikes across an 8-tile circle, leaving 24 pillars round its edge. Hardened chocolate now splits with jagged cracks."
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "chocolateborn",
       "text": "Chocolate Burst has a new hand-drawn splash: a thick blob of chocolate, a dozen fat drops flying out, and a lumpy wave that breaks apart at the burst's edge, in the same chunky pixels as the characters. Both White and Dark chocolate get their own colours."
     },
     {
@@ -3954,9 +3959,9 @@
       "name": "Chocolateborn",
       "title": "The Cocoa Conquerors",
       "colour": "#b5653a",
-      "status": "Building step 4: Rank 3 is in",
+      "status": "Building step 5: Rank 4 is in",
       "progress": [
-        3,
+        4,
         6
       ],
       "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate. A Southern Village family.",
@@ -3985,9 +3990,9 @@
       "clips": [
         {
           "id": "choc_look",
-          "file": "clips/choc_look-v1.png",
+          "file": "clips/choc_look-v2.png",
           "title": "White and Dark chocolate",
-          "text": "Both chocolates on the ground: Warm (glossy, it slows and coats), Boiling (bubbling with an orange edge, it burns) and Hardened (cracked like a broken bar, it traps). On the right, how coated someone looks, and a chocolate bar.",
+          "text": "Both chocolates on the ground: Warm (glossy, it slows and coats), Boiling (bubbling with an orange edge, it burns) and Hardened (set solid, split by jagged cracks, it traps). On the right, how coated someone looks, and a chocolate bar.",
           "date": "2026-12-04"
         },
         {
@@ -4072,6 +4077,34 @@
           "file": "clips/arts_cb_chocolate-bar-creation-dark-v1.mp4",
           "title": "Rank 3: Chocolate Bar Creation (Dark)",
           "text": "The same bars in dark chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-tsunami-white",
+          "file": "clips/arts_cb_chocolate-tsunami-white-v1.mp4",
+          "title": "Rank 4: Chocolate Tsunami (White)",
+          "text": "Arms swept up, a wall of white chocolate 8 tiles wide crashes 18 tiles forward. It strikes and coats everyone it reaches and carries them along with it, up to 16 tiles. Its whole path stays as chocolate for 15 seconds, and this lane doesn't count toward how much chocolate you can have out.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-tsunami-dark",
+          "file": "clips/arts_cb_chocolate-tsunami-dark-v1.mp4",
+          "title": "Rank 4: Chocolate Tsunami (Dark)",
+          "text": "The same wave in dark chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_cocoa-cataclysm-white",
+          "file": "clips/arts_cb_cocoa-cataclysm-white-v1.mp4",
+          "title": "Rank 4: Cocoa Cataclysm (White)",
+          "text": "Molten Chocolate lays a path, then Cocoa Cataclysm marks an 8-tile circle up to 10 tiles away. A field of chocolate spikes bursts up across it, biggest in the middle, striking everyone inside and knocking down those in the centre. 24 pillars stay standing round its edge for 6 seconds, blocking the way with gaps to slip through. Anyone standing in your chocolate within 10 tiles also gets a spike from below.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_cocoa-cataclysm-dark",
+          "file": "clips/arts_cb_cocoa-cataclysm-dark-v1.mp4",
+          "title": "Rank 4: Cocoa Cataclysm (Dark)",
+          "text": "The same eruption in dark chocolate.",
           "date": "2026-12-04"
         }
       ],
