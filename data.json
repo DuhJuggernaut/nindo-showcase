@@ -4006,14 +4006,14 @@
         },
         {
           "id": "arts_cb_chocolate-burst-white",
-          "file": "clips/arts_cb_chocolate-burst-white-v2.mp4",
+          "file": "clips/arts_cb_chocolate-burst-white-v3.mp4",
           "title": "Rank 1: Chocolate Burst (White)",
           "text": "A ball of white chocolate is thrown from the hand at a group 5 tiles off. It bursts 2 tiles round, striking and coating everyone in it, and leaves a puddle.",
           "date": "2026-12-04"
         },
         {
           "id": "arts_cb_chocolate-burst-dark",
-          "file": "clips/arts_cb_chocolate-burst-dark-v2.mp4",
+          "file": "clips/arts_cb_chocolate-burst-dark-v3.mp4",
           "title": "Rank 1: Chocolate Burst (Dark)",
           "text": "The same burst in dark chocolate.",
           "date": "2026-12-04"
