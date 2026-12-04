@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
+      "text": "Chocolateborn: the plan is settled. A Southern Village family; pick White or Dark when you make your character (one free change later), and the giant of rank 5 is the Chocolate Titan"
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "chocolateborn",
       "text": "Coming next: Chocolateborn, a family that floods the ground with chocolate, switches it boiling or hard, and lets the team eat whoever gets trapped. Choose White or Dark. See the plan and the choices still open"
     },
     {
@@ -3914,12 +3919,12 @@
       "name": "Chocolateborn",
       "title": "The Cocoa Conquerors",
       "colour": "#b5653a",
-      "status": "Being designed",
+      "status": "Being built",
       "progress": [
         0,
         6
       ],
-      "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate.",
+      "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate. A Southern Village family.",
       "how": [
         [
           "Chocolate on the ground",
@@ -4004,58 +4009,6 @@
           "6",
           "Ultimate. Chocolate bursts out of the ground 14 tiles round you and stays for 20 seconds. Switch it to boiling or hard and the whole field is yours."
         ]
-      ],
-      "choices": [
-        {
-          "title": "Which village?",
-          "pick": "The Southern Village: warm, wealthy and fond of comfort.",
-          "other": "The World Government, whose odd research fits a chocolate alchemist."
-        },
-        {
-          "title": "White or Dark: when do you choose?",
-          "pick": "When you make your character, with one free change later.",
-          "other": "Change any time outside a fight, or never change."
-        },
-        {
-          "title": "White or Dark: what changes?",
-          "pick": "The look, plus Dark boils 15% harder and White heals 15% more.",
-          "other": "The look only."
-        },
-        {
-          "title": "How much does eating heal?",
-          "pick": "Half the extra damage the bite did, up to a limit each bite.",
-          "other": "The same amount every bite."
-        },
-        {
-          "title": "How long are statues stuck?",
-          "pick": "2.5 seconds, fully helpless, and four bites free them early.",
-          "other": "Stuck the whole time, however many bites."
-        },
-        {
-          "title": "Fluid Form: dodge or travel?",
-          "pick": "Flow up to 3 seconds and 10 tiles.",
-          "other": "A quick half-second dodge."
-        },
-        {
-          "title": "Before rank 3",
-          "pick": "Your chocolate only slows and coats.",
-          "other": "It does nothing until rank 3."
-        },
-        {
-          "title": "How long can traps hold?",
-          "pick": "Half a second to 3 seconds by how coated you are, and only once every 6 seconds.",
-          "other": "No limit on how often."
-        },
-        {
-          "title": "Chocolate bars",
-          "pick": "Heal 12%, each ally eats one every 5 seconds, one comes back every 12 seconds.",
-          "other": "Bigger, rarer bars: 20%, one every 20 seconds."
-        },
-        {
-          "title": "The rank 5 giant's name",
-          "pick": "Chocolate Titan.",
-          "other": "Chocolate Behemoth, the name in the plan, which another family's giant already uses."
-        }
       ]
     },
     {
