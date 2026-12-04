@@ -4,7 +4,7 @@
     {
       "date": "2026-12-04",
       "feature": "villages",
-      "text": "New page: the seven villages, what each one is, and the weather that lives there"
+      "text": "New page: the seven villages, what each one is, and the weather that lives there, with a clip of each"
     },
     {
       "date": "2026-12-04",
@@ -7072,7 +7072,6 @@
           "The countryside has lighter weather of its own: snow flurries near the north, dry air toward the west, a sea breeze on the coasts and a light breeze elsewhere."
         ]
       ],
-      "clipsNote": "Weather clips for each home are coming.",
       "table": {
         "title": "The seven homes",
         "cols": [
@@ -7118,7 +7117,50 @@
           "A desert home that survives on clever defences and hard building. Its people turn harsh land to their advantage with constructs, traps and explosives. Families: Giantbody, Stringhand, Sandguard, Ironforge, Blastwright, Glassveil, Stingborn."
         ]
       ],
-      "clips": []
+      "clips": [
+        {
+          "file": "clips/weather_north.mp4",
+          "title": "Northern Village: snow",
+          "text": "Soft flakes drift slowly down over the frozen town.",
+          "date": "2026-12-04"
+        },
+        {
+          "file": "clips/weather_navy.mp4",
+          "title": "Navy: sea breeze",
+          "text": "Calm and clear on the docked city's deck. Nothing falls from the sky.",
+          "date": "2026-12-04"
+        },
+        {
+          "file": "clips/weather_ocean.mp4",
+          "title": "Eastern Village: rain",
+          "text": "Rain never stops under the ocean: pale streaks, splashes and puddles on the stone. The sealed tunnel in stays dry.",
+          "date": "2026-12-04"
+        },
+        {
+          "file": "clips/weather_nomads.mp4",
+          "title": "Nomadic Tribe: windy",
+          "text": "Brown leaves gust across the camp, around the fire and the tents.",
+          "date": "2026-12-04"
+        },
+        {
+          "file": "clips/weather_south.mp4",
+          "title": "Southern Village: windy",
+          "text": "Green leaves blow down the city's streets.",
+          "date": "2026-12-04"
+        },
+        {
+          "file": "clips/weather_government.mp4",
+          "title": "World Government: low mist",
+          "text": "Fog drifts in layers close to the ground between the white halls.",
+          "date": "2026-12-04"
+        },
+        {
+          "file": "clips/weather_desert.mp4",
+          "title": "Western Village: sunny",
+          "text": "Clear sun with faint golden dust floating over the sand.",
+          "date": "2026-12-04"
+        }
+      ]
     },
     {
       "id": "regions",
