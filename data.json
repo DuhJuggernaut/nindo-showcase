@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
+      "text": "Chocolateborn, first step: the chocolate itself. Pools that slow and coat, boiling chocolate that burns harder the longer you stand in it, hardening that traps by how coated you are, bites that heal your allies, and chocolate bars. You'll see it in action with the first rank's Arts"
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "chocolateborn",
       "text": "Chocolateborn: the plan is settled. A Southern Village family; pick White or Dark when you make your character (one free change later), and the giant of rank 5 is the Chocolate Titan"
     },
     {
@@ -3919,7 +3924,7 @@
       "name": "Chocolateborn",
       "title": "The Cocoa Conquerors",
       "colour": "#b5653a",
-      "status": "Being built",
+      "status": "Building step 1: the chocolate itself",
       "progress": [
         0,
         6
