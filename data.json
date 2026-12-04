@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-04",
+      "feature": "chocolateborn",
+      "text": "Chocolateborn can now be made: pick it in the Southern Village and choose White or Dark chocolate (one free change later from your character card). Your chocolate and what it's doing show under your health. See how both chocolates look"
+    },
+    {
+      "date": "2026-12-04",
       "feature": "villages",
       "text": "New page: the seven villages, what each one is, and the weather that lives there, with a clip of each"
     },
@@ -3929,7 +3934,7 @@
       "name": "Chocolateborn",
       "title": "The Cocoa Conquerors",
       "colour": "#b5653a",
-      "status": "Building step 1: the chocolate itself",
+      "status": "Building step 2: the family in the game",
       "progress": [
         0,
         6
@@ -3957,7 +3962,15 @@
           "On your own chocolate you move faster, and now and then a blow just splashes through you."
         ]
       ],
-      "clips": [],
+      "clips": [
+        {
+          "id": "choc_look",
+          "file": "clips/choc_look-v1.png",
+          "title": "White and Dark chocolate",
+          "text": "Both chocolates on the ground: Warm (glossy, it slows and coats), Boiling (bubbling with an orange edge, it burns) and Hardened (cracked like a broken bar, it traps). On the right, how coated someone looks, and a chocolate bar.",
+          "date": "2026-12-04"
+        }
+      ],
       "techniques": [
         [
           "Cocoa Lash",
