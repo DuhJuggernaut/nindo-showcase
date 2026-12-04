@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
+      "text": "Chocolateborn Rank 2 is in: Molten Chocolate rolls a widening wave that leaves its whole path as chocolate, and Cocoa Colossus slams a giant fist down that knocks everyone back. Cocoa Lash and Chocolate Burst now come out of the hand. Watch all four Arts in White and Dark"
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "chocolateborn",
       "text": "Chocolateborn Rank 1 is in: Cocoa Lash whips everyone in a line, and Chocolate Burst splashes a group. Both leave your chocolate on the ground, and you move faster on it. Works online, and other players see it too. Watch both Arts in White and Dark"
     },
     {
@@ -3939,9 +3944,9 @@
       "name": "Chocolateborn",
       "title": "The Cocoa Conquerors",
       "colour": "#b5653a",
-      "status": "Building step 3: Rank 1 is in",
+      "status": "Building step 4: Rank 2 is in",
       "progress": [
-        1,
+        2,
         6
       ],
       "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate. A Southern Village family.",
@@ -3977,30 +3982,58 @@
         },
         {
           "id": "arts_cb_cocoa-lash-white",
-          "file": "clips/arts_cb_cocoa-lash-white-v1.mp4",
+          "file": "clips/arts_cb_cocoa-lash-white-v2.mp4",
           "title": "Rank 1: Cocoa Lash (White)",
-          "text": "A whip of white chocolate snaps out 5 tiles. Both dummies in its line are struck, slowed and coated, and each is left standing in a small splash. The dummy off to the side is missed.",
+          "text": "A whip of white chocolate snaps out of the hand, 5 tiles long. Both dummies in its line are struck, slowed and coated, and each is left standing in a small splash. The dummy off to the side is missed.",
           "date": "2026-12-04"
         },
         {
           "id": "arts_cb_cocoa-lash-dark",
-          "file": "clips/arts_cb_cocoa-lash-dark-v1.mp4",
+          "file": "clips/arts_cb_cocoa-lash-dark-v2.mp4",
           "title": "Rank 1: Cocoa Lash (Dark)",
           "text": "The same whip in dark chocolate.",
           "date": "2026-12-04"
         },
         {
           "id": "arts_cb_chocolate-burst-white",
-          "file": "clips/arts_cb_chocolate-burst-white-v1.mp4",
+          "file": "clips/arts_cb_chocolate-burst-white-v2.mp4",
           "title": "Rank 1: Chocolate Burst (White)",
-          "text": "A ball of white chocolate is thrown at a group 5 tiles off. It bursts 2 tiles round, striking and coating everyone in it, and leaves a puddle.",
+          "text": "A ball of white chocolate is thrown from the hand at a group 5 tiles off. It bursts 2 tiles round, striking and coating everyone in it, and leaves a puddle.",
           "date": "2026-12-04"
         },
         {
           "id": "arts_cb_chocolate-burst-dark",
-          "file": "clips/arts_cb_chocolate-burst-dark-v1.mp4",
+          "file": "clips/arts_cb_chocolate-burst-dark-v2.mp4",
           "title": "Rank 1: Chocolate Burst (Dark)",
           "text": "The same burst in dark chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_molten-chocolate-white",
+          "file": "clips/arts_cb_molten-chocolate-white-v1.mp4",
+          "title": "Rank 2: Molten Chocolate (White)",
+          "text": "Both hands to the ground: a wave of white chocolate rolls 8 tiles forward, widening as it goes. It strikes each dummy as it reaches them, slowing and coating them, and its whole path stays as chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_molten-chocolate-dark",
+          "file": "clips/arts_cb_molten-chocolate-dark-v1.mp4",
+          "title": "Rank 2: Molten Chocolate (Dark)",
+          "text": "The same wave in dark chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_cocoa-colossus-white",
+          "file": "clips/arts_cb_cocoa-colossus-white-v1.mp4",
+          "title": "Rank 2: Cocoa Colossus (White)",
+          "text": "A giant fist's shadow grows 2 tiles ahead, then the fist slams down. Everyone within 3 tiles is struck, knocked back and coated, and the fist melts into a big pool.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_cocoa-colossus-dark",
+          "file": "clips/arts_cb_cocoa-colossus-dark-v1.mp4",
+          "title": "Rank 2: Cocoa Colossus (Dark)",
+          "text": "The same slam in dark chocolate.",
           "date": "2026-12-04"
         }
       ],
