@@ -93,7 +93,7 @@ function page(f) {
     <tr>${tbl.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${rows}</table></div></section>` : '';
   // Optional parts: a feature still being designed has no clips yet, and
   // may list its effects and the choices still open.
-  const clipsPart = clips || `<p class="muted">Clips appear here as each step is built.</p>`;
+  const clipsPart = clips || `<p class="muted">${esc(f.clipsNote || 'Clips appear here as each step is built.')}</p>`;
   const effects = (f.effects || []).map(([n, w, c]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(w)}</td><td>${esc(c)}</td></tr>`).join('');
   const effectsPart = effects ? `<section style="display:flex;flex-direction:column;gap:12px"><h2>Effects</h2><p class="muted">Each technique can take extra effects. Every one is a trade.</p><div class="tablewrap"><table>
     <tr><th>Effect</th><th>What it does</th><th>The trade</th></tr>${effects}</table></div></section>` : '';

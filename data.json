@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-04",
+      "feature": "villages",
+      "text": "New page: the seven villages, what each one is, and the weather that lives there"
+    },
+    {
+      "date": "2026-12-04",
       "feature": "chocolateborn",
       "text": "Chocolateborn, first step: the chocolate itself. Pools that slow and coat, boiling chocolate that burns harder the longer you stand in it, hardening that traps by how coated you are, bites that heal your allies, and chocolate bars. You'll see it in action with the first rank's Arts"
     },
@@ -7036,6 +7041,84 @@
           "An elite that fights only when challenged."
         ]
       ]
+    },
+    {
+      "id": "villages",
+      "group": "world",
+      "name": "The villages",
+      "title": "Seven homes and their weather",
+      "colour": "#7fb2d8",
+      "status": "Complete",
+      "progress": [
+        1,
+        1
+      ],
+      "intro": "Every character is born in one of seven homes. Each has its own people, its own families and weather that never leaves it. Inside the homes it is always dusk; out in the countryside, day turns to night and back every 12 minutes.",
+      "how": [
+        [
+          "Always dusk in town",
+          "Walk into any home and the light settles into evening, whatever the hour outside."
+        ],
+        [
+          "A 12-minute day outside",
+          "In the countryside between homes: about 4 minutes of daylight, 2 of dusk, 4 of night, then dawn."
+        ],
+        [
+          "Weather that belongs to a place",
+          "Each home keeps its weather all the time. You can walk out of the rain and into the sun."
+        ],
+        [
+          "The land between",
+          "The countryside has lighter weather of its own: snow flurries near the north, dry air toward the west, a sea breeze on the coasts and a light breeze elsewhere."
+        ]
+      ],
+      "clipsNote": "Weather clips for each home are coming.",
+      "table": {
+        "title": "The seven homes",
+        "cols": [
+          "Home",
+          "Weather",
+          "What it is"
+        ]
+      },
+      "techniques": [
+        [
+          "Northern Village",
+          "Snow: soft flakes drifting down slowly",
+          "A frozen home where toughness and loyalty keep you alive. Its families prize discipline, hardy bodies and skills sharpened by generations of bitter winters. Families: Clear-Eye, Boneforge, Frostveil, Ironfist, Momentumborn, Wolfborn, Floeborn, Ascendantborn."
+        ],
+        [
+          "Navy",
+          "Sea breeze: calm and clear",
+          "A military city built on order, sea power and the law. Its families train to control a fight, protect their crews and finish hard missions. Families: Stormblade, Echostrike, Swordsaint, Earthbreaker, Chainbound, Shieldborn, Gatorborn."
+        ],
+        [
+          "Eastern Village",
+          "Rain, always: thin pale streaks and wet ground (the sealed tunnel stays dry)",
+          "A home beneath the ocean, shaped by water, ancient seals and the old ways of the sea. The Abyssborn and Currentweaver both trace their gifts to a blessing from the Deep Sea Terror. Families: Waterbody, Sealheart, Serpentborn, Toadpact, Abyssborn, Currentweaver, Krakenborn."
+        ],
+        [
+          "Nomadic Tribe",
+          "Windy: brown leaves gusting across the camps",
+          "Wanderers who live by moving and giving back to the land. They learn from animals, roots, spores and the balance of nature. The beast families began here. Families: Hivekeeper, Boarborn, Skyborn, Ursaborn, Rootblood, Venomveil, Sporeveil, Dactylborn, Dragonkinborn."
+        ],
+        [
+          "Southern Village",
+          "Windy: green leaves blowing through the streets",
+          "A rich, ambitious city where fame and strong techniques make a family's name. Fire is honoured most, alongside the mind and healing. Families: Flamegaze, Firestaff, Smokeborn, Mindlink, Bloomheal, Felineborn, Forceborn, Angerborn, Chocolateborn."
+        ],
+        [
+          "World Government",
+          "Low mist: fog lying close to the ground",
+          "A home of intelligence, secrets and strange research, living on the uneasy line between public order and hidden experiments. Families: Shadowbind, Dreamweave, Bloodweave, Bloodpact, Inkborn, Houndborn."
+        ],
+        [
+          "Western Village",
+          "Sunny: faint golden dust in the air",
+          "A desert home that survives on clever defences and hard building. Its people turn harsh land to their advantage with constructs, traps and explosives. Families: Giantbody, Stringhand, Sandguard, Ironforge, Blastwright, Glassveil, Stingborn."
+        ]
+      ],
+      "clips": []
     },
     {
       "id": "regions",
