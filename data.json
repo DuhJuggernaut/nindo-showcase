@@ -4392,21 +4392,21 @@
       "clips": [
         {
           "id": "pepper_rank6-cataclysm",
-          "file": "clips/pepper_rank6-cataclysm-v1.mp4",
+          "file": "clips/pepper_rank6-cataclysm-v2.mp4",
           "title": "Rank 6: Peppermint Cataclysm",
-          "text": "Candy canes and arrows gather over the caster for 3 seconds, then rain across a cone 24 tiles long in three waves, hitting every dummy inside it. A giant cane crashes down at the far end, knocking everyone within 4 tiles off their feet. The screen flashes red as the ultimate lands.",
+          "text": "Candy canes and arrows gather over the caster for 3 seconds, then rain down in three waves, filling a cone 24 tiles long and hitting every dummy inside it. A giant cane crashes down at the far end, knocking everyone within 4 tiles off their feet. The screen flashes red as the ultimate lands.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank6-fortress",
-          "file": "clips/pepper_rank6-fortress-v1.mp4",
+          "file": "clips/pepper_rank6-fortress-v2.mp4",
           "title": "Rank 6: Peppermint Fortress",
           "text": "A ring of giant candy canes slams down 10 tiles round the caster and stands for 12 seconds. The dummies on the ring are hit as it lands. Inside, everyone takes a quarter less damage; enemies who try to cross are hit and slid back 2 tiles.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank6-8-directions",
-          "file": "clips/pepper_rank6-8-directions-v1.mp4",
+          "file": "clips/pepper_rank6-8-directions-v2.mp4",
           "title": "Rank 6: Peppermint Cataclysm in all 8 directions",
           "text": "Peppermint Cataclysm cast facing each of the 8 directions in turn.",
           "date": "2026-12-05"
