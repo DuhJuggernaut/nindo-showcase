@@ -4180,7 +4180,7 @@
         ],
         [
           "White or Dark",
-          "Choose your chocolate when you make your character. Dark burns harder when boiling; White's bars and bites heal more."
+          "Choose your chocolate when you make your character. Dark burns harder when boiling; White's bars and bites heal more. Your skin tone matches your chocolate: White picks from the six lighter tones, Dark from the six deeper. Using your one free switch of chocolate moves your skin to the nearest tone on the other side."
         ],
         [
           "Chocolate Body",
@@ -4376,6 +4376,20 @@
           "title": "Rank 6: The Chocolate Flood (Dark)",
           "text": "The same flood in dark chocolate.",
           "date": "2026-12-04"
+        },
+        {
+          "id": "choc_skin_white",
+          "file": "clips/choc_skin-white.png",
+          "title": "Skin tones with White chocolate",
+          "text": "After picking White chocolate, the skin list offers the six lighter tones. The deeper ones are greyed out.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "choc_skin_dark",
+          "file": "clips/choc_skin-dark.png",
+          "title": "Skin tones with Dark chocolate",
+          "text": "After picking Dark chocolate, the skin list offers the six deeper tones. The lighter ones are greyed out.",
+          "date": "2026-12-05"
         }
       ],
       "techniques": [
