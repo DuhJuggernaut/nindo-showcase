@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn step 1 is in: pick the family in the Southern Village, stretchy 2-tile jabs and hop-kicks stick gummy on enemies, slowing them more with each blob until they're stuck in place, and Gummyborn Arts will shake off gummy blobs that heal you."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummyborn's design is settled: twelve Arts, one glossy raspberry gummy look, healing gummy blobs and two ultimates, Gummy Catastrophe and Elastic Overdrive. Building starts next."
     },
     {
@@ -4760,7 +4765,7 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Being built",
+      "status": "Step 1 is in: stickiness, healing blobs, the jab and the hop-kick",
       "progress": [
         0,
         6
@@ -4850,7 +4855,15 @@
           "The second ultimate. Rocket 20 tiles, bouncing off walls, carrying every enemy you hit stuck to you, then slam down and fling them all away."
         ]
       ],
-      "clips": []
+      "clips": [
+        {
+          "id": "gummy_f1",
+          "file": "clips/gummy_jab-v1.png",
+          "title": "The stretchy jab",
+          "text": "A Gummyborn's punch stretches out as a glossy raspberry gummy strand, reaching 2 tiles, about twice as far as a normal punch. Every jab sticks a blob of gummy on the enemy it hits.",
+          "date": "2026-12-05"
+        }
+      ]
     },
     {
       "id": "fire",
