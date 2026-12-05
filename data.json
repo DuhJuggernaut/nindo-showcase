@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "peppermintborn",
+      "text": "Peppermintborn's candy weapon is in: a striped Spear, Bow and Staff you can switch between, each hitting with its own stat, with punches and kicks that become thrusts, arrows and bolts."
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "peppermintborn",
       "text": "Building Peppermintborn has started: first the family itself in the Southern Village, the candy weapon in its three forms, switching between them, and punches and kicks that become thrusts, arrows and bolts."
     },
     {
@@ -4258,7 +4263,7 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Building step 1: the candy weapon and its three forms",
+      "status": "Step 1 is in: the candy weapon and its three forms",
       "progress": [
         0,
         6
@@ -4344,7 +4349,15 @@
           "Ultimate. Giant candy canes slam down in a ring 10 tiles round you: allies inside take less damage, and enemies who try to cross are knocked back."
         ]
       ],
-      "clips": []
+      "clips": [
+        {
+          "id": "pepper_weapon-strikes",
+          "file": "clips/pepper_weapon-strikes-v1.mp4",
+          "title": "The candy weapon: Spear, Bow and Staff",
+          "text": "Each form's punch and kick on practice dummies. The Spear thrusts 2 tiles and sweeps enemies back; the Bow shoots an arrow 10 tiles and kicks while hopping back; the Staff fires a peppermint bolt that splashes and swirls enemies away. Each form hits with its own stat: Power, Dexterity or Art Power.",
+          "date": "2026-12-04"
+        }
+      ]
     },
     {
       "id": "fire",
