@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "peppermintborn",
+      "text": "Building Peppermintborn Rank 1: Peppermint Pierce and Candy Sweep, each with a Spear, Bow and Staff version."
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "peppermintborn",
       "text": "Peppermintborn's candy weapon is in: a striped Spear, Bow and Staff you can switch between, each hitting with its own stat, with punches and kicks that become thrusts, arrows and bolts."
     },
     {
@@ -4263,7 +4268,7 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Step 1 is in: the candy weapon and its three forms",
+      "status": "Building step 2: Rank 1",
       "progress": [
         0,
         6
