@@ -4785,9 +4785,9 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Rank 1 built; gummy colour pick ready",
+      "status": "Rank 2 built; gummy colour pick ready",
       "progress": [
-        1,
+        2,
         6
       ],
       "intro": "The Southern Village's third candy family, after Chocolateborn and Peppermintborn. A Gummyborn has no weapon: its own stretchy, sticky gummy body is the weapon. It swings across the field on gummy strands, bounces off walls, sticks enemies to itself, then drags, flings and piles them up wherever it wants. Very fast and very hard to shake off, but never impossible to escape.",
@@ -4806,7 +4806,7 @@
         ],
         [
           "Sticky body",
-          "Any enemy that punches or strikes a Gummyborn up close gets a blob of gummy stuck on it, at most once every 2 seconds."
+          "Any enemy that punches or strikes a Gummyborn from up close (within 2 tiles) gets a blob of gummy stuck on it, at most once every 2 seconds. When it happens, the Gummyborn's whole body flashes see-through gummy in their colour for half a second, so everyone can see the blow stuck."
         ],
         [
           "Healing gummy",
@@ -4884,6 +4884,27 @@
         ]
       ],
       "clips": [
+        {
+          "id": "gummy_r2_grapple",
+          "file": "clips/gummy_grapple_8dir-v1.png",
+          "title": "Gummy Grapple in all 8 directions",
+          "text": "The arm turns to gummy and a strand shoots out, catches a practice dummy 6 tiles away, and the Gummyborn zips over to land in a crouch right beside it, bumping it 1 tile.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r2_hammer",
+          "file": "clips/gummy_hammer_8dir-v1.png",
+          "title": "Gummy Hammer in all 8 directions",
+          "text": "The arm swells from the shoulder into a huge gummy fist that arcs over and slams the ground 2 tiles ahead, knocking practice dummies back, then shrinks back into a normal arm.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_sticky_flash",
+          "file": "clips/gummy_sticky_body_flash-v1.png",
+          "title": "Sticky body: the gummy flash",
+          "text": "An enemy punched the Gummyborn up close: gummy stuck to it, and the Gummyborn's body flashed see-through raspberry gummy for half a second. The face stays clear. Seen in an online game.",
+          "date": "2026-12-05"
+        },
         {
           "id": "gummy_f1",
           "file": "clips/gummy_jab-v2.png",
