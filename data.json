@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-04",
+      "feature": "peppermintborn",
+      "text": "A new family is being designed: Peppermintborn, Chocolateborn's candy cousin from the Southern Village. One candy weapon moulds into a Spear, a Bow or a Staff, and each form hits with a different stat."
+    },
+    {
+      "date": "2026-12-04",
       "feature": "chocolateborn",
       "text": "Chocolateborn is complete with its Rank 6 ultimates: Chocolate Domination pours a torrent of chocolate 20 tiles forward and turns everyone it hits into an edible chocolate statue, and The Chocolate Flood rolls a wave of chocolate 20 tiles round you that stays for 20 seconds. Both show where they'll land for 1 second first, so there's time to run."
     },
@@ -4236,6 +4241,157 @@
           "Ultimate. After a 1-second warning, chocolate bursts out and rolls 20 tiles round you, striking and slowing everyone it reaches, and stays for 20 seconds. Switch it to boiling or hard and the whole field is yours."
         ]
       ]
+    },
+    {
+      "id": "peppermintborn",
+      "group": "families",
+      "name": "Peppermintborn",
+      "title": "The Candy Arsenal",
+      "colour": "#d7263d",
+      "status": "Being designed",
+      "progress": [
+        0,
+        6
+      ],
+      "intro": "Chocolateborn's candy cousin from the Southern Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
+      "how": [
+        [
+          "Three forms, three stats",
+          "The Spear hits with Power, the Bow with Dexterity and the Staff with Art Power. Every Art, punch and kick uses the stat of the form you're holding."
+        ],
+        [
+          "Switch any time",
+          "A key reshapes the weapon in a blink of red-and-white candy, without breaking your combo. The Spear comes first; the Bow and Staff join at rank 2."
+        ],
+        [
+          "Every Art has three versions",
+          "The same Art thrusts with the Spear, shoots with the Bow and casts with the Staff, so switching changes what every button does."
+        ],
+        [
+          "Candy building",
+          "Peppermint hardens into walls that stop people and arrows, and stretches into ropes that hold enemies in place."
+        ]
+      ],
+      "techniques": [
+        [
+          "Peppermint Pierce",
+          "1",
+          "Spear: lunge 2 tiles and thrust through a 3-tile line. Bow: an arrow through 12 tiles. Staff: a mint bolt that bursts where it hits."
+        ],
+        [
+          "Candy Sweep",
+          "1",
+          "Spear: a half-circle swing that knocks enemies back. Bow: three arrows in a fan. Staff: a ring that pushes everyone away."
+        ],
+        [
+          "Peppermint Flurry",
+          "2",
+          "Spear: three thrusts and a spin. Bow: five arrows in a second. Staff: three orbs that circle you and fly at enemies."
+        ],
+        [
+          "Mold Shift",
+          "2",
+          "Switch form and strike at once: dash in with the Spear, backflip and shoot with the Bow, or burst out a slowing chill with the Staff."
+        ],
+        [
+          "Candy Barrier",
+          "3",
+          "Raise a hard peppermint wall 4 tiles wide that stops people and arrows for 8 seconds."
+        ],
+        [
+          "Peppermint Snare",
+          "3",
+          "Throw stretchy candy rope up to 8 tiles; everyone it catches can't move for a moment."
+        ],
+        [
+          "Peppermint Shockwave",
+          "4",
+          "Spear: a shockwave 8 tiles along the ground. Bow: an arrow that splits into seven. Staff: a comet that bursts 3 tiles round."
+        ],
+        [
+          "Arsenal Cascade",
+          "4",
+          "Thrust, shoot and blast in one move, each part hitting with its own form's stat."
+        ],
+        [
+          "Grand Peppermint",
+          "5",
+          "Spear: a giant spear 12 tiles long. Bow: a charged arrow through 20 tiles. Staff: a held peppermint beam."
+        ],
+        [
+          "Confectioner's Trinity",
+          "5",
+          "For 12 seconds your other two forms float beside you and strike whenever you do."
+        ],
+        [
+          "Peppermint Cataclysm",
+          "6",
+          "Ultimate. Plant your feet and build up for 3 seconds as giant candy canes and hundreds of arrows gather overhead, then launch them all in a huge cone, ending with a giant cane crashing down."
+        ],
+        [
+          "Peppermint Fortress",
+          "6",
+          "Ultimate. Giant candy canes slam down in a ring 10 tiles round you: allies inside take less damage, and enemies who try to cross are knocked back."
+        ]
+      ],
+      "choices": [
+        {
+          "title": "Switching forms",
+          "pick": "Any time, with a key, half a second between switches.",
+          "other": "Choose one form for your build and keep it."
+        },
+        {
+          "title": "A reward for switching",
+          "pick": "None: the family's strength is having the right weapon.",
+          "other": "A small one: the first hit after switching slows the target."
+        },
+        {
+          "title": "Cold peppermint",
+          "pick": "No element: peppermint is candy, not ice.",
+          "other": "A light minty chill that slows on Staff hits."
+        },
+        {
+          "title": "When the Bow and Staff arrive",
+          "pick": "Spear only at rank 1; Bow and Staff at rank 2.",
+          "other": "All three from rank 1."
+        },
+        {
+          "title": "Punches and kicks",
+          "pick": "They become the weapon's own strikes: thrusts, arrows or bolts.",
+          "other": "Keep the normal punches and kicks."
+        },
+        {
+          "title": "Arts and forms",
+          "pick": "Each Art has a Spear, Bow and Staff version.",
+          "other": "Separate Arts for each form."
+        },
+        {
+          "title": "Rank 3 utility",
+          "pick": "Candy Barrier and Peppermint Snare.",
+          "other": "Swap one for a Candy Vault: pole-vault 4 tiles over people and fences."
+        },
+        {
+          "title": "The second ultimate",
+          "pick": "Peppermint Fortress, a team ultimate.",
+          "other": "Sugar Rush (12 seconds of faster attacks), or only one ultimate."
+        },
+        {
+          "title": "Cataclysm's build-up",
+          "pick": "3 seconds; only stuns and knockdowns stop it.",
+          "other": "2 seconds or 4 seconds."
+        },
+        {
+          "title": "Cataclysm's cone",
+          "pick": "24 tiles long and narrow, so it feels different from Chocolate Domination.",
+          "other": "Another size."
+        },
+        {
+          "title": "Smithed weapons",
+          "pick": "The candy weapon is out in fights; a key puts it away to use smithed gear.",
+          "other": "The candy weapon is the only weapon."
+        }
+      ],
+      "clips": []
     },
     {
       "id": "fire",
