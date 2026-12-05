@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn strands look like real stretched gummy now: thick and glossy, sagging as they fly, snapping tight with a sticky splat. And Gummy Grapple stretches your whole body long as you zip, then squashes you flat as you land."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummy Expansion and Sticky Body look much gummier: Expansion is a thick, glossy gummy blob that clenches with each squeeze and holds everyone caught in their own pocket of gummy, and the Gummyborn's body turns glossy see-through gummy, arms and all, with drops sliding off as it melts back."
     },
     {
@@ -4909,10 +4914,24 @@
           "date": "2026-12-05"
         },
         {
+          "id": "gummy_grapple_zip",
+          "file": "clips/gummy_grapple-v2.mp4",
+          "title": "Gummy Grapple: stretch and squash",
+          "text": "A thick gummy strand flies out sagging, twangs tight as it sticks to the practice dummy with a splat, then the Gummyborn's whole body stretches long as it zips across and squashes flat when it lands, wobbling back into shape.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_grasp_strand",
+          "file": "clips/gummy_sticky_grasp-v2.mp4",
+          "title": "Sticky Grasp: the gummy strand",
+          "text": "A thick, glossy gummy strand, fat at both ends and thin where it stretches, flies out with drops falling off it, sticks to the first practice dummy with a splat and reels it in.",
+          "date": "2026-12-05"
+        },
+        {
           "id": "gummy_r2_grapple",
-          "file": "clips/gummy_grapple_8dir-v1.png",
+          "file": "clips/gummy_grapple_8dir-v2.png",
           "title": "Gummy Grapple in all 8 directions",
-          "text": "The arm turns to gummy and a strand shoots out, catches a practice dummy 6 tiles away, and the Gummyborn zips over to land in a crouch right beside it, bumping it 1 tile.",
+          "text": "In every direction: the arm turns to gummy and a thick, glossy strand shoots out sagging, snaps tight with a sticky splat on the practice dummy 6 tiles away, and the Gummyborn zips over, stretching long as it flies and squashing flat as it lands beside it, bumping it 1 tile.",
           "date": "2026-12-05"
         },
         {
