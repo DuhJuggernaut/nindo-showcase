@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn change: Sticky Body is now a Rank 2 Art, and the giant gummy fist slam moves into Gummy Giant."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "The gummy colour pick is ready: seven colours, one free change, and everyone sees yours."
     },
     {
@@ -4829,9 +4834,9 @@
           "A strand flies up to 10 tiles. Catch a wall, tree or rock and you zip to it, over fences and water. Catch an enemy and you zip to them. Catch nothing and you still hop 3 tiles. From Rank 4 you can swing three times in a row."
         ],
         [
-          "Gummy Hammer",
+          "Sticky Body",
           "2",
-          "An arm swells into a giant fist and slams the ground 2 tiles ahead, knocking everyone within 3 tiles back 2 tiles, and those in the middle 3 tiles."
+          "Your whole body turns extra sticky for 4 seconds while you keep moving. Enemies that touch you or hit you up close get gummy stuck on them, and anyone within 2 tiles is slowed as they try to get away."
         ],
         [
           "Gummy Expansion",
@@ -4856,7 +4861,7 @@
         [
           "Gummy Giant",
           "5",
-          "Swell into a huge gummy brute for 10 seconds: tougher, a little slower, with sweeping strikes and Arts that reach and push further. Anyone touching you gets stuck."
+          "Swell into a huge gummy brute for 10 seconds: tougher, a little slower, with sweeping strikes and Arts that reach and push further. Anyone touching you gets stuck. As the Giant you can also slam a huge gummy fist into the ground 2 tiles ahead, knocking back everyone within 3 tiles."
         ],
         [
           "Mass Adhesion",
