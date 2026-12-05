@@ -4377,21 +4377,21 @@
       "clips": [
         {
           "id": "pepper_rank4-peppermint-shockwave",
-          "file": "clips/pepper_rank4-peppermint-shockwave-v1.mp4",
+          "file": "clips/pepper_rank4-peppermint-shockwave-v2.mp4",
           "title": "Rank 4: Peppermint Shockwave in all three forms",
-          "text": "Spear: the cane slams down and a shockwave runs 8 tiles ahead, 2 tiles wide, hitting everyone in it once. Bow: an arrow flies 10 tiles or to the first enemy, then splits into 7 arrows that fan out 4 tiles further. Staff: a peppermint comet is lobbed up to 10 tiles and bursts 3 tiles round where it lands. Each hits with its form's stat.",
+          "text": "Spear: the cane slams down and a wave of candy chunks bursts out of the ground 8 tiles ahead, 2 tiles wide, hitting everyone in it once. Bow: an arrow flies 10 tiles or to the first enemy, then splits into 7 arrows that fan out 4 tiles further. Staff: a peppermint comet is lobbed up to 10 tiles and bursts 3 tiles round where it lands. Each hits with its form's stat.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank4-arsenal-cascade",
-          "file": "clips/pepper_rank4-arsenal-cascade-v1.mp4",
+          "file": "clips/pepper_rank4-arsenal-cascade-v2.mp4",
           "title": "Rank 4: Arsenal Cascade",
-          "text": "A Spear thrust, a Bow arrow and a Staff blast in one move. Each part hits with its own form's stat (Power, then Dexterity, then Art Power), so players who build more than one stat get the most from it. You end in the form you started in.",
+          "text": "A Spear thrust, a Bow arrow and a Staff blast in one move. The weapon reshapes in your hands for each part: spear, then bow, then staff, ending in a big swirling candy blast. Each part hits with its own form's stat (Power, then Dexterity, then Art Power), so players who build more than one stat get the most from it. You end in the form you started in.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank4-8-directions",
-          "file": "clips/pepper_rank4-8-directions-v1.mp4",
+          "file": "clips/pepper_rank4-8-directions-v2.mp4",
           "title": "Spear Shockwave and Arsenal Cascade in all 8 directions",
           "text": "The Spear's Peppermint Shockwave and the Arsenal Cascade, facing each of the 8 directions in turn.",
           "date": "2026-12-05"
