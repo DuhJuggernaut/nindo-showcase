@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn's design is settled: twelve Arts, one glossy raspberry gummy look, healing gummy blobs and two ultimates, Gummy Catastrophe and Elastic Overdrive. Building starts next."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "New family being designed: Gummyborn, the Southern Village's stretchy, sticky gummy brawlers who swing on strands and fling enemies around. Twelve choices are still being decided."
     },
     {
@@ -4755,7 +4760,7 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Being designed",
+      "status": "Being built",
       "progress": [
         0,
         6
@@ -4844,68 +4849,6 @@
           "6",
           "The second ultimate. Rocket 20 tiles, bouncing off walls, carrying every enemy you hit stuck to you, then slam down and fling them all away."
         ]
-      ],
-      "choices": [
-        {
-          "title": "How many Arts",
-          "pick": "Twelve, two a rank like every family, with all fifteen of the original moves folded in.",
-          "other": "Three a rank, fifteen plus the ultimate."
-        },
-        {
-          "title": "Name",
-          "pick": "Gummyborn, one word like the other families.",
-          "other": "Gummy Born, two words."
-        },
-        {
-          "title": "Colour",
-          "pick": "One glossy see-through raspberry gummy for everyone.",
-          "other": "Pick a flavour when making the character: raspberry, orange, lemon or lime."
-        },
-        {
-          "title": "Element",
-          "pick": "None: gummy is candy.",
-          "other": "Count it as Water."
-        },
-        {
-          "title": "Healing gummy blobs",
-          "pick": "Yes, a little health each, at most one every 4 seconds.",
-          "other": "No healing at all."
-        },
-        {
-          "title": "Punches and kicks",
-          "pick": "A stretchy jab and a hop-kick that both add stickiness.",
-          "other": "Normal punches and kicks."
-        },
-        {
-          "title": "Five blobs",
-          "pick": "Stuck in place for 1 second, at most once every 6 seconds.",
-          "other": "Only a strong slow."
-        },
-        {
-          "title": "Bosses",
-          "pick": "Never pulled, held or thrown, only slowed, like every family.",
-          "other": "Let Gummy Grapple pull you to a boss."
-        },
-        {
-          "title": "Sticky patch and allies",
-          "pick": "Allies walk through it freely too.",
-          "other": "Only you do."
-        },
-        {
-          "title": "Second ultimate",
-          "pick": "Elastic Overdrive.",
-          "other": "Only one ultimate."
-        },
-        {
-          "title": "Swinging",
-          "pick": "Part of Gummy Grapple: three swings in a row from Rank 4.",
-          "other": "Its own Art instead of Gummy Grounding."
-        },
-        {
-          "title": "Family title",
-          "pick": "The Gummy Grapplers.",
-          "other": "The Stretch Brawlers, or no title."
-        }
       ],
       "clips": []
     },
