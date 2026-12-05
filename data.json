@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "peppermintborn",
+      "text": "Building Peppermintborn has started: first the family itself in the Southern Village, the candy weapon in its three forms, switching between them, and punches and kicks that become thrusts, arrows and bolts."
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "peppermintborn",
       "text": "Peppermintborn's design is settled: switch between Spear, Bow and Staff any time, every Art has a version for each form, and its two ultimates are Peppermint Cataclysm and Peppermint Fortress."
     },
     {
@@ -4253,7 +4258,7 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Being built",
+      "status": "Building step 1: the candy weapon and its three forms",
       "progress": [
         0,
         6
