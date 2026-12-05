@@ -4044,9 +4044,9 @@
       "name": "Candy Family Outfits",
       "title": "Dressed for a Candy World",
       "colour": "#d7263d",
-      "status": "Picked: the Candy-Cane Duelist and the Wrapped Bar",
+      "status": "The Candy-Cane Duelist is done; the Wrapped Bar is next",
       "progress": [
-        2,
+        3,
         4
       ],
       "intro": "Family outfits for Peppermintborn and Chocolateborn, the Southern Village's two candy families. They take their mood from a bright, storybook candy world: sweets you could almost eat, striped and glossy and wrapped. The Southern Village is warm, so nothing here is a heavy coat. Peppermintborn wears the Candy-Cane Duelist and Chocolateborn wears the Wrapped Bar. The other four designs are kept for later as outfits to buy in the store.",
@@ -4061,7 +4061,11 @@
         ],
         [
           "Steps",
-          "1: pick the designs (done). 2: one test drawing of each (done). 3: the Peppermintborn outfit in every move. 4: the Chocolateborn outfit in every move."
+          "1: pick the designs (done). 2: one test drawing of each (done). 3: the Peppermintborn outfit in every move (done). 4: the Chocolateborn outfit in every move."
+        ],
+        [
+          "Skin and weapons",
+          "All of his bare skin, arms and hands included, takes the skin colour picked for him, from very fair to very deep. While he walks and runs, his candy weapon stays in his hand. That now holds in every family outfit."
         ]
       ],
       "table": {
@@ -4110,6 +4114,41 @@
           "file": "clips/candy_outfits-samples.png",
           "title": "The six test drawings",
           "text": "Top row, Peppermintborn: the Candy-Cane Duelist (picked), the Peppermint Confectioner and the Hard-Candy Guard. Bottom row, Chocolateborn: the Wrapped Bar (picked), the Chocolatier and the Molten Brawler. The four not picked are kept for the store.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "candy_o2",
+          "file": "clips/candy_duelist-walk-and-run.mp4",
+          "title": "The Candy-Cane Duelist: walking and running",
+          "text": "Walking and running each of the 8 ways in the Candy-Cane Duelist, the candy cane in his hand. The peppermint swirl crest shows on his back.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "candy_o3",
+          "file": "clips/candy_duelist-deep-skin.mp4",
+          "title": "The Duelist on very deep skin",
+          "text": "The same walk and run with the deepest skin colour. His arms, hands and chest match his face.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "candy_o4",
+          "file": "clips/candy_duelist-deep-skin.png",
+          "title": "Very deep skin, all 8 directions",
+          "text": "One frame of the walk facing each of the 8 ways.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "candy_o5",
+          "file": "clips/candy_duelist-arts.mp4",
+          "title": "Arts in the Duelist",
+          "text": "Peppermint Pierce and Candy Sweep with the Spear, then Peppermint Pierce with the Bow, on practice dummies. He wears the Duelist in every Art pose.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "candy_o6",
+          "file": "clips/candy_duelist-arts-8-directions.mp4",
+          "title": "Arts in the Duelist, all 8 directions",
+          "text": "The same three Arts facing each of the 8 ways. Every strike starts at his hands.",
           "date": "2026-12-05"
         }
       ]
