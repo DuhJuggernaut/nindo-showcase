@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn players will pick their own gummy colour: cherry red, orange, lemon yellow, lime green, blueberry blue, raspberry pink or grape purple. Rank 1 is being built now."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummyborn step 1 is in: pick the family in the Southern Village, stretchy 2-tile jabs and hop-kicks stick gummy on enemies, slowing them more with each blob until they're stuck in place, and Gummyborn Arts will shake off gummy blobs that heal you."
     },
     {
@@ -4765,7 +4770,7 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Step 1 is in: stickiness, healing blobs, the jab and the hop-kick",
+      "status": "Building Rank 1: Elastic Fist and Sticky Grasp",
       "progress": [
         0,
         6
@@ -4787,6 +4792,10 @@
         [
           "Healing gummy",
           "Landing Arts can shake off a small gummy blob. Walking back over it heals a little, unless an enemy bursts it first."
+        ],
+        [
+          "Pick your gummy colour",
+          "When you make a Gummyborn you pick its gummy colour: cherry red, orange, lemon yellow, lime green, blueberry blue, raspberry pink or grape purple, with one free change later. It's only the look: your strands, fists, blobs and ultimate all take your colour, and everyone sees it. Gummy you stick on an enemy shows whose it is."
         ],
         [
           "Power and Dexterity",
