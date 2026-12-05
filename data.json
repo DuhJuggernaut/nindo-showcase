@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "peppermintborn",
+      "text": "Peppermintborn and Chocolateborn have painted Art icons: red, white and mint candy for Peppermintborn, glossy dark chocolate for Chocolateborn."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "peppermintborn",
       "text": "Peppermintborn is complete. Rank 6 adds two ultimates: Peppermint Cataclysm, a storm of candy canes and arrows that ends in a giant cane crashing down, and Peppermint Fortress, a ring of giant canes that shields everyone inside and throws back enemies who try to cross. The two share one cooldown."
     },
     {
@@ -4059,6 +4064,20 @@
       ],
       "clips": [
         {
+          "id": "choc_i1",
+          "file": "clips/choc_icons-all.png",
+          "title": "The painted Art icons",
+          "text": "All twelve Arts have painted icons now, in glossy dark chocolate: the whip, the splash, the wave, the giant fist, the bar, the tsunami, the spikes, the Titan, the melting body and both ultimates. Chocolate Tempering has two: a boiling pot while the chocolate is Boiling, and a cracked block when it is Hardened.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "choc_i2",
+          "file": "clips/choc_icons-hotbar.png",
+          "title": "The icons on the hotbar",
+          "text": "The icons on the hotbar in the game, with the two ultimates on Shift+9 and Shift+0.",
+          "date": "2026-12-05"
+        },
+        {
           "id": "choc_look",
           "file": "clips/choc_look-v2.png",
           "title": "White and Dark chocolate",
@@ -4390,6 +4409,20 @@
         ]
       ],
       "clips": [
+        {
+          "id": "pepper_i1",
+          "file": "clips/pepper_icons-all.png",
+          "title": "The painted Art icons",
+          "text": "All twelve Arts have painted icons now, in red, white and mint candy: the spear thrusts and sweeps, the spear reshaping into a bow, the candy wall and rope, the giant spear, the three floating forms, and both ultimates, the candy storm and the ring of giant canes.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_i2",
+          "file": "clips/pepper_icons-hotbar.png",
+          "title": "The icons on the hotbar",
+          "text": "The twelve icons on the hotbar in the game, with the two ultimates on Shift+9 and Shift+0.",
+          "date": "2026-12-05"
+        },
         {
           "id": "pepper_rank6-cataclysm",
           "file": "clips/pepper_rank6-cataclysm-v2.mp4",
