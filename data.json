@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "candy-outfits",
+      "text": "Family outfits now wear their own family crest on the chest instead of the village emblem, only when facing you. The side-front views show no symbol."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "candy-outfits",
       "text": "Candy family outfits picked: Peppermintborn wears the Candy-Cane Duelist and Chocolateborn the Wrapped Bar. The other four designs are saved as store outfits for later."
     },
     {
@@ -4184,6 +4189,13 @@
           "file": "clips/candy_wrapped-arts-8-directions.mp4",
           "title": "Arts in the Wrapped Bar, all 8 directions",
           "text": "Cocoa Lash and Cocoa Colossus facing each of the 8 ways, as a White Chocolateborn. Every whip and fist starts at his hands.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "candy_o12",
+          "file": "clips/family_chest_crests.png",
+          "title": "Family crests on the chest",
+          "text": "Every family outfit now wears its own family crest small on the chest instead of the village emblem, seen when he faces you. From the side-front views there is no symbol at all. Top row: Chocolateborn, Peppermintborn, AngerBorn (both outfits), Ascendantborn, Boneforge, Dactylborn. Middle: Dragonkinborn, Earthbreaker, Floeborn, ForceBorn, Gatorborn (hood and jaws), Houndborn. Bottom: Ironfist, Krakenborn, Momentumborn, Serpentborn, Wolfborn.",
           "date": "2026-12-05"
         }
       ]
