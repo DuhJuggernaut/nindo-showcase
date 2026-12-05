@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "peppermintborn",
+      "text": "Peppermintborn Rank 5 is built: Grand Peppermint, the big move for each form (a giant spear, a drawn great arrow, a held beam), and Confectioner's Trinity, which sets your other two forms floating beside you to strike with you."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "peppermintborn",
       "text": "Peppermintborn Rank 4 is built: Peppermint Shockwave in every form, and the Arsenal Cascade that thrusts, shoots and blasts in one move."
     },
     {
@@ -4288,9 +4293,9 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Rank 4 built: Peppermint Shockwave and Arsenal Cascade",
+      "status": "Rank 5 built: Grand Peppermint and Confectioner's Trinity",
       "progress": [
-        4,
+        5,
         6
       ],
       "intro": "Chocolateborn's candy cousin from the Southern Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
@@ -4356,12 +4361,12 @@
         [
           "Grand Peppermint",
           "5",
-          "Spear: a giant spear 12 tiles long. Bow: a charged arrow through 20 tiles. Staff: a held peppermint beam."
+          "Spear: the cane stretches into a giant spear and thrusts through everyone in a line 12 tiles long. Bow: hold the key to draw a great arrow for up to 2 seconds, then let go to pierce everyone along 20 tiles; the longer the draw, the harder it hits. Staff: a peppermint beam 10 tiles long, held for 2 seconds, hitting four times a second."
         ],
         [
           "Confectioner's Trinity",
           "5",
-          "For 12 seconds your other two forms float beside you and strike whenever you do."
+          "For 12 seconds your other two forms float beside you as candy copies. Each time you strike or use an Art, they strike too: the spear stabs the nearest enemy within 2 tiles, the bow shoots one within 10 tiles, and the staff drops a bolt on one within 7 tiles. Each copy hits with its own stat."
         ],
         [
           "Peppermint Cataclysm",
@@ -4375,6 +4380,27 @@
         ]
       ],
       "clips": [
+        {
+          "id": "pepper_rank5-grand-peppermint",
+          "file": "clips/pepper_rank5-grand-peppermint-v1.mp4",
+          "title": "Rank 5: Grand Peppermint in all three forms",
+          "text": "Spear: the cane shoots out into a giant spear 12 tiles long and 2 tiles wide, hitting everyone in it once. Bow: the bow is drawn (a candy star grows at the arrow's tip) for up to 2 seconds, then the great arrow tears through everyone along 20 tiles. Let go early for a quicker, weaker shot. Staff: a thick peppermint beam 10 tiles long, held for 2 seconds, hitting everyone in it four times a second.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank5-confectioners-trinity",
+          "file": "clips/pepper_rank5-confectioners-trinity-v1.mp4",
+          "title": "Rank 5: Confectioner's Trinity",
+          "text": "Holding the Spear, the Bow and the Staff float beside you for 12 seconds. Each Art sets them off: the floating bow shoots the nearest enemy and the floating staff drops a peppermint bolt on one. Each copy hits with its own form's stat (Dexterity for the bow, Art Power for the staff).",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank5-8-directions",
+          "file": "clips/pepper_rank5-8-directions-v1.mp4",
+          "title": "Grand Peppermint in all 8 directions",
+          "text": "The giant spear, the great arrow and the beam, each facing the 8 directions in turn.",
+          "date": "2026-12-05"
+        },
         {
           "id": "pepper_rank4-peppermint-shockwave",
           "file": "clips/pepper_rank4-peppermint-shockwave-v2.mp4",
