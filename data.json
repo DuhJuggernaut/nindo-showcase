@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
+      "text": "Chocolateborn is complete with its Rank 6 ultimates: Chocolate Domination pours a torrent of chocolate 20 tiles forward and turns everyone it hits into an edible chocolate statue, and The Chocolate Flood rolls a wave of chocolate 20 tiles round you that stays for 20 seconds. Both show where they'll land for 1 second first, so there's time to run."
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "chocolateborn",
       "text": "Chocolateborn Rank 5 is in: the Chocolate Titan, a 10-tile chocolate giant that swings at every enemy within 10 tiles for 15 seconds, and Fluid Form, which melts you into a puddle that flows 10 tiles through enemies and under fences while aimed attacks can't touch you."
     },
     {
@@ -3964,9 +3969,9 @@
       "name": "Chocolateborn",
       "title": "The Cocoa Conquerors",
       "colour": "#b5653a",
-      "status": "Building step 6: Rank 5 is in",
+      "status": "Complete",
       "progress": [
-        5,
+        6,
         6
       ],
       "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate. A Southern Village family.",
@@ -4139,6 +4144,34 @@
           "title": "Rank 5: Fluid Form (Dark)",
           "text": "The same puddle in dark chocolate.",
           "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-domination-white",
+          "file": "clips/arts_cb_chocolate-domination-white-v1.mp4",
+          "title": "Rank 6: Chocolate Domination (White)",
+          "text": "Ultimate. A cone 20 tiles long shows on the ground for 1 second, so anyone quick can get out. Then a torrent of white chocolate bursts from your hands and a rolling wave races to the end of the cone. Everyone it reaches is turned into a chocolate statue for 2.5 seconds, and the cone stays as a pool of your chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-domination-dark",
+          "file": "clips/arts_cb_chocolate-domination-dark-v1.mp4",
+          "title": "Rank 6: Chocolate Domination (Dark)",
+          "text": "The same torrent in dark chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_the-chocolate-flood-white",
+          "file": "clips/arts_cb_the-chocolate-flood-white-v1.mp4",
+          "title": "Rank 6: The Chocolate Flood (White)",
+          "text": "Ultimate. A circle 20 tiles round you cracks open with chocolate bubbling through for 1 second. Then a wave rolls out to its edge, striking, slowing and coating everyone it reaches, and the whole circle stays your chocolate for 20 seconds.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_the-chocolate-flood-dark",
+          "file": "clips/arts_cb_the-chocolate-flood-dark-v1.mp4",
+          "title": "Rank 6: The Chocolate Flood (Dark)",
+          "text": "The same flood in dark chocolate.",
+          "date": "2026-12-04"
         }
       ],
       "techniques": [
@@ -4195,12 +4228,12 @@
         [
           "Chocolate Domination",
           "6",
-          "Ultimate. A torrent of chocolate pours out in a wide cone 8 tiles long, turning everyone it hits into a chocolate statue. Statues can be eaten for even bigger damage and healing."
+          "Ultimate. After a 1-second warning, a torrent of chocolate pours from your hands in a wide cone 20 tiles long, turning everyone it hits into a chocolate statue for 2.5 seconds. Statues can be eaten for even bigger damage and healing; four bites break them free. The biggest monsters are slowed instead."
         ],
         [
           "The Chocolate Flood",
           "6",
-          "Ultimate. Chocolate bursts out of the ground 14 tiles round you and stays for 20 seconds. Switch it to boiling or hard and the whole field is yours."
+          "Ultimate. After a 1-second warning, chocolate bursts out and rolls 20 tiles round you, striking and slowing everyone it reaches, and stays for 20 seconds. Switch it to boiling or hard and the whole field is yours."
         ]
       ]
     },
