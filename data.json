@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-05",
+      "feature": "candy-outfits",
+      "text": "Being designed: family outfits for Peppermintborn and Chocolateborn, inspired by a storybook candy world. Three designs each, including a Chocolateborn dressed in a chocolate-bar wrapper."
+    },
+    {
+      "date": "2026-12-05",
       "feature": "peppermintborn",
       "text": "Peppermintborn and Chocolateborn have painted Art icons: red, white and mint candy for Peppermintborn, glossy dark chocolate for Chocolateborn."
     },
@@ -4027,6 +4032,91 @@
           "date": "2026-12-03"
         }
       ]
+    },
+    {
+      "id": "candy-outfits",
+      "group": "families",
+      "name": "Candy Family Outfits",
+      "title": "Dressed for a Candy World",
+      "colour": "#d7263d",
+      "status": "Being designed",
+      "progress": [
+        0,
+        4
+      ],
+      "intro": "Family outfits for Peppermintborn and Chocolateborn, the Southern Village's two candy families. They take their mood from a bright, storybook candy world: sweets you could almost eat, striped and glossy and wrapped. The Southern Village is warm, so nothing here is a heavy coat. Pick one design for each family below.",
+      "how": [
+        [
+          "One outfit per family",
+          "Each family gets one outfit in every Peppermintborn's or Chocolateborn's bag, like every other family outfit. It's worn in every move and every Art, in all 8 directions, with a family crest on the back."
+        ],
+        [
+          "White or Dark chocolate",
+          "A Chocolateborn picks White or Dark chocolate. The outfit's chocolate parts follow that pick: cream for White, deep brown for Dark."
+        ],
+        [
+          "Steps",
+          "1: pick the designs. 2: one test drawing of each, seen in the game. 3: the Peppermintborn outfit in every move. 4: the Chocolateborn outfit in every move."
+        ]
+      ],
+      "table": {
+        "title": "Designs",
+        "cols": [
+          "Design",
+          "Family",
+          "What it looks like"
+        ]
+      },
+      "techniques": [
+        [
+          "P1 · Candy-Cane Duelist",
+          "Peppermintborn",
+          "A short-sleeved white wrap tunic with bold red stripes curling round it like a candy cane, a mint-green sash, red-and-white striped arm wraps, white trousers with red cuffs and red boots. Back crest: a peppermint swirl."
+        ],
+        [
+          "P2 · Peppermint Confectioner",
+          "Peppermintborn",
+          "A red sleeveless vest over a white shirt, a mint tabard tied at the waist with a round swirl-candy buckle, red-and-white striped stockings and short white boots."
+        ],
+        [
+          "P3 · Hard-Candy Guard",
+          "Peppermintborn",
+          "Light armour made of glossy hard candy: a white shoulder guard with a red swirl, red-striped bracers and shin guards, over a mint undershirt and white trousers."
+        ],
+        [
+          "C1 · Wrapped Bar",
+          "Chocolateborn",
+          "Dressed like a chocolate bar still in its wrapper: a shiny silver-foil top that wraps the chest and twists into a wrapper end at one shoulder, a deep red paper band round the middle with a thin gold stripe, chocolate trousers and foil-silver boots. Our own wrapper: no real sweet's name or label."
+        ],
+        [
+          "C2 · Chocolatier",
+          "Chocolateborn",
+          "A short-sleeved cream chef's jacket with chocolate piping and chocolate dripping down from the collar, a tied chocolate apron, chocolate trousers and dark boots."
+        ],
+        [
+          "C3 · Molten Brawler",
+          "Chocolateborn",
+          "A sleeveless top that looks like a glossy chocolate coating, dripping at the hem, cream hand wraps, a caramel sash and chocolate trousers."
+        ]
+      ],
+      "choices": [
+        {
+          "title": "Peppermintborn's outfit",
+          "pick": "P1, the Candy-Cane Duelist: the stripes read as peppermint at a glance and stay clear in motion, and it's light enough for the warm village.",
+          "other": "P2, the Peppermint Confectioner, or P3, the Hard-Candy Guard."
+        },
+        {
+          "title": "Chocolateborn's outfit",
+          "pick": "C1, the Wrapped Bar: the wrapper idea makes it unlike any other outfit in the game, and the silver foil stands out against the brown.",
+          "other": "C2, the Chocolatier, or C3, the Molten Brawler."
+        },
+        {
+          "title": "White or Dark chocolate on the outfit",
+          "pick": "The chocolate parts follow the player's White or Dark pick, at no extra cost.",
+          "other": "One fixed colour for everyone."
+        }
+      ],
+      "clips": []
     },
     {
       "id": "chocolateborn",
