@@ -4,7 +4,7 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
-      "text": "Gummyborn change: Sticky Body is now a Rank 2 Art, and the giant gummy fist slam moves into Gummy Giant."
+      "text": "Gummyborn change: Gummy Hammer stays the Rank 2 Art, and Sticky Body is now part of the family's passive: enemies that hit a Gummyborn up close get gummy stuck on them."
     },
     {
       "date": "2026-12-05",
@@ -4805,6 +4805,10 @@
           "Rolling and launching moves bounce off walls instead of stopping, and the next Art after a bounce or a swing comes out faster."
         ],
         [
+          "Sticky body",
+          "Any enemy that punches or strikes a Gummyborn up close gets a blob of gummy stuck on it, at most once every 2 seconds."
+        ],
+        [
           "Healing gummy",
           "Landing Arts can shake off a small gummy blob. Walking back over it heals a little, unless an enemy bursts it first."
         ],
@@ -4834,9 +4838,9 @@
           "A strand flies up to 10 tiles. Catch a wall, tree or rock and you zip to it, over fences and water. Catch an enemy and you zip to them. Catch nothing and you still hop 3 tiles. From Rank 4 you can swing three times in a row."
         ],
         [
-          "Sticky Body",
+          "Gummy Hammer",
           "2",
-          "Your whole body turns extra sticky for 4 seconds while you keep moving. Enemies that touch you or hit you up close get gummy stuck on them, and anyone within 2 tiles is slowed as they try to get away."
+          "An arm swells into a giant gummy fist and slams the ground 2 tiles ahead. Everyone within 3 tiles is knocked back 2 tiles, and anyone right next to the slam is knocked back 3 tiles and gets extra gummy."
         ],
         [
           "Gummy Expansion",
@@ -4861,7 +4865,7 @@
         [
           "Gummy Giant",
           "5",
-          "Swell into a huge gummy brute for 10 seconds: tougher, a little slower, with sweeping strikes and Arts that reach and push further. As the Giant you can also slam a huge gummy fist into the ground 2 tiles ahead, knocking back everyone within 3 tiles."
+          "Swell into a huge gummy brute for 10 seconds: tougher, a little slower, with sweeping strikes and Arts that reach and push further. Anyone who touches the Giant or hits it up close gets gummy stuck on them."
         ],
         [
           "Mass Adhesion",
