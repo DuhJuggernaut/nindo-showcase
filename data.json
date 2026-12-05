@@ -4893,9 +4893,9 @@
         },
         {
           "id": "gummy_r2_hammer",
-          "file": "clips/gummy_hammer_8dir-v1.png",
+          "file": "clips/gummy_hammer_8dir-v2.png",
           "title": "Gummy Hammer in all 8 directions",
-          "text": "The arm swells from the shoulder into a huge gummy fist that arcs over and slams the ground 2 tiles ahead, knocking practice dummies back, then shrinks back into a normal arm.",
+          "text": "The arm swells from the shoulder into a huge gummy fist that arcs over and slams the ground 2 tiles ahead, throwing out a gummy splash ring that shows the full 3 tiles it hits, knocking practice dummies back, then shrinks back into a normal arm.",
           "date": "2026-12-05"
         },
         {
