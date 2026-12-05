@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "peppermintborn",
+      "text": "Peppermintborn's Arts now reach as far and as wide as other families' Arts, and the heaviest hits send enemies sliding back 1 or 2 tiles (bosses are slowed instead). Every Peppermintborn clip has been re-recorded."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "peppermintborn",
       "text": "Peppermintborn Rank 5 is built: Grand Peppermint, the big move for each form (a giant spear, a drawn great arrow, a held beam), and Confectioner's Trinity, which sets your other two forms floating beside you to strike with you."
     },
     {
@@ -4321,52 +4326,52 @@
         [
           "Peppermint Pierce",
           "1",
-          "Spear: lunge 2 tiles and thrust through a 3-tile line. Bow: an arrow through 12 tiles. Staff: a mint bolt that bursts where it hits."
+          "Spear: lunge 2 tiles and thrust through a line 4 tiles long and 2 wide, knocking enemies back 1 tile. Bow: an arrow through the first two enemies along 12 tiles. Staff: a mint bolt that flies 8 tiles and bursts 2 tiles round."
         ],
         [
           "Candy Sweep",
           "1",
-          "Spear: a half-circle swing that knocks enemies back. Bow: three arrows in a fan. Staff: a ring that pushes everyone away."
+          "Spear: a half-circle swing 3 tiles round that knocks enemies back 1 tile. Bow: three arrows in a fan, 8 tiles each. Staff: a ring 3 tiles round that pushes everyone out 1 tile."
         ],
         [
           "Peppermint Flurry",
           "2",
-          "Spear: three thrusts and a spin. Bow: five arrows in a second. Staff: three orbs that circle you and fly at enemies."
+          "Spear: three thrusts 3 tiles long and a spin 3 tiles round that knocks enemies back 1 tile. Bow: five arrows in a second, 10 tiles each. Staff: three orbs that circle you and fly at enemies within 8 tiles."
         ],
         [
           "Mold Shift",
           "2",
-          "Switch form and strike at once: dash in with the Spear, backflip and shoot with the Bow, or burst out a slowing chill with the Staff."
+          "Switch form and strike at once: dash 4 tiles in with the Spear and knock the first enemy back 1 tile, backflip 2 tiles and shoot with the Bow, or burst out a slowing chill 3 tiles round with the Staff."
         ],
         [
           "Candy Barrier",
           "3",
-          "Raise a hard peppermint wall 4 tiles wide, 2 tiles ahead, that stops people and shots both ways for 8 seconds. Enemies pushing on it wear it down until it shatters."
+          "Raise a hard peppermint wall 6 tiles wide, 2 tiles ahead, that stops people and shots both ways for 8 seconds. Enemies pushing on it wear it down until it shatters."
         ],
         [
           "Peppermint Snare",
           "3",
-          "Throw stretchy candy rope up to 8 tiles; everyone within 2 tiles of where it lands can't move for 1.5 seconds."
+          "Throw stretchy candy rope up to 10 tiles; everyone within 3 tiles of where it lands can't move for 1.5 seconds."
         ],
         [
           "Peppermint Shockwave",
           "4",
-          "Spear: a shockwave 8 tiles along the ground. Bow: an arrow that splits into seven. Staff: a comet that bursts 3 tiles round."
+          "Spear: a shockwave 10 tiles along the ground, 4 tiles wide, knocking everyone back 1 tile. Bow: an arrow that splits into seven, flying 6 tiles further. Staff: a comet that bursts 4 tiles round, knocking everyone out 1 tile. Bosses and specially designated enemies are slowed instead of knocked back."
         ],
         [
           "Arsenal Cascade",
           "4",
-          "Thrust, shoot and blast in one move, each part hitting with its own form's stat."
+          "Thrust, shoot and blast in one move, each part hitting with its own form's stat. The final blast knocks everyone back 2 tiles. Bosses and specially designated enemies are slowed instead of knocked back."
         ],
         [
           "Grand Peppermint",
           "5",
-          "Spear: the cane stretches into a giant spear and thrusts through everyone in a line 12 tiles long. Bow: hold the key to draw a great arrow for up to 2 seconds, then let go to pierce everyone along 20 tiles; the longer the draw, the harder it hits. Staff: a peppermint beam 10 tiles long, held for 2 seconds, hitting four times a second."
+          "Spear: the cane stretches into a giant spear and thrusts through everyone in a line 12 tiles long and 4 wide, knocking them back 2 tiles. Bow: hold the key to draw a great arrow for up to 2 seconds, then let go to pierce everyone along 20 tiles; the longer the draw, the harder it hits, and a full draw knocks them back 2 tiles. Staff: a peppermint beam 12 tiles long and 2 wide, held for 2 seconds, hitting four times a second. Bosses and specially designated enemies are slowed instead of knocked back."
         ],
         [
           "Confectioner's Trinity",
           "5",
-          "For 12 seconds your other two forms float beside you as candy copies. Each time you strike or use an Art, they strike too: the spear stabs the nearest enemy within 2 tiles, the bow shoots one within 10 tiles, and the staff drops a bolt on one within 7 tiles. Each copy hits with its own stat."
+          "For 12 seconds your other two forms float beside you as candy copies. Each time you strike or use an Art, they strike too: the spear stabs the nearest enemy within 3 tiles, the bow shoots one within 10 tiles, and the staff drops a bolt on one within 8 tiles that bursts 2 tiles round. Each copy hits with its own stat."
         ],
         [
           "Peppermint Cataclysm",
@@ -4382,105 +4387,105 @@
       "clips": [
         {
           "id": "pepper_rank5-grand-peppermint",
-          "file": "clips/pepper_rank5-grand-peppermint-v1.mp4",
+          "file": "clips/pepper_rank5-grand-peppermint-v2.mp4",
           "title": "Rank 5: Grand Peppermint in all three forms",
-          "text": "Spear: the cane shoots out into a giant spear 12 tiles long and 2 tiles wide, hitting everyone in it once. Bow: the bow is drawn (a candy star grows at the arrow's tip) for up to 2 seconds, then the great arrow tears through everyone along 20 tiles. Let go early for a quicker, weaker shot. Staff: a thick peppermint beam 10 tiles long, held for 2 seconds, hitting everyone in it four times a second.",
+          "text": "Spear: the cane shoots out into a giant spear 12 tiles long and 4 tiles wide, hitting everyone in it once and sliding them back 2 tiles. Bow: the bow is drawn (a candy star grows at the arrow's tip) for up to 2 seconds, then the great arrow tears through everyone along 20 tiles; a full draw slides them back 2 tiles. Let go early for a quicker, weaker shot. Staff: a thick peppermint beam 12 tiles long and 2 tiles wide, held for 2 seconds, hitting everyone in it four times a second.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank5-confectioners-trinity",
-          "file": "clips/pepper_rank5-confectioners-trinity-v1.mp4",
+          "file": "clips/pepper_rank5-confectioners-trinity-v2.mp4",
           "title": "Rank 5: Confectioner's Trinity",
-          "text": "Holding the Spear, the Bow and the Staff float beside you for 12 seconds. Each Art sets them off: the floating bow shoots the nearest enemy and the floating staff drops a peppermint bolt on one. Each copy hits with its own form's stat (Dexterity for the bow, Art Power for the staff).",
+          "text": "Holding the Spear, the Bow and the Staff float beside you for 12 seconds. Each Art sets them off: the floating bow shoots the nearest enemy within 10 tiles and the floating staff drops a peppermint bolt on one within 8 tiles. Each copy hits with its own form's stat (Dexterity for the bow, Art Power for the staff).",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank5-8-directions",
-          "file": "clips/pepper_rank5-8-directions-v1.mp4",
+          "file": "clips/pepper_rank5-8-directions-v2.mp4",
           "title": "Grand Peppermint in all 8 directions",
           "text": "The giant spear, the great arrow and the beam, each facing the 8 directions in turn.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank4-peppermint-shockwave",
-          "file": "clips/pepper_rank4-peppermint-shockwave-v2.mp4",
+          "file": "clips/pepper_rank4-peppermint-shockwave-v3.mp4",
           "title": "Rank 4: Peppermint Shockwave in all three forms",
-          "text": "Spear: the cane slams down and a wave of candy chunks bursts out of the ground 8 tiles ahead, 2 tiles wide, hitting everyone in it once. Bow: an arrow flies 10 tiles or to the first enemy, then splits into 7 arrows that fan out 4 tiles further. Staff: a peppermint comet is lobbed up to 10 tiles and bursts 3 tiles round where it lands. Each hits with its form's stat.",
+          "text": "Spear: the cane slams down and a wave of candy chunks bursts out of the ground 10 tiles ahead, 4 tiles wide, hitting everyone in it once and sliding them back 1 tile. Bow: an arrow flies 10 tiles or to the first enemy, then splits into 7 arrows that fan out 6 tiles further. Staff: a peppermint comet is lobbed up to 10 tiles and bursts 4 tiles round where it lands, sliding everyone out 1 tile. Each hits with its form's stat.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank4-arsenal-cascade",
-          "file": "clips/pepper_rank4-arsenal-cascade-v2.mp4",
+          "file": "clips/pepper_rank4-arsenal-cascade-v3.mp4",
           "title": "Rank 4: Arsenal Cascade",
-          "text": "A Spear thrust, a Bow arrow and a Staff blast in one move. The weapon reshapes in your hands for each part: spear, then bow, then staff, ending in a big swirling candy blast. Each part hits with its own form's stat (Power, then Dexterity, then Art Power), so players who build more than one stat get the most from it. You end in the form you started in.",
+          "text": "A Spear thrust, a Bow arrow and a Staff blast in one move. The weapon reshapes in your hands for each part: spear, then bow, then staff, ending in a big swirling candy blast 3 tiles round that slides everyone back 2 tiles. Each part hits with its own form's stat (Power, then Dexterity, then Art Power), so players who build more than one stat get the most from it. You end in the form you started in.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank4-8-directions",
-          "file": "clips/pepper_rank4-8-directions-v2.mp4",
+          "file": "clips/pepper_rank4-8-directions-v3.mp4",
           "title": "Spear Shockwave and Arsenal Cascade in all 8 directions",
           "text": "The Spear's Peppermint Shockwave and the Arsenal Cascade, facing each of the 8 directions in turn.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank3-candy-barrier",
-          "file": "clips/pepper_rank3-candy-barrier-v1.mp4",
+          "file": "clips/pepper_rank3-candy-barrier-v2.mp4",
           "title": "Rank 3: Candy Barrier",
-          "text": "A slab of hard peppermint rises 2 tiles ahead, 4 tiles wide, across your aim. It stops people and shots from both sides for 8 seconds. In the second half, the Bow's five arrows hit the barrier and never reach the dummy behind it. Enemies pushing on it wear it down until it shatters into candy shards; its strength is a fifth of your health. The same in every form.",
+          "text": "A slab of hard peppermint rises 2 tiles ahead, 6 tiles wide, across your aim. It stops people and shots from both sides for 8 seconds. In the second half, the Bow's five arrows hit the barrier and never reach the dummy behind it. Enemies pushing on it wear it down until it shatters into candy shards; its strength is a fifth of your health. The same in every form.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank3-peppermint-snare",
-          "file": "clips/pepper_rank3-peppermint-snare-v1.mp4",
+          "file": "clips/pepper_rank3-peppermint-snare-v2.mp4",
           "title": "Rank 3: Peppermint Snare in all three forms",
-          "text": "A stretchy candy rope flies up to 8 tiles and lands on the first enemy in its way. It snaps shut round everyone within 2 tiles of that spot: they take a hit and can't move for 1.5 seconds, though they can still fight. The dummy 3 tiles from the spot stays free. The hit uses your form's stat.",
+          "text": "A stretchy candy rope flies up to 10 tiles and lands on the first enemy in its way. It snaps shut round everyone within 3 tiles of that spot: they take a hit and can't move for 1.5 seconds, though they can still fight. The dummy further from the spot stays free. The hit uses your form's stat.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank3-8-directions",
-          "file": "clips/pepper_rank3-8-directions-v1.mp4",
+          "file": "clips/pepper_rank3-8-directions-v2.mp4",
           "title": "Candy Barrier and Peppermint Snare in all 8 directions",
           "text": "Both Rank 3 Arts, facing each of the 8 directions in turn. The rope always leaves from the hand.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank2-flurry",
-          "file": "clips/pepper_rank2-flurry-v1.mp4",
+          "file": "clips/pepper_rank2-flurry-v2.mp4",
           "title": "Rank 2: Peppermint Flurry in all three forms",
-          "text": "Spear, then Bow, then Staff, on practice dummies. The Spear thrusts three times through a line 2 tiles long, then spins, hitting everyone 2 tiles round. The Bow shoots five arrows in a second, each flying up to 10 tiles and stopping at the first enemy. The Staff sends out three mint orbs that circle you for up to 4 seconds, flying one at a time at the nearest enemy within 6 tiles.",
+          "text": "Spear, then Bow, then Staff, on practice dummies. The Spear thrusts three times through a line 3 tiles long, then spins, hitting everyone 3 tiles round and sliding them back 1 tile. The Bow shoots five arrows in a second, each flying up to 10 tiles and stopping at the first enemy. The Staff sends out three mint orbs that circle you for up to 4 seconds, flying one at a time at the nearest enemy within 8 tiles.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank2-mold-shift",
-          "file": "clips/pepper_rank2-mold-shift-v1.mp4",
+          "file": "clips/pepper_rank2-mold-shift-v2.mp4",
           "title": "Rank 2: Mold Shift into each form",
-          "text": "Mold Shift reshapes the weapon into the next form and strikes with it at once. Into the Bow: backflip 2 tiles away, then shoot the nearest enemy within 10 tiles. Into the Staff: a chill bursts 2 tiles round you, slowing everyone it hits for 2 seconds. Into the Spear: dash up to 3 tiles, stopping right in front of the first enemy and striking it. Walls stop the dash and the backflip.",
+          "text": "Mold Shift reshapes the weapon into the next form and strikes with it at once. Into the Bow: backflip 2 tiles away, then shoot the nearest enemy within 10 tiles. Into the Staff: a chill bursts 3 tiles round you, slowing everyone it hits for 2 seconds. Into the Spear: dash up to 4 tiles, stopping right in front of the first enemy and striking it, sliding it back 1 tile. Walls stop the dash and the backflip.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank2-spear-8-directions",
-          "file": "clips/pepper_rank2-spear-8-directions-v1.mp4",
+          "file": "clips/pepper_rank2-spear-8-directions-v2.mp4",
           "title": "Spear Flurry and Mold Shift in all 8 directions",
           "text": "The Spear's Peppermint Flurry and the dash into the Spear, facing each of the 8 directions in turn.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank1-bolder-bow-and-staff",
-          "file": "clips/pepper_rank1-bolder-bow-and-staff-v1.mp4",
+          "file": "clips/pepper_rank1-bolder-bow-and-staff-v2.mp4",
           "title": "Bolder Bow arrows and Staff ring",
           "text": "Rank 1's Bow arrows and Staff ring, redrawn bigger and bolder: thick striped candy arrows with a mint head, and a wide striped ring with a dark edge so it stands out on any ground.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank1-arts",
-          "file": "clips/pepper_rank1-arts-v1.mp4",
+          "file": "clips/pepper_rank1-arts-v2.mp4",
           "title": "Rank 1: Peppermint Pierce and Candy Sweep in all three forms",
-          "text": "Each Art in the Spear, then the Bow, then the Staff, on practice dummies. Spear Pierce lunges 2 tiles and thrusts through a 3-tile line, and also hits anyone the lunge passes. Spear Sweep swings a half circle 2 tiles round, knocking enemies back 1 tile. Bow Pierce shoots an arrow through the first two enemies within 12 tiles. Bow Sweep fires three arrows in a fan, 6 tiles each. Staff Pierce fires a mint bolt up to 8 tiles that bursts 1 tile round. Staff Sweep spins a peppermint ring 2 tiles round you, pushing everyone out 1 tile. Each version hits with its own form's stat.",
+          "text": "Each Art in the Spear, then the Bow, then the Staff, on practice dummies. Spear Pierce lunges 2 tiles and thrusts through a line 4 tiles long and 2 wide, sliding enemies back 1 tile, and also hits anyone the lunge passes. Spear Sweep swings a half circle 3 tiles round, knocking enemies back 1 tile. Bow Pierce shoots an arrow through the first two enemies within 12 tiles. Bow Sweep fires three arrows in a fan, 8 tiles each. Staff Pierce fires a mint bolt up to 8 tiles that bursts 2 tiles round. Staff Sweep spins a peppermint ring 3 tiles round you, pushing everyone out 1 tile. Each version hits with its own form's stat.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank1-spear-8-directions",
-          "file": "clips/pepper_rank1-spear-8-directions-v1.mp4",
+          "file": "clips/pepper_rank1-spear-8-directions-v2.mp4",
           "title": "Spear Pierce and Candy Sweep in all 8 directions",
           "text": "The Spear versions of both Rank 1 Arts, facing each of the 8 directions in turn.",
           "date": "2026-12-05"
