@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-05",
+      "feature": "gummyborn",
+      "text": "New family being designed: Gummyborn, the Southern Village's stretchy, sticky gummy brawlers who swing on strands and fling enemies around. Twelve choices are still being decided."
+    },
+    {
+      "date": "2026-12-05",
       "feature": "candy-outfits",
       "text": "Family outfits now wear their own family crest on the chest instead of the village emblem, only when facing you. The side-front views show no symbol."
     },
@@ -4743,6 +4748,166 @@
           "date": "2026-12-04"
         }
       ]
+    },
+    {
+      "id": "gummyborn",
+      "group": "families",
+      "name": "Gummyborn",
+      "title": "The Gummy Grapplers",
+      "colour": "#ff4f9a",
+      "status": "Being designed",
+      "progress": [
+        0,
+        6
+      ],
+      "intro": "The Southern Village's third candy family, after Chocolateborn and Peppermintborn. A Gummyborn has no weapon: its own stretchy, sticky gummy body is the weapon. It swings across the field on gummy strands, bounces off walls, sticks enemies to itself, then drags, flings and piles them up wherever it wants. Very fast and very hard to shake off, but never impossible to escape.",
+      "how": [
+        [
+          "Stickiness",
+          "Most Gummyborn hits leave gummy blobs on an enemy, up to five. Each one slows it a little more. At five it's stuck in place for a second. They wear off if the Gummyborn stops hitting."
+        ],
+        [
+          "A stretchy body",
+          "Arms stretch into long strands that grab enemies or catch on walls, trees and rocks. Being stretchy, a Gummyborn is only pushed half as far by knockbacks."
+        ],
+        [
+          "Bouncing",
+          "Rolling and launching moves bounce off walls instead of stopping, and the next Art after a bounce or a swing comes out faster."
+        ],
+        [
+          "Healing gummy",
+          "Landing Arts can shake off a small gummy blob. Walking back over it heals a little, unless an enemy bursts it first."
+        ],
+        [
+          "Power and Dexterity",
+          "Damage comes mostly from Power, with a little from Dexterity."
+        ]
+      ],
+      "techniques": [
+        [
+          "Elastic Fist",
+          "1",
+          "The arm winds back and a fist shoots out along a line 5 tiles long, hitting everyone in it and knocking them back 1 tile."
+        ],
+        [
+          "Sticky Grasp",
+          "1",
+          "A gummy strand flies 7 tiles, catches the first enemy, pulls it 3 tiles toward you and slows it. It also stops an Art the enemy was getting ready."
+        ],
+        [
+          "Gummy Grapple",
+          "2",
+          "A strand flies up to 10 tiles. Catch a wall, tree or rock and you zip to it, over fences and water. Catch an enemy and you zip to them. Catch nothing and you still hop 3 tiles. From Rank 4 you can swing three times in a row."
+        ],
+        [
+          "Gummy Hammer",
+          "2",
+          "An arm swells into a giant fist and slams the ground 2 tiles ahead, knocking everyone within 3 tiles back 2 tiles, and those in the middle 3 tiles."
+        ],
+        [
+          "Gummy Expansion",
+          "3",
+          "Hold the key: your body balloons out 3 tiles round you and traps everyone in it. Walk slowly to carry them, then let go to fling them all out 3 tiles."
+        ],
+        [
+          "Rebound",
+          "3",
+          "Curl into a gummy ball and bounce 6 tiles, off up to two walls, throwing everyone you hit into the air. You take less damage while rolling."
+        ],
+        [
+          "Catapult Punch",
+          "4",
+          "Hold to stretch your arm far behind you, then let go: a punch 10 tiles long (12 at full stretch) throws everyone in it into the air."
+        ],
+        [
+          "Gummy Grounding",
+          "4",
+          "Throw gummy up to 8 tiles. It spreads into a sticky patch 4 tiles round for 8 seconds, slowing enemies more the longer they stay. You and your allies walk through it freely."
+        ],
+        [
+          "Gummy Giant",
+          "5",
+          "Swell into a huge gummy brute for 10 seconds: tougher, a little slower, with sweeping strikes and Arts that reach and push further. Anyone touching you gets stuck."
+        ],
+        [
+          "Mass Adhesion",
+          "5",
+          "Strands shoot at up to five enemies within 8 tiles, yank them together in front of you and hold them there. Catch only one and you pull yourself to it instead."
+        ],
+        [
+          "Gummy Catastrophe",
+          "6",
+          "The ultimate. Become a giant gummy monster: flood the ground 8 tiles round, slam six giant arms down across the field, then leap high and crash down 6 tiles round. Every hit is shown before it lands."
+        ],
+        [
+          "Elastic Overdrive",
+          "6",
+          "The second ultimate. Rocket 20 tiles, bouncing off walls, carrying every enemy you hit stuck to you, then slam down and fling them all away."
+        ]
+      ],
+      "choices": [
+        {
+          "title": "How many Arts",
+          "pick": "Twelve, two a rank like every family, with all fifteen of the original moves folded in.",
+          "other": "Three a rank, fifteen plus the ultimate."
+        },
+        {
+          "title": "Name",
+          "pick": "Gummyborn, one word like the other families.",
+          "other": "Gummy Born, two words."
+        },
+        {
+          "title": "Colour",
+          "pick": "One glossy see-through raspberry gummy for everyone.",
+          "other": "Pick a flavour when making the character: raspberry, orange, lemon or lime."
+        },
+        {
+          "title": "Element",
+          "pick": "None: gummy is candy.",
+          "other": "Count it as Water."
+        },
+        {
+          "title": "Healing gummy blobs",
+          "pick": "Yes, a little health each, at most one every 4 seconds.",
+          "other": "No healing at all."
+        },
+        {
+          "title": "Punches and kicks",
+          "pick": "A stretchy jab and a hop-kick that both add stickiness.",
+          "other": "Normal punches and kicks."
+        },
+        {
+          "title": "Five blobs",
+          "pick": "Stuck in place for 1 second, at most once every 6 seconds.",
+          "other": "Only a strong slow."
+        },
+        {
+          "title": "Bosses",
+          "pick": "Never pulled, held or thrown, only slowed, like every family.",
+          "other": "Let Gummy Grapple pull you to a boss."
+        },
+        {
+          "title": "Sticky patch and allies",
+          "pick": "Allies walk through it freely too.",
+          "other": "Only you do."
+        },
+        {
+          "title": "Second ultimate",
+          "pick": "Elastic Overdrive.",
+          "other": "Only one ultimate."
+        },
+        {
+          "title": "Swinging",
+          "pick": "Part of Gummy Grapple: three swings in a row from Rank 4.",
+          "other": "Its own Art instead of Gummy Grounding."
+        },
+        {
+          "title": "Family title",
+          "pick": "The Gummy Grapplers.",
+          "other": "The Stretch Brawlers, or no title."
+        }
+      ],
+      "clips": []
     },
     {
       "id": "fire",
