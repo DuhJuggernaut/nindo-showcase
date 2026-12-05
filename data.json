@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "peppermintborn",
+      "text": "Peppermintborn Rank 4 is built: Peppermint Shockwave in every form, and the Arsenal Cascade that thrusts, shoots and blasts in one move."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "peppermintborn",
       "text": "Peppermintborn Rank 3 is built: the Candy Barrier and the Peppermint Snare. Every Peppermintborn can now use all three forms and every Art built so far."
     },
     {
@@ -4283,9 +4288,9 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Rank 3 built: Candy Barrier and Peppermint Snare",
+      "status": "Rank 4 built: Peppermint Shockwave and Arsenal Cascade",
       "progress": [
-        3,
+        4,
         6
       ],
       "intro": "Chocolateborn's candy cousin from the Southern Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
@@ -4370,6 +4375,27 @@
         ]
       ],
       "clips": [
+        {
+          "id": "pepper_rank4-peppermint-shockwave",
+          "file": "clips/pepper_rank4-peppermint-shockwave-v1.mp4",
+          "title": "Rank 4: Peppermint Shockwave in all three forms",
+          "text": "Spear: the cane slams down and a shockwave runs 8 tiles ahead, 2 tiles wide, hitting everyone in it once. Bow: an arrow flies 10 tiles or to the first enemy, then splits into 7 arrows that fan out 4 tiles further. Staff: a peppermint comet is lobbed up to 10 tiles and bursts 3 tiles round where it lands. Each hits with its form's stat.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank4-arsenal-cascade",
+          "file": "clips/pepper_rank4-arsenal-cascade-v1.mp4",
+          "title": "Rank 4: Arsenal Cascade",
+          "text": "A Spear thrust, a Bow arrow and a Staff blast in one move. Each part hits with its own form's stat (Power, then Dexterity, then Art Power), so players who build more than one stat get the most from it. You end in the form you started in.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank4-8-directions",
+          "file": "clips/pepper_rank4-8-directions-v1.mp4",
+          "title": "Spear Shockwave and Arsenal Cascade in all 8 directions",
+          "text": "The Spear's Peppermint Shockwave and the Arsenal Cascade, facing each of the 8 directions in turn.",
+          "date": "2026-12-05"
+        },
         {
           "id": "pepper_rank3-candy-barrier",
           "file": "clips/pepper_rank3-candy-barrier-v1.mp4",
