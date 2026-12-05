@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "The gummy colour pick is ready: seven colours, one free change, and everyone sees yours."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummyborn Rank 1 is built: Elastic Fist and Sticky Grasp. Punches and both Arts now look like the arm itself turning to gummy and stretching out from the shoulder."
     },
     {
@@ -4775,7 +4780,7 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Rank 1 built: Elastic Fist and Sticky Grasp",
+      "status": "Rank 1 built; gummy colour pick ready",
       "progress": [
         1,
         6
@@ -4903,6 +4908,20 @@
           "file": "clips/gummy_sticky_grasp_arm-v1.png",
           "title": "Sticky Grasp up close",
           "text": "In all 8 directions the strand comes out of a gummy hand at the end of a gummy arm.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_colour_pick",
+          "file": "clips/gummy_colour_pick-v1.png",
+          "title": "Pick your gummy colour",
+          "text": "When you make a Gummyborn you pick one of seven gummy colours. You get one free change later from your character card.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_lime_grasp",
+          "file": "clips/gummy_lime_grasp-v1.png",
+          "title": "Lime green, seen by another player",
+          "text": "A lime-green Gummyborn's Sticky Grasp, as another player sees it online. The punches, Arts, healing blobs and the gummy stuck on enemies all take your colour.",
           "date": "2026-12-05"
         }
       ]
