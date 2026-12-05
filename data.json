@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "peppermintborn",
+      "text": "Peppermintborn Rank 3 is built: the Candy Barrier and the Peppermint Snare. Every Peppermintborn can now use all three forms and every Art built so far."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "peppermintborn",
       "text": "Peppermintborn Rank 2 is built: Peppermint Flurry and Mold Shift in every form, and the Bow arrows and Staff ring are now bolder."
     },
     {
@@ -4278,9 +4283,9 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Rank 2 built: Peppermint Flurry and Mold Shift",
+      "status": "Rank 3 built: Candy Barrier and Peppermint Snare",
       "progress": [
-        2,
+        3,
         6
       ],
       "intro": "Chocolateborn's candy cousin from the Southern Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
@@ -4291,7 +4296,7 @@
         ],
         [
           "Switch any time",
-          "A key reshapes the weapon in a blink of red-and-white candy, without breaking your combo. The Spear comes first; the Bow and Staff join at rank 2."
+          "A key reshapes the weapon in a blink of red-and-white candy, without breaking your combo. Every form is open to every Peppermintborn."
         ],
         [
           "Every Art has three versions",
@@ -4326,12 +4331,12 @@
         [
           "Candy Barrier",
           "3",
-          "Raise a hard peppermint wall 4 tiles wide that stops people and arrows for 8 seconds."
+          "Raise a hard peppermint wall 4 tiles wide, 2 tiles ahead, that stops people and shots both ways for 8 seconds. Enemies pushing on it wear it down until it shatters."
         ],
         [
           "Peppermint Snare",
           "3",
-          "Throw stretchy candy rope up to 8 tiles; everyone it catches can't move for a moment."
+          "Throw stretchy candy rope up to 8 tiles; everyone within 2 tiles of where it lands can't move for 1.5 seconds."
         ],
         [
           "Peppermint Shockwave",
@@ -4365,6 +4370,27 @@
         ]
       ],
       "clips": [
+        {
+          "id": "pepper_rank3-candy-barrier",
+          "file": "clips/pepper_rank3-candy-barrier-v1.mp4",
+          "title": "Rank 3: Candy Barrier",
+          "text": "A slab of hard peppermint rises 2 tiles ahead, 4 tiles wide, across your aim. It stops people and shots from both sides for 8 seconds. In the second half, the Bow's five arrows hit the barrier and never reach the dummy behind it. Enemies pushing on it wear it down until it shatters into candy shards; its strength is a fifth of your health. The same in every form.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank3-peppermint-snare",
+          "file": "clips/pepper_rank3-peppermint-snare-v1.mp4",
+          "title": "Rank 3: Peppermint Snare in all three forms",
+          "text": "A stretchy candy rope flies up to 8 tiles and lands on the first enemy in its way. It snaps shut round everyone within 2 tiles of that spot: they take a hit and can't move for 1.5 seconds, though they can still fight. The dummy 3 tiles from the spot stays free. The hit uses your form's stat.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank3-8-directions",
+          "file": "clips/pepper_rank3-8-directions-v1.mp4",
+          "title": "Candy Barrier and Peppermint Snare in all 8 directions",
+          "text": "Both Rank 3 Arts, facing each of the 8 directions in turn. The rope always leaves from the hand.",
+          "date": "2026-12-05"
+        },
         {
           "id": "pepper_rank2-flurry",
           "file": "clips/pepper_rank2-flurry-v1.mp4",
