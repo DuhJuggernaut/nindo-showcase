@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "news": [
+    {
+      "date": "2026-12-05",
+      "feature": "peppermintborn",
+      "text": "Peppermintborn Rank 1 is built: Peppermint Pierce and Candy Sweep, each with a Spear, Bow and Staff version."
+    },
     {
       "date": "2026-12-04",
       "feature": "peppermintborn",
@@ -4268,9 +4273,9 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Building step 2: Rank 1",
+      "status": "Rank 1 built: Peppermint Pierce and Candy Sweep",
       "progress": [
-        0,
+        1,
         6
       ],
       "intro": "Chocolateborn's candy cousin from the Southern Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
@@ -4355,6 +4360,20 @@
         ]
       ],
       "clips": [
+        {
+          "id": "pepper_rank1-arts",
+          "file": "clips/pepper_rank1-arts-v1.mp4",
+          "title": "Rank 1: Peppermint Pierce and Candy Sweep in all three forms",
+          "text": "Each Art in the Spear, then the Bow, then the Staff, on practice dummies. Spear Pierce lunges 2 tiles and thrusts through a 3-tile line, and also hits anyone the lunge passes. Spear Sweep swings a half circle 2 tiles round, knocking enemies back 1 tile. Bow Pierce shoots an arrow through the first two enemies within 12 tiles. Bow Sweep fires three arrows in a fan, 6 tiles each. Staff Pierce fires a mint bolt up to 8 tiles that bursts 1 tile round. Staff Sweep spins a peppermint ring 2 tiles round you, pushing everyone out 1 tile. Each version hits with its own form's stat.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank1-spear-8-directions",
+          "file": "clips/pepper_rank1-spear-8-directions-v1.mp4",
+          "title": "Spear Pierce and Candy Sweep in all 8 directions",
+          "text": "The Spear versions of both Rank 1 Arts, facing each of the 8 directions in turn.",
+          "date": "2026-12-05"
+        },
         {
           "id": "pepper_weapon-strikes",
           "file": "clips/pepper_weapon-strikes-v1.mp4",
