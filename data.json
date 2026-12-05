@@ -4,7 +4,7 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
-      "text": "Gummy Expansion looks much gummier: a thick, glossy gummy blob that wobbles and clenches with each squeeze, with everyone caught stuck in their own pocket of gummy."
+      "text": "Gummy Expansion and Sticky Body look much gummier: Expansion is a thick, glossy gummy blob that clenches with each squeeze and holds everyone caught in their own pocket of gummy, and the Gummyborn's body turns glossy see-through gummy, arms and all, with drops sliding off as it melts back."
     },
     {
       "date": "2026-12-05",
@@ -4896,7 +4896,7 @@
       "clips": [
         {
           "id": "gummy_r3_expansion",
-          "file": "clips/gummy_expansion-v2.mp4",
+          "file": "clips/gummy_expansion-v3.mp4",
           "title": "Gummy Expansion",
           "text": "The Gummyborn throws its arms wide and its body turns to gummy, swelling into a thick, glossy gummy blob 3 tiles round that swallows two practice dummies. Each one is stuck in its own pocket of gummy. While the key is held the blob clenches and squeezes them, then on letting go it pops with a splash and flings them out.",
           "date": "2026-12-05"
@@ -4924,9 +4924,9 @@
         },
         {
           "id": "gummy_sticky_flash",
-          "file": "clips/gummy_sticky_body_flash-v1.png",
+          "file": "clips/gummy_sticky_body_flash-v2.png",
           "title": "Sticky body: the gummy flash",
-          "text": "An enemy punched the Gummyborn up close: gummy stuck to it, and the Gummyborn's body flashed see-through raspberry gummy for half a second. The face stays clear. Seen in an online game.",
+          "text": "An enemy punched the Gummyborn up close: gummy stuck to it, and the Gummyborn's body turned glossy see-through raspberry gummy for half a second, with a few drops sliding off as it melted back. The face stays clear. Seen in an online game.",
           "date": "2026-12-05"
         },
         {
