@@ -4429,21 +4429,21 @@
         },
         {
           "id": "pepper_rank3-candy-barrier",
-          "file": "clips/pepper_rank3-candy-barrier-v2.mp4",
+          "file": "clips/pepper_rank3-candy-barrier-v3.mp4",
           "title": "Rank 3: Candy Barrier",
           "text": "A slab of hard peppermint rises 2 tiles ahead, 6 tiles wide, across your aim. It stops people and shots from both sides for 8 seconds. In the second half, the Bow's five arrows hit the barrier and never reach the dummy behind it. Enemies pushing on it wear it down until it shatters into candy shards; its strength is a fifth of your health. The same in every form.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank3-peppermint-snare",
-          "file": "clips/pepper_rank3-peppermint-snare-v2.mp4",
+          "file": "clips/pepper_rank3-peppermint-snare-v3.mp4",
           "title": "Rank 3: Peppermint Snare in all three forms",
           "text": "A stretchy candy rope flies up to 10 tiles and lands on the first enemy in its way. It snaps shut round everyone within 3 tiles of that spot: they take a hit and can't move for 1.5 seconds, though they can still fight. The dummy further from the spot stays free. The hit uses your form's stat.",
           "date": "2026-12-05"
         },
         {
           "id": "pepper_rank3-8-directions",
-          "file": "clips/pepper_rank3-8-directions-v2.mp4",
+          "file": "clips/pepper_rank3-8-directions-v3.mp4",
           "title": "Candy Barrier and Peppermint Snare in all 8 directions",
           "text": "Both Rank 3 Arts, facing each of the 8 directions in turn. The rope always leaves from the hand.",
           "date": "2026-12-05"
