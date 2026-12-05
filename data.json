@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "peppermintborn",
+      "text": "Peppermintborn is complete. Rank 6 adds two ultimates: Peppermint Cataclysm, a storm of candy canes and arrows that ends in a giant cane crashing down, and Peppermint Fortress, a ring of giant canes that shields everyone inside and throws back enemies who try to cross. The two share one cooldown."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "peppermintborn",
       "text": "Peppermintborn's Arts now reach as far and as wide as other families' Arts, and the heaviest hits send enemies sliding back 1 or 2 tiles (bosses are slowed instead). Every Peppermintborn clip has been re-recorded."
     },
     {
@@ -4298,9 +4303,9 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Rank 5 built: Grand Peppermint and Confectioner's Trinity",
+      "status": "Complete",
       "progress": [
-        5,
+        6,
         6
       ],
       "intro": "Chocolateborn's candy cousin from the Southern Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
@@ -4376,15 +4381,36 @@
         [
           "Peppermint Cataclysm",
           "6",
-          "Ultimate. Plant your feet and build up for 3 seconds as giant candy canes and hundreds of arrows gather overhead, then launch them all in a huge cone, ending with a giant cane crashing down."
+          "Ultimate. Plant your feet for 3 seconds as giant candy canes and arrows gather overhead, then launch them in three waves across a cone 24 tiles long, ending with a giant cane crashing down at the far end that hits hard and knocks everyone within 4 tiles off their feet. Being stunned while gathering cancels it. Bosses are not knocked down."
         ],
         [
           "Peppermint Fortress",
           "6",
-          "Ultimate. Giant candy canes slam down in a ring 10 tiles round you: allies inside take less damage, and enemies who try to cross are knocked back."
+          "Ultimate. Giant candy canes slam down in a ring 10 tiles round you for 12 seconds. Everyone inside takes a quarter less damage. Enemies standing on the ring when it lands are hit, and any enemy who tries to cross it is hit and slid back 2 tiles. Bosses are slowed instead and can push through."
         ]
       ],
       "clips": [
+        {
+          "id": "pepper_rank6-cataclysm",
+          "file": "clips/pepper_rank6-cataclysm-v1.mp4",
+          "title": "Rank 6: Peppermint Cataclysm",
+          "text": "Candy canes and arrows gather over the caster for 3 seconds, then rain across a cone 24 tiles long in three waves, hitting every dummy inside it. A giant cane crashes down at the far end, knocking everyone within 4 tiles off their feet. The screen flashes red as the ultimate lands.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank6-fortress",
+          "file": "clips/pepper_rank6-fortress-v1.mp4",
+          "title": "Rank 6: Peppermint Fortress",
+          "text": "A ring of giant candy canes slams down 10 tiles round the caster and stands for 12 seconds. The dummies on the ring are hit as it lands. Inside, everyone takes a quarter less damage; enemies who try to cross are hit and slid back 2 tiles.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank6-8-directions",
+          "file": "clips/pepper_rank6-8-directions-v1.mp4",
+          "title": "Rank 6: Peppermint Cataclysm in all 8 directions",
+          "text": "Peppermint Cataclysm cast facing each of the 8 directions in turn.",
+          "date": "2026-12-05"
+        },
         {
           "id": "pepper_rank5-grand-peppermint",
           "file": "clips/pepper_rank5-grand-peppermint-v2.mp4",
