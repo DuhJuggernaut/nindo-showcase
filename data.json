@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "peppermintborn",
+      "text": "Peppermintborn Rank 2 is built: Peppermint Flurry and Mold Shift in every form, and the Bow arrows and Staff ring are now bolder."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "peppermintborn",
       "text": "Peppermintborn Rank 1 is built: Peppermint Pierce and Candy Sweep, each with a Spear, Bow and Staff version."
     },
     {
@@ -4273,9 +4278,9 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Rank 1 built: Peppermint Pierce and Candy Sweep",
+      "status": "Rank 2 built: Peppermint Flurry and Mold Shift",
       "progress": [
-        1,
+        2,
         6
       ],
       "intro": "Chocolateborn's candy cousin from the Southern Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
@@ -4360,6 +4365,34 @@
         ]
       ],
       "clips": [
+        {
+          "id": "pepper_rank2-flurry",
+          "file": "clips/pepper_rank2-flurry-v1.mp4",
+          "title": "Rank 2: Peppermint Flurry in all three forms",
+          "text": "Spear, then Bow, then Staff, on practice dummies. The Spear thrusts three times through a line 2 tiles long, then spins, hitting everyone 2 tiles round. The Bow shoots five arrows in a second, each flying up to 10 tiles and stopping at the first enemy. The Staff sends out three mint orbs that circle you for up to 4 seconds, flying one at a time at the nearest enemy within 6 tiles.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank2-mold-shift",
+          "file": "clips/pepper_rank2-mold-shift-v1.mp4",
+          "title": "Rank 2: Mold Shift into each form",
+          "text": "Mold Shift reshapes the weapon into the next form and strikes with it at once. Into the Bow: backflip 2 tiles away, then shoot the nearest enemy within 10 tiles. Into the Staff: a chill bursts 2 tiles round you, slowing everyone it hits for 2 seconds. Into the Spear: dash up to 3 tiles, stopping right in front of the first enemy and striking it. Walls stop the dash and the backflip.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank2-spear-8-directions",
+          "file": "clips/pepper_rank2-spear-8-directions-v1.mp4",
+          "title": "Spear Flurry and Mold Shift in all 8 directions",
+          "text": "The Spear's Peppermint Flurry and the dash into the Spear, facing each of the 8 directions in turn.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "pepper_rank1-bolder-bow-and-staff",
+          "file": "clips/pepper_rank1-bolder-bow-and-staff-v1.mp4",
+          "title": "Bolder Bow arrows and Staff ring",
+          "text": "Rank 1's Bow arrows and Staff ring, redrawn bigger and bolder: thick striped candy arrows with a mint head, and a wide striped ring with a dark edge so it stands out on any ground.",
+          "date": "2026-12-05"
+        },
         {
           "id": "pepper_rank1-arts",
           "file": "clips/pepper_rank1-arts-v1.mp4",
