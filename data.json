@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummy Expansion looks much gummier: a thick, glossy gummy blob that wobbles and clenches with each squeeze, with everyone caught stuck in their own pocket of gummy."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummyborn Rank 3 is in the game: Gummy Expansion balloons your body round nearby enemies so you can carry them and fling them away, and Rebound curls you into a bouncing gummy ball that throws enemies into the air."
     },
     {
@@ -4891,9 +4896,9 @@
       "clips": [
         {
           "id": "gummy_r3_expansion",
-          "file": "clips/gummy_expansion-v1.mp4",
+          "file": "clips/gummy_expansion-v2.mp4",
           "title": "Gummy Expansion",
-          "text": "The Gummyborn throws its arms wide and its body balloons into a see-through gummy bubble 3 tiles round, swallowing two practice dummies. While the key is held the bubble squeezes them, then on letting go it pops with a splash and flings them out.",
+          "text": "The Gummyborn throws its arms wide and its body turns to gummy, swelling into a thick, glossy gummy blob 3 tiles round that swallows two practice dummies. Each one is stuck in its own pocket of gummy. While the key is held the blob clenches and squeezes them, then on letting go it pops with a splash and flings them out.",
           "date": "2026-12-05"
         },
         {
