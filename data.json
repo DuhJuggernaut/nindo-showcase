@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "peppermintborn",
+      "text": "Peppermintborn's design is settled: switch between Spear, Bow and Staff any time, every Art has a version for each form, and its two ultimates are Peppermint Cataclysm and Peppermint Fortress."
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "peppermintborn",
       "text": "A new family is being designed: Peppermintborn, Chocolateborn's candy cousin from the Southern Village. One candy weapon moulds into a Spear, a Bow or a Staff, and each form hits with a different stat."
     },
     {
@@ -4248,7 +4253,7 @@
       "name": "Peppermintborn",
       "title": "The Candy Arsenal",
       "colour": "#d7263d",
-      "status": "Being designed",
+      "status": "Being built",
       "progress": [
         0,
         6
@@ -4333,63 +4338,6 @@
           "6",
           "Ultimate. Giant candy canes slam down in a ring 10 tiles round you: allies inside take less damage, and enemies who try to cross are knocked back."
         ]
-      ],
-      "choices": [
-        {
-          "title": "Switching forms",
-          "pick": "Any time, with a key, half a second between switches.",
-          "other": "Choose one form for your build and keep it."
-        },
-        {
-          "title": "A reward for switching",
-          "pick": "None: the family's strength is having the right weapon.",
-          "other": "A small one: the first hit after switching slows the target."
-        },
-        {
-          "title": "Cold peppermint",
-          "pick": "No element: peppermint is candy, not ice.",
-          "other": "A light minty chill that slows on Staff hits."
-        },
-        {
-          "title": "When the Bow and Staff arrive",
-          "pick": "Spear only at rank 1; Bow and Staff at rank 2.",
-          "other": "All three from rank 1."
-        },
-        {
-          "title": "Punches and kicks",
-          "pick": "They become the weapon's own strikes: thrusts, arrows or bolts.",
-          "other": "Keep the normal punches and kicks."
-        },
-        {
-          "title": "Arts and forms",
-          "pick": "Each Art has a Spear, Bow and Staff version.",
-          "other": "Separate Arts for each form."
-        },
-        {
-          "title": "Rank 3 utility",
-          "pick": "Candy Barrier and Peppermint Snare.",
-          "other": "Swap one for a Candy Vault: pole-vault 4 tiles over people and fences."
-        },
-        {
-          "title": "The second ultimate",
-          "pick": "Peppermint Fortress, a team ultimate.",
-          "other": "Sugar Rush (12 seconds of faster attacks), or only one ultimate."
-        },
-        {
-          "title": "Cataclysm's build-up",
-          "pick": "3 seconds; only stuns and knockdowns stop it.",
-          "other": "2 seconds or 4 seconds."
-        },
-        {
-          "title": "Cataclysm's cone",
-          "pick": "24 tiles long and narrow, so it feels different from Chocolate Domination.",
-          "other": "Another size."
-        },
-        {
-          "title": "Smithed weapons",
-          "pick": "The candy weapon is out in fights; a key puts it away to use smithed gear.",
-          "other": "The candy weapon is the only weapon."
-        }
       ],
       "clips": []
     },
