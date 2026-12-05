@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn Rank 3 is in the game: Gummy Expansion balloons your body round nearby enemies so you can carry them and fling them away, and Rebound curls you into a bouncing gummy ball that throws enemies into the air."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummyborn change: Gummy Hammer stays the Rank 2 Art, and Sticky Body is now part of the family's passive: enemies that hit a Gummyborn up close get gummy stuck on them."
     },
     {
@@ -4785,9 +4790,9 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Ranks 1 and 2 in the game; gummy colour pick ready",
+      "status": "Ranks 1 to 3 in the game; gummy colour pick ready",
       "progress": [
-        2,
+        3,
         6
       ],
       "intro": "The Southern Village's third candy family, after Chocolateborn and Peppermintborn. A Gummyborn has no weapon: its own stretchy, sticky gummy body is the weapon. It swings across the field on gummy strands, bounces off walls, sticks enemies to itself, then drags, flings and piles them up wherever it wants. Very fast and very hard to shake off, but never impossible to escape.",
@@ -4845,7 +4850,7 @@
         [
           "Gummy Expansion",
           "3",
-          "Hold the key: your body balloons out 3 tiles round you and traps everyone in it. Walk slowly to carry them, then let go to fling them all out 3 tiles."
+          "Hold the key: your body balloons out 3 tiles round you and traps everyone in it, squeezing them while you hold. Walk slowly to carry them, then let go to fling them all out 3 tiles."
         ],
         [
           "Rebound",
@@ -4884,6 +4889,20 @@
         ]
       ],
       "clips": [
+        {
+          "id": "gummy_r3_expansion",
+          "file": "clips/gummy_expansion-v1.mp4",
+          "title": "Gummy Expansion",
+          "text": "The Gummyborn throws its arms wide and its body balloons into a see-through gummy bubble 3 tiles round, swallowing two practice dummies. While the key is held the bubble squeezes them, then on letting go it pops with a splash and flings them out.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r3_rebound",
+          "file": "clips/gummy_rebound-v1.mp4",
+          "title": "Rebound",
+          "text": "The Gummyborn curls into a glossy gummy ball, face peeking out, and bounces 6 tiles along the ground, hitting the practice dummies in its path and throwing them into the air.",
+          "date": "2026-12-05"
+        },
         {
           "id": "gummy_r2_grapple",
           "file": "clips/gummy_grapple_8dir-v1.png",
