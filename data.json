@@ -4,6 +4,11 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
+      "text": "Chocolateborn Rank 5 is in: the Chocolate Titan, a 10-tile chocolate giant that swings at every enemy within 10 tiles for 15 seconds, and Fluid Form, which melts you into a puddle that flows 10 tiles through enemies and under fences while aimed attacks can't touch you."
+    },
+    {
+      "date": "2026-12-04",
+      "feature": "chocolateborn",
       "text": "Chocolateborn Rank 4 is in: Chocolate Tsunami crashes an 8-tile-wide wall of chocolate 18 tiles forward and carries everyone along with it, and Cocoa Cataclysm erupts a field of chocolate spikes across an 8-tile circle, leaving 24 pillars round its edge. Hardened chocolate now splits with jagged cracks."
     },
     {
@@ -3959,9 +3964,9 @@
       "name": "Chocolateborn",
       "title": "The Cocoa Conquerors",
       "colour": "#b5653a",
-      "status": "Building step 5: Rank 4 is in",
+      "status": "Building step 6: Rank 5 is in",
       "progress": [
-        4,
+        5,
         6
       ],
       "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate. A Southern Village family.",
@@ -4106,6 +4111,34 @@
           "title": "Rank 4: Cocoa Cataclysm (Dark)",
           "text": "The same eruption in dark chocolate.",
           "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-titan-white",
+          "file": "clips/arts_cb_chocolate-titan-white-v1.mp4",
+          "title": "Rank 5: Chocolate Titan (White)",
+          "text": "A chocolate giant 10 tiles tall pulls itself up out of the ground in front of you. Every 2 seconds it swings an arm, flinging a splash of chocolate, and hits every enemy within 10 tiles. After 15 seconds it slumps back into a big pool of your chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_chocolate-titan-dark",
+          "file": "clips/arts_cb_chocolate-titan-dark-v1.mp4",
+          "title": "Rank 5: Chocolate Titan (Dark)",
+          "text": "The same giant in dark chocolate.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_fluid-form-white",
+          "file": "clips/arts_cb_fluid-form-white-v1.mp4",
+          "title": "Rank 5: Fluid Form (White)",
+          "text": "You melt into a puddle and flow along the ground, leaving a trail of your chocolate, then rise back up with a splash that knocks nearby enemies back. While you're a puddle, attacks aimed at you can't touch you, and you slip under fences, trees and crates.",
+          "date": "2026-12-04"
+        },
+        {
+          "id": "arts_cb_fluid-form-dark",
+          "file": "clips/arts_cb_fluid-form-dark-v1.mp4",
+          "title": "Rank 5: Fluid Form (Dark)",
+          "text": "The same puddle in dark chocolate.",
+          "date": "2026-12-04"
         }
       ],
       "techniques": [
@@ -4152,12 +4185,12 @@
         [
           "Chocolate Titan",
           "5",
-          "A giant chocolate figure rises from the ground and swings at everyone near it for 15 seconds, then melts into a pool."
+          "A chocolate giant 10 tiles tall rises 2 tiles in front of you. Every 2 seconds it swings its arms at every enemy within 10 tiles, coating them; boiling chocolate burns them and hardened chocolate traps them. It lasts 15 seconds or until enemies knock it down, then melts into a pool."
         ],
         [
           "Fluid Form",
           "5",
-          "Melt into a puddle and flow up to 10 tiles, through enemies and small gaps. Aimed attacks can't touch you while you flow."
+          "Melt into a puddle and flow up to 10 tiles at one and a half times walking speed, through enemies and under fences, trees and crates; only walls, buildings and rocks stop you. Aimed attacks can't touch you while you flow. Rise again with a splash that knocks nearby enemies back a tile."
         ],
         [
           "Chocolate Domination",
