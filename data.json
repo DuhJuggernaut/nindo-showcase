@@ -4,6 +4,11 @@
   {
    "date": "2026-12-06",
    "feature": "candy-outfits",
+   "text": "Five more family outfits wear their crest in the middle of the back from behind at an angle: Chocolateborn, Dactylborn, Dragonkinborn, Floeborn and Krakenborn."
+  },
+  {
+   "date": "2026-12-06",
+   "feature": "candy-outfits",
    "text": "Family crests now sit in the middle of the back when you see him from behind at an angle, instead of running onto a shoulder or arm: Gummyborn, Peppermintborn, Ascendantborn, ForceBorn, Gatorborn, AngerBorn and Houndborn."
   },
   {
@@ -4343,6 +4348,13 @@
      "file": "clips/family_back_crests_centred.png",
      "title": "Back crests in the middle of the back",
      "text": "Seen from behind at an angle (up-left and up-right), the family crest used to sit under the head and run onto a shoulder or arm. It now sits in the middle of the back, in every move and every Art. Straight from behind is unchanged. Top: before. Bottom: now. Gummyborn, Peppermintborn, Ascendantborn, ForceBorn, Gatorborn (jaws), AngerBorn (burst shirt) and Houndborn.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "candy_o14",
+     "file": "clips/family_back_crests_centred_2.png",
+     "title": "More back crests in the middle of the back",
+     "text": "Five more family outfits now wear the crest in the middle of the back seen from behind at an angle (up-left and up-right), in every move and every Art. Top: before. Bottom: now. Chocolateborn, Dactylborn, Dragonkinborn, Floeborn and Krakenborn. Wolfborn and Serpentborn already had it in the middle.",
      "date": "2026-12-06"
     }
    ]
