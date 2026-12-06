@@ -4,6 +4,11 @@
     {
       "date": "2026-12-06",
       "feature": "gummyborn",
+      "text": "The biggest ultimates now give you time to get away. Behemoth Roar, Cataclysmic Dive, Wrath of the Kraken, Maelstrom of the Abyss, House of Pain, King of the Last Stand, Elastic Overdrive and Gummy Catastrophe light up the ground they're about to hit, in the family's colours, about a second before it lands, and everyone nearby sees it."
+    },
+    {
+      "date": "2026-12-06",
+      "feature": "gummyborn",
       "text": "Elastic Overdrive has a new look: the Gummyborn turns into a giant glossy gummy comet that sweeps a path 20 tiles wide and splats into a puddle when it lands. Catapult Punch now hits a path 8 tiles wide, and the fist swells to fill it."
     },
     {
@@ -869,7 +874,7 @@
         [
           "Cataclysmic Dive",
           "6",
-          "Shoot up out of reach, pick a spot up to 20 tiles away, and fall on it like a spear: everyone within 20 tiles is struck and pushed back, those within 10 knocked down. Then press again for a short escape flight."
+          "Shoot up out of reach, pick a spot up to 20 tiles away, and fall on it like a spear, the spot shown on the ground for a second first: everyone still within 20 tiles is struck and pushed back, those within 10 knocked down. Then press again for a short escape flight."
         ]
       ],
       "clips": [
@@ -1015,10 +1020,10 @@
         },
         {
           "id": "arts_dact_12",
-          "file": "clips/arts_dact_12.mp4",
+          "file": "clips/arts_dact_12-v2.mp4",
           "title": "Rank 6: Cataclysmic Dive",
-          "text": "Shoot up out of reach, pick a spot up to 20 tiles away, and fall on it like a spear: everyone within 20 tiles is struck and pushed back, those within 10 knocked down. Then press again for a short escape flight. The dummies stand on its edges at today's ranges, with one just past.",
-          "date": "2026-12-02"
+          "text": "Shoot up out of reach, pick a spot up to 20 tiles away, and fall on it like a spear, the spot shown on the ground for a second first: everyone still within 20 tiles is struck and pushed back, those within 10 knocked down. Then press again for a short escape flight. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-06"
         }
       ]
     },
@@ -1311,7 +1316,7 @@
         [
           "Behemoth Roar",
           "6",
-          "Throw your head back and roar: everyone within 20 tiles is struck, pushed away and slowed for 4 s, harder within 10 tiles. As the Behemoth it reaches 25 tiles and the ground erupts round you."
+          "Throw your head back and roar: the ground round you lights up, and a second later everyone still within 20 tiles is struck, pushed away and slowed for 4 s, harder within 10 tiles. As the Behemoth it reaches 25 tiles and the ground erupts round you."
         ]
       ],
       "clips": [
@@ -1394,10 +1399,10 @@
         },
         {
           "id": "arts_anger_11",
-          "file": "clips/arts_anger_11.mp4",
+          "file": "clips/arts_anger_11-v2.mp4",
           "title": "Rank 6: Behemoth Roar",
-          "text": "Throw your head back and roar: everyone within 20 tiles is struck, pushed away and slowed for 4 s, harder within 10 tiles. As the Behemoth it reaches 25 tiles and the ground erupts round you. The dummies stand on its edges at today's ranges, with one just past.",
-          "date": "2026-12-02"
+          "text": "Throw your head back and roar: the ground round you lights up, and a second later everyone still within 20 tiles is struck, pushed away and slowed for 4 s, harder within 10 tiles. As the Behemoth it reaches 25 tiles and the ground erupts round you. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-06"
         },
         {
           "id": "arts_anger_12",
@@ -2024,12 +2029,12 @@
         [
           "Wrath of the Kraken",
           "6",
-          "Leap up to 20 tiles and crash down: everyone within 20 tiles is knocked down and pushed away, and all your tentacles slam. Then for 6 s your tentacles strike enemies on their own and heal you more."
+          "Leap up to 20 tiles and crash down, the landing shown on the ground all the way: everyone still within 20 tiles is knocked down and pushed away, and all your tentacles slam. Then for 6 s your tentacles strike enemies on their own and heal you more."
         ],
         [
           "Maelstrom of the Abyss",
           "6",
-          "Raise your arms and open a whirlpool 40 tiles across up to 20 tiles away. For 6 s it drags enemies to its centre, slowing and hurting them, then collapses with a huge final blow."
+          "Raise your arms and, a second after its edge shows on the ground, open a whirlpool 40 tiles across up to 20 tiles away. For 6 s it drags enemies to its centre, slowing and hurting them, then collapses with a huge final blow."
         ]
       ],
       "clips": [
@@ -2112,17 +2117,17 @@
         },
         {
           "id": "arts_kraken_11",
-          "file": "clips/arts_kraken_11.mp4",
+          "file": "clips/arts_kraken_11-v2.mp4",
           "title": "Rank 6: Wrath of the Kraken",
-          "text": "Leap up to 20 tiles and crash down: everyone within 20 tiles is knocked down and pushed away, and all your tentacles slam. Then for 6 s your tentacles strike enemies on their own and heal you more. The dummies stand on its edges at today's ranges, with one just past.",
-          "date": "2026-12-02"
+          "text": "Leap up to 20 tiles and crash down, the landing shown on the ground all the way: everyone still within 20 tiles is knocked down and pushed away, and all your tentacles slam. Then for 6 s your tentacles strike enemies on their own and heal you more. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-06"
         },
         {
           "id": "arts_kraken_12",
-          "file": "clips/arts_kraken_12.mp4",
+          "file": "clips/arts_kraken_12-v2.mp4",
           "title": "Rank 6: Maelstrom of the Abyss",
-          "text": "Raise your arms and open a whirlpool 40 tiles across up to 20 tiles away. For 6 s it drags enemies to its centre, slowing and hurting them, then collapses with a huge final blow. The dummies stand on its edges at today's ranges, with one just past.",
-          "date": "2026-12-02"
+          "text": "Raise your arms and, a second after its edge shows on the ground, open a whirlpool 40 tiles across up to 20 tiles away. For 6 s it drags enemies to its centre, slowing and hurting them, then collapses with a huge final blow. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-06"
         },
         {
           "id": "kraken_o1",
@@ -2993,7 +2998,7 @@
         [
           "King of the Last Stand",
           "6",
-          "Needs full Adrenaline. All the damage you've taken becomes a shield, then you throw a colossal punch that hits everything 20 tiles ahead, hardest down the middle. The more damage you'd taken, the harder it hits."
+          "Needs full Adrenaline. All the damage you've taken becomes a shield, then, a second after its path shows on the ground, you throw a colossal punch that hits everything 20 tiles ahead, hardest down the middle. The more damage you'd taken, the harder it hits."
         ]
       ],
       "clips": [
@@ -3083,10 +3088,10 @@
         },
         {
           "id": "arts_iron_12",
-          "file": "clips/arts_iron_12.mp4",
+          "file": "clips/arts_iron_12-v2.mp4",
           "title": "Rank 6: King of the Last Stand",
-          "text": "Needs full Adrenaline. All the damage you've taken becomes a shield, then you throw a colossal punch that hits everything 20 tiles ahead, hardest down the middle. The more damage you'd taken, the harder it hits. The dummies stand on its edges at today's ranges, with one just past.",
-          "date": "2026-12-02"
+          "text": "Needs full Adrenaline. All the damage you've taken becomes a shield, then, a second after its path shows on the ground, you throw a colossal punch that hits everything 20 tiles ahead, hardest down the middle. The more damage you'd taken, the harder it hits. Recorded on practice dummies with the Adrenaline meter full.",
+          "date": "2026-12-06"
         }
       ]
     },
@@ -3716,7 +3721,7 @@
         [
           "House of Pain",
           "6",
-          "Trap everyone within 20 tiles in a flurry of dirty strikes; no one can walk out while it lasts. It ends in a takedown that spends all your Momentum and throws everyone 3 tiles out."
+          "Mark the ground 20 tiles round you, then a second later trap everyone still inside in a flurry of dirty strikes; no one can walk out while it lasts. It ends in a takedown that spends all your Momentum and throws everyone 3 tiles out."
         ]
       ],
       "clips": [
@@ -3799,10 +3804,10 @@
         },
         {
           "id": "arts_mb_12",
-          "file": "clips/arts_mb_12.mp4",
+          "file": "clips/arts_mb_12-v2.mp4",
           "title": "Rank 6: House of Pain",
-          "text": "Trap everyone within 20 tiles in a flurry of dirty strikes; no one can walk out while it lasts. It ends in a takedown that spends all your Momentum and throws everyone 3 tiles out. The dummies stand on its edges at today's ranges, with one just past.",
-          "date": "2026-12-02"
+          "text": "Mark the ground 20 tiles round you, then a second later trap everyone still inside in a flurry of dirty strikes; no one can walk out while it lasts. It ends in a takedown that spends all your Momentum and throws everyone 3 tiles out. The dummies stand on its edges at today's ranges, with one just past.",
+          "date": "2026-12-06"
         }
       ]
     },
@@ -4915,27 +4920,27 @@
         [
           "Gummy Catastrophe",
           "6",
-          "The ultimate. Burst up into a towering gummy monster: gummy floods the ground 20 tiles round, holding everyone within 10 tiles in place. Six giant arms slam down on enemies within 10 tiles, each splashing 10 tiles round. Then it leaps high and crashes down, throwing everyone within 10 tiles into the air and leaving a sticky patch 20 tiles round. Every hit is shown before it lands."
+          "The ultimate. Burst up into a towering gummy monster: gummy floods the ground 20 tiles round, holding everyone within 10 tiles in place. Once the hold ends, six giant arms slam down on enemies within 10 tiles, each splashing 10 tiles round. Then it leaps high and crashes down, throwing everyone within 10 tiles into the air and leaving a sticky patch 20 tiles round. Every hit is shown before it lands."
         ],
         [
           "Elastic Overdrive",
           "6",
-          "The second ultimate. Turn into a giant gummy comet and rocket 20 tiles along a path 20 tiles wide, bouncing off walls, carrying every enemy you hit stuck to you, then slam down into a gummy puddle 10 tiles round and fling them all away."
+          "The second ultimate. Squeeze down for a second while your path shows on the ground, then turn into a giant gummy comet and rocket 20 tiles along a path 20 tiles wide, bouncing off walls, carrying every enemy you hit stuck to you, then slam down into a gummy puddle 10 tiles round and fling them all away."
         ]
       ],
       "clips": [
         {
           "id": "gummy_r6_catastrophe",
-          "file": "clips/gummy_catastrophe-v2.mp4",
+          "file": "clips/gummy_catastrophe-v3.mp4",
           "title": "Gummy Catastrophe",
-          "text": "The Gummyborn bursts up into a towering, glossy gummy monster with a wide grin, and gummy floods out 20 tiles round, further than the screen shows. Six giant gummy arms slam down one after another onto the practice dummies, each splashing 10 tiles round, then the monster leaps high, crashes down and melts back into the Gummyborn.",
+          "text": "The Gummyborn bursts up into a towering, glossy gummy monster with a wide grin, and gummy floods out 20 tiles round, further than the screen shows. Once the hold ends, each arm's spot glows on the ground for a second, then six giant gummy arms slam down one after another onto the practice dummies, each splashing 10 tiles round, then the monster leaps high, crashes down and melts back into the Gummyborn.",
           "date": "2026-12-06"
         },
         {
           "id": "gummy_r6_overdrive",
-          "file": "clips/gummy_overdrive-v3.mp4",
+          "file": "clips/gummy_overdrive-v4.mp4",
           "title": "Elastic Overdrive",
-          "text": "The Gummyborn turns into a giant glossy gummy comet as wide as its 20-tile path, with a lumpy tail and drops flying off it. It rockets toward the practice dummies, sweeps them up stuck to it, then splats down into a wide gummy puddle and flings them all away.",
+          "text": "The Gummyborn squeezes down while its path glows pink on the ground, then turns into a giant glossy gummy comet as wide as its 20-tile path, with a lumpy tail and drops flying off it. It rockets toward the practice dummies, sweeps them up stuck to it, then splats down into a wide gummy puddle and flings them all away.",
           "date": "2026-12-06"
         },
         {
