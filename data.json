@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "candyland",
+   "text": "The Candy Land training halls are ready for real fights: six training dummies stand down the side walls, and anyone knocked down on the hall floor gets back up by themselves after 8 seconds. Nobody dies in the training hall."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "gummyborn",
    "text": "Gummyborn has painted Art icons: all twelve Arts in glossy see-through gummy, matching the other candy families."
   },
@@ -8559,7 +8564,7 @@
     ],
     [
      "Training hall",
-     "The whole back of each house is a training hall, 32 by 20 tiles, big enough to fight in with your longest Arts. The family's crest is painted on the floor in the middle."
+     "The whole back of each house is a training hall, 32 by 20 tiles, big enough to fight in with your longest Arts. The family's crest is painted on the floor in the middle. Six training dummies stand down the side walls, three a side, so the middle stays clear for real fights."
     ],
     [
      "Room to grow",
@@ -8568,6 +8573,10 @@
     [
      "Around town",
      "Gingerbread and candy-cane cottages, a sweet shop, a frosted bakery, the Sugar Inn and a taffy workshop. You can walk into the houses and shops."
+    ],
+    [
+     "Nobody dies in the hall",
+     "Get knocked down on the training hall floor and you get back up by yourself 8 seconds later with half your health: no trip to the hospital and no lasting injury, and no one can finish you off there. In the hallways and other rooms the usual rules apply."
     ]
    ],
    "choices": [
@@ -8583,6 +8592,20 @@
      "file": "clips/cl_houses_inside.png",
      "title": "The hallways and rooms",
      "text": "Chocolateborn, Peppermintborn and Gummyborn, left to right: hallways lined with sliding doors, eight rooms, and the family shrine bottom right.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "hall_dummies",
+     "file": "clips/cl_hall_dummies.png",
+     "title": "Training dummies down the side walls",
+     "text": "Inside the Gummyborn training hall: three training dummies down each side wall to practise your Arts on, the middle kept clear for fights.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "hall_down",
+     "file": "clips/cl_hall_knocked_down.png",
+     "title": "Knocked down, not out",
+     "text": "Knocked down in the middle of the hall. A few seconds later you're back on your feet with half your health.",
      "date": "2026-12-06"
     },
     {
