@@ -4,6 +4,11 @@
   {
    "date": "2026-12-06",
    "feature": "gummy-outfit",
+   "text": "Gummyborn's family outfit is in the game: the Gummy Bear Brawler. Your whole body turns to see-through gummy in your own gummy colour, in an open cream vest and gummy bead belt, with the bear-head crest on your back, in every move and every Art."
+  },
+  {
+   "date": "2026-12-06",
+   "feature": "gummy-outfit",
    "text": "Gummyborn now looks like a real gummy person: the whole body is see-through gummy candy. Two looks to choose from."
   },
   {
@@ -4326,20 +4331,28 @@
    "name": "Gummyborn Outfit and Crest",
    "title": "Dressed in Gummy",
    "colour": "#ff4f9a",
-   "status": "Being designed: pick a gummy person",
+   "status": "Done: the Gummy Bear Brawler",
    "progress": [
-    2,
+    4,
     4
    ],
-   "intro": "Gummyborn, the Southern Village's third candy family, gets its family outfit and its own family crest. Wearing it, a Gummyborn is a living gummy person: head, face, arms and legs all glossy see-through gummy candy. The Southern Village is warm, so the clothes stay light. The gummy body takes the player's gummy colour, any of the seven.",
+   "intro": "Gummyborn, the Southern Village's third candy family, has its family outfit and its own family crest. Wearing it, a Gummyborn is a living gummy person: head, face, arms and legs all glossy see-through gummy candy, in an open cream vest, a belt of gummy beads, baggy cream trousers and plum shin wraps. The gummy body takes the player's own gummy colour.",
    "how": [
     [
      "Steps",
-     "1: test drawings of three outfits and three crests (done). 2: picked G1 and G3 and crest A, then made the whole body gummy (done). 3: pick one gummy person. 4: the outfit in every move and every Art, in all 8 directions, with crest A on the outfit, the family house banners and the training hall floor."
+     "1: test drawings of three outfits and three crests (done). 2: made the whole body gummy (done). 3: picked the Gummy Bear Brawler (done). 4: the outfit in every move and every Art, in all 8 directions, with the bear-head crest on the back and the training hall floor (done)."
     ],
     [
      "Your gummy colour",
-     "The whole gummy body follows the gummy colour picked for the character: cherry, orange, lemon, lime, blueberry, raspberry or grape."
+     "The whole gummy body follows the gummy colour picked for the character: cherry, orange, lemon, lime, blueberry, raspberry or grape. Other players see the same colour."
+    ],
+    [
+     "Who can wear it",
+     "Gummyborn from the Southern Village. It's in your bag like every family outfit."
+    ],
+    [
+     "The crest",
+     "The bear head sits on the upper back of the vest. Facing down, a small one is the belt buckle."
     ]
    ],
    "table": {
@@ -4351,38 +4364,38 @@
    },
    "techniques": [
     [
-     "Gummy G1 · Gummy Grappler",
-     "A gummy body in a dark plum wrap top, one gummy shoulder guard, coiled gummy strands at the hip and cream trousers."
+     "Gummy Bear Brawler",
+     "A see-through gummy body in an open cream vest, a belt of coloured gummy beads, cream trousers and plum shin wraps. Chosen."
     ],
     [
-     "Gummy G3 · Gummy Bear Brawler",
-     "A gummy body in an open cream vest, a belt of coloured gummy beads and cream trousers."
-    ],
-    [
-     "Crest A · Bear head",
+     "Crest A: Bear head",
      "A glossy gummy bear's head. Chosen."
+    ],
+    [
+     "The other designs",
+     "Kept for later as outfits you can buy."
     ]
-   ],
-   "choices": [
-    {
-     "title": "Which gummy person?",
-     "pick": "Gummy G1: the dark top makes the pink gummy body stand out most, and the gummy strands suit the stretch-and-grab Arts.",
-     "other": "Gummy G3, the open vest that shows more of the gummy body."
-    }
    ],
    "clips": [
     {
-     "id": "gummy-people",
-     "file": "clips/gummy_people.png",
-     "title": "Two gummy people",
-     "text": "From left: G1 before, G1 as a gummy person, G3 before, G3 as a gummy person.",
+     "id": "walk-and-run",
+     "file": "clips/gummy_outfit-walk-and-run.mp4",
+     "title": "Walking and running, every way",
+     "text": "A lime Gummyborn walks and runs in all 8 directions. No hair on the gummy head, the bear crest on his back.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "arts",
+     "file": "clips/gummy_outfit-arts.mp4",
+     "title": "Fighting in the outfit",
+     "text": "Elastic Fist, Gummy Hammer, Gummy Expansion and Rebound on practice dummies, the gummy body stretching in every Art.",
      "date": "2026-12-06"
     },
     {
      "id": "choices",
      "file": "clips/gummy_outfit_choices.png",
-     "title": "The three outfits and three crests",
-     "text": "Test drawings: G1, G2 and G3 on top, crests A, B and C below.",
+     "title": "The first test drawings",
+     "text": "The three outfits and three crests the design started from.",
      "date": "2026-12-06"
     }
    ]
