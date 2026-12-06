@@ -8204,7 +8204,7 @@
      "id": "ambulance_medics",
      "file": "clips/pro_southern_ambulance_medics.mp4",
      "title": "Ambulance medics",
-     "text": "Two medics climb out of the back and hurry the empty stretcher over, lift the fainted player on, then walk them steadily back and on to Southside General's door.",
+     "text": "Two medics climb out of the back and hurry the empty stretcher over, lift the fainted player on, then wheel them steadily in through Southside General's door. The ambulance drives off once they're inside.",
      "date": "2026-12-06"
     },
     {
@@ -9524,7 +9524,7 @@
     ],
     [
      "Fainting",
-     "At 0% you faint completely. The clinic's ambulance (the white van in the Southern Village) comes for you: two medics lift you onto a stretcher, and you wake at the clinic with a lingering injury until you're treated."
+     "At 0% you faint completely. The clinic's ambulance (the white van in the Southern Village) comes for you: two medics lift you onto a stretcher and wheel you inside, and you wake in a ward bed with a lingering injury until you're treated."
     ],
     [
      "Who",
