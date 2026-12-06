@@ -4,6 +4,11 @@
   {
    "date": "2026-12-06",
    "feature": "knockdown",
+   "text": "Built: knocked-down players now get the 50-second bar, the 2-second grace and the 10-second revive. Faint, or hold E to let go, and the ambulance takes you to the clinic."
+  },
+  {
+   "date": "2026-12-06",
+   "feature": "knockdown",
    "text": "Being designed: when a hit would finish you, you're knocked down instead and have 50 seconds before you faint. Any player can hold 10 seconds beside you to bring you back."
   },
   {
@@ -9481,20 +9486,24 @@
    "name": "Knocked Down",
    "title": "Nobody dies, they faint",
    "colour": "#f59e0b",
-   "status": "Being designed",
+   "status": "Built, waiting to go into the game",
    "progress": [
-    0,
+    5,
     5
    ],
    "intro": "Nobody dies in Nindo. A hit that would finish you knocks you down instead. You're still awake, but only for a while: a consciousness bar starts at 100% and slips away. Teammates have time to reach you and pull you back up before you faint.",
    "how": [
     [
      "Knocked down",
-     "When a hit would take your last health, you drop to the ground with 1 health left instead. You can still crawl slowly, but you can't fight."
+     "When a hit would take your last health, you drop to the ground instead. You can still crawl slowly, but you can't fight."
     ],
     [
      "Consciousness",
-     "A bar starts at 100% and drops 2% every second, so you stay awake for 50 seconds if nothing else happens. Hits while you're down take it faster."
+     "A bar starts at 100% and drops 2% every second, so you stay awake for 50 seconds if nothing else happens."
+    ],
+    [
+     "Hits while down",
+     "A hit takes the same share of the bar as the share of your health it would have taken: a hit worth 10% of your health takes 10%."
     ],
     [
      "Grace",
@@ -9502,41 +9511,30 @@
     ],
     [
      "Revive",
-     "Any player can kneel beside you and hold for 10 seconds to bring you back up with 30% of your health."
+     "Any player can kneel beside you and hold for 10 seconds to bring you back up with 30% of your health. The bar waits while they do."
+    ],
+    [
+     "Letting go",
+     "Hold E to let go and faint straight away, so you don't have to sit through 50 seconds alone."
     ],
     [
      "Fainting",
-     "When the bar reaches 0% you faint completely."
+     "At 0% you faint completely. The clinic's ambulance (the white van in the Southern Village) picks you up, and you wake at the clinic with a lingering injury until you're treated."
+    ],
+    [
+     "Who",
+     "Players only. NPCs are knocked out the way they always were."
     ]
    ],
-   "choices": [
+   "clips": [
     {
-     "title": "What happens when you faint completely?",
-     "pick": "An ambulance (a cart outside the Southern Village) picks you up and takes you to the clinic, where you wake up with a lingering injury until you're treated. It only comes once you've fainted, so teammates get the full 50 seconds first.",
-     "other": "You wake up where you fell after a long wait, with a little health."
-    },
-    {
-     "title": "How much do hits take off while you're down?",
-     "pick": "The same share of the bar as the share of your health the hit would have taken. A hit worth 10% of your health takes 10%.",
-     "other": "Every hit takes a flat 10%, however big or small."
-    },
-    {
-     "title": "Does the bar keep dropping while someone revives you?",
-     "pick": "No, it waits while a player is reviving you. If they get hit or step away, the revive stops and the bar starts dropping again.",
-     "other": "It keeps dropping. If it runs out before the 10 seconds are up, you faint anyway."
-    },
-    {
-     "title": "Can you give up early?",
-     "pick": "Yes. Hold a key to let go and faint right away, so you don't have to sit through 50 seconds alone.",
-     "other": "No. You wait out the bar unless someone revives you."
-    },
-    {
-     "title": "Does this count for NPCs too?",
-     "pick": "Players only for now. NPCs keep the way they're knocked out today.",
-     "other": "NPCs get the same bar, the same grace and the same revive."
+     "id": "knockdown_player",
+     "file": "clips/knockdown_player.mp4",
+     "title": "Knocked down, then fainted",
+     "text": "Knocked down: the bar slips away, a hit takes a chunk, then holding E lets go. The ambulance races in, loads the stretcher and takes them to Southside General.",
+     "date": "2026-12-06"
     }
-   ],
-   "clips": []
+   ]
   }
  ]
 }
