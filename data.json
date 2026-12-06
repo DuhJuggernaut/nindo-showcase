@@ -4,6 +4,11 @@
     {
       "date": "2026-12-06",
       "feature": "handseals",
+      "text": "All eight hand seals now have their own hand pose. Gate, Ember, Root, Fang and Coil join Tide, Veil and Crown, each one shown facing every way."
+    },
+    {
+      "date": "2026-12-06",
+      "feature": "handseals",
       "text": "Hand seals: Frostveil is the only family that seals for now. Next, every one of the eight seals gets its own hand pose; Tide, Veil and Crown are done."
     },
     {
@@ -5115,9 +5120,9 @@
       "name": "Hand Seals",
       "title": "Shaping power with your hands",
       "colour": "#93c5fd",
-      "status": "Being designed: drawing each seal's hand pose",
+      "status": "Being designed: every seal's hand pose drawn",
       "progress": [
-        3,
+        8,
         8
       ],
       "intro": "Some families shape their power with their hands before they use it. They form quick hand seals, each one a different hand pose with its own glowing sign, and the Art comes out a little stronger. Frostveil seals first; more families will follow.",
@@ -5148,6 +5153,13 @@
       ],
       "clips": [
         {
+          "id": "five",
+          "file": "clips/hs_five_seals.png",
+          "title": "Five more seals, every way",
+          "text": "Gate, Ember, Root, Fang and Coil held in the game, one row each, facing every way. Each has its own glowing sign.",
+          "date": "2026-12-06"
+        },
+        {
           "id": "needle",
           "file": "clips/hs_frost_needle_8.mp4",
           "title": "Frostveil: the Tide seal",
@@ -5167,10 +5179,45 @@
           "title": "Two seals in the family haori",
           "text": "The same two seals in the Frostveil family haori.",
           "date": "2026-12-06"
+        },
+        {
+          "id": "gate",
+          "file": "clips/hs_gate.mp4",
+          "title": "The Gate seal",
+          "text": "Elbows out at shoulder height, forearms straight up, open hands either side of the face like two posts. Shown facing every way.",
+          "date": "2026-12-06"
+        },
+        {
+          "id": "ember",
+          "file": "clips/hs_ember.mp4",
+          "title": "The Ember seal",
+          "text": "Elbows tucked in, cupped hands held before the chin as if shielding a flame. Shown facing every way.",
+          "date": "2026-12-06"
+        },
+        {
+          "id": "root",
+          "file": "clips/hs_root.mp4",
+          "title": "The Root seal",
+          "text": "Both arms reach down in front, palms pressed together and pointing at the ground. Shown facing every way.",
+          "date": "2026-12-06"
+        },
+        {
+          "id": "fang",
+          "file": "clips/hs_fang.mp4",
+          "title": "The Fang seal",
+          "text": "Both hands up by the right shoulder, hooked like claws, the left arm across the chest. Shown facing every way.",
+          "date": "2026-12-06"
+        },
+        {
+          "id": "coil",
+          "file": "clips/hs_coil.mp4",
+          "title": "The Coil seal",
+          "text": "The arms wind round each other on a slant: one hand high by the face, the other low by the hip. Shown facing every way.",
+          "date": "2026-12-06"
         }
       ],
       "table": {
-        "title": "Frostveil's seals",
+        "title": "The eight seals",
         "cols": [
           "Seal",
           "Used by",
@@ -5180,23 +5227,43 @@
       "techniques": [
         [
           "Tide",
-          "Frost Needle, Frostburst",
+          "Frostveil: Frost Needle, Frostburst",
           "The hands meet low on the chest, elbows flared wide, right hand over the left."
         ],
         [
           "Veil",
-          "Ice Shard Volley, Frozen Execution",
+          "Frostveil: Ice Shard Volley, Frozen Execution",
           "The forearms cross in an X in front of the chest."
         ],
         [
           "Crown",
-          "Glacial Spear, Piercing Glacier",
+          "Frostveil: Glacial Spear, Piercing Glacier",
           "Both hands rise above the head and press together in a peak."
         ],
         [
-          "Two or three seals",
-          "Endless Blizzard, Frost Dragon, the Rank 6 Arts",
-          "The hands move from one seal to the next."
+          "Gate",
+          "Not yet chosen",
+          "Elbows out at shoulder height, forearms straight up, open hands either side of the face like two posts."
+        ],
+        [
+          "Ember",
+          "Not yet chosen",
+          "Elbows tucked in, cupped hands held before the chin as if shielding a flame."
+        ],
+        [
+          "Root",
+          "Not yet chosen",
+          "Both arms reach down in front, palms pressed together and pointing at the ground."
+        ],
+        [
+          "Fang",
+          "Not yet chosen",
+          "Both hands up by the right shoulder, hooked like claws, the left arm across the chest."
+        ],
+        [
+          "Coil",
+          "Not yet chosen",
+          "The arms wind round each other on a slant: one hand high by the face, the other low by the hip."
         ]
       ]
     },
