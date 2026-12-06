@@ -8208,13 +8208,6 @@
      "date": "2026-12-06"
     },
     {
-     "id": "ambulance_player",
-     "file": "clips/pro_southern_ambulance_player.mp4",
-     "title": "The ambulance",
-     "text": "Knocked out near Southside General, an ambulance comes for you. It backs up, opens its rear doors, rolls out a stretcher, takes you in and drives you to the clinic door, then you wake in a ward bed.",
-     "date": "2026-12-06"
-    },
-    {
      "id": "ambulance_npc",
      "file": "clips/pro_southern_ambulance_npc.mp4",
      "title": "Ambulance for townsfolk",
