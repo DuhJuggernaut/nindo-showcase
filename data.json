@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn Rank 5 is in the game: Gummy Giant swells you to twice your size and turns you into clear, jiggling gummy from head to toe for 10 seconds, with stretchy punches and kicks that swing 3 tiles round you. Mass Adhesion shoots strands at up to five enemies, yanks them into one sticky pile in front of you and holds them there."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummyborn Rank 4 is in the game: Catapult Punch stretches your arm back like a slingshot and fires a long gummy punch that throws enemies high into the air, and Gummy Grounding splats a glossy sticky patch 10 tiles round that ties enemies' feet down with gummy strings. Gummy Grapple can now swing three times in a row, and every stretchy Art reaches 1 tile further."
     },
     {
@@ -4805,9 +4810,9 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Ranks 1 to 4 in the game; gummy colour pick ready",
+      "status": "Ranks 1 to 5 in the game; gummy colour pick ready",
       "progress": [
-        4,
+        5,
         6
       ],
       "intro": "The Southern Village's third candy family, after Chocolateborn and Peppermintborn. A Gummyborn has no weapon: its own stretchy, sticky gummy body is the weapon. It swings across the field on gummy strands, bounces off walls, sticks enemies to itself, then drags, flings and piles them up wherever it wants. Very fast and very hard to shake off, but never impossible to escape.",
@@ -4885,12 +4890,12 @@
         [
           "Gummy Giant",
           "5",
-          "Swell into a huge gummy brute for 10 seconds: tougher, a little slower, with sweeping strikes and Arts that reach and push further. Anyone who touches the Giant or hits it up close gets gummy stuck on them."
+          "Swell to twice your size for 10 seconds, clear jiggling gummy from head to toe. You take 25% less damage and move a little slower. Your punches and kicks stretch out and swing round 3 tiles and your Arts reach 1 tile further and push harder. Enemies who touch you or hit you up close get gummy stuck on them."
         ],
         [
           "Mass Adhesion",
           "5",
-          "Strands shoot at up to five enemies within 8 tiles, yank them together in front of you and hold them there. Catch only one and you pull yourself to it instead."
+          "Strands shoot at up to five enemies within 8 tiles, yank them into one sticky pile 3 tiles in front of you and hold them there for a moment and a half, slowed afterwards. Catch only one and you pull yourself to it instead."
         ],
         [
           "Gummy Catastrophe",
@@ -4930,6 +4935,27 @@
           "file": "clips/gummy_grounding_8dir-v1.png",
           "title": "Gummy Grounding in all 8 directions",
           "text": "Thrown in every direction, the patch lands where it's aimed. A patch stays 8 seconds, so the one from the throw before is still on the ground in most of these pictures.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r5_giant",
+          "file": "clips/gummy_giant-v1.mp4",
+          "title": "Gummy Giant",
+          "text": "The Gummyborn swells to twice its size and turns into clear pink gummy from head to toe, with a glossy shine, bubbles rising inside and drops sliding off as it jiggles. Its punch stretches the arm out from the shoulder and swings it round through both practice dummies, then its kick does the same with the leg.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r5_giant_8dir",
+          "file": "clips/gummy_giant_8dir-v1.png",
+          "title": "Gummy Giant's punch in all 8 directions",
+          "text": "In every direction the stretchy arm grows from the Giant's shoulder and swings round toward the aim.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r5_adhesion",
+          "file": "clips/gummy_adhesion-v1.mp4",
+          "title": "Mass Adhesion",
+          "text": "Strands shoot out at three practice dummies spread across the field, catch them all and yank them together into one sticky pile in front of the Gummyborn.",
           "date": "2026-12-05"
         },
         {
