@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn Rank 4 is in the game: Catapult Punch stretches your arm back like a slingshot and fires a long gummy punch that throws enemies high into the air, and Gummy Grounding splats a glossy sticky patch 10 tiles round that ties enemies' feet down with gummy strings. Gummy Grapple can now swing three times in a row, and every stretchy Art reaches 1 tile further."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummyborn strands look like real stretched gummy now: thick and glossy, sagging as they fly, snapping tight with a sticky splat. And Gummy Grapple stretches your whole body long as you zip, then squashes you flat as you land."
     },
     {
@@ -4800,9 +4805,9 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Ranks 1 to 3 in the game; gummy colour pick ready",
+      "status": "Ranks 1 to 4 in the game; gummy colour pick ready",
       "progress": [
-        3,
+        4,
         6
       ],
       "intro": "The Southern Village's third candy family, after Chocolateborn and Peppermintborn. A Gummyborn has no weapon: its own stretchy, sticky gummy body is the weapon. It swings across the field on gummy strands, bounces off walls, sticks enemies to itself, then drags, flings and piles them up wherever it wants. Very fast and very hard to shake off, but never impossible to escape.",
@@ -4845,12 +4850,12 @@
         [
           "Sticky Grasp",
           "1",
-          "A gummy strand flies 7 tiles, catches the first enemy, pulls it 3 tiles toward you and slows it. It also stops an Art the enemy was getting ready."
+          "A gummy strand flies 7 tiles (8 from Rank 4), catches the first enemy, pulls it 3 tiles toward you and slows it. It also stops an Art the enemy was getting ready."
         ],
         [
           "Gummy Grapple",
           "2",
-          "A strand flies up to 10 tiles. Catch a wall, tree or rock and you zip to it, over fences and water. Catch an enemy and you zip to them. Catch nothing and you still hop 3 tiles. From Rank 4 you can swing three times in a row."
+          "A strand flies up to 10 tiles (11 from Rank 4). Catch a wall, tree or rock and you zip to it, over fences and water. Catch an enemy and you zip to them. Catch nothing and you still hop 3 tiles. From Rank 4 you can swing three times in a row."
         ],
         [
           "Gummy Hammer",
@@ -4865,17 +4870,17 @@
         [
           "Rebound",
           "3",
-          "Curl into a gummy ball and bounce 6 tiles, off up to two walls, throwing everyone you hit into the air. You take less damage while rolling."
+          "Curl into a gummy ball and bounce 6 tiles (7 from Rank 4), off up to two walls, throwing everyone you hit into the air. You take less damage while rolling."
         ],
         [
           "Catapult Punch",
           "4",
-          "Hold to stretch your arm far behind you, then let go: a punch 10 tiles long (12 at full stretch) throws everyone in it into the air."
+          "Hold to stretch your arm far behind you like a slingshot, then let go: a punch 10 tiles long (12 at full stretch) hits everyone in it and throws them into the air. The longer you hold, the harder it hits."
         ],
         [
           "Gummy Grounding",
           "4",
-          "Throw gummy up to 8 tiles. It spreads into a sticky patch 4 tiles round for 8 seconds, slowing enemies more the longer they stay. You and your allies walk through it freely."
+          "Throw a glob of gummy up to 8 tiles. It splats into a glossy, bubbling sticky patch 10 tiles round that stays 8 seconds. Enemies in it are slowed 30%, and 60% once they've been in it 2 seconds. They pick up a gummy blob for every second inside, and the slow wears off a second after they step out. You and your allies walk through it freely."
         ],
         [
           "Gummy Giant",
@@ -4899,6 +4904,34 @@
         ]
       ],
       "clips": [
+        {
+          "id": "gummy_r4_catapult",
+          "file": "clips/gummy_catapult-v1.mp4",
+          "title": "Catapult Punch",
+          "text": "The Gummyborn holds the key and its gummy arm stretches far back like a slingshot, quivering as it pulls tight. On letting go the punch shoots 12 tiles along the aim, splashing gummy on each practice dummy it hits and throwing them high into the air to land in a gummy splat.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r4_catapult_8dir",
+          "file": "clips/gummy_catapult_8dir-v1.png",
+          "title": "Catapult Punch in all 8 directions",
+          "text": "In every direction the punch shoots out from the shoulder straight along the aim and splashes gummy on both practice dummies in its path.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r4_grounding",
+          "file": "clips/gummy_grounding-v1.mp4",
+          "title": "Gummy Grounding",
+          "text": "A glob of gummy arcs out and splats into a glossy, bubbling patch 10 tiles round under three practice dummies. Stretchy gummy strings tie their feet to the puddle, and once they've been stuck 2 seconds the strings pull thicker and shorter and a gummy cuff wraps their feet.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r4_grounding_8dir",
+          "file": "clips/gummy_grounding_8dir-v1.png",
+          "title": "Gummy Grounding in all 8 directions",
+          "text": "Thrown in every direction, the patch lands where it's aimed. A patch stays 8 seconds, so the one from the throw before is still on the ground in most of these pictures.",
+          "date": "2026-12-05"
+        },
         {
           "id": "gummy_r3_expansion",
           "file": "clips/gummy_expansion-v3.mp4",
