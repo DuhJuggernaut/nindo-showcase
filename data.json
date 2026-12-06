@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-06",
+      "feature": "handseals",
+      "text": "New design: hand seals. Families that shape their power form quick hand seals before their Arts, each with its own hand pose and glowing sign. Frostveil is first: Tide, Veil and Crown, facing every way and in the family haori."
+    },
+    {
+      "date": "2026-12-06",
       "feature": "gummyborn",
       "text": "The biggest ultimates now give you time to get away. Behemoth Roar, Cataclysmic Dive, Wrath of the Kraken, Maelstrom of the Abyss, House of Pain, King of the Last Stand, Elastic Overdrive and Gummy Catastrophe light up the ground they're about to hit, in the family's colours, about a second before it lands, and everyone nearby sees it."
     },
@@ -5097,6 +5102,97 @@
           "text": "A lime-green Gummyborn's Sticky Grasp, as another player sees it online. The punches, Arts, healing blobs and the gummy stuck on enemies all take your colour.",
           "date": "2026-12-05"
         }
+      ]
+    },
+    {
+      "id": "handseals",
+      "group": "families",
+      "name": "Hand Seals",
+      "title": "Shaping power with your hands",
+      "colour": "#93c5fd",
+      "status": "Being designed",
+      "progress": [
+        1,
+        9
+      ],
+      "intro": "Some families shape their power with their hands before they use it. They form quick hand seals, each one a different hand pose with its own glowing sign, and the Art comes out a little stronger. Fighters and beast families don't seal: their power is in their bodies.",
+      "how": [
+        [
+          "Who seals",
+          "Frostveil, Earthbreaker, Serpentborn, Krakenborn, Boneforge, Dragonkinborn, Ascendantborn, Clear-Eye and every elemental Art."
+        ],
+        [
+          "Eight seals",
+          "Gate, Tide, Ember, Root, Fang, Crown, Veil and Coil. Each family uses a few of them. Each seal has its own hand pose, so you can tell what's coming from the hands alone."
+        ],
+        [
+          "How long",
+          "Ranks 1 to 4 make one seal, a quarter of a second, before the Art. Rank 5 makes two. Rank 6 seals during its own wind-up, so it's no slower."
+        ],
+        [
+          "The reward",
+          "A sealed Art hits 15% harder and reaches 1 tile further. Instant Arts like Frostveil's mirrors don't seal."
+        ]
+      ],
+      "choices": [
+        {
+          "title": "Should sealing be a trade-off or just for looks?",
+          "pick": "A trade-off: the seal makes you a moment slower, and the Art comes out 15% stronger and 1 tile longer.",
+          "other": "Just for looks: the seals play while the Art winds up, with no extra time and no bonus."
+        }
+      ],
+      "clips": [
+        {
+          "id": "needle",
+          "file": "clips/hs_frost_needle_8.mp4",
+          "title": "Frostveil: the Tide seal",
+          "text": "Frost Needle with its Tide seal: the hands meet low on the chest, elbows out, then flick the needle. Shown facing every way.",
+          "date": "2026-12-06"
+        },
+        {
+          "id": "blizzard",
+          "file": "clips/hs_blizzard.mp4",
+          "title": "Frostveil: two seals",
+          "text": "Endless Blizzard makes two seals, Tide and then Veil with the forearms crossed, and goes straight into the push.",
+          "date": "2026-12-06"
+        },
+        {
+          "id": "blizzard-haori",
+          "file": "clips/hs_blizzard_haori.mp4",
+          "title": "Two seals in the family haori",
+          "text": "The same two seals in the Frostveil family haori.",
+          "date": "2026-12-06"
+        }
+      ],
+      "table": {
+        "title": "Frostveil's seals",
+        "cols": [
+          "Seal",
+          "Used by",
+          "The hands"
+        ]
+      },
+      "techniques": [
+        [
+          "Tide",
+          "Frost Needle, Frostburst",
+          "The hands meet low on the chest, elbows flared wide, right hand over the left."
+        ],
+        [
+          "Veil",
+          "Ice Shard Volley, Frozen Execution",
+          "The forearms cross in an X in front of the chest."
+        ],
+        [
+          "Crown",
+          "Glacial Spear, Piercing Glacier",
+          "Both hands rise above the head and press together in a peak."
+        ],
+        [
+          "Two or three seals",
+          "Endless Blizzard, Frost Dragon, the Rank 6 Arts",
+          "The hands move from one seal to the next."
+        ]
       ]
     },
     {
