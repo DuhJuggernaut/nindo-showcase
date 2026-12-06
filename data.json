@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "knockdown",
+   "text": "Being designed: when a hit would finish you, you're knocked down instead and have 50 seconds before you faint. Any player can hold 10 seconds beside you to bring you back."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "jobs",
    "text": "Southside General now sends a white ambulance with flashing lights instead of a cart. It races in faster than you can run, backs up to whoever is knocked out, rolls out a stretcher and rushes them to the clinic door."
   },
@@ -9469,6 +9474,69 @@
      "Send in your next Familymon (3v3)."
     ]
    ]
+  },
+  {
+   "id": "knockdown",
+   "group": "world",
+   "name": "Knocked Down",
+   "title": "Nobody dies, they faint",
+   "colour": "#f59e0b",
+   "status": "Being designed",
+   "progress": [
+    0,
+    5
+   ],
+   "intro": "Nobody dies in Nindo. A hit that would finish you knocks you down instead. You're still awake, but only for a while: a consciousness bar starts at 100% and slips away. Teammates have time to reach you and pull you back up before you faint.",
+   "how": [
+    [
+     "Knocked down",
+     "When a hit would take your last health, you drop to the ground with 1 health left instead. You can still crawl slowly, but you can't fight."
+    ],
+    [
+     "Consciousness",
+     "A bar starts at 100% and drops 2% every second, so you stay awake for 50 seconds if nothing else happens. Hits while you're down take it faster."
+    ],
+    [
+     "Grace",
+     "For the first 2 seconds after you go down, nothing can make you faint, so one big combo can't finish you on the spot."
+    ],
+    [
+     "Revive",
+     "Any player can kneel beside you and hold for 10 seconds to bring you back up with 30% of your health."
+    ],
+    [
+     "Fainting",
+     "When the bar reaches 0% you faint completely."
+    ]
+   ],
+   "choices": [
+    {
+     "title": "What happens when you faint completely?",
+     "pick": "An ambulance (a cart outside the Southern Village) picks you up and takes you to the clinic, where you wake up with a lingering injury until you're treated. It only comes once you've fainted, so teammates get the full 50 seconds first.",
+     "other": "You wake up where you fell after a long wait, with a little health."
+    },
+    {
+     "title": "How much do hits take off while you're down?",
+     "pick": "The same share of the bar as the share of your health the hit would have taken. A hit worth 10% of your health takes 10%.",
+     "other": "Every hit takes a flat 10%, however big or small."
+    },
+    {
+     "title": "Does the bar keep dropping while someone revives you?",
+     "pick": "No, it waits while a player is reviving you. If they get hit or step away, the revive stops and the bar starts dropping again.",
+     "other": "It keeps dropping. If it runs out before the 10 seconds are up, you faint anyway."
+    },
+    {
+     "title": "Can you give up early?",
+     "pick": "Yes. Hold a key to let go and faint right away, so you don't have to sit through 50 seconds alone.",
+     "other": "No. You wait out the bar unless someone revives you."
+    },
+    {
+     "title": "Does this count for NPCs too?",
+     "pick": "Players only for now. NPCs keep the way they're knocked out today.",
+     "other": "NPCs get the same bar, the same grace and the same revive."
+    }
+   ],
+   "clips": []
   }
  ]
 }
