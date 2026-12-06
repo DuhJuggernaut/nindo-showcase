@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "candy-outfits",
+   "text": "Family crests now sit in the middle of the back when you see him from behind at an angle, instead of running onto a shoulder or arm: Gummyborn, Peppermintborn, Ascendantborn, ForceBorn, Gatorborn, AngerBorn and Houndborn."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "candyland",
    "text": "The Candy Land training halls are ready for real fights: the candy dummies down the side walls are now real training dummies you can practise on, and anyone knocked down on the hall floor gets back up by themselves after 8 seconds. Nobody dies in the training hall."
   },
@@ -4332,6 +4337,13 @@
      "title": "Family crests on the chest",
      "text": "Every family outfit now wears its own family crest small on the chest instead of the village emblem, seen when he faces you. From the side-front views there is no symbol at all. Top row: Chocolateborn, Peppermintborn, AngerBorn (both outfits), Ascendantborn, Boneforge, Dactylborn. Middle: Dragonkinborn, Earthbreaker, Floeborn, ForceBorn, Gatorborn (hood and jaws), Houndborn. Bottom: Ironfist, Krakenborn, Momentumborn, Serpentborn, Wolfborn.",
      "date": "2026-12-05"
+    },
+    {
+     "id": "candy_o13",
+     "file": "clips/family_back_crests_centred.png",
+     "title": "Back crests in the middle of the back",
+     "text": "Seen from behind at an angle (up-left and up-right), the family crest used to sit under the head and run onto a shoulder or arm. It now sits in the middle of the back, in every move and every Art. Straight from behind is unchanged. Top: before. Bottom: now. Gummyborn, Peppermintborn, Ascendantborn, ForceBorn, Gatorborn (jaws), AngerBorn (burst shirt) and Houndborn.",
+     "date": "2026-12-06"
     }
    ]
   },
