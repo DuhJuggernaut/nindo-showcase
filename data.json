@@ -4,6 +4,11 @@
     {
       "date": "2026-12-06",
       "feature": "gummyborn",
+      "text": "Elastic Overdrive has a new look: the Gummyborn turns into a giant glossy gummy comet that sweeps a path 20 tiles wide and splats into a puddle when it lands. Catapult Punch now hits a path 8 tiles wide, and the fist swells to fill it."
+    },
+    {
+      "date": "2026-12-06",
+      "feature": "gummyborn",
       "text": "Gummyborn reaches further: Sticky Grasp pulls up to 8 tiles, Gummy Expansion swells 5 tiles round, Catapult Punch is 4 tiles wide and Mass Adhesion catches within 10 tiles. Both ultimates are much bigger: Gummy Catastrophe floods 20 tiles round with arms that splash 10 tiles each, and Elastic Overdrive sweeps a path 10 tiles wide."
     },
     {
@@ -4890,7 +4895,7 @@
         [
           "Catapult Punch",
           "4",
-          "Hold to stretch your arm far behind you like a slingshot, then let go: a punch 10 tiles long (12 at full stretch) and 4 tiles wide hits everyone in it and throws them into the air. The longer you hold, the harder it hits."
+          "Hold to stretch your arm far behind you like a slingshot, then let go: a punch 10 tiles long (12 at full stretch) and 8 tiles wide hits everyone in it and throws them into the air. Your fist swells as it flies until it fills the whole width. The longer you hold, the harder it hits."
         ],
         [
           "Gummy Grounding",
@@ -4915,7 +4920,7 @@
         [
           "Elastic Overdrive",
           "6",
-          "The second ultimate. Rocket 20 tiles along a path 10 tiles wide, bouncing off walls, carrying every enemy you hit stuck to you, then slam down 10 tiles round and fling them all away."
+          "The second ultimate. Turn into a giant gummy comet and rocket 20 tiles along a path 20 tiles wide, bouncing off walls, carrying every enemy you hit stuck to you, then slam down into a gummy puddle 10 tiles round and fling them all away."
         ]
       ],
       "clips": [
@@ -4928,23 +4933,30 @@
         },
         {
           "id": "gummy_r6_overdrive",
-          "file": "clips/gummy_overdrive-v2.mp4",
+          "file": "clips/gummy_overdrive-v3.mp4",
           "title": "Elastic Overdrive",
-          "text": "The Gummyborn rockets off 20 tiles trailing a thick rope of gummy that splats and drips behind it, bouncing off walls and picking up every practice dummy it hits stuck to its body, then slams down and flings them all away.",
+          "text": "The Gummyborn turns into a giant glossy gummy comet as wide as its 20-tile path, with a lumpy tail and drops flying off it. It rockets toward the practice dummies, sweeps them up stuck to it, then splats down into a wide gummy puddle and flings them all away.",
+          "date": "2026-12-06"
+        },
+        {
+          "id": "gummy_r6_overdrive_8dir",
+          "file": "clips/gummy_overdrive_8dir-v1.png",
+          "title": "Elastic Overdrive in all 8 directions",
+          "text": "The gummy comet in every direction: the ball always leads with the Gummyborn inside it, and the tail streams out behind.",
           "date": "2026-12-06"
         },
         {
           "id": "gummy_r4_catapult",
-          "file": "clips/gummy_catapult-v2.mp4",
+          "file": "clips/gummy_catapult-v3.mp4",
           "title": "Catapult Punch",
-          "text": "The Gummyborn holds the key and its gummy arm stretches far back like a slingshot, quivering as it pulls tight. On letting go the punch shoots 12 tiles along the aim in a line 4 tiles wide, splashing gummy on each practice dummy it hits and throwing them high into the air to land in a gummy splat.",
+          "text": "The Gummyborn holds the key and its gummy arm stretches far back like a slingshot, quivering as it pulls tight. On letting go the punch shoots out along the aim, the fist swelling as it flies until it is 8 tiles across and fills the whole path, then it hits the practice dummies and throws them high into the air.",
           "date": "2026-12-06"
         },
         {
           "id": "gummy_r4_catapult_8dir",
-          "file": "clips/gummy_catapult_8dir-v2.png",
+          "file": "clips/gummy_catapult_8dir-v3.png",
           "title": "Catapult Punch in all 8 directions",
-          "text": "In every direction the punch shoots out from the shoulder straight along the aim and splashes gummy on both practice dummies in its path.",
+          "text": "In every direction the punch shoots out straight along the aim, the fist swelling to fill the whole 8-tile-wide path.",
           "date": "2026-12-06"
         },
         {
