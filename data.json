@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "jobs",
+   "text": "Southside General now sends a white ambulance with flashing lights instead of a cart. It backs up to whoever is knocked out, rolls out a stretcher and carries them to the clinic door."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "candyland",
    "text": "All three Candy Land family houses, Chocolateborn, Peppermintborn and Gummyborn, have six real training dummies in their family colours down the training hall's side walls. Plus a picture of all three houses whole, every room at once."
   },
@@ -8179,6 +8184,20 @@
      "title": "Staff doors",
      "text": "Through a wooden staff door inside the clinic.",
      "date": "2026-12-02"
+    },
+    {
+     "id": "ambulance_player",
+     "file": "clips/pro_southern_ambulance_player.mp4",
+     "title": "The ambulance",
+     "text": "Knocked out near Southside General, an ambulance comes for you. It backs up, opens its rear doors, rolls out a stretcher, takes you in and drives you to the clinic door, then you wake in a ward bed.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "ambulance_npc",
+     "file": "clips/pro_southern_ambulance_npc.mp4",
+     "title": "Ambulance for townsfolk",
+     "text": "The same ambulance picks up a knocked-out townsperson and brings them to the clinic, where they're admitted for care.",
+     "date": "2026-12-06"
     },
     {
      "id": "elevator",
