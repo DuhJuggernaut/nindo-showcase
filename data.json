@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "candyland",
+   "text": "All three Candy Land family houses, Chocolateborn, Peppermintborn and Gummyborn, have six real training dummies in their family colours down the training hall's side walls. Plus a picture of all three houses whole, every room at once."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "candy-outfits",
    "text": "Five more family outfits wear their crest in the middle of the back from behind at an angle: Chocolateborn, Dactylborn, Dragonkinborn, Floeborn and Krakenborn."
   },
@@ -8658,6 +8663,20 @@
      "file": "clips/cl_road_in.png",
      "title": "The road in",
      "text": "Where the Southern Village road reaches town, by the Candy Land sign.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "candyland_full_houses",
+     "file": "clips/candy_houses_full_interiors.png",
+     "title": "The three family houses, whole",
+     "text": "Every room of all three Candy Land family houses at once, seen from above. Left to right: Chocolateborn, Peppermintborn and Gummyborn. The huge training hall runs across the back, with the family crest on its floor. Below it: hallways, two bedrooms, the head's room, the scroll library, kitchen, dining room, bathroom and family shrine, with the sliding doors shut. The street door is at the bottom.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "candyland_hall_dummies_all",
+     "file": "clips/candy_hall_dummies_all.png",
+     "title": "Training dummies in every house",
+     "text": "All three family houses have real training dummies down both side walls of the training hall, six in each, dressed in the family's own candy colours: Chocolateborn (left), Peppermintborn (middle) and Gummyborn (right). You can practise on them, and the middle of the hall stays clear for real fights.",
      "date": "2026-12-06"
     }
    ]
