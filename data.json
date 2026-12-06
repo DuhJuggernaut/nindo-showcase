@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "gummyborn",
+   "text": "Gummyborn has painted Art icons: all twelve Arts in glossy see-through gummy, matching the other candy families."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "gummy-outfit",
    "text": "Gummyborn's family outfit is in the game: the Gummy Bear Brawler. Your whole body turns to see-through gummy in your own gummy colour, in an open cream vest and gummy bead belt, with the bear-head crest on your back, in every move and every Art."
   },
@@ -5049,6 +5054,20 @@
     ]
    ],
    "clips": [
+    {
+     "id": "gummy_i1",
+     "file": "clips/gummy_icons-all.png",
+     "title": "The painted Art icons",
+     "text": "All twelve Arts have painted icons now, in glossy see-through gummy: the stretching fist, the sticky strand, the grapple, the giant fist slam, the gummy bubble, the bouncing ball, the slingshot punch, the sticky puddle, the Giant, the gummy pile and both ultimates, the gummy monster and the gummy comet.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "gummy_i2",
+     "file": "clips/gummy_icons-hotbar.png",
+     "title": "The icons on the hotbar",
+     "text": "The icons on the hotbar in the game, with the two ultimates on Shift+9 and Shift+0.",
+     "date": "2026-12-06"
+    },
     {
      "id": "gummy_r6_catastrophe",
      "file": "clips/gummy_catastrophe-v3.mp4",
