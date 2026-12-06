@@ -4,6 +4,11 @@
   {
    "date": "2026-12-06",
    "feature": "candyland",
+   "text": "You can now walk into the Candy Land family houses. Each has a front hall, a kitchen, bedrooms and a training room in its family colours."
+  },
+  {
+   "date": "2026-12-06",
+   "feature": "candyland",
    "text": "Candy Land is built: a small candy town west of the Southern Village, with a big house for each candy family and two plots saved for the families still to come."
   },
   {
@@ -8419,10 +8424,10 @@
    "name": "Candy Land",
    "title": "A candy town for the candy families",
    "colour": "#ff8fbd",
-   "status": "In the game: the town is built",
+   "status": "Being designed: walk-in family houses ready to try",
    "progress": [
-    1,
-    2
+    2,
+    3
    ],
    "intro": "Just west of the Southern Village, at the end of its west road, sits Candy Land: a small candy town that belongs to the Southern Village. Each candy family has a big house there, in its own colours.",
    "how": [
@@ -8436,7 +8441,7 @@
     ],
     [
      "Family houses",
-     "Chocolateborn, Peppermintborn and Gummyborn each have a big house on the main street."
+     "Chocolateborn, Peppermintborn and Gummyborn each have a big house on the main street. Walk in through the front door and the roof lifts away: a front hall, a kitchen, bedrooms and a training room, all in the family colours."
     ],
     [
      "Room to grow",
@@ -8455,6 +8460,20 @@
     }
    ],
    "clips": [
+    {
+     "id": "inside",
+     "file": "clips/cl_houses_inside.png",
+     "title": "Inside the family houses",
+     "text": "Chocolateborn, Peppermintborn and Gummyborn, left to right. Each front hall has the family centrepiece: a chocolate fountain, a giant peppermint and a gummy bear statue.",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "street",
+     "file": "clips/cl_family_street.png",
+     "title": "The family houses from the street",
+     "text": "The three houses along the main street, each roof and front in its family colours.",
+     "date": "2026-12-06"
+    },
     {
      "id": "town",
      "file": "clips/cl_town.png",
