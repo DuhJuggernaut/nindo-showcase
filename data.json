@@ -4,7 +4,7 @@
   {
    "date": "2026-12-06",
    "feature": "candyland",
-   "text": "The Candy Land training halls are ready for real fights: six training dummies stand down the side walls, and anyone knocked down on the hall floor gets back up by themselves after 8 seconds. Nobody dies in the training hall."
+   "text": "The Candy Land training halls are ready for real fights: the candy dummies down the side walls are now real training dummies you can practise on, and anyone knocked down on the hall floor gets back up by themselves after 8 seconds. Nobody dies in the training hall."
   },
   {
    "date": "2026-12-06",
@@ -8564,7 +8564,7 @@
     ],
     [
      "Training hall",
-     "The whole back of each house is a training hall, 32 by 20 tiles, big enough to fight in with your longest Arts. The family's crest is painted on the floor in the middle. Six training dummies stand down the side walls, three a side, so the middle stays clear for real fights."
+     "The whole back of each house is a training hall, 32 by 20 tiles, big enough to fight in with your longest Arts. The family's crest is painted on the floor in the middle. The six candy dummies down the side walls, three a side, in each family's colours, are real training dummies you can hit, so the middle stays clear for real fights."
     ],
     [
      "Room to grow",
@@ -8598,7 +8598,7 @@
      "id": "hall_dummies",
      "file": "clips/cl_hall_dummies.png",
      "title": "Training dummies down the side walls",
-     "text": "Inside the Gummyborn training hall: three training dummies down each side wall to practise your Arts on, the middle kept clear for fights.",
+     "text": "Inside the Gummyborn training hall: the blue candy dummies down both side walls are real training dummies now, three a side, to practise your Arts on, with the middle kept clear for fights.",
      "date": "2026-12-06"
     },
     {
