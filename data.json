@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "jobs",
+   "text": "The Southern ambulance now has two medics. They climb out of the back, wheel a stretcher to whoever fainted, lift them on and carry them to the clinic door."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "knockdown",
    "text": "Built: knocked-down players now get the 50-second bar, the 2-second grace and the 10-second revive. Faint, or hold E to let go, and the ambulance takes you to the clinic."
   },
@@ -8196,6 +8201,13 @@
      "date": "2026-12-02"
     },
     {
+     "id": "ambulance_medics",
+     "file": "clips/pro_southern_ambulance_medics.mp4",
+     "title": "Ambulance medics",
+     "text": "Two medics climb out of the back, wheel the stretcher over, lift the fainted player on and carry them to Southside General's door.",
+     "date": "2026-12-06"
+    },
+    {
      "id": "ambulance_player",
      "file": "clips/pro_southern_ambulance_player.mp4",
      "title": "The ambulance",
@@ -9519,7 +9531,7 @@
     ],
     [
      "Fainting",
-     "At 0% you faint completely. The clinic's ambulance (the white van in the Southern Village) picks you up, and you wake at the clinic with a lingering injury until you're treated."
+     "At 0% you faint completely. The clinic's ambulance (the white van in the Southern Village) comes for you: two medics lift you onto a stretcher, and you wake at the clinic with a lingering injury until you're treated."
     ],
     [
      "Who",
