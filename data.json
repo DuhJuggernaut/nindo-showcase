@@ -4,6 +4,11 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
+      "text": "Gummyborn is complete: Rank 6 brings two ultimates. Gummy Catastrophe turns you into a towering gummy monster that slams six giant arms across the field, then leaps and crashes down. Elastic Overdrive rockets you 20 tiles on a thick gummy trail, carrying everyone you hit stuck to you. Gummy Giant now wears a glossy gummy shell drawn for every direction."
+    },
+    {
+      "date": "2026-12-05",
+      "feature": "gummyborn",
       "text": "Gummyborn Rank 5 is in the game: Gummy Giant swells you to twice your size and turns you into clear, jiggling gummy from head to toe for 10 seconds, with stretchy punches and kicks that swing 3 tiles round you. Mass Adhesion shoots strands at up to five enemies, yanks them into one sticky pile in front of you and holds them there."
     },
     {
@@ -4810,9 +4815,9 @@
       "name": "Gummyborn",
       "title": "The Gummy Grapplers",
       "colour": "#ff4f9a",
-      "status": "Ranks 1 to 5 in the game; gummy colour pick ready",
+      "status": "All six ranks in the game; gummy colour pick ready",
       "progress": [
-        5,
+        6,
         6
       ],
       "intro": "The Southern Village's third candy family, after Chocolateborn and Peppermintborn. A Gummyborn has no weapon: its own stretchy, sticky gummy body is the weapon. It swings across the field on gummy strands, bounces off walls, sticks enemies to itself, then drags, flings and piles them up wherever it wants. Very fast and very hard to shake off, but never impossible to escape.",
@@ -4890,7 +4895,7 @@
         [
           "Gummy Giant",
           "5",
-          "Swell to twice your size for 10 seconds, clear jiggling gummy from head to toe. You take 25% less damage and move a little slower. Your punches and kicks stretch out and swing round 3 tiles and your Arts reach 1 tile further and push harder. Enemies who touch you or hit you up close get gummy stuck on them."
+          "Swell to twice your size for 10 seconds inside a thick, glossy shell of jiggling gummy, your body showing through. You take 25% less damage and move a little slower. Your punches and kicks stretch out and swing round 3 tiles and your Arts reach 1 tile further and push harder. Enemies who touch you or hit you up close get gummy stuck on them."
         ],
         [
           "Mass Adhesion",
@@ -4900,7 +4905,7 @@
         [
           "Gummy Catastrophe",
           "6",
-          "The ultimate. Become a giant gummy monster: flood the ground 8 tiles round, slam six giant arms down across the field, then leap high and crash down 6 tiles round. Every hit is shown before it lands."
+          "The ultimate. Burst up into a towering gummy monster: flood the ground 8 tiles round, slam six giant arms down across the field, then leap high and crash down 6 tiles round before melting back into yourself. Every hit is shown before it lands."
         ],
         [
           "Elastic Overdrive",
@@ -4909,6 +4914,20 @@
         ]
       ],
       "clips": [
+        {
+          "id": "gummy_r6_catastrophe",
+          "file": "clips/gummy_catastrophe-v1.mp4",
+          "title": "Gummy Catastrophe",
+          "text": "The Gummyborn bursts up into a towering, glossy gummy monster with a wide grin and floods the ground round it. It pounds the ground as six giant gummy arms slam down one after another across the field onto the practice dummies, then it leaps high, crashes down with a huge splash 6 tiles round, and melts back down into the Gummyborn.",
+          "date": "2026-12-05"
+        },
+        {
+          "id": "gummy_r6_overdrive",
+          "file": "clips/gummy_overdrive-v1.mp4",
+          "title": "Elastic Overdrive",
+          "text": "The Gummyborn rockets off 20 tiles trailing a thick rope of gummy that splats and drips behind it, bouncing off walls and picking up every practice dummy it hits stuck to its body, then slams down and flings them all away.",
+          "date": "2026-12-05"
+        },
         {
           "id": "gummy_r4_catapult",
           "file": "clips/gummy_catapult-v1.mp4",
@@ -4939,16 +4958,16 @@
         },
         {
           "id": "gummy_r5_giant",
-          "file": "clips/gummy_giant-v1.mp4",
+          "file": "clips/gummy_giant-v2.mp4",
           "title": "Gummy Giant",
-          "text": "The Gummyborn swells to twice its size and turns into clear pink gummy from head to toe, with a glossy shine, bubbles rising inside and drops sliding off as it jiggles. Its punch stretches the arm out from the shoulder and swings it round through both practice dummies, then its kick does the same with the leg.",
+          "text": "The Gummyborn swells to twice its size as a thick shell of glossy pink gummy rises up round it, its body showing through inside, with bubbles drifting up and drops sliding down as it wobbles. Its punch stretches the arm out from the shoulder and swings it round through both practice dummies, and at the end the shell melts off into a puddle.",
           "date": "2026-12-05"
         },
         {
           "id": "gummy_r5_giant_8dir",
-          "file": "clips/gummy_giant_8dir-v1.png",
-          "title": "Gummy Giant's punch in all 8 directions",
-          "text": "In every direction the stretchy arm grows from the Giant's shoulder and swings round toward the aim.",
+          "file": "clips/gummy_giant_8dir-v2.png",
+          "title": "Gummy Giant in all 8 directions",
+          "text": "The gummy shell is drawn for every direction the Giant faces, lit from the same side each time.",
           "date": "2026-12-05"
         },
         {
