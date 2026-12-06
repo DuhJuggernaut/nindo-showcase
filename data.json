@@ -4,6 +4,11 @@
   {
    "date": "2026-12-06",
    "feature": "gummy-outfit",
+   "text": "Gummyborn now looks like a real gummy person: the whole body is see-through gummy candy. Two looks to choose from."
+  },
+  {
+   "date": "2026-12-06",
+   "feature": "gummy-outfit",
    "text": "Gummyborn's family outfit and crest are being designed: three outfits and three crests to choose from."
   },
   {
@@ -4321,20 +4326,20 @@
    "name": "Gummyborn Outfit and Crest",
    "title": "Dressed in Gummy",
    "colour": "#ff4f9a",
-   "status": "Being designed: pick an outfit and a crest",
+   "status": "Being designed: pick a gummy person",
    "progress": [
-    1,
+    2,
     4
    ],
-   "intro": "Gummyborn, the Southern Village's third candy family, gets its family outfit and its own family crest. The Southern Village is warm, so the outfit stays light. Its gummy parts take the player's gummy colour, any of the seven.",
+   "intro": "Gummyborn, the Southern Village's third candy family, gets its family outfit and its own family crest. Wearing it, a Gummyborn is a living gummy person: head, face, arms and legs all glossy see-through gummy candy. The Southern Village is warm, so the clothes stay light. The gummy body takes the player's gummy colour, any of the seven.",
    "how": [
     [
      "Steps",
-     "1: test drawings of three outfits and three crests (done). 2: pick one of each. 3: the outfit in every move and every Art, in all 8 directions. 4: the crest on the outfit, the family house banners and the training hall floor."
+     "1: test drawings of three outfits and three crests (done). 2: picked G1 and G3 and crest A, then made the whole body gummy (done). 3: pick one gummy person. 4: the outfit in every move and every Art, in all 8 directions, with crest A on the outfit, the family house banners and the training hall floor."
     ],
     [
      "Your gummy colour",
-     "The gummy shoulder guard, cuffs, gloves or bands follow the gummy colour picked for the character: cherry, orange, lemon, lime, blueberry, raspberry or grape."
+     "The whole gummy body follows the gummy colour picked for the character: cherry, orange, lemon, lime, blueberry, raspberry or grape."
     ]
    ],
    "table": {
@@ -4346,43 +4351,33 @@
    },
    "techniques": [
     [
-     "G1 · Gummy Grappler",
-     "A sleeveless wrap top, a see-through gummy shoulder guard and wrist cuffs, and coiled gummy strands at the belt."
+     "Gummy G1 · Gummy Grappler",
+     "A gummy body in a dark plum wrap top, one gummy shoulder guard, coiled gummy strands at the hip and cream trousers."
     ],
     [
-     "G2 · Sugar-Coated Acrobat",
-     "A light fitted top with sugar-crystal trim, gummy-wrapped forearms and slim trousers, built for swinging and zipping."
-    ],
-    [
-     "G3 · Gummy Bear Brawler",
-     "An open vest with a gummy-bear hood worn down, big padded gummy gloves and a belt of gummy beads."
+     "Gummy G3 · Gummy Bear Brawler",
+     "A gummy body in an open cream vest, a belt of coloured gummy beads and cream trousers."
     ],
     [
      "Crest A · Bear head",
-     "A glossy gummy bear's head."
-    ],
-    [
-     "Crest B · Paw and strand",
-     "A gummy paw print with a sticky strand trailing from one toe."
-    ],
-    [
-     "Crest C · Drop and loop",
-     "A gummy drop with a stretched strand looping round it."
+     "A glossy gummy bear's head. Chosen."
     ]
    ],
    "choices": [
     {
-     "title": "Which outfit?",
-     "pick": "G1 Gummy Grappler: it shows the stretch-and-grab Arts best.",
-     "other": "G2 Sugar-Coated Acrobat or G3 Gummy Bear Brawler."
-    },
-    {
-     "title": "Which crest?",
-     "pick": "A, the bear head: it reads clearly even small on the chest.",
-     "other": "B, the paw and strand, or C, the drop and loop."
+     "title": "Which gummy person?",
+     "pick": "Gummy G1: the dark top makes the pink gummy body stand out most, and the gummy strands suit the stretch-and-grab Arts.",
+     "other": "Gummy G3, the open vest that shows more of the gummy body."
     }
    ],
    "clips": [
+    {
+     "id": "gummy-people",
+     "file": "clips/gummy_people.png",
+     "title": "Two gummy people",
+     "text": "From left: G1 before, G1 as a gummy person, G3 before, G3 as a gummy person.",
+     "date": "2026-12-06"
+    },
     {
      "id": "choices",
      "file": "clips/gummy_outfit_choices.png",
