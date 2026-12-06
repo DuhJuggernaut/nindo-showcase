@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "gummy-outfit",
+   "text": "Gummyborn's family outfit and crest are being designed: three outfits and three crests to choose from."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "candyland",
    "text": "The Candy Land family houses are now much bigger: hallways with sliding doors, eight rooms, and a training hall across the back big enough to fight in."
   },
@@ -4307,6 +4312,83 @@
      "title": "Family crests on the chest",
      "text": "Every family outfit now wears its own family crest small on the chest instead of the village emblem, seen when he faces you. From the side-front views there is no symbol at all. Top row: Chocolateborn, Peppermintborn, AngerBorn (both outfits), Ascendantborn, Boneforge, Dactylborn. Middle: Dragonkinborn, Earthbreaker, Floeborn, ForceBorn, Gatorborn (hood and jaws), Houndborn. Bottom: Ironfist, Krakenborn, Momentumborn, Serpentborn, Wolfborn.",
      "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "gummy-outfit",
+   "group": "families",
+   "name": "Gummyborn Outfit and Crest",
+   "title": "Dressed in Gummy",
+   "colour": "#ff4f9a",
+   "status": "Being designed: pick an outfit and a crest",
+   "progress": [
+    1,
+    4
+   ],
+   "intro": "Gummyborn, the Southern Village's third candy family, gets its family outfit and its own family crest. The Southern Village is warm, so the outfit stays light. Its gummy parts take the player's gummy colour, any of the seven.",
+   "how": [
+    [
+     "Steps",
+     "1: test drawings of three outfits and three crests (done). 2: pick one of each. 3: the outfit in every move and every Art, in all 8 directions. 4: the crest on the outfit, the family house banners and the training hall floor."
+    ],
+    [
+     "Your gummy colour",
+     "The gummy shoulder guard, cuffs, gloves or bands follow the gummy colour picked for the character: cherry, orange, lemon, lime, blueberry, raspberry or grape."
+    ]
+   ],
+   "table": {
+    "title": "Designs",
+    "cols": [
+     "Design",
+     "What it looks like"
+    ]
+   },
+   "techniques": [
+    [
+     "G1 · Gummy Grappler",
+     "A sleeveless wrap top, a see-through gummy shoulder guard and wrist cuffs, and coiled gummy strands at the belt."
+    ],
+    [
+     "G2 · Sugar-Coated Acrobat",
+     "A light fitted top with sugar-crystal trim, gummy-wrapped forearms and slim trousers, built for swinging and zipping."
+    ],
+    [
+     "G3 · Gummy Bear Brawler",
+     "An open vest with a gummy-bear hood worn down, big padded gummy gloves and a belt of gummy beads."
+    ],
+    [
+     "Crest A · Bear head",
+     "A glossy gummy bear's head."
+    ],
+    [
+     "Crest B · Paw and strand",
+     "A gummy paw print with a sticky strand trailing from one toe."
+    ],
+    [
+     "Crest C · Drop and loop",
+     "A gummy drop with a stretched strand looping round it."
+    ]
+   ],
+   "choices": [
+    {
+     "title": "Which outfit?",
+     "pick": "G1 Gummy Grappler: it shows the stretch-and-grab Arts best.",
+     "other": "G2 Sugar-Coated Acrobat or G3 Gummy Bear Brawler."
+    },
+    {
+     "title": "Which crest?",
+     "pick": "A, the bear head: it reads clearly even small on the chest.",
+     "other": "B, the paw and strand, or C, the drop and loop."
+    }
+   ],
+   "clips": [
+    {
+     "id": "choices",
+     "file": "clips/gummy_outfit_choices.png",
+     "title": "The three outfits and three crests",
+     "text": "Test drawings: G1, G2 and G3 on top, crests A, B and C below.",
+     "date": "2026-12-06"
     }
    ]
   },
