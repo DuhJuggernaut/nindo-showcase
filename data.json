@@ -4,6 +4,11 @@
     {
       "date": "2026-12-06",
       "feature": "gummyborn",
+      "text": "Gummyborn reaches further: Sticky Grasp pulls up to 8 tiles, Gummy Expansion swells 5 tiles round, Catapult Punch is 4 tiles wide and Mass Adhesion catches within 10 tiles. Both ultimates are much bigger: Gummy Catastrophe floods 20 tiles round with arms that splash 10 tiles each, and Elastic Overdrive sweeps a path 10 tiles wide."
+    },
+    {
+      "date": "2026-12-06",
+      "feature": "gummyborn",
       "text": "Gummyborn is complete: Rank 6 brings two ultimates. Gummy Catastrophe turns you into a towering gummy monster that slams six giant arms across the field, then leaps and crashes down. Elastic Overdrive rockets you 20 tiles on a thick gummy trail, carrying everyone you hit stuck to you. Gummy Giant now wears a glossy gummy shell drawn for every direction."
     },
     {
@@ -4860,7 +4865,7 @@
         [
           "Sticky Grasp",
           "1",
-          "A gummy strand flies 7 tiles (8 from Rank 4), catches the first enemy, pulls it 3 tiles toward you and slows it. It also stops an Art the enemy was getting ready."
+          "A gummy strand flies 8 tiles, catches the first enemy and pulls it up to 8 tiles toward you, stopping a tile in front, and slows it. It also stops an Art the enemy was getting ready."
         ],
         [
           "Gummy Grapple",
@@ -4870,12 +4875,12 @@
         [
           "Gummy Hammer",
           "2",
-          "An arm swells into a giant gummy fist and slams the ground 2 tiles ahead. Everyone within 3 tiles is knocked back 2 tiles, and anyone right next to the slam is knocked back 3 tiles and gets extra gummy."
+          "An arm swells into a giant gummy fist and slams the ground 2 tiles ahead. Everyone within 3 tiles is knocked back 2 tiles, and anyone within 2 tiles of the slam is knocked back 3 tiles and gets extra gummy."
         ],
         [
           "Gummy Expansion",
           "3",
-          "Hold the key: your body balloons out 3 tiles round you and traps everyone in it, squeezing them while you hold. Walk slowly to carry them, then let go to fling them all out 3 tiles."
+          "Hold the key: your body balloons out 5 tiles round you and traps everyone in it, squeezing them while you hold. Walk slowly to carry them, then let go to fling them all out 3 tiles."
         ],
         [
           "Rebound",
@@ -4885,7 +4890,7 @@
         [
           "Catapult Punch",
           "4",
-          "Hold to stretch your arm far behind you like a slingshot, then let go: a punch 10 tiles long (12 at full stretch) hits everyone in it and throws them into the air. The longer you hold, the harder it hits."
+          "Hold to stretch your arm far behind you like a slingshot, then let go: a punch 10 tiles long (12 at full stretch) and 4 tiles wide hits everyone in it and throws them into the air. The longer you hold, the harder it hits."
         ],
         [
           "Gummy Grounding",
@@ -4900,47 +4905,47 @@
         [
           "Mass Adhesion",
           "5",
-          "Strands shoot at up to five enemies within 8 tiles, yank them into one sticky pile 3 tiles in front of you and hold them there for a moment and a half, slowed afterwards. Catch only one and you pull yourself to it instead."
+          "Strands shoot at up to five enemies within 10 tiles, yank them into one sticky pile 3 tiles in front of you and hold them there for a moment and a half, slowed afterwards. Catch only one and you pull yourself to it instead."
         ],
         [
           "Gummy Catastrophe",
           "6",
-          "The ultimate. Burst up into a towering gummy monster: flood the ground 8 tiles round, slam six giant arms down across the field, then leap high and crash down 6 tiles round before melting back into yourself. Every hit is shown before it lands."
+          "The ultimate. Burst up into a towering gummy monster: gummy floods the ground 20 tiles round, holding everyone within 10 tiles in place. Six giant arms slam down on enemies within 10 tiles, each splashing 10 tiles round. Then it leaps high and crashes down, throwing everyone within 10 tiles into the air and leaving a sticky patch 20 tiles round. Every hit is shown before it lands."
         ],
         [
           "Elastic Overdrive",
           "6",
-          "The second ultimate. Rocket 20 tiles, bouncing off walls, carrying every enemy you hit stuck to you, then slam down and fling them all away."
+          "The second ultimate. Rocket 20 tiles along a path 10 tiles wide, bouncing off walls, carrying every enemy you hit stuck to you, then slam down 10 tiles round and fling them all away."
         ]
       ],
       "clips": [
         {
           "id": "gummy_r6_catastrophe",
-          "file": "clips/gummy_catastrophe-v1.mp4",
+          "file": "clips/gummy_catastrophe-v2.mp4",
           "title": "Gummy Catastrophe",
-          "text": "The Gummyborn bursts up into a towering, glossy gummy monster with a wide grin and floods the ground round it. It pounds the ground as six giant gummy arms slam down one after another across the field onto the practice dummies, then it leaps high, crashes down with a huge splash 6 tiles round, and melts back down into the Gummyborn.",
-          "date": "2026-12-05"
+          "text": "The Gummyborn bursts up into a towering, glossy gummy monster with a wide grin, and gummy floods out 20 tiles round, further than the screen shows. Six giant gummy arms slam down one after another onto the practice dummies, each splashing 10 tiles round, then the monster leaps high, crashes down and melts back into the Gummyborn.",
+          "date": "2026-12-06"
         },
         {
           "id": "gummy_r6_overdrive",
-          "file": "clips/gummy_overdrive-v1.mp4",
+          "file": "clips/gummy_overdrive-v2.mp4",
           "title": "Elastic Overdrive",
           "text": "The Gummyborn rockets off 20 tiles trailing a thick rope of gummy that splats and drips behind it, bouncing off walls and picking up every practice dummy it hits stuck to its body, then slams down and flings them all away.",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         },
         {
           "id": "gummy_r4_catapult",
-          "file": "clips/gummy_catapult-v1.mp4",
+          "file": "clips/gummy_catapult-v2.mp4",
           "title": "Catapult Punch",
-          "text": "The Gummyborn holds the key and its gummy arm stretches far back like a slingshot, quivering as it pulls tight. On letting go the punch shoots 12 tiles along the aim, splashing gummy on each practice dummy it hits and throwing them high into the air to land in a gummy splat.",
-          "date": "2026-12-05"
+          "text": "The Gummyborn holds the key and its gummy arm stretches far back like a slingshot, quivering as it pulls tight. On letting go the punch shoots 12 tiles along the aim in a line 4 tiles wide, splashing gummy on each practice dummy it hits and throwing them high into the air to land in a gummy splat.",
+          "date": "2026-12-06"
         },
         {
           "id": "gummy_r4_catapult_8dir",
-          "file": "clips/gummy_catapult_8dir-v1.png",
+          "file": "clips/gummy_catapult_8dir-v2.png",
           "title": "Catapult Punch in all 8 directions",
           "text": "In every direction the punch shoots out from the shoulder straight along the aim and splashes gummy on both practice dummies in its path.",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         },
         {
           "id": "gummy_r4_grounding",
@@ -4979,10 +4984,10 @@
         },
         {
           "id": "gummy_r3_expansion",
-          "file": "clips/gummy_expansion-v3.mp4",
+          "file": "clips/gummy_expansion-v4.mp4",
           "title": "Gummy Expansion",
-          "text": "The Gummyborn throws its arms wide and its body turns to gummy, swelling into a thick, glossy gummy blob 3 tiles round that swallows two practice dummies. Each one is stuck in its own pocket of gummy. While the key is held the blob clenches and squeezes them, then on letting go it pops with a splash and flings them out.",
-          "date": "2026-12-05"
+          "text": "The Gummyborn throws its arms wide and its body turns to gummy, swelling into a thick, glossy gummy blob 5 tiles round that swallows three practice dummies. Each one is stuck in its own pocket of gummy. While the key is held the blob clenches and squeezes them, then on letting go it pops with a splash and flings them out.",
+          "date": "2026-12-06"
         },
         {
           "id": "gummy_r3_rebound",
@@ -5000,10 +5005,10 @@
         },
         {
           "id": "gummy_grasp_strand",
-          "file": "clips/gummy_sticky_grasp-v2.mp4",
+          "file": "clips/gummy_sticky_grasp-v3.mp4",
           "title": "Sticky Grasp: the gummy strand",
-          "text": "A thick, glossy gummy strand, fat at both ends and thin where it stretches, flies out with drops falling off it, sticks to the first practice dummy with a splat and reels it in.",
-          "date": "2026-12-05"
+          "text": "A thick, glossy gummy strand, fat at both ends and thin where it stretches, flies out with drops falling off it, sticks to the first practice dummy with a splat and reels it all the way in, stopping a tile in front of the Gummyborn.",
+          "date": "2026-12-06"
         },
         {
           "id": "gummy_r2_grapple",
