@@ -4,6 +4,11 @@
     {
       "date": "2026-12-06",
       "feature": "handseals",
+      "text": "Hand seals: Frostveil is the only family that seals for now. Next, every one of the eight seals gets its own hand pose; Tide, Veil and Crown are done."
+    },
+    {
+      "date": "2026-12-06",
+      "feature": "handseals",
       "text": "New design: hand seals. Families that shape their power form quick hand seals before their Arts, each with its own hand pose and glowing sign. Frostveil is first: Tide, Veil and Crown, facing every way and in the family haori."
     },
     {
@@ -5110,20 +5115,20 @@
       "name": "Hand Seals",
       "title": "Shaping power with your hands",
       "colour": "#93c5fd",
-      "status": "Being designed",
+      "status": "Being designed: drawing each seal's hand pose",
       "progress": [
-        1,
-        9
+        3,
+        8
       ],
-      "intro": "Some families shape their power with their hands before they use it. They form quick hand seals, each one a different hand pose with its own glowing sign, and the Art comes out a little stronger. Fighters and beast families don't seal: their power is in their bodies.",
+      "intro": "Some families shape their power with their hands before they use it. They form quick hand seals, each one a different hand pose with its own glowing sign, and the Art comes out a little stronger. Frostveil seals first; more families will follow.",
       "how": [
         [
           "Who seals",
-          "Frostveil, Earthbreaker, Serpentborn, Krakenborn, Boneforge, Dragonkinborn, Ascendantborn, Clear-Eye and every elemental Art."
+          "Frostveil for now. Which other families seal is still being decided."
         ],
         [
           "Eight seals",
-          "Gate, Tide, Ember, Root, Fang, Crown, Veil and Coil. Each family uses a few of them. Each seal has its own hand pose, so you can tell what's coming from the hands alone."
+          "Gate, Tide, Ember, Root, Fang, Crown, Veil and Coil. Each seal has its own hand pose, so you can tell what's coming from the hands alone. Frostveil uses Tide, Veil and Crown."
         ],
         [
           "How long",
