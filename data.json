@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-07",
+   "feature": "candyborn",
+   "text": "Candyborn's candy ground is now solid, glossy candy like the Candy Puddle, with nothing see-through: the Candy Eruption and Candy Tsunami warnings, the sticky candy left by Candy Flood and Candy Tsunami, and the huge Candy Monarch's Dominion circle, which now swirls slowly with bubbles rising through it."
+  },
+  {
+   "date": "2026-12-07",
    "feature": "gummy-outfit",
    "text": "The Gummy Bear Brawler now wears your own hair on his gummy head. In every outfit, your hair stays on your head as you move, and no bald patch peeks out above it."
   },
@@ -5470,28 +5475,28 @@
    "clips": [
     {
      "id": "candy_r6_tsunami",
-     "file": "clips/candy_tsunami-v1.mp4",
+     "file": "clips/candy_tsunami-v2.mp4",
      "title": "Candy Tsunami",
-     "text": "The Candyborn rises on a swirling candy column while the ground lights up in all seven colours for a second, showing exactly where the wave will land so people can run. Then a giant wave of glossy liquid candy, 20 tiles wide, rolls 30 tiles across, sealing every enemy it hits in a candy shell and leaving the whole band as sticky candy ground for 8 seconds. The Candyborn rides it with arms spread wide.",
+     "text": "The Candyborn rises on a swirling candy column while solid candy floods the ground for a second, filling from the Candyborn to the far end with glossy candy arrows gliding forward, showing exactly where the wave will land so people can run. Then a giant wave of glossy liquid candy, 20 tiles wide, rolls 30 tiles across, sealing every enemy it hits in a candy shell and leaving the whole band as sticky candy ground for 8 seconds, its seven colours drifting along it. The Candyborn rides it with arms spread wide.",
      "date": "2026-12-07"
     },
     {
      "id": "candy_r6_tsunami8",
-     "file": "clips/candy_tsunami-8-directions-v1.mp4",
+     "file": "clips/candy_tsunami-8-directions-v2.mp4",
      "title": "Candy Tsunami in all 8 directions",
      "text": "The warning and the wave always start at the Candyborn and roll the way it faces.",
      "date": "2026-12-07"
     },
     {
      "id": "candy_r6_dominion",
-     "file": "clips/candy_monarchs_dominion-v1.mp4",
+     "file": "clips/candy_monarchs_dominion-v2.mp4",
      "title": "Candy Monarch's Dominion",
-     "text": "A candy throne rises round the Candyborn as it raises its hands, and candy floods a circle 40 tiles across, ringed with glossy candy spikes. For 15 seconds enemies inside are slowed and gain a layer every 2 seconds, while the Candyborn takes less damage, gets its Arts back sooner, and its Arts reach a tile further and add an extra layer.",
+     "text": "A candy throne rises round the Candyborn as it raises its hands, and solid candy floods a circle 40 tiles across, ringed with glossy candy spikes, its seven colours swirling slowly round the Candyborn with bubbles rising through it. For 15 seconds enemies inside are slowed and gain a layer every 2 seconds, while the Candyborn takes less damage, gets its Arts back sooner, and its Arts reach a tile further and add an extra layer.",
      "date": "2026-12-07"
     },
     {
      "id": "candy_r6_dominion8",
-     "file": "clips/candy_monarchs_dominion-8-directions-v1.mp4",
+     "file": "clips/candy_monarchs_dominion-8-directions-v2.mp4",
      "title": "Candy Monarch's Dominion in all 8 directions",
      "text": "The throne and the candy circle rise round the Candyborn whichever way it faces.",
      "date": "2026-12-07"
@@ -5526,16 +5531,16 @@
     },
     {
      "id": "candy_r4_flood",
-     "file": "clips/candy_flood-v1.mp4",
+     "file": "clips/candy_flood-v2.mp4",
      "title": "Candy Flood",
-     "text": "A tall wave of liquid candy in all seven colours rolls 12 tiles forward and 8 tiles wide. Everyone it reaches is pushed 3 tiles and coated in candy, and it leaves a sticky candy glaze behind for 6 seconds that slows enemies and coats them a layer every second. Bosses are not pushed.",
+     "text": "A tall wave of liquid candy in all seven colours rolls 12 tiles forward and 8 tiles wide. Everyone it reaches is pushed 3 tiles and coated in candy, and it leaves solid sticky candy behind for 6 seconds, its colours drifting along it, that slows enemies and coats them a layer every second. Bosses are not pushed.",
      "date": "2026-12-07"
     },
     {
      "id": "candy_r4_flood8",
-     "file": "clips/candy_flood-8-directions-v2.mp4",
+     "file": "clips/candy_flood-8-directions-v3.mp4",
      "title": "Candy Flood in all 8 directions",
-     "text": "The wave always starts at the Candyborn and rolls the way it faces. The sticky glaze it leaves now swirls with soft candy colours.",
+     "text": "The wave always starts at the Candyborn and rolls the way it faces. The sticky candy it leaves is solid, like the Candy Puddle, with its colours drifting along it.",
      "date": "2026-12-07"
     },
     {
@@ -5568,14 +5573,14 @@
     },
     {
      "id": "candy_r3_eruption",
-     "file": "clips/candy_eruption-v1.mp4",
+     "file": "clips/candy_eruption-v2.mp4",
      "title": "Candy Eruption",
-     "text": "A glowing ring in all seven colours marks a circle 6 tiles across, with candy cracks spreading through it, so anyone inside has half a second to get out. Then hard striped candy spikes burst up across the whole circle, knocking everyone inside into the air and coating them in 2 layers of candy, before crumbling into candy bits.",
+     "text": "A pool of solid candy swirling in all seven colours opens over a circle 6 tiles across, ringed in all seven colours with candy cracks spreading through it, so anyone inside has half a second to get out. Then hard striped candy spikes burst up across the whole circle, knocking everyone inside into the air and coating them in 2 layers of candy, before crumbling into candy bits.",
      "date": "2026-12-07"
     },
     {
      "id": "candy_r3_eruption8",
-     "file": "clips/candy_eruption-8-directions-v1.mp4",
+     "file": "clips/candy_eruption-8-directions-v2.mp4",
      "title": "Candy Eruption in all 8 directions",
      "text": "The eruption lands wherever the Candyborn aims, in any direction.",
      "date": "2026-12-07"
