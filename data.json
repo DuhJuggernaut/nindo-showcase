@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "news": [
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
+   "text": "Being designed: Candyborn, the Southern Village's fourth candy family. Their body is liquid candy: they coat enemies layer by layer until they're sealed in a hard candy shell, and finish with a giant candy wave. 13 choices are open."
+  },
   {
    "date": "2026-12-06",
    "feature": "knockdown",
@@ -5301,6 +5306,172 @@
      "date": "2026-12-05"
     }
    ]
+  },
+  {
+   "id": "candyborn",
+   "group": "families",
+   "name": "Candyborn",
+   "title": "The Candy Court",
+   "colour": "#f5a524",
+   "status": "Being designed",
+   "progress": [
+    0,
+    6
+   ],
+   "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
+   "how": [
+    [
+     "Sticky Candy",
+     "Every close-up hit, and most Candyborn Arts, leave candy on an enemy, up to ten layers. Each layer slows it 7%. They last 4 seconds, and each new layer starts the 4 seconds again."
+    ],
+    [
+     "The candy shell",
+     "At ten layers the enemy is sealed in a hard candy shell for 3 seconds: it can't move, attack or use Arts. Sealed enemies take 10% more damage from everyone, and another 20% from any candy family's attacks. Afterwards it can't be coated again for 6 seconds."
+    ],
+    [
+     "Liquid body",
+     "Takes 20% less damage from punches, kicks, weapons and strength-based Arts. Walks straight through enemies and is only knocked back half as far."
+    ],
+    [
+     "Teamwork",
+     "Chocolateborn, Peppermintborn and Gummyborn hit sealed enemies hardest, so the candy families fight best together."
+    ],
+    [
+     "Bosses",
+     "Bosses are slowed (never more than 30%) and never sealed. At ten layers they take the shell's extra damage for 3 seconds instead."
+    ]
+   ],
+   "techniques": [
+    [
+     "Candy Lash",
+     "1",
+     "A candy whip lashes 6 tiles from the hand, hitting everyone in the line and adding 2 layers."
+    ],
+    [
+     "Candy Flow",
+     "1",
+     "Melt into a wave of candy and surge 5 tiles, passing through enemies (1 layer each). You can't be hit while liquid."
+    ],
+    [
+     "Candy Lance",
+     "2",
+     "A hard candy lance flies 10 tiles in a straight line, piercing everyone for heavy damage."
+    ],
+    [
+     "Candy Puddle",
+     "2",
+     "A candy puddle 4 tiles across, up to 8 tiles away, for 5 seconds: enemies in it slow down and gain a layer every second."
+    ],
+    [
+     "Candy Grasp",
+     "3",
+     "A giant candy hand flies up to 8 tiles, grabs the first enemy and drags it 4 tiles toward you (2 layers)."
+    ],
+    [
+     "Candy Eruption",
+     "3",
+     "The ground glows for half a second, then candy spikes burst up in a circle 6 tiles across, throwing everyone up (2 layers)."
+    ],
+    [
+     "Candy Flood",
+     "4",
+     "A wave of candy rolls 10 tiles forward, 6 tiles wide, pushing everyone 3 tiles and leaving sticky ground behind."
+    ],
+    [
+     "Candy Tendrils",
+     "4",
+     "Candy tendrils rise in a circle 8 tiles across and hold up to 5 enemies for 1.5 seconds (3 layers each)."
+    ],
+    [
+     "Candy Colossus",
+     "5",
+     "Become a candy giant twice your size for 12 seconds: much harder to hurt with physical attacks, heavier punches that add 2 layers, weaker ranged Arts."
+    ],
+    [
+     "Royal Candy Prison",
+     "5",
+     "A candy cage traps one enemy up to 8 tiles away, longer and harder the more layers it has: up to 3 seconds at ten."
+    ],
+    [
+     "Candy Tsunami",
+     "6",
+     "The ultimate. You rise on a column of candy while the ground shows where the wave will land, then a giant wave 20 tiles wide sweeps across, sealing everyone it hits in candy shells and leaving sticky ground."
+    ],
+    [
+     "Candy Monarch's Dominion",
+     "6",
+     "The second ultimate. Candy floods a circle 20 tiles across for 15 seconds: enemies inside slow and gain layers, your Arts grow and add more layers, and you take less damage while you stand in it."
+    ]
+   ],
+   "choices": [
+    {
+     "title": "Colours",
+     "pick": "Butterscotch hard candy: glassy amber with a sugar-white swirl, a look no other family has.",
+     "other": "A pink-and-blue lollipop swirl, or each player picks a candy colour like Gummyborn."
+    },
+    {
+     "title": "Which hits count as candy damage",
+     "pick": "All four candy families: Chocolateborn, Peppermintborn, Gummyborn and Candyborn.",
+     "other": "Only Candyborn's own hits."
+    },
+    {
+     "title": "After a shell breaks",
+     "pick": "6 seconds when the enemy can't be coated again, so nobody gets sealed over and over.",
+     "other": "No pause."
+    },
+    {
+     "title": "Bosses",
+     "pick": "Never sealed; at ten layers they take the extra damage for 3 seconds, and slows stop at 30%.",
+     "other": "A short 1-second shell on bosses too."
+    },
+    {
+     "title": "How long layers last",
+     "pick": "Each new layer starts the 4 seconds again for all of them.",
+     "other": "Each layer wears off on its own after 4 seconds."
+    },
+    {
+     "title": "Liquid movement",
+     "pick": "Walk through enemies and get knocked back half as far.",
+     "other": "Only the look (candy drips as you run)."
+    },
+    {
+     "title": "What the 20% protection covers",
+     "pick": "Punches, kicks, weapons and strength-based Arts.",
+     "other": "All damage."
+    },
+    {
+     "title": "Normal attacks",
+     "pick": "The normal punches and kicks with candy-coated fists, each adding a layer.",
+     "other": "A short candy-whip jab in place of the punch."
+    },
+    {
+     "title": "Candy Colossus look",
+     "pick": "Drawn simply first, then a fully drawn candy body if it looks weak, like the Gummy Giant.",
+     "other": "Fully drawn from the start."
+    },
+    {
+     "title": "Gummy blobs and candy layers",
+     "pick": "Kept separate: each family keeps its own mark.",
+     "other": "Gummyborn's blobs also count toward the candy shell."
+    },
+    {
+     "title": "Main stats",
+     "pick": "Art Power first, Power second.",
+     "other": "Art Power and Intelligence."
+    },
+    {
+     "title": "Family title",
+     "pick": "The Candy Court.",
+     "other": "The Sugar Monarchs, or no title."
+    },
+    {
+     "title": "Dominion zone",
+     "pick": "Stays where it was cast, a place the team fights in.",
+     "other": "Follows you as you move."
+    }
+   ],
+   "clips": [],
+   "clipsNote": "Clips appear here as each rank is built."
   },
   {
    "id": "handseals",
