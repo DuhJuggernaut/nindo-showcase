@@ -4,7 +4,7 @@
   {
    "date": "2026-12-07",
    "feature": "candyborn",
-   "text": "Being designed: Candyborn, the Southern Village's fourth candy family. Their body is liquid candy: they coat enemies layer by layer until they're sealed in a hard candy shell, and finish with a giant candy wave. 13 choices are open."
+   "text": "Being designed: Candyborn, the Southern Village's fourth candy family. Their body is liquid candy in seven colours at once: they coat enemies layer by layer until they're sealed in a hard candy shell, and finish with a giant candy wave. 12 choices are open."
   },
   {
    "date": "2026-12-06",
@@ -5312,7 +5312,7 @@
    "group": "families",
    "name": "Candyborn",
    "title": "The Candy Court",
-   "colour": "#f5a524",
+   "colour": "#9b5cff",
    "status": "Being designed",
    "progress": [
     0,
@@ -5320,6 +5320,10 @@
    ],
    "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
    "how": [
+    [
+     "Colours",
+     "All seven at once: pink, purple, red, yellow, orange, green and blue. Liquid candy pours in bright streaks of every colour, and when it hardens it's a cluster of tiny crunchy candy bits in all seven."
+    ],
     [
      "Sticky Candy",
      "Every close-up hit, and most Candyborn Arts, leave candy on an enemy, up to ten layers. Each layer slows it 7%. They last 4 seconds, and each new layer starts the 4 seconds again."
@@ -5404,11 +5408,6 @@
     ]
    ],
    "choices": [
-    {
-     "title": "Colours",
-     "pick": "Butterscotch hard candy: glassy amber with a sugar-white swirl, a look no other family has.",
-     "other": "A pink-and-blue lollipop swirl, or each player picks a candy colour like Gummyborn."
-    },
     {
      "title": "Which hits count as candy damage",
      "pick": "All four candy families: Chocolateborn, Peppermintborn, Gummyborn and Candyborn.",
