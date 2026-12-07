@@ -4,6 +4,16 @@
   {
    "date": "2026-12-07",
    "feature": "candy-outfit",
+   "text": "Candyborn's family outfit is in: the Candy Court Mage, a swirled candy robe with the crowned candy swirl on the back, in every move and every Art."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
+   "text": "Candyborn has painted Art icons: all twelve Arts in glossy swirled candy, matching the other candy families."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candy-outfit",
    "text": "Candyborn's family outfit and crest are being designed: three outfits and three crests to pick from."
   },
   {
@@ -5613,6 +5623,20 @@
      "title": "Candy layers and the candy shell",
      "text": "Every punch and kick leaves a little gummy dab crusted with candy on the enemy (left). At ten layers it's sealed head to toe in a gummy candy cluster (right): it can't move or fight for 3 seconds, and everyone hits it harder.",
      "date": "2026-12-07"
+    },
+    {
+     "id": "candy_i1",
+     "file": "clips/candy_icons-all.png",
+     "title": "The painted Art icons",
+     "text": "All twelve Arts have painted icons now, in glossy swirled candy: the whip, the candy wave, the lance, the puddle, the grabbing hand, the spikes, the flood, the tendrils, the Colossus, the cage and both ultimates, the giant wave and the candy throne.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_i2",
+     "file": "clips/candy_icons-hotbar.png",
+     "title": "The icons on the hotbar",
+     "text": "The twelve icons on the hotbar in the game, with the two ultimates on Shift+9 and Shift+0.",
+     "date": "2026-12-07"
     }
    ],
    "clipsNote": "Clips appear here as each rank is built."
@@ -5623,28 +5647,32 @@
    "name": "Candyborn Outfit and Crest",
    "title": "Dressed for the Candy Court",
    "colour": "#9b5cff",
-   "status": "Being designed",
+   "status": "Done: the Candy Court Mage",
    "progress": [
-    1,
+    4,
     4
    ],
-   "intro": "Candyborn, the Southern Village's fourth candy family, is getting its family outfit and its own family crest. Three outfits and three crests have been drawn as test pictures. One outfit and one crest will be picked and made for every move and every Art.",
+   "intro": "Candyborn, the Southern Village's fourth candy family, has its family outfit and its own family crest. The Candy Court Mage wears a sleeveless open robe of glossy swirled candy in all seven candy colours over a cream shirt, with a belt of round candy beads, baggy cream trousers and sandals. His arms are bare and his own hair shows.",
    "how": [
     [
      "Steps",
-     "1: test drawings of three outfits and three crests (done). 2: pick one outfit and one crest. 3: the outfit in every move and every Art, in all 8 directions. 4: the crest on the chest and the back."
+     "1: test drawings of three outfits and three crests (done). 2: picked the Candy Court Mage and the crowned swirl (done). 3: the outfit in every move and every Art, in all 8 directions (done). 4: the crest on the chest and the back (done)."
     ],
     [
      "Who can wear it",
-     "Candyborn from the Southern Village. It will be in your bag like every family outfit."
+     "Candyborn from the Southern Village. It's in your bag like every family outfit."
     ],
     [
      "The crest",
-     "A small crest on the chest when facing down, and one in the middle of the back."
+     "The crowned candy swirl sits in the middle of the back. Facing down, a small one sits in the middle of the chest."
+    ],
+    [
+     "Your skin",
+     "His bare arms, hands and feet take the skin colour picked for the character."
     ],
     [
      "The Candy Colossus",
-     "When a Candyborn turns into a giant made of candy, the outfit melts into the candy body like everything else."
+     "When a Candyborn turns into a giant made of candy, the robe melts into the candy body with the rest of him."
     ]
    ],
    "table": {
@@ -5656,36 +5684,38 @@
    },
    "techniques": [
     [
-     "K1 Candy Court Mage",
-     "A sleeveless open robe in swirled candy colours over a cream shirt and baggy cream trousers, a belt of round candy beads, sandals."
-    ],
-    [
-     "K2 Royal Confectioner",
-     "A short purple vest with gold trim and three hard-candy gem buttons, a sash swirled in all seven candy colours, candy-striped cuffs, cream trousers."
-    ],
-    [
-     "K3 Candy Drip Brawler",
-     "A cream wrap shirt and purple trousers whose edges drip glossy candy, with chunky candy-bead bracelets."
+     "Candy Court Mage",
+     "A sleeveless open robe in swirled candy colours over a cream shirt and baggy cream trousers, a belt of round candy beads, sandals. Chosen."
     ],
     [
      "Crest A: Crowned swirl",
-     "A seven-colour candy swirl wearing a gold crown."
+     "A seven-colour candy swirl wearing a gold crown. Chosen."
     ],
     [
-     "Crest B: Crowned drop",
-     "A candy drop in seven colours, its tip poking up through a gold crown."
-    ],
-    [
-     "Crest C: Dripping wrapped candy",
-     "A wrapped hard candy with candy running off it."
+     "The other designs",
+     "The Royal Confectioner and the Candy Drip Brawler are kept for later as outfits you can buy."
     ]
    ],
    "clips": [
     {
+     "id": "walk-and-run",
+     "file": "clips/candy_outfit-walk-and-run.mp4",
+     "title": "Walking and running, every way",
+     "text": "A dark-skinned Candyborn walks and runs in all 8 directions, the crowned swirl on his back and his robe swinging with him.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "arts",
+     "file": "clips/candy_outfit-arts.mp4",
+     "title": "Fighting in the outfit",
+     "text": "Candy Lash, Candy Flow, Candy Eruption, Candy Flood, Candy Colossus and Candy Tsunami on practice dummies. In the Colossus the robe turns to candy with the rest of him.",
+     "date": "2026-12-07"
+    },
+    {
      "id": "choices",
      "file": "clips/candy_outfit_choices.png",
-     "title": "The test drawings",
-     "text": "The three outfits and the three crests. One of each will be picked.",
+     "title": "The first test drawings",
+     "text": "The three outfits and three crests the design started from.",
      "date": "2026-12-07"
     }
    ]
