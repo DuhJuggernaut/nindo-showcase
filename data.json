@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-07",
+   "feature": "gummy-outfit",
+   "text": "The Gummy Bear Brawler now wears your own hair on his gummy head. In every outfit, your hair stays on your head as you move, and no bald patch peeks out above it."
+  },
+  {
+   "date": "2026-12-07",
    "feature": "candy-outfit",
    "text": "Candyborn's family outfit is in: the Candy Court Mage, a swirled candy robe with the crowned candy swirl on the back, in every move and every Art."
   },
@@ -4510,15 +4515,15 @@
      "id": "walk-and-run",
      "file": "clips/gummy_outfit-walk-and-run.mp4",
      "title": "Walking and running, every way",
-     "text": "A lime Gummyborn walks and runs in all 8 directions. No hair on the gummy head, the bear crest on his back.",
-     "date": "2026-12-06"
+     "text": "A raspberry Gummyborn walks and runs in all 8 directions, his own spiky hair sitting on the gummy head, the bear crest on his back.",
+     "date": "2026-12-07"
     },
     {
      "id": "arts",
      "file": "clips/gummy_outfit-arts.mp4",
      "title": "Fighting in the outfit",
-     "text": "Elastic Fist, Gummy Hammer, Gummy Expansion and Rebound on practice dummies, the gummy body stretching in every Art.",
-     "date": "2026-12-06"
+     "text": "Elastic Fist, Gummy Hammer, Gummy Expansion and Rebound on practice dummies, the gummy body stretching in every Art and his hair staying on his head.",
+     "date": "2026-12-07"
     },
     {
      "id": "choices",
