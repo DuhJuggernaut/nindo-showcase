@@ -4,7 +4,7 @@
   {
    "date": "2026-12-06",
    "feature": "villages",
-   "text": "Townsfolk no longer limp when they walk toward you. All 52 looks now take proper even steps in that direction."
+   "text": "NPCs no longer limp when they walk toward you. All 52 looks now take proper even steps in that direction."
   },
   {
    "date": "2026-12-06",
@@ -8605,8 +8605,8 @@
     },
     {
      "file": "clips/villages_npc_walk_toward_camera.mp4",
-     "title": "Townsfolk walking toward you",
-     "text": "Every one of the 52 townsfolk looks, from all seven homes, walking toward you. They used to limp in this direction. Now they take proper even steps, and the guards' shields and the keepers' brooms stay in hand.",
+     "title": "NPCs walking toward you",
+     "text": "Every one of the 52 NPC looks, from all seven homes, walking toward you. They used to limp in this direction. Now they take proper even steps, and the guards' shields and the keepers' brooms stay in hand.",
      "date": "2026-12-06"
     }
    ]
