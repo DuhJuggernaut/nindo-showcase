@@ -23,6 +23,8 @@ header{display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--
 a{color:var(--gold)}
 .news{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .news li{display:flex;gap:14px;align-items:baseline}
+.more{align-self:flex-start;background:var(--panel);color:var(--gold);border:1px solid var(--gold);padding:6px 14px;font:600 14px var(--body);letter-spacing:.04em;cursor:pointer}
+.more:hover{background:#1a2848}
 .news time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px;flex:none}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .tile{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);padding:14px 16px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--fg)}
@@ -70,10 +72,21 @@ function home() {
     }).join('');
     return `<section style="display:flex;flex-direction:column;gap:12px"><h2>${esc(g.name)}</h2><p class="muted">${esc(g.blurb)}</p><div class="tiles">${tiles}</div></section>`;
   }).join('');
-  const news = data.news.map(n => `<li><time>${esc(n.date)}</time><a href="#${n.feature}">${esc(n.text)}</a></li>`).join('');
+  // Only the newest few headlines show; the rest open with the button.
+  const SHOWN = 3;
+  const news = data.news.map((n, i) => `<li${i >= SHOWN ? ' class="old" hidden' : ''}><time>${esc(n.date)}</time><a href="#${n.feature}">${esc(n.text)}</a></li>`).join('');
+  const extra = Math.max(0, data.news.length - SHOWN);
+  const more = extra ? `<button class="more" id="more" aria-expanded="false">Show ${extra} more</button>` : '';
   app.innerHTML = `<header><span class="eyebrow">Nindo: The Village</span><h1>Showcase</h1>
     <p class="muted">Everything in the game, shown as it plays right now. Updated ${esc(data.updated)}.</p></header>
-    <section style="display:flex;flex-direction:column;gap:12px"><h2>What's new</h2><ul class="news">${news}</ul></section>${groups}`;
+    <section style="display:flex;flex-direction:column;gap:12px"><h2>What's new</h2><ul class="news">${news}</ul>${more}</section>${groups}`;
+  const btn = document.getElementById('more');
+  if (btn) btn.onclick = () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    app.querySelectorAll('.news .old').forEach(li => li.hidden = !open);
+    btn.setAttribute('aria-expanded', open);
+    btn.textContent = open ? 'Show less' : `Show ${extra} more`;
+  };
 }
 
 function page(f) {
