@@ -49,6 +49,15 @@ tr:last-child td{border-bottom:0}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 body{margin:0}
 [hidden]{display:none!important}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border:1px solid}
+.tag.done{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.tag.built{color:#7dd3fc;border-color:#38bdf8}
+.tag.design{color:var(--muted);border-color:var(--line)}
+.featured{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);background:var(--panel);border:1px solid var(--gold)}
+.featured video{display:block;width:100%;height:auto;background:#000;cursor:zoom-in}
+.featured div{padding:16px 18px;display:flex;flex-direction:column;gap:8px;justify-content:center}
+@media (max-width:720px){.featured{grid-template-columns:1fr}}
+.group-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
 </style>
 
 </head>
@@ -61,16 +70,43 @@ const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let data = null;
 
+// One short coloured tag per feature; the full status sentence stays on its page.
+function tag(f) {
+  const [d, t] = f.progress;
+  if (d >= t) return '<span class="tag done">Complete</span>';
+  if (/^being designed/i.test(f.status)) return '<span class="tag design">Being designed</span>';
+  return '<span class="tag built">Being built</span>';
+}
+
+// The newest video clip of the newest headline's feature, shown big at the top.
+function featured() {
+  for (const n of data.news) {
+    const f = data.features.find(x => x.id === n.feature);
+    const vids = f ? f.clips.filter(c => !/\.(png|jpe?g)$/i.test(c.file)) : [];
+    if (!vids.length) continue;
+    const c = vids.reduce((a, b) => (b.date > a.date ? b : a));
+    return `<section style="display:flex;flex-direction:column;gap:12px"><h2>Latest</h2><article class="featured">
+      <video src="${esc(c.file)}" autoplay muted loop playsinline tabindex="0" aria-label="${esc(c.title)}"></video>
+      <div><span class="eyebrow" style="color:${f.colour}">${esc(f.name)}</span><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p>
+      <a href="#${f.id}">See everything in ${esc(f.name)} →</a></div></article></section>`;
+  }
+  return '';
+}
+
 function home() {
+  // Each group shows its first few tiles; the rest open with its button.
+  const FOLD = 6;
   const groups = data.groups.map(g => {
-    const tiles = data.features.filter(f => f.group === g.id).map(f => {
+    const fs = data.features.filter(f => f.group === g.id);
+    const tiles = fs.map((f, i) => {
       const [d, t] = f.progress;
-      return `<a class="tile" href="#${f.id}" style="--c:${f.colour}">
-        <h3>${esc(f.name)}</h3><span class="muted">${esc(f.title)} · ${esc(f.status)}</span>
+      return `<a class="tile${i >= FOLD ? ' old' : ''}" href="#${f.id}" style="--c:${f.colour}"${i >= FOLD ? ' hidden' : ''}>
+        <h3>${esc(f.name)}</h3><span class="muted">${esc(f.title)}</span>${tag(f)}
         <div class="bar"><i style="width:${Math.round(d / t * 100)}%"></i></div>
         <span class="muted">Step ${d} of ${t} done</span></a>`;
     }).join('');
-    return `<section style="display:flex;flex-direction:column;gap:12px"><h2>${esc(g.name)}</h2><p class="muted">${esc(g.blurb)}</p><div class="tiles">${tiles}</div></section>`;
+    const btn = fs.length > FOLD ? `<button class="more fold" data-all="Show all ${fs.length}" aria-expanded="false">Show all ${fs.length}</button>` : '';
+    return `<section style="display:flex;flex-direction:column;gap:12px"><div class="group-head"><h2>${esc(g.name)}</h2><span class="muted">${fs.length} features</span></div><p class="muted">${esc(g.blurb)}</p><div class="tiles">${tiles}</div>${btn}</section>`;
   }).join('');
   // Only the newest few headlines show; the rest open with the button.
   const SHOWN = 3;
@@ -79,7 +115,14 @@ function home() {
   const more = extra ? `<button class="more" id="more" aria-expanded="false">Show ${extra} more</button>` : '';
   app.innerHTML = `<header><span class="eyebrow">Nindo: The Village</span><h1>Showcase</h1>
     <p class="muted">Everything in the game, shown as it plays right now. Updated ${esc(data.updated)}.</p></header>
-    <section style="display:flex;flex-direction:column;gap:12px"><h2>What's new</h2><ul class="news">${news}</ul>${more}</section>${groups}`;
+    ${featured()}<section style="display:flex;flex-direction:column;gap:12px"><h2>What's new</h2><ul class="news">${news}</ul>${more}</section>${groups}`;
+  app.querySelectorAll('.fold').forEach(b => b.onclick = () => {
+    const open = b.getAttribute('aria-expanded') !== 'true';
+    b.previousElementSibling.querySelectorAll('.old').forEach(t => t.hidden = !open);
+    b.setAttribute('aria-expanded', open);
+    b.textContent = open ? 'Show fewer' : b.dataset.all;
+  });
+  watchVideos();
   const btn = document.getElementById('more');
   if (btn) btn.onclick = () => {
     const open = btn.getAttribute('aria-expanded') !== 'true';
@@ -95,7 +138,7 @@ function page(f) {
   // A clip is a video, or a still image (.png/.jpg) that opens full size in a new tab.
   const media = c => /\.(png|jpe?g)$/i.test(c.file)
     ? `<a href="${esc(c.file)}" target="_blank" rel="noopener"><img src="${esc(c.file)}" alt="${esc(c.title)}" loading="lazy"></a>`
-    : `<video src="${esc(c.file)}" autoplay muted loop playsinline tabindex="0" aria-label="${esc(c.title)}"></video>`;
+    : `<video data-src="${esc(c.file)}" preload="none" muted loop playsinline tabindex="0" aria-label="${esc(c.title)}"></video>`;
   const clips = f.clips.map(c => `<article class="clip">${media(c)}
     <div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="muted">${esc(c.date)}</span></div></article>`).join('');
   // The table is "Techniques" by default; a profession or system page can
@@ -119,8 +162,24 @@ function page(f) {
     ${choicesPart}
     <section style="display:flex;flex-direction:column;gap:14px"><h2>In the game</h2>${clipsPart}</section>
     ${tablePart}${effectsPart}`;
-  app.querySelectorAll('.clip video').forEach(v => {
-    const open = () => { big.src = v.src; box.hidden = false; big.play().catch(() => {}); };
+  watchVideos();
+}
+
+// Clips load when they come near the screen, play while on it and pause when
+// scrolled away, so long pages open fast. Clicking a clip opens it full size.
+let seen = null;
+function watchVideos() {
+  if (seen) seen.disconnect();
+  seen = new IntersectionObserver(entries => entries.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting) {
+      if (v.dataset.src && !v.getAttribute('src')) v.src = v.dataset.src;
+      v.play().catch(() => {});
+    } else v.pause();
+  }), {rootMargin: '300px 0px'});
+  app.querySelectorAll('video').forEach(v => {
+    seen.observe(v);
+    const open = () => { big.src = v.currentSrc || v.dataset.src; box.hidden = false; big.play().catch(() => {}); };
     v.addEventListener('click', open);
     v.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
   });
