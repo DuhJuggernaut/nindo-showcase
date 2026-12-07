@@ -4,6 +4,11 @@
   {
    "date": "2026-12-07",
    "feature": "candyborn",
+   "text": "Candyborn Rank 5 is in: Candy Colossus turns the Candyborn into a candy giant whose swell knocks everyone back, and Royal Candy Prison locks one enemy in a candy cage, longer the more candy is on it."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
    "text": "Candyborn Rank 4 is in: Candy Flood rolls a huge candy wave that pushes everyone back and leaves a sticky glaze, and Candy Tendrils grabs and holds up to five enemies at once."
   },
   {
@@ -5345,7 +5350,7 @@
    "colour": "#9b5cff",
    "status": "Being built",
    "progress": [
-    4,
+    5,
     6
    ],
    "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
@@ -5439,6 +5444,34 @@
    ],
    "clips": [
     {
+     "id": "candy_r5_colossus",
+     "file": "clips/candy_colossus-v1.mp4",
+     "title": "Candy Colossus",
+     "text": "The Candyborn swells up for half a second, then bursts: a ring of candy in all seven colours races out 10 tiles, coating everyone it reaches in 2 layers and pushing them 2 tiles back. For 12 seconds it stays twice its size, glazed in candy with candy bits circling it and a candy pool at its feet. As a giant it shrugs off punches, kicks and weapons, carries a candy shield, and its own punches hit harder and leave 2 layers each. Then it melts back down.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r5_colossus8",
+     "file": "clips/candy_colossus-8-directions-v1.mp4",
+     "title": "Candy Colossus in all 8 directions",
+     "text": "The giant looks the same whichever way it faces.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r5_prison",
+     "file": "clips/royal_candy_prison-v1.mp4",
+     "title": "Royal Candy Prison",
+     "text": "A spark of candy flies from the raised fist, and striped candy bars shoot up round one enemy up to 10 tiles away, bending in to meet under a little candy crown. It can't move, attack or use Arts for 1 second, plus a fifth of a second for every layer of candy on it, up to 3 seconds. The more candy, the brighter the bars and the harder it hits. Then the cage cracks into candy bits. Bosses only take the damage.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r5_prison8",
+     "file": "clips/royal_candy_prison-8-directions-v1.mp4",
+     "title": "Royal Candy Prison in all 8 directions",
+     "text": "The cage closes round the enemy whichever way the Candyborn faces.",
+     "date": "2026-12-07"
+    },
+    {
      "id": "candy_r4_flood",
      "file": "clips/candy_flood-v1.mp4",
      "title": "Candy Flood",
@@ -5447,9 +5480,9 @@
     },
     {
      "id": "candy_r4_flood8",
-     "file": "clips/candy_flood-8-directions-v1.mp4",
+     "file": "clips/candy_flood-8-directions-v2.mp4",
      "title": "Candy Flood in all 8 directions",
-     "text": "The wave always starts at the Candyborn and rolls the way it faces.",
+     "text": "The wave always starts at the Candyborn and rolls the way it faces. The sticky glaze it leaves now swirls with soft candy colours.",
      "date": "2026-12-07"
     },
     {
