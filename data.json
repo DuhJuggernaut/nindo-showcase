@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-07",
+   "feature": "candyland",
+   "text": "Candyborn has its family house in Candy Land, on the east end of the main street. Candy pours over the roof and drips down every wall in all seven colours, the training hall has the crowned candy swirl on its floor and candy dummies down the sides, and a little candy throne stands in the family shrine. One plot is still saved for the last candy family."
+  },
+  {
+   "date": "2026-12-07",
    "feature": "gummyborn",
    "text": "Gummyborn's Arts are solid gummy now, nothing see-through: the Gummy Expansion blob, the Giant's shell and the Elastic Overdrive comet are solid gummy with a glossy rim, and you can still see whoever is inside. The Gummy Grounding patch, the Catastrophe's flood and the comet's trail are solid gummy on the ground. Warnings stay see-through."
   },
@@ -9060,10 +9065,10 @@
    "name": "Candy Land",
    "title": "A candy town for the candy families",
    "colour": "#ff8fbd",
-   "status": "In the game: family houses with hallways and a training hall",
+   "status": "In the game: four family houses with hallways and a training hall",
    "progress": [
-    3,
-    3
+    4,
+    4
    ],
    "intro": "Just west of the Southern Village, at the end of its west road, sits Candy Land: a small candy town that belongs to the Southern Village. Each candy family has a big house there, in its own colours.",
    "how": [
@@ -9077,7 +9082,7 @@
     ],
     [
      "Family houses",
-     "Chocolateborn, Peppermintborn and Gummyborn each have a big house on the main street, 32 tiles wide. Walk in through the front door and the roof lifts away. A hallway runs from the door to the back, crossed by two more, with sliding doors in the family colours that open as you come near: two bedrooms, the head of the family's room, a scroll library, a kitchen, a dining room, a bathroom and the family shrine."
+     "Chocolateborn, Peppermintborn, Gummyborn and Candyborn each have a big house on the main street, 32 tiles wide. Walk in through the front door and the roof lifts away. A hallway runs from the door to the back, crossed by two more, with sliding doors in the family colours that open as you come near: two bedrooms, the head of the family's room, a scroll library, a kitchen, a dining room, a bathroom and the family shrine."
     ],
     [
      "Training hall",
@@ -9085,7 +9090,7 @@
     ],
     [
      "Room to grow",
-     "Two plots are saved for the two candy families still to come."
+     "One plot, at the west end of the main street, is saved for the last candy family still to come."
     ],
     [
      "Around town",
@@ -9104,6 +9109,34 @@
     }
    ],
    "clips": [
+    {
+     "id": "candyborn_front",
+     "file": "clips/cl_candyborn_front.png",
+     "title": "The Candyborn house",
+     "text": "The Candyborn house on the east end of the main street, the first big house you reach from the welcome sign. Liquid candy pours over its purple roof and drips down the walls in all seven candy colours.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candyborn_hall",
+     "file": "clips/cl_candyborn_hall.png",
+     "title": "The Candyborn training hall",
+     "text": "A floor of poured candy sprinkled with tiny candy bits, the crowned candy swirl crest painted in the middle, and pink candy dummies down the side walls to practise on.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candyborn_rooms",
+     "file": "clips/cl_candyborn_rooms.png",
+     "title": "Inside the Candyborn house",
+     "text": "The hallways and rooms, with candy dripping down every wall and sliding doors that open as you come near.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candyborn_shrine",
+     "file": "clips/cl_candyborn_shrine.png",
+     "title": "The family shrine",
+     "text": "In the Candyborn family shrine stands a small candy throne, like the one the Candy Monarch sits on: a crown on top, a swirl of all seven colours on its back, and a lollipop on each arm.",
+     "date": "2026-12-07"
+    },
     {
      "id": "inside",
      "file": "clips/cl_houses_inside.png",
