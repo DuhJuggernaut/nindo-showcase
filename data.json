@@ -4,6 +4,11 @@
   {
    "date": "2026-12-07",
    "feature": "gingerbreadborn",
+   "text": "Gingerbreadborn's design is decided: warm gingerbread brown, white icing and gold, \"The Gingerbread Guard\". Building starts with the gingerbread army and the healing pieces."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "gingerbreadborn",
    "text": "Being designed: Gingerbreadborn, the Southern Village's fifth and last candy family. They command a gingerbread army that charges in straight lines, shield and heal the team, and whatever gingerbread breaks leaves a healing piece behind. Their big move traps everyone inside a giant gingerbread house. 13 choices are open."
   },
   {
@@ -5677,7 +5682,7 @@
    "name": "Gingerbreadborn",
    "title": "The Gingerbread Guard",
    "colour": "#c8742f",
-   "status": "Being designed",
+   "status": "Being built",
    "progress": [
     0,
     6
@@ -5685,12 +5690,16 @@
    "intro": "The Southern Village's fifth and last candy family. A Gingerbreadborn commands a gingerbread army: little soldiers that charge in straight lines and stop after a set distance, so aiming them to catch several enemies is how it does its damage. It shields and heals the team, and whatever gingerbread it builds leaves a piece behind when it breaks that heals whoever eats it, the candy families most of all. A support tank that hits hard when played well.",
    "how": [
     [
+     "Colours",
+     "Warm gingerbread brown with white icing on everything, trimmed in gold."
+    ],
+    [
      "Gingerbread pieces",
-     "When one of your gingerbread soldiers or buildings is broken, or you're knocked down, a gingerbread piece drops. Eating it heals 500 health plus 5% of your missing health. Candy families, Gingerbreadborn included, heal 500 plus 15% of missing health and eat it just by walking over it. Pieces last 15 seconds."
+     "When one of your gingerbread soldiers or buildings is broken in a fight, or you're knocked down, a gingerbread piece drops. Eating it (press E standing on it) heals 500 health plus 5% of your missing health. Candy families, Gingerbreadborn included, heal 500 plus 15% of missing health and eat it just by walking over it. Pieces last 15 seconds, at most 8 at a time."
     ],
     [
      "Gingerbread army",
-     "Up to 5 soldiers at once, whichever Art summoned them. Summoning more makes the oldest crumble. Soldiers charge in a straight line, hit each enemy once as they pass, then stand guard where they stopped. Enemies can break them."
+     "Up to 5 soldiers at once, whichever Art summoned them. Summoning more makes the oldest crumble. Soldiers charge in a straight line, hit each enemy once as they pass, then stand guard 8 seconds where they stopped, blocking the way and swinging at enemies beside them. Enemies can break them."
     ],
     [
      "Candy family bonuses",
@@ -5699,6 +5708,14 @@
     [
      "Teamwork",
      "Built to protect: shields and armour for allies, walls to hide behind, a bakery that keeps baking healing pieces, and soldiers that stand in the way."
+    ],
+    [
+     "Tough",
+     "10% more maximum health, and its soldiers' health grows with yours."
+    ],
+    [
+     "Bosses",
+     "Bosses take the damage but are never knocked aside, knocked down or blocked by soldiers. The Gingerbread House still walls them in."
     ]
    ],
    "techniques": [
@@ -5762,73 +5779,6 @@
      "6",
      "The second ultimate. 5 lanes 30 tiles long show on the ground, then three waves of gingerbread soldiers and knights charge down all of them, past the usual 5-soldier limit."
     ]
-   ],
-   "choices": [
-    {
-     "title": "Soldiers after they stop",
-     "pick": "Stand guard 8 seconds, blocking the way and swinging at enemies right beside them.",
-     "other": "Stand and block only, or crumble as soon as they stop."
-    },
-    {
-     "title": "Soldiers that are replaced or run out of time",
-     "pick": "Crumble without a piece. Only soldiers broken in a fight drop one, so pieces can't be made endlessly.",
-     "other": "Every soldier that goes away drops a piece."
-    },
-    {
-     "title": "How other families eat a piece",
-     "pick": "Press E standing on it. Candy families keep the walk-over perk.",
-     "other": "Everyone eats it by walking over it."
-    },
-    {
-     "title": "Pieces on the ground",
-     "pick": "Last 15 seconds, at most 8 at a time.",
-     "other": "Last 30 seconds, no limit."
-    },
-    {
-     "title": "Tank toughness",
-     "pick": "10% more maximum health.",
-     "other": "Nothing extra."
-    },
-    {
-     "title": "Basic attacks",
-     "pick": "Normal punches and kicks with a puff of crumbs.",
-     "other": "A short shove with a candy-cane staff, 2 tiles."
-    },
-    {
-     "title": "Barricade",
-     "pick": "Stops enemy Arts, lets your side's Arts through.",
-     "other": "Stops everyone's Arts."
-    },
-    {
-     "title": "Royal Guard",
-     "pick": "Catches ranged Arts aimed at allies within 2 tiles of it.",
-     "other": "Takes 30% of all damage dealt to allies within 3 tiles."
-    },
-    {
-     "title": "Bosses",
-     "pick": "Take the damage but are never knocked aside, knocked down or blocked by soldiers. The House still walls them in.",
-     "other": "Soldiers can push bosses too."
-    },
-    {
-     "title": "Gingerbread House roof",
-     "pick": "Lifts away while it stands, so everyone inside stays in view behind solid walls.",
-     "other": "A closed roof that hides the inside from people outside."
-    },
-    {
-     "title": "Colours",
-     "pick": "Royal: warm gingerbread brown, white icing and gold.",
-     "other": "Classic: brown, white icing, and red and green gumdrops."
-    },
-    {
-     "title": "Family title",
-     "pick": "The Gingerbread Guard.",
-     "other": "The Royal Bakery, or no title."
-    },
-    {
-     "title": "Formation strength",
-     "pick": "4% less damage for each soldier still standing, 16% with all four.",
-     "other": "A flat 15% while any soldier stands."
-    }
    ],
    "clipsNote": "Clips appear here as each rank is built."
   },
