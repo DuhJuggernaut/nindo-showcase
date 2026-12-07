@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-07",
+   "feature": "gummyborn",
+   "text": "Gummyborn's Arts are solid gummy now, nothing see-through: the Gummy Expansion blob, the Giant's shell and the Elastic Overdrive comet are solid gummy with a glossy rim, and you can still see whoever is inside. The Gummy Grounding patch, the Catastrophe's flood and the comet's trail are solid gummy on the ground. Warnings stay see-through."
+  },
+  {
+   "date": "2026-12-07",
    "feature": "candyborn",
    "text": "Candyborn's warnings are see-through again, so you can tell a warning from real candy and see what's under it: the Candy Tsunami's band and the Candy Eruption's circle glow in all seven colours as they fill. Candy Tendrils now rise from a circle of solid swirling candy."
   },
@@ -5209,24 +5214,24 @@
     },
     {
      "id": "gummy_r6_catastrophe",
-     "file": "clips/gummy_catastrophe-v3.mp4",
+     "file": "clips/gummy_catastrophe-v4.mp4",
      "title": "Gummy Catastrophe",
      "text": "The Gummyborn bursts up into a towering, glossy gummy monster with a wide grin, and gummy floods out 20 tiles round, further than the screen shows. Once the hold ends, each arm's spot glows on the ground for a second, then six giant gummy arms slam down one after another onto the practice dummies, each splashing 10 tiles round, then the monster leaps high, crashes down and melts back into the Gummyborn.",
-     "date": "2026-12-06"
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_r6_overdrive",
-     "file": "clips/gummy_overdrive-v4.mp4",
+     "file": "clips/gummy_overdrive-v5.mp4",
      "title": "Elastic Overdrive",
-     "text": "The Gummyborn squeezes down while its path glows pink on the ground, then turns into a giant glossy gummy comet as wide as its 20-tile path, with a lumpy tail and drops flying off it. It rockets toward the practice dummies, sweeps them up stuck to it, then splats down into a wide gummy puddle and flings them all away.",
-     "date": "2026-12-06"
+     "text": "The Gummyborn squeezes down while its path glows pink on the ground, then turns into a giant, solid, glossy gummy comet as wide as its 20-tile path, with a lumpy tail and drops flying off it. It rockets toward the practice dummies, sweeps them up stuck inside it, where you can still see them, then splats down into a wide gummy puddle and flings them all away.",
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_r6_overdrive_8dir",
-     "file": "clips/gummy_overdrive_8dir-v1.png",
+     "file": "clips/gummy_overdrive_8dir-v2.png",
      "title": "Elastic Overdrive in all 8 directions",
      "text": "The gummy comet in every direction: the ball always leads with the Gummyborn inside it, and the tail streams out behind.",
-     "date": "2026-12-06"
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_r4_catapult",
@@ -5244,31 +5249,31 @@
     },
     {
      "id": "gummy_r4_grounding",
-     "file": "clips/gummy_grounding-v1.mp4",
+     "file": "clips/gummy_grounding-v2.mp4",
      "title": "Gummy Grounding",
-     "text": "A glob of gummy arcs out and splats into a glossy, bubbling patch 10 tiles round under three practice dummies. Stretchy gummy strings tie their feet to the puddle, and once they've been stuck 2 seconds the strings pull thicker and shorter and a gummy cuff wraps their feet.",
-     "date": "2026-12-05"
+     "text": "A glob of gummy arcs out and splats into a solid, glossy, bubbling patch 10 tiles round under three practice dummies. Stretchy gummy strings tie their feet to the puddle, and once they've been stuck 2 seconds the strings pull thicker and shorter and a gummy cuff wraps their feet.",
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_r4_grounding_8dir",
-     "file": "clips/gummy_grounding_8dir-v1.png",
+     "file": "clips/gummy_grounding_8dir-v2.png",
      "title": "Gummy Grounding in all 8 directions",
      "text": "Thrown in every direction, the patch lands where it's aimed. A patch stays 8 seconds, so the one from the throw before is still on the ground in most of these pictures.",
-     "date": "2026-12-05"
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_r5_giant",
-     "file": "clips/gummy_giant-v2.mp4",
+     "file": "clips/gummy_giant-v3.mp4",
      "title": "Gummy Giant",
-     "text": "The Gummyborn swells to twice its size as a thick shell of glossy pink gummy rises up round it, its body showing through inside, with bubbles drifting up and drops sliding down as it wobbles. Its punch stretches the arm out from the shoulder and swings it round through both practice dummies, and at the end the shell melts off into a puddle.",
-     "date": "2026-12-05"
+     "text": "The Gummyborn swells to twice its size as a thick shell of glossy pink gummy rises up round it, its body still showing inside, with bubbles drifting up and drops sliding down as it wobbles. Its punch stretches the arm out from the shoulder and swings it round through both practice dummies, and at the end the shell melts off into a puddle.",
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_r5_giant_8dir",
-     "file": "clips/gummy_giant_8dir-v2.png",
+     "file": "clips/gummy_giant_8dir-v3.png",
      "title": "Gummy Giant in all 8 directions",
      "text": "The gummy shell is drawn for every direction the Giant faces, lit from the same side each time.",
-     "date": "2026-12-05"
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_r5_adhesion",
@@ -5279,17 +5284,17 @@
     },
     {
      "id": "gummy_r3_expansion",
-     "file": "clips/gummy_expansion-v4.mp4",
+     "file": "clips/gummy_expansion-v5.mp4",
      "title": "Gummy Expansion",
-     "text": "The Gummyborn throws its arms wide and its body turns to gummy, swelling into a thick, glossy gummy blob 5 tiles round that swallows three practice dummies. Each one is stuck in its own pocket of gummy. While the key is held the blob clenches and squeezes them, then on letting go it pops with a splash and flings them out.",
-     "date": "2026-12-06"
+     "text": "The Gummyborn throws its arms wide and its body turns to gummy, swelling into a thick, glossy gummy blob 5 tiles round that swallows the practice dummies. You can still see the Gummyborn and each dummy inside; each one is stuck in its own pocket of gummy. While the key is held the blob clenches and squeezes them, then on letting go it pops with a splash and flings them out.",
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_r3_rebound",
-     "file": "clips/gummy_rebound-v1.mp4",
+     "file": "clips/gummy_rebound-v2.mp4",
      "title": "Rebound",
-     "text": "The Gummyborn curls into a glossy gummy ball, face peeking out, and bounces 6 tiles along the ground, hitting the practice dummies in its path and throwing them into the air.",
-     "date": "2026-12-05"
+     "text": "The Gummyborn curls into a solid, glossy gummy ball, face peeking out, and bounces 6 tiles along the ground, hitting the practice dummies in its path and throwing them into the air.",
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_grapple_zip",
@@ -5314,10 +5319,10 @@
     },
     {
      "id": "gummy_r2_hammer",
-     "file": "clips/gummy_hammer_8dir-v2.png",
+     "file": "clips/gummy_hammer_8dir-v3.png",
      "title": "Gummy Hammer in all 8 directions",
      "text": "The arm swells from the shoulder into a huge gummy fist that arcs over and slams the ground 2 tiles ahead, throwing out a gummy splash ring that shows the full 3 tiles it hits, knocking practice dummies back, then shrinks back into a normal arm.",
-     "date": "2026-12-05"
+     "date": "2026-12-07"
     },
     {
      "id": "gummy_sticky_flash",
