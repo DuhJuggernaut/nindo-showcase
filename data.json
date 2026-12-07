@@ -4,6 +4,11 @@
   {
    "date": "2026-12-07",
    "feature": "candyborn",
+   "text": "Candyborn is complete! Rank 6 is in: Candy Tsunami warns for a second, then a giant candy wave seals everyone in its path in candy shells, and Candy Monarch's Dominion floods a huge circle with candy that slows enemies and makes the Candyborn stronger inside it."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
    "text": "Candyborn Rank 5 is in: Candy Colossus turns the Candyborn into a candy giant whose swell knocks everyone back, and Royal Candy Prison locks one enemy in a candy cage, longer the more candy is on it."
   },
   {
@@ -5348,9 +5353,9 @@
    "name": "Candyborn",
    "title": "The Candy Court",
    "colour": "#9b5cff",
-   "status": "Being built",
+   "status": "All six ranks in the game",
    "progress": [
-    5,
+    6,
     6
    ],
    "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
@@ -5443,6 +5448,34 @@
     ]
    ],
    "clips": [
+    {
+     "id": "candy_r6_tsunami",
+     "file": "clips/candy_tsunami-v1.mp4",
+     "title": "Candy Tsunami",
+     "text": "The Candyborn rises on a swirling candy column while the ground lights up in all seven colours for a second, showing exactly where the wave will land so people can run. Then a giant wave of glossy liquid candy, 20 tiles wide, rolls 30 tiles across, sealing every enemy it hits in a candy shell and leaving the whole band as sticky candy ground for 8 seconds. The Candyborn rides it with arms spread wide.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r6_tsunami8",
+     "file": "clips/candy_tsunami-8-directions-v1.mp4",
+     "title": "Candy Tsunami in all 8 directions",
+     "text": "The warning and the wave always start at the Candyborn and roll the way it faces.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r6_dominion",
+     "file": "clips/candy_monarchs_dominion-v1.mp4",
+     "title": "Candy Monarch's Dominion",
+     "text": "A candy throne rises round the Candyborn as it raises its hands, and candy floods a circle 40 tiles across, ringed with glossy candy spikes. For 15 seconds enemies inside are slowed and gain a layer every 2 seconds, while the Candyborn takes less damage, gets its Arts back sooner, and its Arts reach a tile further and add an extra layer.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r6_dominion8",
+     "file": "clips/candy_monarchs_dominion-8-directions-v1.mp4",
+     "title": "Candy Monarch's Dominion in all 8 directions",
+     "text": "The throne and the candy circle rise round the Candyborn whichever way it faces.",
+     "date": "2026-12-07"
+    },
     {
      "id": "candy_r5_colossus",
      "file": "clips/candy_colossus-v2.mp4",
