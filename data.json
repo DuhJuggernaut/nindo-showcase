@@ -5445,16 +5445,16 @@
    "clips": [
     {
      "id": "candy_r5_colossus",
-     "file": "clips/candy_colossus-v1.mp4",
+     "file": "clips/candy_colossus-v2.mp4",
      "title": "Candy Colossus",
-     "text": "The Candyborn swells up for half a second, then bursts: a ring of candy in all seven colours races out 10 tiles, coating everyone it reaches in 2 layers and pushing them 2 tiles back. For 12 seconds it stays twice its size, glazed in candy with candy bits circling it and a candy pool at its feet. As a giant it shrugs off punches, kicks and weapons, carries a candy shield, and its own punches hit harder and leave 2 layers each. Then it melts back down.",
+     "text": "The Candyborn swells up for half a second, then bursts: a ring of candy in all seven colours races out 10 tiles, coating everyone it reaches in 2 layers and pushing them 2 tiles back. For 12 seconds it becomes a giant twice its size made entirely of hard candy, swirled with all seven colours and shining, with candy bits circling it and dripping into a candy pool at its feet. As a giant it shrugs off punches, kicks and weapons, carries a candy shield, and its own punches hit harder and leave 2 layers each. Then it melts back down to itself.",
      "date": "2026-12-07"
     },
     {
      "id": "candy_r5_colossus8",
-     "file": "clips/candy_colossus-8-directions-v1.mp4",
+     "file": "clips/candy_colossus-8-directions-v2.mp4",
      "title": "Candy Colossus in all 8 directions",
-     "text": "The giant looks the same whichever way it faces.",
+     "text": "The candy giant walks, punches and turns in every direction.",
      "date": "2026-12-07"
     },
     {
