@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-07",
+   "feature": "candy-outfit",
+   "text": "Candyborn's family outfit and crest are being designed: three outfits and three crests to pick from."
+  },
+  {
+   "date": "2026-12-07",
    "feature": "candyborn",
    "text": "Candyborn is complete! Rank 6 is in: Candy Tsunami warns for a second, then a giant candy wave seals everyone in its path in candy shells, and Candy Monarch's Dominion floods a huge circle with candy that slows enemies and makes the Candyborn stronger inside it."
   },
@@ -5611,6 +5616,79 @@
     }
    ],
    "clipsNote": "Clips appear here as each rank is built."
+  },
+  {
+   "id": "candy-outfit",
+   "group": "families",
+   "name": "Candyborn Outfit and Crest",
+   "title": "Dressed for the Candy Court",
+   "colour": "#9b5cff",
+   "status": "Being designed",
+   "progress": [
+    1,
+    4
+   ],
+   "intro": "Candyborn, the Southern Village's fourth candy family, is getting its family outfit and its own family crest. Three outfits and three crests have been drawn as test pictures. One outfit and one crest will be picked and made for every move and every Art.",
+   "how": [
+    [
+     "Steps",
+     "1: test drawings of three outfits and three crests (done). 2: pick one outfit and one crest. 3: the outfit in every move and every Art, in all 8 directions. 4: the crest on the chest and the back."
+    ],
+    [
+     "Who can wear it",
+     "Candyborn from the Southern Village. It will be in your bag like every family outfit."
+    ],
+    [
+     "The crest",
+     "A small crest on the chest when facing down, and one in the middle of the back."
+    ],
+    [
+     "The Candy Colossus",
+     "When a Candyborn turns into a giant made of candy, the outfit melts into the candy body like everything else."
+    ]
+   ],
+   "table": {
+    "title": "Designs",
+    "cols": [
+     "Design",
+     "What it looks like"
+    ]
+   },
+   "techniques": [
+    [
+     "K1 Candy Court Mage",
+     "A sleeveless open robe in swirled candy colours over a cream shirt and baggy cream trousers, a belt of round candy beads, sandals."
+    ],
+    [
+     "K2 Royal Confectioner",
+     "A short purple vest with gold trim and three hard-candy gem buttons, a sash swirled in all seven candy colours, candy-striped cuffs, cream trousers."
+    ],
+    [
+     "K3 Candy Drip Brawler",
+     "A cream wrap shirt and purple trousers whose edges drip glossy candy, with chunky candy-bead bracelets."
+    ],
+    [
+     "Crest A: Crowned swirl",
+     "A seven-colour candy swirl wearing a gold crown."
+    ],
+    [
+     "Crest B: Crowned drop",
+     "A candy drop in seven colours, its tip poking up through a gold crown."
+    ],
+    [
+     "Crest C: Dripping wrapped candy",
+     "A wrapped hard candy with candy running off it."
+    ]
+   ],
+   "clips": [
+    {
+     "id": "choices",
+     "file": "clips/candy_outfit_choices.png",
+     "title": "The test drawings",
+     "text": "The three outfits and the three crests. One of each will be picked.",
+     "date": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "handseals",
