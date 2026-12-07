@@ -4,6 +4,11 @@
   {
    "date": "2026-12-07",
    "feature": "candyborn",
+   "text": "Candyborn Rank 4 is in: Candy Flood rolls a huge candy wave that pushes everyone back and leaves a sticky glaze, and Candy Tendrils grabs and holds up to five enemies at once."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
    "text": "Candyborn Rank 3 is in: Candy Grasp grabs an enemy with a giant candy hand and drags it in, and Candy Eruption bursts hard candy spikes out of the ground, throwing everyone into the air."
   },
   {
@@ -5340,7 +5345,7 @@
    "colour": "#9b5cff",
    "status": "Being built",
    "progress": [
-    3,
+    4,
     6
    ],
    "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
@@ -5433,6 +5438,34 @@
     ]
    ],
    "clips": [
+    {
+     "id": "candy_r4_flood",
+     "file": "clips/candy_flood-v1.mp4",
+     "title": "Candy Flood",
+     "text": "A tall wave of liquid candy in all seven colours rolls 12 tiles forward and 8 tiles wide. Everyone it reaches is pushed 3 tiles and coated in candy, and it leaves a sticky candy glaze behind for 6 seconds that slows enemies and coats them a layer every second. Bosses are not pushed.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r4_flood8",
+     "file": "clips/candy_flood-8-directions-v1.mp4",
+     "title": "Candy Flood in all 8 directions",
+     "text": "The wave always starts at the Candyborn and rolls the way it faces.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r4_tendrils",
+     "file": "clips/candy_tendrils-v1.mp4",
+     "title": "Candy Tendrils",
+     "text": "Thick candy tendrils rise from the ground in a circle 8 tiles across, up to 8 tiles away. They grab up to 5 enemies, coil round them and hold them for a second and a half (they can't move or attack). Bosses are slowed instead.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r4_tendrils8",
+     "file": "clips/candy_tendrils-8-directions-v1.mp4",
+     "title": "Candy Tendrils in all 8 directions",
+     "text": "The tendrils rise where the Candyborn aims, whichever way it faces.",
+     "date": "2026-12-07"
+    },
     {
      "id": "candy_r3_grasp",
      "file": "clips/candy_grasp-v1.mp4",
