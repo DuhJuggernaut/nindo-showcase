@@ -4,6 +4,11 @@
   {
    "date": "2026-12-07",
    "feature": "candyborn",
+   "text": "Candyborn's base is built: punches and kicks pile candy onto enemies until they're sealed in a gummy candy cluster, and the liquid body shrugs off fists and blades. Rank 1 is next."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
    "text": "Candyborn's design is approved and building starts next. The Rank 4 to 6 Arts got bigger: the candy flood rolls 12 tiles, the Colossus bursts out 10 tiles, the tsunami sweeps 30 tiles, and the Dominion covers a circle 40 tiles across."
   },
   {
@@ -5412,7 +5417,15 @@
      "The second ultimate. Candy floods a circle 40 tiles across for 15 seconds: enemies inside slow and gain layers, your Arts grow and add more layers, and you take less damage while you stand in it."
     ]
    ],
-   "clips": [],
+   "clips": [
+    {
+     "id": "candy_shell",
+     "file": "clips/candy_shell-v1.png",
+     "title": "Candy layers and the candy shell",
+     "text": "Every punch and kick leaves a little gummy dab crusted with candy on the enemy (left). At ten layers it's sealed head to toe in a gummy candy cluster (right): it can't move or fight for 3 seconds, and everyone hits it harder.",
+     "date": "2026-12-07"
+    }
+   ],
    "clipsNote": "Clips appear here as each rank is built."
   },
   {
