@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-06",
+   "feature": "knockdown",
+   "text": "Knocked-down players now crawl like they're fighting to stay awake: they drag themselves along by the hands and slump between pulls, in every direction. As the bar runs out the crawl slows and the body dims, and once they faint they lie flat, breathing slowly, until the medics arrive."
+  },
+  {
+   "date": "2026-12-06",
    "feature": "villages",
    "text": "NPCs no longer limp when they walk toward you. All 52 looks now take proper even steps in that direction."
   },
@@ -9511,7 +9516,7 @@
    "how": [
     [
      "Knocked down",
-     "When a hit would take your last health, you drop to the ground instead. You can still crawl slowly, but you can't fight."
+     "When a hit would take your last health, you drop to the ground instead. You can still drag yourself along slowly, but you can't fight. The closer you are to fainting, the slower and weaker your crawl."
     ],
     [
      "Consciousness",
@@ -9543,6 +9548,13 @@
     ]
    ],
    "clips": [
+    {
+     "id": "knockdown_crawl",
+     "file": "clips/knockdown_crawl.mp4",
+     "title": "Struggling to stay awake",
+     "text": "Knocked down, he drags himself along in all 8 directions. Near the end of the bar the crawl slows and dims until he faints, and the medics come to carry him to the clinic.",
+     "date": "2026-12-06"
+    },
     {
      "id": "knockdown_player",
      "file": "clips/knockdown_player.mp4",
