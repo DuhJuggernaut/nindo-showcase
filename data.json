@@ -4,6 +4,11 @@
   {
    "date": "2026-12-07",
    "feature": "candyborn",
+   "text": "Candyborn Rank 1 is in: Candy Lash cracks a seven-colour candy whip 6 tiles, and Candy Flow melts into a rolling candy wave that surges through enemies and can't be hit."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
    "text": "Candyborn's base is built: punches and kicks pile candy onto enemies until they're sealed in a gummy candy cluster, and the liquid body shrugs off fists and blades. Rank 1 is next."
   },
   {
@@ -5325,7 +5330,7 @@
    "colour": "#9b5cff",
    "status": "Being built",
    "progress": [
-    0,
+    1,
     6
    ],
    "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
@@ -5418,6 +5423,27 @@
     ]
    ],
    "clips": [
+    {
+     "id": "candy_r1_lash",
+     "file": "clips/candy_lash-v1.mp4",
+     "title": "Candy Lash",
+     "text": "A whip of glossy liquid candy in all seven colours cracks out 6 tiles from the hand, studded with tiny candy bits. It bursts into candy bits at the tip, hits everything in its line and leaves 2 layers of candy, then snaps back and drips into the hand.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r1_lash8",
+     "file": "clips/candy_lash-8-directions-v1.mp4",
+     "title": "Candy Lash in all 8 directions",
+     "text": "The whip always starts at the hand, whichever way the Candyborn faces.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r1_flow",
+     "file": "clips/candy_flow-v1.mp4",
+     "title": "Candy Flow",
+     "text": "The Candyborn melts into a rolling wave of candy and surges 5 tiles, straight through the practice dummies (1 layer each), leaving a glossy candy trail that fades. Nothing can hit it while it's liquid. Then it rises back up.",
+     "date": "2026-12-07"
+    },
     {
      "id": "candy_shell",
      "file": "clips/candy_shell-v1.png",
