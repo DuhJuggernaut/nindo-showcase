@@ -4,6 +4,11 @@
   {
    "date": "2026-12-07",
    "feature": "candyborn",
+   "text": "Candyborn Rank 2 is in: Candy Lance throws a twisted candy spear 10 tiles through everyone in its path, and Candy Puddle spreads a swirling candy pool that slows enemies and coats them a layer every second."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
    "text": "Candyborn Rank 1 is in: Candy Lash cracks a seven-colour candy whip 6 tiles, and Candy Flow melts into a rolling candy wave that surges through enemies and can't be hit."
   },
   {
@@ -5330,7 +5335,7 @@
    "colour": "#9b5cff",
    "status": "Being built",
    "progress": [
-    1,
+    2,
     6
    ],
    "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
@@ -5423,6 +5428,27 @@
     ]
    ],
    "clips": [
+    {
+     "id": "candy_r2_lance",
+     "file": "clips/candy_lance-v1.mp4",
+     "title": "Candy Lance",
+     "text": "The arm hardens into candy, then a hard candy lance, twisted in all seven colours with a sharp point, flies 10 tiles in a straight line, leaving a trail of candy bits. It pierces everyone in its path, leaving 1 layer of candy on each, and shatters at the end.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r2_lance8",
+     "file": "clips/candy_lance-8-directions-v1.mp4",
+     "title": "Candy Lance in all 8 directions",
+     "text": "The lance always leaves from the hand, whichever way the Candyborn faces.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r2_puddle",
+     "file": "clips/candy_puddle-v1.mp4",
+     "title": "Candy Puddle",
+     "text": "A ball of candy splashes down up to 8 tiles away and spreads into a glossy puddle 4 tiles across, colours swirling through it, candy bits floating and bubbles popping. For 5 seconds anyone standing in it is slowed more and gets a layer of candy every second. Allies walk through freely.",
+     "date": "2026-12-07"
+    },
     {
      "id": "candy_r1_lash",
      "file": "clips/candy_lash-v1.mp4",
