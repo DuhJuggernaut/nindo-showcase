@@ -5780,7 +5780,16 @@
      "The second ultimate. 5 lanes 30 tiles long show on the ground, then three waves of gingerbread soldiers and knights charge down all of them, past the usual 5-soldier limit."
     ]
    ],
-   "clipsNote": "Clips appear here as each rank is built."
+   "clipsNote": "Clips appear here as each rank is built.",
+   "clips": [
+    {
+     "id": "ginger_foundation_guard",
+     "file": "clips/ginger_soldiers-guard.png",
+     "title": "Gingerbread soldiers on guard",
+     "text": "The family's base is in. Three gingerbread soldiers, each with a red cap, white icing and a candy-cane spear, charged north in straight lines and now stand guard where they stopped. The one on the left is cracking, and a gingerbread piece has dropped at its feet; an ally who walks over it heals. The soldiers march, guard and crumble in every direction. The Arts that summon them come next, starting with Rank 1.",
+     "date": "2026-12-07"
+    }
+   ]
   },
   {
    "id": "candy-outfit",
