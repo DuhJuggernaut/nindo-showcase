@@ -4,6 +4,11 @@
   {
    "date": "2026-12-07",
    "feature": "candyborn",
+   "text": "Candyborn Rank 3 is in: Candy Grasp grabs an enemy with a giant candy hand and drags it in, and Candy Eruption bursts hard candy spikes out of the ground, throwing everyone into the air."
+  },
+  {
+   "date": "2026-12-07",
+   "feature": "candyborn",
    "text": "Candyborn Rank 2 is in: Candy Lance throws a twisted candy spear 10 tiles through everyone in its path, and Candy Puddle spreads a swirling candy pool that slows enemies and coats them a layer every second."
   },
   {
@@ -5335,7 +5340,7 @@
    "colour": "#9b5cff",
    "status": "Being built",
    "progress": [
-    2,
+    3,
     6
    ],
    "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
@@ -5428,6 +5433,34 @@
     ]
    ],
    "clips": [
+    {
+     "id": "candy_r3_grasp",
+     "file": "clips/candy_grasp-v1.mp4",
+     "title": "Candy Grasp",
+     "text": "A giant glossy candy hand shoots out on a candy arm up to 8 tiles, its fingers open. It grabs the first enemy in its way, closes round it and holds it for a second (it can't move or attack), then drags it 4 tiles back to the Candyborn and melts away. Bosses are slowed instead.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r3_grasp8",
+     "file": "clips/candy_grasp-8-directions-v1.mp4",
+     "title": "Candy Grasp in all 8 directions",
+     "text": "The candy arm always reaches out from the hand, whichever way the Candyborn faces.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r3_eruption",
+     "file": "clips/candy_eruption-v1.mp4",
+     "title": "Candy Eruption",
+     "text": "A glowing ring in all seven colours marks a circle 6 tiles across, with candy cracks spreading through it, so anyone inside has half a second to get out. Then hard striped candy spikes burst up across the whole circle, knocking everyone inside into the air and coating them in 2 layers of candy, before crumbling into candy bits.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "candy_r3_eruption8",
+     "file": "clips/candy_eruption-8-directions-v1.mp4",
+     "title": "Candy Eruption in all 8 directions",
+     "text": "The eruption lands wherever the Candyborn aims, in any direction.",
+     "date": "2026-12-07"
+    },
     {
      "id": "candy_r2_lance",
      "file": "clips/candy_lance-v1.mp4",
