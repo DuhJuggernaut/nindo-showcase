@@ -4,6 +4,11 @@
   {
    "date": "2026-12-08",
    "feature": "gingerbreadborn",
+   "text": "Gingerbreadborn Rank 5 is in: the Gingerbread Royal Guard charges in and knocks enemies down, then shields allies from ranged Arts, and the Gingerbread Sanctuary raises a walk-in gazebo that protects and feeds your team."
+  },
+  {
+   "date": "2026-12-08",
+   "feature": "gingerbreadborn",
    "text": "Gingerbreadborn Rank 4 is in: the Gingerbread Juggernaut stomps through enemies and knocks them aside, and the Gingerbread Bakery bakes healing pieces for your team."
   },
   {
@@ -5699,7 +5704,7 @@
    "colour": "#c8742f",
    "status": "Being built",
    "progress": [
-    4,
+    5,
     6
    ],
    "intro": "The Southern Village's fifth and last candy family. A Gingerbreadborn commands a gingerbread army: little soldiers that charge in straight lines and stop after a set distance, so aiming them to catch several enemies is how it does its damage. It shields and heals the team, and whatever gingerbread it builds leaves a piece behind when it breaks that heals whoever eats it, the candy families most of all. A support tank that hits hard when played well.",
@@ -5782,7 +5787,7 @@
     [
      "Gingerbread Sanctuary",
      "5",
-     "A gingerbread gazebo 10 tiles across: allies inside take 15% less damage (20% for candy families) and a healing piece appears every 3 seconds."
+     "A walk-in gingerbread gazebo 10 tiles across: allies inside take 15% less damage (20% for candy families) and a healing piece appears every 3 seconds. The roof fades while anyone is under it."
     ],
     [
      "Gingerbread House",
@@ -5797,6 +5802,20 @@
    ],
    "clipsNote": "Clips appear here as each rank is built.",
    "clips": [
+    {
+     "id": "ginger_r5_sanctuary",
+     "file": "clips/ginger_sanctuary.png",
+     "title": "Gingerbread Sanctuary",
+     "text": "A walk-in gingerbread gazebo 10 tiles across, with an iced gingerbread floor, eight tall posts and a round roof. Allies inside take 15% less damage (20% for candy families) and a healing piece appears every 3 seconds. The roof fades away while anyone is under it, so nobody can hide in there. Break the candy pillar in the middle and the roof comes down, leaving three pieces.",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "ginger_r5_royal_guard",
+     "file": "clips/ginger_royal_guard.png",
+     "title": "Gingerbread Royal Guard",
+     "text": "An elite gingerbread knight in a crown and red cape charges up to 10 tiles, knocking everyone in its path down for a second. Then it stands guard: Arts thrown or fired at an ally right beside it hit the knight instead. Break it and it leaves three healing pieces.",
+     "date": "2026-12-08"
+    },
     {
      "id": "ginger_r4_bakery",
      "file": "clips/ginger_bakery.png",
