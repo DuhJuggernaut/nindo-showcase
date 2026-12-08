@@ -5684,7 +5684,7 @@
    "colour": "#c8742f",
    "status": "Being built",
    "progress": [
-    0,
+    1,
     6
    ],
    "intro": "The Southern Village's fifth and last candy family. A Gingerbreadborn commands a gingerbread army: little soldiers that charge in straight lines and stop after a set distance, so aiming them to catch several enemies is how it does its damage. It shields and heals the team, and whatever gingerbread it builds leaves a piece behind when it breaks that heals whoever eats it, the candy families most of all. A support tank that hits hard when played well.",
@@ -5782,6 +5782,27 @@
    ],
    "clipsNote": "Clips appear here as each rank is built.",
    "clips": [
+    {
+     "id": "ginger_r1_march",
+     "file": "clips/ginger_march-charge.png",
+     "title": "Gingerbread March",
+     "text": "Three gingerbread soldiers pop up at your hands and charge side by side, 1 tile apart, 8 tiles straight ahead. Each one hits everybody in its own lane, so an enemy caught between two lanes gets hit twice. Where they stop, they stand guard for 8 seconds.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "ginger_r1_pose",
+     "file": "clips/ginger_march-pose-8.png",
+     "title": "Gingerbread March in all 8 directions",
+     "text": "The ending pose: one arm thrust out, pointing down the lanes, whichever way you face.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "ginger_r1_formation",
+     "file": "clips/ginger_formation-ring.png",
+     "title": "Gingerbread Formation",
+     "text": "Four soldiers stand guard 2 tiles out round you or an ally, facing outward, joined by an icing fence that enemies can't cross. The one inside takes 4% less damage for every soldier still standing, 16% with all four. Break a soldier and that side of the fence opens.",
+     "date": "2026-12-07"
+    },
     {
      "id": "ginger_foundation_guard",
      "file": "clips/ginger_soldiers-guard.png",
