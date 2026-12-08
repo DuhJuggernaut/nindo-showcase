@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-08",
+   "feature": "gingerbreadborn",
+   "text": "Gingerbreadborn: the family outfit is being designed. Three gingerbread looks and three crests to choose from."
+  },
+  {
+   "date": "2026-12-08",
    "feature": "candyland",
    "text": "Candy Land: the Gingerbreadborn family house is open on the west end of the main street. All five candy families now have their house."
   },
@@ -5823,6 +5828,20 @@
    "clipsNote": "Clips appear here as each rank is built.",
    "clips": [
     {
+     "id": "outfit_samples",
+     "file": "clips/ginger_outfit_samples.png",
+     "title": "Being designed: the family outfit",
+     "text": "Three gingerbread outfits to choose from. G1 Gingerbread Man, G2 Gingerbread Guard, G3 Frosted Fighter. The one picked will be drawn in all 8 directions, for walking, running, punches, kicks and every Art.",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "outfit_crests",
+     "file": "clips/ginger_outfit_crests.png",
+     "title": "Being designed: the family crest",
+     "text": "Three crests to choose from: A, a gingerbread guard's head in his tall hat; B, a gingerbread shield with crossed candy-cane lances; C, a gingerbread man in a gold crown.",
+     "date": "2026-12-08"
+    },
+    {
      "id": "ginger_r6_legion",
      "file": "clips/ginger_legion.mp4",
      "title": "The Gingerbread Legion",
@@ -5933,6 +5952,18 @@
      "title": "Gingerbread soldiers on guard",
      "text": "The family's base: three gingerbread soldiers, each with a red cap, white icing and a candy-cane spear, charge side by side in straight lines and then stand guard where they stopped. The soldiers march, guard and crumble in every direction.",
      "date": "2026-12-07"
+    }
+   ],
+   "choices": [
+    {
+     "title": "Family outfit: which look?",
+     "pick": "G1 Gingerbread Man: the whole outfit is gingerbread, with white icing zigzags at the collar, waist, wrists and ankles, three gumdrop buttons and white icing boots.",
+     "other": "G2 Gingerbread Guard: gingerbread with a red guard's vest, gold buttons and epaulettes. G3 Frosted Fighter: a short-sleeved gingerbread wrap jacket with icing swirls and a gold cord belt with gumdrops."
+    },
+    {
+     "title": "Family crest",
+     "pick": "C: a gingerbread man in a gold crown.",
+     "other": "A: a gingerbread guard's head in his tall hat. B: a gingerbread shield with two crossed candy-cane lances."
     }
    ]
   },
