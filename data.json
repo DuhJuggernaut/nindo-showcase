@@ -2,6 +2,11 @@
  "updated": "2026-12-07",
  "news": [
   {
+   "date": "2026-12-08",
+   "feature": "gingerbreadborn",
+   "text": "Gingerbreadborn's small effects got new looks: crumb puffs, a piped icing Formation line, a gold twinkle on the protected player and crumbly hit bursts."
+  },
+  {
    "date": "2026-12-07",
    "feature": "gingerbreadborn",
    "text": "Gingerbreadborn Rank 3 is in: Gingerbread Armor wraps you or an ally in circling cookie shields that soak up damage, and Gingerbread Reinforcements sends two gingerbread medics with a stretcher to heal an ally."
@@ -5787,6 +5792,13 @@
    ],
    "clipsNote": "Clips appear here as each rank is built.",
    "clips": [
+    {
+     "id": "ginger_small_fx",
+     "file": "clips/ginger_small_fx.png",
+     "title": "Crumbs, icing and sparkles",
+     "text": "New looks for the small touches: soldiers rise in a burst of crumb puffs and kick up a crumb trail as they charge, the Formation line is piped icing with gold sugar pearls, the protected player gets a gold twinkle, and hits flash gold and scatter gingerbread crumbs.",
+     "date": "2026-12-08"
+    },
     {
      "id": "ginger_r3_reinforcements",
      "file": "clips/ginger_reinforcements.png",
