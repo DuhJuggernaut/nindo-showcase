@@ -4,7 +4,7 @@
   {
    "date": "2026-12-08",
    "feature": "gingerbreadborn",
-   "text": "Gingerbreadborn: the Gingerbread House is now a real closed house. People outside see only its roof, and the people trapped inside see the world beyond the walls go dark. Both ultimates' pictures now show their cut-ins."
+   "text": "Gingerbreadborn: the Gingerbread House is now a real closed house. People outside see only its roof, and the people trapped inside see the world beyond the walls go dark. Both ultimates' pictures now show their cut-ins. The Legion now charges 40 tiles."
   },
   {
    "date": "2026-12-08",
@@ -5816,7 +5816,7 @@
      "id": "ginger_r6_legion",
      "file": "clips/ginger_legion.png",
      "title": "The Gingerbread Legion",
-     "text": "The second ultimate. It opens with the family cut-in. Then five lanes, together 20 tiles wide and 30 long, show on the ground for a second with icing arrows pointing the way. Three waves of gingerbread soldiers and knights charge down every lane, half a second apart, hitting each enemy once per wave; the knights knock enemies 2 tiles aside. The Legion doesn't count toward the 5-soldier limit.",
+     "text": "The second ultimate. It opens with the family cut-in. Then five lanes, together 20 tiles wide and 40 long, show on the ground for a second with icing arrows pointing the way. Three waves of gingerbread soldiers and knights charge down every lane, half a second apart, hitting each enemy once per wave; the knights knock enemies 2 tiles aside. The Legion doesn't count toward the 5-soldier limit.",
      "date": "2026-12-08"
     },
     {
