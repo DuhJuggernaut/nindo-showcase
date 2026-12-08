@@ -4,7 +4,7 @@
   {
    "date": "2026-12-08",
    "feature": "gingerbreadborn",
-   "text": "Gingerbreadborn: the Gingerbread House is now a real closed house. People outside see only its roof, and the people trapped inside see the world beyond the walls go dark. Both ultimates' pictures now show their cut-ins. The Legion now charges 40 tiles."
+   "text": "Gingerbreadborn: the Gingerbread House is now a real closed house. People outside see only its roof, and the people trapped inside see the world beyond the walls go dark. Both ultimates now have video clips that start with their cut-ins. The Legion now charges 40 tiles."
   },
   {
    "date": "2026-12-08",
@@ -5814,14 +5814,14 @@
    "clips": [
     {
      "id": "ginger_r6_legion",
-     "file": "clips/ginger_legion.png",
+     "file": "clips/ginger_legion.mp4",
      "title": "The Gingerbread Legion",
      "text": "The second ultimate. It opens with the family cut-in. Then five lanes, together 20 tiles wide and 40 long, show on the ground for a second with icing arrows pointing the way. Three waves of gingerbread soldiers and knights charge down every lane, half a second apart, hitting each enemy once per wave; the knights knock enemies 2 tiles aside. The Legion doesn't count toward the 5-soldier limit.",
      "date": "2026-12-08"
     },
     {
      "id": "ginger_r6_house",
-     "file": "clips/ginger_house.png",
+     "file": "clips/ginger_house.mp4",
      "title": "Gingerbread House",
      "text": "The ultimate. It opens with the family cut-in, the gingerbread army marching behind its name. Then a square 20 tiles across shows on the ground for a second, with arrows pointing the way out. A whole gingerbread house rises round it, with walls, doors, candy-cane towers, an iced floor and a closed roof with a smoking chimney. Everyone inside is shut in together for 12 seconds. From outside you only see the roof. Inside, the roof is gone and the world beyond the walls is dark. Nothing walks or shoots through, and for the first 4 seconds the walls can't be hurt. After that, breaking a wall opens a 4-tile gap, leaves two healing pieces, and shows as a crumbled hole in the roof.",
      "date": "2026-12-08"
