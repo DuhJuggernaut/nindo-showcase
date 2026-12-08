@@ -4,6 +4,11 @@
   {
    "date": "2026-12-08",
    "feature": "gingerbreadborn",
+   "text": "Gingerbreadborn: all twelve Arts have painted icons now, in gingerbread and icing."
+  },
+  {
+   "date": "2026-12-08",
+   "feature": "gingerbreadborn",
    "text": "Gingerbreadborn: the family outfit is here, the Gingerbread Man, with the family crest, a gingerbread man in a gold crown. The family house now shows the crest too."
   },
   {
@@ -5839,6 +5844,20 @@
      "file": "clips/ginger_outfit_arts.mp4",
      "title": "Family outfit: Arts in gingerbread",
      "text": "Every Gingerbreadborn Art is played in the outfit too. Here, Gingerbread Cavalry and Gingerbread Barricade.",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "ginger_i1",
+     "file": "clips/ginger_icons-all.png",
+     "title": "The painted Art icons",
+     "text": "All twelve Arts have painted icons now, in baked gingerbread and white icing: the charging soldiers, the soldier ring, the knights on horseback, the iced brick wall, the armour shield, the medics with their stretcher, the giant soldier, the bakery, the crowned royal knight, the gazebo, the Gingerbread House and the marching Legion.",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "ginger_i2",
+     "file": "clips/ginger_icons-hotbar.png",
+     "title": "The icons on the hotbar",
+     "text": "The twelve icons on the hotbar in the game, with the two ultimates on Shift+9 and Shift+0.",
      "date": "2026-12-08"
     },
     {
