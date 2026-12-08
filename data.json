@@ -4,6 +4,11 @@
   {
    "date": "2026-12-08",
    "feature": "gingerbreadborn",
+   "text": "Gingerbreadborn Rank 4 is in: the Gingerbread Juggernaut stomps through enemies and knocks them aside, and the Gingerbread Bakery bakes healing pieces for your team."
+  },
+  {
+   "date": "2026-12-08",
+   "feature": "gingerbreadborn",
    "text": "Gingerbreadborn's small effects got new looks: crumb puffs, a piped icing Formation line, a gold twinkle on the protected player and crumbly hit bursts."
   },
   {
@@ -5694,7 +5699,7 @@
    "colour": "#c8742f",
    "status": "Being built",
    "progress": [
-    3,
+    4,
     6
    ],
    "intro": "The Southern Village's fifth and last candy family. A Gingerbreadborn commands a gingerbread army: little soldiers that charge in straight lines and stop after a set distance, so aiming them to catch several enemies is how it does its damage. It shields and heals the team, and whatever gingerbread it builds leaves a piece behind when it breaks that heals whoever eats it, the candy families most of all. A support tank that hits hard when played well.",
@@ -5792,6 +5797,20 @@
    ],
    "clipsNote": "Clips appear here as each rank is built.",
    "clips": [
+    {
+     "id": "ginger_r4_bakery",
+     "file": "clips/ginger_bakery.png",
+     "title": "Gingerbread Bakery",
+     "text": "A little gingerbread bakery with a frosted roof and a candy-cane chimney pops up near you for 20 seconds. Every 4 seconds it bakes a healing gingerbread piece at its door, and its windows glow brighter just before each batch. Break it and it collapses into three pieces.",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "ginger_r4_juggernaut",
+     "file": "clips/ginger_juggernaut.png",
+     "title": "Gingerbread Juggernaut",
+     "text": "A giant gingerbread soldier in a tall red hat stomps 12 tiles ahead, knocking everyone in its path 2 tiles aside. Attacks aimed past it at you hit it instead, and then it stands guard. Break it and it leaves three healing pieces.",
+     "date": "2026-12-08"
+    },
     {
      "id": "ginger_small_fx",
      "file": "clips/ginger_small_fx.png",
