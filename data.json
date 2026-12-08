@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "news": [
+  {
+   "date": "2026-12-08",
+   "feature": "candyland",
+   "text": "Candy Land: the Gingerbreadborn family house is open on the west end of the main street. All five candy families now have their house."
+  },
   {
    "date": "2026-12-08",
    "feature": "gingerbreadborn",
@@ -9330,10 +9335,10 @@
    "name": "Candy Land",
    "title": "A candy town for the candy families",
    "colour": "#ff8fbd",
-   "status": "In the game: four family houses with hallways and a training hall",
+   "status": "In the game: all five family houses with hallways and a training hall",
    "progress": [
-    4,
-    4
+    5,
+    5
    ],
    "intro": "Just west of the Southern Village, at the end of its west road, sits Candy Land: a small candy town that belongs to the Southern Village. Each candy family has a big house there, in its own colours.",
    "how": [
@@ -9347,15 +9352,11 @@
     ],
     [
      "Family houses",
-     "Chocolateborn, Peppermintborn, Gummyborn and Candyborn each have a big house on the main street, 32 tiles wide. Walk in through the front door and the roof lifts away. A hallway runs from the door to the back, crossed by two more, with sliding doors in the family colours that open as you come near: two bedrooms, the head of the family's room, a scroll library, a kitchen, a dining room, a bathroom and the family shrine."
+     "Chocolateborn, Peppermintborn, Gummyborn, Candyborn and Gingerbreadborn each have a big house on the main street, 32 tiles wide. Walk in through the front door and the roof lifts away. A hallway runs from the door to the back, crossed by two more, with sliding doors in the family colours that open as you come near: two bedrooms, the head of the family's room, a scroll library, a kitchen, a dining room, a bathroom and the family shrine."
     ],
     [
      "Training hall",
      "The whole back of each house is a training hall, 32 by 20 tiles, big enough to fight in with your longest Arts. The family's crest is painted on the floor in the middle. The six candy dummies down the side walls, three a side, in each family's colours, are real training dummies you can hit, so the middle stays clear for real fights."
-    ],
-    [
-     "Room to grow",
-     "One plot, at the west end of the main street, is saved for the last candy family still to come."
     ],
     [
      "Around town",
@@ -9374,6 +9375,13 @@
     }
    ],
    "clips": [
+    {
+     "id": "gingerbreadborn_house",
+     "file": "clips/cl_gingerbreadborn_house.mp4",
+     "title": "The Gingerbreadborn house",
+     "text": "The Gingerbreadborn house on the west end of the main street: gingerbread brick walls under white icing, a roof of gingerbread shingles with gumdrops and candy-cane edges. Walk in and the roof lifts away: gingerbread floor tiles set in icing, guard banners on the walls, a gingerbread guard statue in the family shrine, and the guard's head painted on the training hall floor.",
+     "date": "2026-12-08"
+    },
     {
      "id": "candyborn_front",
      "file": "clips/cl_candyborn_front.png",
