@@ -4,7 +4,7 @@
   {
    "date": "2026-12-08",
    "feature": "gingerbreadborn",
-   "text": "Gingerbreadborn: the family outfit is being designed. Three gingerbread looks and three crests to choose from."
+   "text": "Gingerbreadborn: the family outfit is here, the Gingerbread Man, with the family crest, a gingerbread man in a gold crown. The family house now shows the crest too."
   },
   {
    "date": "2026-12-08",
@@ -5828,17 +5828,17 @@
    "clipsNote": "Clips appear here as each rank is built.",
    "clips": [
     {
-     "id": "outfit_samples",
-     "file": "clips/ginger_outfit_samples.png",
-     "title": "Being designed: the family outfit",
-     "text": "Three gingerbread outfits to choose from. G1 Gingerbread Man, G2 Gingerbread Guard, G3 Frosted Fighter. The one picked will be drawn in all 8 directions, for walking, running, punches, kicks and every Art.",
+     "id": "outfit_moves",
+     "file": "clips/ginger_outfit_moves.mp4",
+     "title": "Family outfit: the Gingerbread Man",
+     "text": "The Gingerbreadborn family outfit, walking and running all 8 ways. A whole suit of baked gingerbread with white icing zigzags at the collar, waist, wrists and ankles, three gumdrop buttons and white icing boots. On his back is the family crest, a gingerbread man in a gold crown; facing you, a small icing badge of it sits on his chest. Shown here on very dark skin: his head and hands keep the skin you picked.",
      "date": "2026-12-08"
     },
     {
-     "id": "outfit_crests",
-     "file": "clips/ginger_outfit_crests.png",
-     "title": "Being designed: the family crest",
-     "text": "Three crests to choose from: A, a gingerbread guard's head in his tall hat; B, a gingerbread shield with crossed candy-cane lances; C, a gingerbread man in a gold crown.",
+     "id": "outfit_arts",
+     "file": "clips/ginger_outfit_arts.mp4",
+     "title": "Family outfit: Arts in gingerbread",
+     "text": "Every Gingerbreadborn Art is played in the outfit too. Here, Gingerbread Cavalry and Gingerbread Barricade.",
      "date": "2026-12-08"
     },
     {
@@ -5952,18 +5952,6 @@
      "title": "Gingerbread soldiers on guard",
      "text": "The family's base: three gingerbread soldiers, each with a red cap, white icing and a candy-cane spear, charge side by side in straight lines and then stand guard where they stopped. The soldiers march, guard and crumble in every direction.",
      "date": "2026-12-07"
-    }
-   ],
-   "choices": [
-    {
-     "title": "Family outfit: which look?",
-     "pick": "G1 Gingerbread Man: the whole outfit is gingerbread, with white icing zigzags at the collar, waist, wrists and ankles, three gumdrop buttons and white icing boots.",
-     "other": "G2 Gingerbread Guard: gingerbread with a red guard's vest, gold buttons and epaulettes. G3 Frosted Fighter: a short-sleeved gingerbread wrap jacket with icing swirls and a gold cord belt with gumdrops."
-    },
-    {
-     "title": "Family crest",
-     "pick": "C: a gingerbread man in a gold crown.",
-     "other": "A: a gingerbread guard's head in his tall hat. B: a gingerbread shield with two crossed candy-cane lances."
     }
    ]
   },
@@ -9410,7 +9398,7 @@
      "id": "gingerbreadborn_house",
      "file": "clips/cl_gingerbreadborn_house.mp4",
      "title": "The Gingerbreadborn house",
-     "text": "The Gingerbreadborn house on the west end of the main street: gingerbread brick walls under white icing, a roof of gingerbread shingles with gumdrops and candy-cane edges. Walk in and the roof lifts away: gingerbread floor tiles set in icing, guard banners on the walls, a gingerbread guard statue in the family shrine, and the guard's head painted on the training hall floor.",
+     "text": "The Gingerbreadborn house on the west end of the main street: gingerbread brick walls under white icing, a roof of gingerbread shingles with gumdrops, candy-cane edges and the family crest. Walk in and the roof lifts away: gingerbread floor tiles set in icing, crest banners on the walls, a gingerbread guard statue in the family shrine, and the crest, a gingerbread man in a gold crown, painted on the training hall floor.",
      "date": "2026-12-08"
     },
     {
