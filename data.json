@@ -4,6 +4,11 @@
   {
    "date": "2026-12-08",
    "feature": "gingerbreadborn",
+   "text": "Gingerbreadborn: every Art now has a video clip in place of the old still pictures, from the first soldiers to the Sanctuary."
+  },
+  {
+   "date": "2026-12-08",
+   "feature": "gingerbreadborn",
    "text": "Gingerbreadborn: the Gingerbread House is now a real closed house. People outside see only its roof, and the people trapped inside see the world beyond the walls go dark. Both ultimates now have video clips that start with their cut-ins. The Legion now charges 40 tiles."
   },
   {
@@ -5828,100 +5833,100 @@
     },
     {
      "id": "ginger_r5_sanctuary",
-     "file": "clips/ginger_sanctuary.png",
+     "file": "clips/ginger_sanctuary.mp4",
      "title": "Gingerbread Sanctuary",
      "text": "A walk-in gingerbread gazebo 10 tiles across, with an iced gingerbread floor, eight tall posts and a round roof. Allies inside take 15% less damage (20% for candy families) and a healing piece appears every 3 seconds. The roof fades away while anyone is under it, so nobody can hide in there. Break the candy pillar in the middle and the roof comes down, leaving three pieces.",
      "date": "2026-12-08"
     },
     {
      "id": "ginger_r5_royal_guard",
-     "file": "clips/ginger_royal_guard.png",
+     "file": "clips/ginger_royal-guard.mp4",
      "title": "Gingerbread Royal Guard",
      "text": "An elite gingerbread knight in a crown and red cape charges up to 10 tiles, knocking everyone in its path down for a second. Then it stands guard: Arts thrown or fired at an ally right beside it hit the knight instead. Break it and it leaves three healing pieces.",
      "date": "2026-12-08"
     },
     {
      "id": "ginger_r4_bakery",
-     "file": "clips/ginger_bakery.png",
+     "file": "clips/ginger_bakery.mp4",
      "title": "Gingerbread Bakery",
      "text": "A little gingerbread bakery with a frosted roof and a candy-cane chimney pops up near you for 20 seconds. Every 4 seconds it bakes a healing gingerbread piece at its door, and its windows glow brighter just before each batch. Break it and it collapses into three pieces.",
      "date": "2026-12-08"
     },
     {
      "id": "ginger_r4_juggernaut",
-     "file": "clips/ginger_juggernaut.png",
+     "file": "clips/ginger_juggernaut.mp4",
      "title": "Gingerbread Juggernaut",
      "text": "A giant gingerbread soldier in a tall red hat stomps 12 tiles ahead, knocking everyone in its path 2 tiles aside. Attacks aimed past it at you hit it instead, and then it stands guard. Break it and it leaves three healing pieces.",
      "date": "2026-12-08"
     },
     {
      "id": "ginger_small_fx",
-     "file": "clips/ginger_small_fx.png",
+     "file": "clips/ginger_small-touches.mp4",
      "title": "Crumbs, icing and sparkles",
      "text": "New looks for the small touches: soldiers rise in a burst of crumb puffs and kick up a crumb trail as they charge, the Formation line is piped icing with gold sugar pearls, the protected player gets a gold twinkle, and hits flash gold and scatter gingerbread crumbs.",
      "date": "2026-12-08"
     },
     {
      "id": "ginger_r3_reinforcements",
-     "file": "clips/ginger_reinforcements.png",
+     "file": "clips/ginger_reinforcements.mp4",
      "title": "Gingerbread Reinforcements",
      "text": "Two gingerbread medics in white caps and tabards run from your hands toward a hurt ally, carrying a stretcher between them. Each one that reaches the ally heals them, then crumbles away. Enemies can break them on the way.",
      "date": "2026-12-07"
     },
     {
      "id": "ginger_r3_armor",
-     "file": "clips/ginger_armor.png",
+     "file": "clips/ginger_armor.mp4",
      "title": "Gingerbread Armor",
      "text": "Three cookie shields circle you or an ally over an iced gingerbread ring. The shields soak up the first 1,000 damage, and one breaks away for each third used up. The ring stays for all 12 seconds, while you take less damage from everything.",
      "date": "2026-12-07"
     },
     {
      "id": "ginger_r2_cavalry",
-     "file": "clips/ginger_cavalry.png",
+     "file": "clips/ginger_cavalry.mp4",
      "title": "Gingerbread Cavalry",
      "text": "Two gingerbread knights on gingerbread horses gallop side by side 12 tiles from your hands. Each one hits everybody in its lane and knocks them back a tile, then stands guard where it stops.",
      "date": "2026-12-07"
     },
     {
      "id": "ginger_r2_knight",
-     "file": "clips/ginger_knight-views.png",
-     "title": "The gingerbread knight",
-     "text": "Facing you, facing away and from the side, with its three-step gallop: a gold helmet with a red plume, a candy-cane lance, and a gingerbread horse with an icing mane and tail.",
+     "file": "clips/ginger_knight-8.mp4",
+     "title": "Gingerbread knights in all 8 directions",
+     "text": "The knights gallop the way you face in all 8 directions, with their three-step gallop: a gold helmet with a red plume, a candy-cane lance, and a gingerbread horse with an icing mane and tail.",
      "date": "2026-12-07"
     },
     {
      "id": "ginger_r2_barricade",
-     "file": "clips/ginger_barricade-cracked.png",
+     "file": "clips/ginger_barricade.mp4",
      "title": "Gingerbread Barricade",
      "text": "A baked gingerbread wall 6 tiles long rises across your aim for 10 seconds. Nobody can walk through it, and enemy Arts stop at it while your side's Arts fly through. Here it's badly hurt: cracks run down it and a bite is missing from the top. Break it and it drops 3 healing pieces.",
      "date": "2026-12-07"
     },
     {
      "id": "ginger_r1_march",
-     "file": "clips/ginger_march-charge.png",
+     "file": "clips/ginger_march.mp4",
      "title": "Gingerbread March",
      "text": "Three gingerbread soldiers pop up at your hands and charge side by side, 1 tile apart, 8 tiles straight ahead. Each one hits everybody in its own lane, so an enemy caught between two lanes gets hit twice. Where they stop, they stand guard for 8 seconds.",
      "date": "2026-12-07"
     },
     {
      "id": "ginger_r1_pose",
-     "file": "clips/ginger_march-pose-8.png",
+     "file": "clips/ginger_march-8.mp4",
      "title": "Gingerbread March in all 8 directions",
      "text": "The ending pose: one arm thrust out, pointing down the lanes, whichever way you face.",
      "date": "2026-12-07"
     },
     {
      "id": "ginger_r1_formation",
-     "file": "clips/ginger_formation-ring.png",
+     "file": "clips/ginger_formation.mp4",
      "title": "Gingerbread Formation",
      "text": "Four soldiers stand guard 2 tiles out round you or an ally, facing outward, joined by an icing fence that enemies can't cross. The one inside takes 4% less damage for every soldier still standing, 16% with all four. Break a soldier and that side of the fence opens.",
      "date": "2026-12-07"
     },
     {
      "id": "ginger_foundation_guard",
-     "file": "clips/ginger_soldiers-guard.png",
+     "file": "clips/ginger_soldiers-guard.mp4",
      "title": "Gingerbread soldiers on guard",
-     "text": "The family's base is in. Three gingerbread soldiers, each with a red cap, white icing and a candy-cane spear, charged north in straight lines and now stand guard where they stopped. The one on the left is cracking, and a gingerbread piece has dropped at its feet; an ally who walks over it heals. The soldiers march, guard and crumble in every direction. The Arts that summon them come next, starting with Rank 1.",
+     "text": "The family's base: three gingerbread soldiers, each with a red cap, white icing and a candy-cane spear, charge side by side in straight lines and then stand guard where they stopped. The soldiers march, guard and crumble in every direction.",
      "date": "2026-12-07"
     }
    ]
