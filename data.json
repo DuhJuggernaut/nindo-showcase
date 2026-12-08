@@ -5684,7 +5684,7 @@
    "colour": "#c8742f",
    "status": "Being built",
    "progress": [
-    1,
+    2,
     6
    ],
    "intro": "The Southern Village's fifth and last candy family. A Gingerbreadborn commands a gingerbread army: little soldiers that charge in straight lines and stop after a set distance, so aiming them to catch several enemies is how it does its damage. It shields and heals the team, and whatever gingerbread it builds leaves a piece behind when it breaks that heals whoever eats it, the candy families most of all. A support tank that hits hard when played well.",
@@ -5782,6 +5782,27 @@
    ],
    "clipsNote": "Clips appear here as each rank is built.",
    "clips": [
+    {
+     "id": "ginger_r2_cavalry",
+     "file": "clips/ginger_cavalry.png",
+     "title": "Gingerbread Cavalry",
+     "text": "Two gingerbread knights on gingerbread horses gallop side by side 12 tiles from your hands. Each one hits everybody in its lane and knocks them back a tile, then stands guard where it stops.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "ginger_r2_knight",
+     "file": "clips/ginger_knight-views.png",
+     "title": "The gingerbread knight",
+     "text": "Facing you, facing away and from the side, with its three-step gallop: a gold helmet with a red plume, a candy-cane lance, and a gingerbread horse with an icing mane and tail.",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "ginger_r2_barricade",
+     "file": "clips/ginger_barricade-cracked.png",
+     "title": "Gingerbread Barricade",
+     "text": "A baked gingerbread wall 6 tiles long rises across your aim for 10 seconds. Nobody can walk through it, and enemy Arts stop at it while your side's Arts fly through. Here it's badly hurt: cracks run down it and a bite is missing from the top. Break it and it drops 3 healing pieces.",
+     "date": "2026-12-07"
+    },
     {
      "id": "ginger_r1_march",
      "file": "clips/ginger_march-charge.png",
