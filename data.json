@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "feature": "territory-war",
+      "text": "Territory and Village Wars, step 2: stand in a shrine's stone ring with only your village for 60 seconds to take it. Two villages inside make it contested, defenders push attackers back, the holding village gets an alert, and capturing or defending earns Nindo Points."
+    },
+    {
+      "date": "2026-12-09",
+      "feature": "territory-war",
       "text": "Territory and Village Wars, step 1: the land around each village is split into four territories, each with a banner shrine in a ring of stones. The world map shows who holds what. It stays switched off until sign-in is checked."
     },
     {
@@ -10605,9 +10610,9 @@
       "name": "Territory and Village Wars",
       "title": "Fight over the land, vote for war, and win your village better pay",
       "colour": "#b5523b",
-      "status": "Being built: step 1 of 6 done",
+      "status": "Being built: step 2 of 6 done",
       "progress": [
-        1,
+        2,
         6
       ],
       "intro": "The land around every village can be captured. Villages compete for it, and rivalries can grow into full village wars that the players vote to start. Joining a war is always your choice. Winning makes your whole village's missions pay more for a while; losing makes them pay less. Players can also start their own factions, make alliances and send help to an outnumbered friend.",
