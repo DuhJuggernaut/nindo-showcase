@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-09",
+   "feature": "missions",
+   "text": "Smarter enemies on missions: ambushes spring from both sides of the road, guards protect their outlaw, and rogue shinobi use warned Fire, Water and Earth Arts."
+  },
+  {
+   "date": "2026-12-09",
    "feature": "worldmist",
    "text": "World Mist is in the game: land you haven't mapped lies under a drifting mist that rolls back when you find each village's Trail Scribe."
   },
@@ -10402,9 +10407,9 @@
    "name": "Missions",
    "title": "Village missions, from deliveries to manhunts",
    "colour": "#c08457",
-   "status": "In the game: deliveries, escorts, outlaw hunts, squads and promotions",
+   "status": "In the game: deliveries, escorts, outlaw hunts, squads, promotions and smarter enemies",
    "progress": [
-    3,
+    4,
     5
    ],
    "intro": "Your village hands out missions by rank. Low ranks carry packages and guard travellers; high ranks escort through rival territory, slip into enemy villages and hunt other players. Missions pay Embers and Nindo Points, a squad of up to four shares the reward, and some missions set villages against each other without any scheduled event.",
@@ -10466,6 +10471,13 @@
      "file": "clips/mis_promotion.mp4",
      "title": "A promotion at the Mission Desk",
      "text": "A Village Student opens the Mission Desk: the escort is greyed out with \"Needs Village Trainee\", and the top line counts missions toward the next rank. After five paid missions the desk says \"Ready for promotion\". One press of Promote, and the Mission Officer congratulates the new Village Trainee while C-rank missions open up. In a squad, a Trainee can bring Students along on C-rank missions.",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "rogue",
+     "file": "clips/mis_rogue_ambush.mp4",
+     "title": "Rogue shinobi ambush",
+     "text": "On an escort, the road looks empty until the traveller gets close. Then rogue shinobi from a rival village jump out from both sides. Each has one Art, and the ground shows where it will land a second before it hits: cracks before Earth Spikes, a ring of flame before Fire Burst, a lane of arrows before Water Wave. Only one Art comes at a time, so you can step out. Once two are beaten, the last one runs off. Every enemy you beat counts toward your Nindo Points.",
      "date": "2026-12-09"
     }
    ]
