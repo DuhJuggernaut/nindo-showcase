@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "feature": "arena",
+      "text": "The Arena, step 2: the Grand Tournament Grounds are rebuilt as an open-air arena with stands, and a walled highland valley waits behind it for battle royale. Team tournaments from 1v1 to 5v5 and Solo/Duo queues are now part of the plan."
+    },
+    {
+      "date": "2026-12-09",
+      "feature": "arena",
       "text": "The Arena, step 1: spars now use knockdowns. The first knockdown wins, then both players stand straight back up at full health, and the game's server referees every spar."
     },
     {
@@ -10679,42 +10684,46 @@
       "id": "arena",
       "group": "world",
       "name": "The Arena",
-      "title": "Spars, team fights, free for all and battle royale",
+      "title": "Spars, team fights, tournaments, free for all and battle royale",
       "colour": "#c9963a",
-      "status": "Building: step 1 of 6 done",
+      "status": "Building: steps 1-2 of 7 done",
       "progress": [
-        1,
-        6
+        2,
+        7
       ],
-      "intro": "Fight other players for fun, for rating and for Nindo Points. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as a proper arena that anyone can walk to and watch.",
+      "intro": "Fight other players for fun, for rating and for Nindo Points. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, team tournaments, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as an open-air arena that anyone can walk into and watch.",
       "how": [
         [
           "Spars",
-          "Challenge someone nearby and fight with your real Arts and weapons. Only the two of you can hurt each other. The first knockdown wins, then you both stand straight back up at full health, because it was only practice."
+          "Challenge anyone, anywhere, and fight with your real Arts and weapons. Only the two of you can hurt each other. The first knockdown wins, then you both stand straight back up at full health, because it was only practice."
         ],
         [
           "The Grand Tournament Grounds",
-          "Rebuilt as an arena: a hall where you queue at the Arena desk, a big fighting floor with stands all around for people watching, a board showing the matches, and a gate to the battle royale valley."
+          "An open-air stone arena in the Central Highlands, hung with every village's banner. Walk in through the front doors to the hall with the Arena desk, the match board and the Tournament desk. The sand floor in the middle has stands on three sides where anyone can sit and watch."
         ],
         [
           "Team fights",
-          "2v2, 3v3, 4v4 and 5v5. Queue alone or with your party and the arena makes even teams. A round ends when one whole team is knocked down. You can revive a downed teammate if you reach them in time."
+          "2v2, 3v3, 4v4 and 5v5, best of 3 rounds. A round ends when one whole team is knocked down, and you can revive a downed teammate in time. For 4v4 and 5v5 you pick a queue: Solo/Duo (alone or with one friend, the rest filled from the queue) or Team (bring your whole party)."
+        ],
+        [
+          "Team tournaments",
+          "1v1 up to 5v5. Anyone can open a tournament at the Tournament desk for 4, 8 or 16 teams. Matches are fought on the main floor one at a time while everyone watches, and the bracket shows on the match board. The winners get a champion title on their player card and their names on the winners' board in the hall."
         ],
         [
           "Free for all",
-          "Everyone against everyone on the main floor for a few minutes. When you are knocked out you come back after a short wait. The most knockouts wins."
+          "Up to 8 players for 5 minutes on the main floor. When you are knocked down you are back in 5 seconds. The most knockouts wins."
         ],
         [
           "Battle royale",
-          "Solos, duos and squads in a large walled valley beside the grounds. The safe area shrinks in steps, and the next one is always shown on the ground and the map before it moves. The last player or team standing wins."
+          "Up to 20 players in solos, duos or squads, in the walled highland valley behind the arena: pine woods, boulders, old ruins and a stream you can only cross at two bridges. Everyone fights with their own Arts and weapons; supply boxes only heal and restore Chakra. The safe area shrinks in steps, and the next one is always shown before it moves. The last player or team standing wins."
         ],
         [
           "Rating and rewards",
-          "Each mode has its own rating, shown at the grounds. Matches pay Nindo Points for the family tutors, with a daily limit, because playing with people pays best."
+          "Each mode has its own rating, with Solo/Duo and Team kept apart, shown at the grounds. Matches pay Nindo Points for the family tutors, with a daily limit, because playing with people pays best."
         ],
         [
           "Fair fights",
-          "The game's server referees every match: who can hit whom, every knockdown, the score and the winner. Nobody can fake a result. Rewards for fights between players switch on once sign-in is verified."
+          "The game's server referees every match: who can hit whom, every knockdown, the score and the winner. Nobody can fake a result. Rewards and ratings switch on once sign-in is verified."
         ]
       ],
       "techniques": [],
