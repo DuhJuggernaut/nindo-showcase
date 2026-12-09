@@ -4,6 +4,11 @@
   {
    "date": "2026-12-09",
    "feature": "missions",
+   "text": "Missions step 1 is in the game: a Mission Officer's desk in every village, and delivery missions that pay Embers and Nindo Points."
+  },
+  {
+   "date": "2026-12-09",
+   "feature": "missions",
    "text": "Missions: choices made, now building step 1, a mission desk in every village with delivery missions."
   },
   {
@@ -10372,9 +10377,9 @@
    "name": "Missions",
    "title": "Village missions, from deliveries to manhunts",
    "colour": "#c08457",
-   "status": "Building step 1: a mission desk in every village and delivery missions",
+   "status": "In the game: step 1, a mission desk in every village and delivery missions",
    "progress": [
-    0,
+    1,
     5
    ],
    "intro": "Your village hands out missions by rank. Low ranks carry packages and guard travellers; high ranks escort through rival territory, slip into enemy villages and hunt other players. Missions pay Embers and Nindo Points, a squad of up to four shares the reward, and some missions set villages against each other without any scheduled event.",
@@ -10412,7 +10417,15 @@
      "Step 1: a mission desk in every village and D-rank deliveries. Step 2: C-rank escorts and outlaw hunts against computer enemies. Step 3: rising in village rank through missions to unlock harder ones. Step 4: smarter enemy squads. Step 5: B and A-rank missions against other players, and village fortunes from wars."
     ]
    ],
-   "clips": []
+   "clips": [
+    {
+     "id": "delivery",
+     "file": "clips/mis_delivery.mp4",
+     "title": "A D-rank delivery",
+     "text": "Walk into the Southern Village's palace, ask the Mission Officer at his desk for a delivery, and carry the sealed package to Akari outside the Angerborn house. The scroll on the left shows the job, and handing it over pays 50 Embers and 3 Nindo Points. Every village has three delivery routes and pays for up to 10 deliveries a day.",
+     "date": "2026-12-09"
+    }
+   ]
   },
   {
    "id": "family-tutors",
