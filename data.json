@@ -4,6 +4,11 @@
   {
    "date": "2026-12-09",
    "feature": "missions",
+   "text": "Village fortunes: finish missions together and your village can earn 20% more mission pay the next week. A quiet week never lowers pay."
+  },
+  {
+   "date": "2026-12-09",
+   "feature": "missions",
    "text": "Smarter enemies on missions: ambushes spring from both sides of the road, guards protect their outlaw, and rogue shinobi use warned Fire, Water and Earth Arts."
   },
   {
@@ -10407,7 +10412,7 @@
    "name": "Missions",
    "title": "Village missions, from deliveries to manhunts",
    "colour": "#c08457",
-   "status": "In the game: deliveries, escorts, outlaw hunts, squads, promotions and smarter enemies",
+   "status": "In the game: deliveries, escorts, outlaw hunts, squads, promotions, smarter enemies and village fortunes",
    "progress": [
     4,
     5
@@ -10436,7 +10441,7 @@
     ],
     [
      "Village fortunes",
-     "Later, a village that wins a war pays more for its missions for a while, and a village that loses pays less. Even players who never fight other players help their village by doing missions."
+     "Each week your village earns points when its players finish missions together and beat raiders at its gates. Reach the week's goal and next week missions pay 20% more Embers. A quiet week never lowers pay. Later, when villages go to war, a win will raise pay and a loss will lower it. The mission desk shows your village's fortune and how close it is to the goal."
     ],
     [
      "Decided",
