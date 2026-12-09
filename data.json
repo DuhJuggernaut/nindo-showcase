@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "feature": "territory-war",
+      "text": "Four new clips for Territory and Village Wars: taking a shrine, voting for war, the fight, and helpers with the war report and pay."
+    },
+    {
+      "date": "2026-12-09",
+      "feature": "territory-war",
       "text": "Territory and Village Wars, step 5: an outnumbered village can now get help from players of other villages, who join at their own mission desk and earn half the Nindo Points. After a war, the winner's missions pay 20% more and the loser's 10% less for 6 hours. Every territory also has its own name now, like Mossgate Woods or Sunscar Dunes."
     },
     {
@@ -10629,7 +10634,36 @@
           "Six steps: territories, capturing, war votes, the war itself, allies and pay, then player factions. It is built and tested now, but stays switched off for real players until sign-in is verified, so nobody can cheat it."
         ]
       ],
-      "clips": []
+      "clips": [
+        {
+          "id": "capture",
+          "file": "clips/territory_capture.mp4",
+          "title": "Taking a shrine",
+          "text": "A Desert player steps into the shrine circle at Mossgate Woods, north of the Southern Village. The gauge starts to fill and the Southern Village is warned. When a Southern player steps in too, the circle flashes red: \"Contested!\" and the capture stops. Once the defender steps out, the Desert player finishes the capture, the banner turns to the Desert Village's colours, and everyone hears the news.",
+          "date": "2026-12-09"
+        },
+        {
+          "id": "vote",
+          "file": "clips/war_vote.mp4",
+          "title": "Voting for war",
+          "text": "At the mission desk, a Southern player votes for war on the Desert Village, their rival for the land. War is declared and both villages hear about it. A Desert player gets a card asking if they want to join, and enlists. Crossed swords appear by the names of everyone who joined, and when the minute is up the war begins and the scoreboard appears.",
+          "date": "2026-12-09"
+        },
+        {
+          "id": "fight",
+          "file": "clips/war_fight.mp4",
+          "title": "The fight",
+          "text": "Out in the forest, two enlisted players from the warring villages meet. Only enlisted players can hurt each other. A kick knocks the Desert fighter down and the Southern Village scores a point. The world map shows the war front, the two villages' lands striped in red, with a crossed-swords mark where the fighting is.",
+          "date": "2026-12-09"
+        },
+        {
+          "id": "helpers",
+          "file": "clips/war_helpers.mp4",
+          "title": "Helpers, the report and the pay",
+          "text": "The Southern Village is outnumbered, so a player from the Ocean Village signs up to help at their own mission desk. They fight for the Southern side and score the knockout. When the war ends, everyone who fought gets a war report, and the helper earns half the Nindo Points. For six hours the winners' missions pay 20% more, and the losing village's desk shows its missions paying 10% less.",
+          "date": "2026-12-09"
+        }
+      ]
     }
   ]
 }
