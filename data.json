@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-09",
+      "feature": "arena",
+      "text": "Being designed: the Arena. Quick spars, team fights from 2v2 to 5v5, free for all and battle royale, at a rebuilt Grand Tournament Grounds."
+    },
+    {
+      "date": "2026-12-09",
       "feature": "territory-war",
       "text": "Four new clips for Territory and Village Wars: taking a shrine, voting for war, the fight, and helpers with the war report and pay."
     },
@@ -10664,6 +10669,52 @@
           "date": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "arena",
+      "group": "world",
+      "name": "The Arena",
+      "title": "Spars, team fights, free for all and battle royale",
+      "colour": "#c9963a",
+      "status": "Being designed",
+      "progress": [
+        0,
+        6
+      ],
+      "intro": "Fight other players for fun, for rating and for Nindo Points. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as a proper arena that anyone can walk to and watch.",
+      "how": [
+        [
+          "Spars",
+          "Challenge someone nearby and fight with your real Arts and weapons. Only the two of you can hurt each other. The first knockdown wins, then you both stand straight back up at full health, because it was only practice."
+        ],
+        [
+          "The Grand Tournament Grounds",
+          "Rebuilt as an arena: a hall where you queue at the Arena desk, a big fighting floor with stands all around for people watching, a board showing the matches, and a gate to the battle royale valley."
+        ],
+        [
+          "Team fights",
+          "2v2, 3v3, 4v4 and 5v5. Queue alone or with your party and the arena makes even teams. A round ends when one whole team is knocked down. You can revive a downed teammate if you reach them in time."
+        ],
+        [
+          "Free for all",
+          "Everyone against everyone on the main floor for a few minutes. When you are knocked out you come back after a short wait. The most knockouts wins."
+        ],
+        [
+          "Battle royale",
+          "Solos, duos and squads in a large walled valley beside the grounds. The safe area shrinks in steps, and the next one is always shown on the ground and the map before it moves. The last player or team standing wins."
+        ],
+        [
+          "Rating and rewards",
+          "Each mode has its own rating, shown at the grounds. Matches pay Nindo Points for the family tutors, with a daily limit, because playing with people pays best."
+        ],
+        [
+          "Fair fights",
+          "The game's server referees every match: who can hit whom, every knockdown, the score and the winner. Nobody can fake a result. Rewards for fights between players switch on once sign-in is verified."
+        ]
+      ],
+      "techniques": [],
+      "clips": [],
+      "clipsNote": "Clips appear here as each step is built."
     }
   ]
 }
