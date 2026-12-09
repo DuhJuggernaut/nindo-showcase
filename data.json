@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-09",
+   "feature": "territory-war",
+   "text": "New design: Territory and Village Wars. Capture the land around villages, vote for war, and win your village better mission pay."
+  },
+  {
+   "date": "2026-12-09",
    "feature": "missions",
    "text": "Village fortunes: finish missions together and your village can earn 20% more mission pay the next week. A quiet week never lowers pay."
   },
@@ -10586,6 +10591,86 @@
      "How long it takes",
      "With the suggested numbers, your first evening of sparring and fighting pays for both Rank 2 Arts. A whole family takes about two to three weeks of evenings, with the Ultimate last."
     ]
+   ],
+   "clips": []
+  },
+  {
+   "id": "territory-war",
+   "group": "world",
+   "name": "Territory and Village Wars",
+   "title": "Fight over the land, vote for war, and win your village better pay",
+   "colour": "#b5523b",
+   "status": "Being designed: all choices made",
+   "progress": [
+    0,
+    6
+   ],
+   "intro": "The land around every village can be captured. Villages compete for it, and rivalries can grow into full village wars that the players vote to start. Joining a war is always your choice. Winning makes your whole village's missions pay more for a while; losing makes them pay less. Players can also start their own factions, make alliances and send help to an outnumbered friend.",
+   "how": [
+    [
+     "Territories",
+     "Each village keeps its home area safe. The land around it is split into four territories, north, east, south and west, each with a capture shrine. That is 28 territories across the world. A territory is neutral, held by a village, or contested while two sides fight over it. Great roads and the independent towns can never be captured."
+    ],
+    [
+     "Capturing",
+     "Stand inside a shrine's circle with more of your village than the enemy for a minute and the territory is yours. While both sides are inside it is contested. The village that holds it is warned when someone tries to take it."
+    ],
+    [
+     "Declaring war",
+     "Players vote at their mission desk to go to war against a rival village. When enough vote yes, war is declared and everyone in both villages is asked if they want to join. Nobody has to."
+    ],
+    [
+     "Winning a war",
+     "Enlisted shinobi earn war points for knocking out enlisted enemies and for the territories their village holds. After two hours the side with more points wins."
+    ],
+    [
+     "Allies",
+     "When one side has far more fighters, the smaller side can ask an ally for help, up to the difference. If one village has 40 fighters and the other 25, the smaller one can call in up to 15."
+    ],
+    [
+     "What a war changes",
+     "For six hours afterwards, the winner's missions pay 20% more and the loser's pay 10% less, for everyone in those villages."
+    ],
+    [
+     "Player factions",
+     "Later, players can start invite-only groups such as independent villages, mercenaries or criminal gangs, make friends and enemies, and send help in wars."
+    ],
+    [
+     "How it will be built",
+     "Six steps: territories, capturing, war votes, the war itself, allies and pay, then player factions. It is built and tested now, but stays switched off for real players until sign-in is verified, so nobody can cheat it."
+    ]
+   ],
+   "choices": [
+    {
+     "title": "When does it go live?",
+     "pick": "Built and tested now, switched on for real players once sign-in is verified.",
+     "other": "Wait for sign-in before building."
+    },
+    {
+     "title": "Which villages fight?",
+     "pick": "All seven villages.",
+     "other": "Only the starting villages."
+    },
+    {
+     "title": "What is a territory?",
+     "pick": "Four per village around its home area, 28 in all.",
+     "other": "One per village, the whole countryside at once."
+    },
+    {
+     "title": "How do you capture?",
+     "pick": "Hold a shrine's circle with more of your village than the enemy for a minute.",
+     "other": "Beat the shrine's guardians, then hold it."
+    },
+    {
+     "title": "How is a war won?",
+     "pick": "War points from knockouts and territories held; most points after two hours wins.",
+     "other": "Capture the enemy village's war banner."
+    },
+    {
+     "title": "What does a war do to pay?",
+     "pick": "Six hours of 20% more mission pay for the winner, 10% less for the loser.",
+     "other": "Different amounts."
+    }
    ],
    "clips": []
   }
