@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "feature": "arena",
+      "text": "The Arena, step 1: spars now use knockdowns. The first knockdown wins, then both players stand straight back up at full health, and the game's server referees every spar."
+    },
+    {
+      "date": "2026-12-09",
+      "feature": "arena",
       "text": "Being designed: the Arena. Quick spars, team fights from 2v2 to 5v5, free for all and battle royale, at a rebuilt Grand Tournament Grounds."
     },
     {
@@ -10676,9 +10681,9 @@
       "name": "The Arena",
       "title": "Spars, team fights, free for all and battle royale",
       "colour": "#c9963a",
-      "status": "Being designed",
+      "status": "Building: step 1 of 6 done",
       "progress": [
-        0,
+        1,
         6
       ],
       "intro": "Fight other players for fun, for rating and for Nindo Points. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as a proper arena that anyone can walk to and watch.",
