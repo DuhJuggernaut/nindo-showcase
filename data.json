@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-08",
+   "feature": "family-tutors",
+   "text": "Being designed: Family Tutors. Learn your family's Arts from a tutor in your family house, with skill points earned by sparring and fighting."
+  },
+  {
+   "date": "2026-12-08",
    "feature": "gingerbreadborn",
    "text": "Gingerbreadborn: all twelve Arts have painted icons now, in gingerbread and icing."
   },
@@ -10345,6 +10350,58 @@
      "date": "2026-12-06"
     }
    ]
+  },
+  {
+   "id": "family-tutors",
+   "group": "families",
+   "name": "Family Tutors",
+   "title": "Learning your family's Arts",
+   "colour": "#e2b75a",
+   "status": "Being designed",
+   "progress": [
+    0,
+    3
+   ],
+   "intro": "Every family house has a tutor in its training hall, an elder of the family. You learn your family's Arts from them by spending skill points, and you earn skill points by playing with other people, not by grinding the same monsters alone.",
+   "how": [
+    [
+     "Rank 1 is free",
+     "When you join a family you know its two Rank 1 Arts straight away. Every Art you already have stays yours."
+    ],
+    [
+     "Spend points at your tutor",
+     "Each rank has two Arts, and each Art costs skill points. Higher ranks cost more, and the Ultimate costs the most. You choose which Art to learn first. A tutor only teaches their own family."
+    ],
+    [
+     "Earn points by sparring",
+     "Spar other players in a dojo or a family house. A win pays the most, but a close loss still pays, so new players keep sparring. Spars with the same person only pay a few times a day."
+    ],
+    [
+     "Earn points by fighting",
+     "Strong monsters, enemy shinobi and the oni that roam at night all pay. World bosses pay everyone who helped. Weak monsters pay very little, and there's a daily limit on points from fighting."
+    ],
+    [
+     "Missions, territory and wars",
+     "Missions will pay points too, and later so will helping your village capture territory and fighting in village wars."
+    ],
+    [
+     "How long it takes",
+     "With the suggested numbers, your first evening of sparring and fighting pays for both Rank 2 Arts. A whole family takes about two weeks of evenings, with the Ultimate last."
+    ]
+   ],
+   "choices": [
+    {
+     "title": "How many points should each Art cost, and what should each activity pay?",
+     "pick": "Rank 2: 10, Rank 3: 20, Rank 4: 35, Rank 5: 55, Ultimate: 80. Win a spar: 3, close loss: 1, strong monster: 1, enemy shinobi: 2, night oni: 3, world boss: 8, at most 25 a day from fighting.",
+     "other": "Cheaper Arts so a family is learned in a few evenings, or dearer ones so it takes a month."
+    },
+    {
+     "title": "Should a lost spar pay anything?",
+     "pick": "Yes, 1 point, but only if both players landed at least 3 hits.",
+     "other": "Only wins pay."
+    }
+   ],
+   "clips": []
   }
  ]
 }
