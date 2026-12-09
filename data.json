@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "news": [
+  {
+   "date": "2026-12-09",
+   "feature": "missions",
+   "text": "Being designed: Missions. Rank-based village missions, from deliveries to escorts, outlaw hunts and missions where rival villages work against each other."
+  },
   {
    "date": "2026-12-08",
    "feature": "family-tutors",
@@ -10355,6 +10360,77 @@
      "date": "2026-12-06"
     }
    ]
+  },
+  {
+   "id": "missions",
+   "group": "world",
+   "name": "Missions",
+   "title": "Village missions, from deliveries to manhunts",
+   "colour": "#c08457",
+   "status": "Being designed",
+   "progress": [
+    0,
+    5
+   ],
+   "intro": "Your village hands out missions by rank. Low ranks carry packages and guard travellers; high ranks escort through rival territory, slip into enemy villages and hunt other players. Missions pay Embers and Nindo Points, a squad of up to four shares the reward, and some missions set villages against each other without any scheduled event.",
+   "how": [
+    [
+     "Mission ranks",
+     "D-rank: deliver a package to someone in another place. C-rank: escort a traveller safely, or take down a named outlaw. B-rank: escorts and interceptions where a rival village is sent to stop you. A-rank: slip into an enemy village to take down a target, or hunt a named enemy player."
+    ],
+    [
+     "The mission scroll",
+     "Taking a mission gives you a scroll with the goal, who the target is and what to do. Easy missions point the way on your map. Harder ones only tell you the region, so you have to find the target yourself, which makes sensing and tracking skills useful."
+    ],
+    [
+     "Squads",
+     "A squad of up to four takes a mission together and splits the reward. Higher missions are built for teams: a fighter, a defender, a healer, a sensor and someone who controls crowds each have a job to do."
+    ],
+    [
+     "Missions against each other",
+     "When you take a B-rank escort, a rival village can be handed the other side: stop that traveller before they arrive. Both sides meet out in the world, with no arena or set time. An A-rank break-in can warn the defending village, so its shinobi can gather and defend."
+    ],
+    [
+     "Smarter enemies",
+     "Bandits and enemy shinobi on missions work alone or in squads, use their own Arts, set ambushes and guard their targets. Beating them counts toward your progress, so playing against computer enemies is a real way to grow, not just fighting other players."
+    ],
+    [
+     "Village fortunes",
+     "Later, a village that wins a war pays more for its missions for a while, and a village that loses pays less. Even players who never fight other players help their village by doing missions."
+    ],
+    [
+     "How it will be built",
+     "Step 1: a mission desk in every village and D-rank deliveries. Step 2: C-rank escorts and outlaw hunts against computer enemies. Step 3: rising in village rank through missions to unlock harder ones. Step 4: smarter enemy squads. Step 5: B and A-rank missions against other players, and village fortunes from wars."
+    ]
+   ],
+   "choices": [
+    {
+     "title": "When should missions against other players (B and A-rank) come?",
+     "pick": "After players sign in with a verified account, like the rest of player-against-player fighting, so nobody can farm rewards with a second character. Steps 1 to 4 come first.",
+     "other": "Build them now in the online world, with daily limits to slow farming."
+    },
+    {
+     "title": "Which ranks open which missions?",
+     "pick": "Use the village ranks the game already has: Village Student and Trainee take D-rank, Trainee takes C-rank, Village Guard takes B-rank, Village Spear and above take A-rank. Finishing missions earns promotions.",
+     "other": "A separate mission rank just for missions."
+    },
+    {
+     "title": "How many Nindo Points should each rank pay?",
+     "pick": "D-rank 3, C-rank 5, B-rank 8, A-rank 12, split across the squad. (The tutor numbers had 3 for an easy mission and 8 for a hard one.)",
+     "other": "Only two prices: 3 for D and C, 8 for B and A."
+    },
+    {
+     "title": "What happens to the village's old mission board?",
+     "pick": "Replace it with the new mission desk; its one-time requests become D and C-rank missions.",
+     "other": "Keep both: the old board for one-time village requests, the desk for repeatable missions."
+    },
+    {
+     "title": "Where do you take missions?",
+     "pick": "A mission desk in each village's main hall, run by an NPC officer.",
+     "other": "The village leader's building, or a board you can open from anywhere in your village."
+    }
+   ],
+   "clips": []
   },
   {
    "id": "family-tutors",
