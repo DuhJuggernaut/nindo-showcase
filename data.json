@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "feature": "territory-war",
+      "text": "Territory and Village Wars, step 3: villages vote for war on a rival at the mission desk, or from a pop-up card. Enlisting is always your choice, and enlisted players wear crossed swords by their name."
+    },
+    {
+      "date": "2026-12-09",
+      "feature": "territory-war",
       "text": "Territory and Village Wars, step 2: stand in a shrine's stone ring with only your village for 60 seconds to take it. Two villages inside make it contested, defenders push attackers back, the holding village gets an alert, and capturing or defending earns Nindo Points."
     },
     {
@@ -10610,9 +10615,9 @@
       "name": "Territory and Village Wars",
       "title": "Fight over the land, vote for war, and win your village better pay",
       "colour": "#b5523b",
-      "status": "Being built: step 2 of 6 done",
+      "status": "Being built: step 3 of 6 done",
       "progress": [
-        2,
+        3,
         6
       ],
       "intro": "The land around every village can be captured. Villages compete for it, and rivalries can grow into full village wars that the players vote to start. Joining a war is always your choice. Winning makes your whole village's missions pay more for a while; losing makes them pay less. Players can also start their own factions, make alliances and send help to an outnumbered friend.",
