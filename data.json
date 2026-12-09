@@ -4,6 +4,11 @@
   {
    "date": "2026-12-09",
    "feature": "missions",
+   "text": "Missions step 3 is in the game: missions earn village promotions, and C-rank missions open at Village Trainee."
+  },
+  {
+   "date": "2026-12-09",
+   "feature": "missions",
    "text": "Missions step 2 is in the game: squads of up to four, C-rank escorts with roadside ambushes, and hunts for named outlaws."
   },
   {
@@ -10392,9 +10397,9 @@
    "name": "Missions",
    "title": "Village missions, from deliveries to manhunts",
    "colour": "#c08457",
-   "status": "In the game: deliveries, escorts, outlaw hunts and squads",
+   "status": "In the game: deliveries, escorts, outlaw hunts, squads and promotions",
    "progress": [
-    2,
+    3,
     5
    ],
    "intro": "Your village hands out missions by rank. Low ranks carry packages and guard travellers; high ranks escort through rival territory, slip into enemy villages and hunt other players. Missions pay Embers and Nindo Points, a squad of up to four shares the reward, and some missions set villages against each other without any scheduled event.",
@@ -10430,6 +10435,10 @@
     [
      "How it will be built",
      "Step 1: a mission desk in every village and D-rank deliveries. Step 2: C-rank escorts and outlaw hunts against computer enemies. Step 3: rising in village rank through missions to unlock harder ones. Step 4: smarter enemy squads. Step 5: B and A-rank missions against other players, and village fortunes from wars."
+    ],
+    [
+     "Promotions",
+     "Missions raise your village rank. Every character starts as a Village Student. After 5 paid missions you can become a Village Trainee, and after 15 paid C-rank missions a Village Guard. Higher ranks open with B and A-rank missions. When you're ready, the Mission Officer promotes you, and players nearby see the news."
     ]
    ],
    "clips": [
@@ -10445,6 +10454,13 @@
      "file": "clips/mis_escort.mp4",
      "title": "A C-rank escort",
      "text": "Take an escort from the Mission Officer and lead Emi the Traveller out of the Southern Village. Road bandits spring an ambush on the open forest road and run in from a few tiles away, and every swing winds up so you can see it coming. Bring Emi safely to the Guildhall to earn 120 Embers and 5 Nindo Points, shared by everyone in your squad who is nearby. Squads of up to four can take C-rank missions together, and outlaw hunts pay the same.",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "promotion",
+     "file": "clips/mis_promotion.mp4",
+     "title": "A promotion at the Mission Desk",
+     "text": "A Village Student opens the Mission Desk: the escort is greyed out with \"Needs Village Trainee\", and the top line counts missions toward the next rank. After five paid missions the desk says \"Ready for promotion\". One press of Promote, and the Mission Officer congratulates the new Village Trainee while C-rank missions open up. In a squad, a Trainee can bring Students along on C-rank missions.",
      "date": "2026-12-09"
     }
    ]
