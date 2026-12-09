@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-09",
+   "feature": "worldmist",
+   "text": "New design: World Mist. Places you haven't opened up yet lie under a light mist that rolls back when you find each village's Trail Scribe."
+  },
+  {
+   "date": "2026-12-09",
    "feature": "missions",
    "text": "Missions: building step 2, squads of up to four that share the reward, C-rank escorts through ambushes, and hunts for named outlaws."
   },
@@ -10431,6 +10436,60 @@
      "date": "2026-12-09"
     }
    ]
+  },
+  {
+   "id": "worldmist",
+   "group": "world",
+   "name": "World Mist",
+   "title": "A misty world that clears as you explore",
+   "colour": "#a8b8c8",
+   "status": "Being designed: every choice made",
+   "progress": [
+    0,
+    3
+   ],
+   "intro": "Places you haven't opened up yet lie under a light, drifting mist. Up close you still see the ground, the paths and anyone near you; further off it fades into grey haze. Find a village's Trail Scribe and the mist rolls back over that whole part of the world, for good, and your map clears at the same moment.",
+   "how": [
+    [
+     "A mist, not darkness",
+     "You always see about 6 tiles around you clearly, so fights and tracking still work inside the mist. Beyond that the world fades into haze."
+    ],
+    [
+     "Opening up the world",
+     "The world is split into parts, one around each great village. Talk to that village's Trail Scribe and the mist over its part rolls back and stays gone. Your world map clears at the same moment."
+    ],
+    [
+     "Your own mist",
+     "Everyone has their own mist. A newcomer sees haze where a veteran sees open land, even though you all share one world."
+    ],
+    [
+     "A clear start",
+     "Your own village's part of the world and the great roads between the villages start clear, so new players can always follow a road to the next village."
+    ]
+   ],
+   "choices": [
+    {
+     "title": "How thick should the mist be?",
+     "pick": "A light mist that thickens with distance, so nearby fights stay readable.",
+     "other": "Full darkness until you explore."
+    },
+    {
+     "title": "What clears it?",
+     "pick": "Talking to a village's Trail Scribe, the same thing that clears your map.",
+     "other": "Walking through an area clears the spots you pass."
+    },
+    {
+     "title": "Whose mist is it?",
+     "pick": "Each player has their own.",
+     "other": "One mist for the whole world, cleared for everyone at once."
+    },
+    {
+     "title": "What starts clear?",
+     "pick": "Your own village's part of the world and the great roads between villages.",
+     "other": "Everything starts in mist."
+    }
+   ],
+   "clips": []
   },
   {
    "id": "family-tutors",
