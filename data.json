@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "feature": "territory-war",
+      "text": "Territory and Village Wars, step 5: an outnumbered village can now get help from players of other villages, who join at their own mission desk and earn half the Nindo Points. After a war, the winner's missions pay 20% more and the loser's 10% less for 6 hours. Every territory also has its own name now, like Mossgate Woods or Sunscar Dunes."
+    },
+    {
+      "date": "2026-12-09",
+      "feature": "territory-war",
       "text": "Territory and Village Wars, step 4: the war itself. Enlisted players fight in the real world for war points, from knockouts and from holding land, with the two villages' territories as the front. After two hours the winner is announced, with a war report and Nindo Points for everyone who enlisted."
     },
     {
@@ -10620,9 +10625,9 @@
       "name": "Territory and Village Wars",
       "title": "Fight over the land, vote for war, and win your village better pay",
       "colour": "#b5523b",
-      "status": "Being built: step 4 of 6 done",
+      "status": "Being built: step 5 of 6 done",
       "progress": [
-        4,
+        5,
         6
       ],
       "intro": "The land around every village can be captured. Villages compete for it, and rivalries can grow into full village wars that the players vote to start. Joining a war is always your choice. Winning makes your whole village's missions pay more for a while; losing makes them pay less. Players can also start their own factions, make alliances and send help to an outnumbered friend.",
