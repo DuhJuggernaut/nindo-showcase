@@ -4,6 +4,11 @@
   {
    "date": "2026-12-08",
    "feature": "family-tutors",
+   "text": "Family Tutors: the Nindo Point prices are chosen. Sparring pays best, and a whole family takes about two to three weeks of evenings."
+  },
+  {
+   "date": "2026-12-08",
+   "feature": "family-tutors",
    "text": "Being designed: Family Tutors. Learn your family's Arts from a tutor in your family house, with Nindo Points earned by sparring and fighting."
   },
   {
@@ -10357,7 +10362,7 @@
    "name": "Family Tutors",
    "title": "Learning your family's Arts",
    "colour": "#e2b75a",
-   "status": "Being designed",
+   "status": "Being designed: numbers chosen",
    "progress": [
     0,
     3
@@ -10370,36 +10375,24 @@
     ],
     [
      "Spend points at your tutor",
-     "Each rank has two Arts, and each Art costs Nindo Points. Higher ranks cost more, and the Ultimate costs the most. You choose which Art to learn first. Nindo Points are only ever earned by playing, never bought. A tutor only teaches their own family."
+     "Each rank has two Arts, and each Art costs Nindo Points. Higher ranks cost more, and the Ultimate costs the most. You choose which Art to learn first. Nindo Points are only ever earned by playing, never bought. A tutor only teaches their own family. Rank 2 Arts cost 10 Nindo Points each, Rank 3 cost 20, Rank 4 cost 40, Rank 5 cost 60 and Ultimates cost 100."
     ],
     [
      "Earn points by sparring",
-     "Spar other players in a dojo or a family house. A win pays the most, but a close loss still pays, so new players keep sparring. Spars with the same person only pay a few times a day."
+     "Spar other players in a dojo or a family house. A win pays 5 Nindo Points, and a close loss still pays 2 when both of you landed at least 3 hits, so new players keep sparring. Spars with the same person only pay 3 times a day."
     ],
     [
      "Earn points by fighting",
-     "Strong monsters, enemy shinobi and the oni that roam at night all pay. World bosses pay everyone who helped. Weak monsters pay very little, and there's a daily limit on points from fighting."
+     "An enemy shinobi pays 3, a night oni pays 4 and a strong monster pays 1. Weak monsters pay 1 for every 10. A world boss pays 15 to everyone who helped. Fighting pays at most 20 a day, not counting world bosses."
     ],
     [
      "Missions, territory and wars",
-     "Missions will pay points too, and later so will helping your village capture territory and fighting in village wars."
+     "Missions will pay too: 3 for an easy one, 8 for a hard one. Later, helping your village capture territory pays 10, and fighting in a village war pays 6, with 12 more for the winners."
     ],
     [
      "How long it takes",
      "With the suggested numbers, your first evening of sparring and fighting pays for both Rank 2 Arts. A whole family takes about two to three weeks of evenings, with the Ultimate last."
     ]
-   ],
-   "choices": [
-    {
-     "title": "How many points should each Art cost, and what should each activity pay?",
-     "pick": "Rank 2: 10, Rank 3: 20, Rank 4: 40, Rank 5: 60, Ultimate: 100. Win a spar: 5, close loss: 2, strong monster: 1, enemy shinobi: 3, night oni: 4, world boss: 15 to everyone who helped, at most 20 a day from fighting. Sparring pays best.",
-     "other": "Cheaper Arts so a family is learned in a few evenings, or dearer ones so it takes a month."
-    },
-    {
-     "title": "Should a lost spar pay anything?",
-     "pick": "Yes, 2 points, but only if both players landed at least 3 hits.",
-     "other": "Only wins pay."
-    }
    ],
    "clips": []
   }
