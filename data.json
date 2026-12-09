@@ -4,6 +4,11 @@
   {
    "date": "2026-12-09",
    "feature": "missions",
+   "text": "Missions: building step 2, squads of up to four that share the reward, C-rank escorts through ambushes, and hunts for named outlaws."
+  },
+  {
+   "date": "2026-12-09",
+   "feature": "missions",
    "text": "Missions step 1 is in the game: a Mission Officer's desk in every village, and delivery missions that pay Embers and Nindo Points."
   },
   {
@@ -10377,7 +10382,7 @@
    "name": "Missions",
    "title": "Village missions, from deliveries to manhunts",
    "colour": "#c08457",
-   "status": "In the game: step 1, a mission desk in every village and delivery missions",
+   "status": "Building step 2: squads, escorts and outlaw hunts",
    "progress": [
     1,
     5
