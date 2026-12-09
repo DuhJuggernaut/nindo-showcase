@@ -6173,13 +6173,6 @@
           "A sealed Art hits 15% harder and reaches 1 tile further. Instant Arts like Frostveil's mirrors don't seal."
         ]
       ],
-      "choices": [
-        {
-          "title": "Should sealing be a trade-off or just for looks?",
-          "pick": "A trade-off: the seal makes you a moment slower, and the Art comes out 15% stronger and 1 tile longer.",
-          "other": "Just for looks: the seals play while the Art winds up, with no extra time and no bonus."
-        }
-      ],
       "clips": [
         {
           "id": "five",
@@ -9495,13 +9488,6 @@
           "Get knocked down on the training hall floor and you get back up by yourself 8 seconds later with half your health: no trip to the hospital and no lasting injury, and no one can finish you off there. In the hallways and other rooms the usual rules apply."
         ]
       ],
-      "choices": [
-        {
-          "title": "Painted art for the buildings?",
-          "pick": "Keep the drawn look for now and see it in the game first.",
-          "other": "Have the fronts painted by the art tool later, as an optional upgrade."
-        }
-      ],
       "clips": [
         {
           "id": "gingerbreadborn_house",
@@ -10547,28 +10533,6 @@
           "Your own village's part of the world and the great roads between the villages start clear, so new players can always follow a road to the next village."
         ]
       ],
-      "choices": [
-        {
-          "title": "How thick should the mist be?",
-          "pick": "A light mist that thickens with distance, so nearby fights stay readable.",
-          "other": "Full darkness until you explore."
-        },
-        {
-          "title": "What clears it?",
-          "pick": "Talking to a village's Trail Scribe, the same thing that clears your map.",
-          "other": "Walking through an area clears the spots you pass."
-        },
-        {
-          "title": "Whose mist is it?",
-          "pick": "Each player has their own.",
-          "other": "One mist for the whole world, cleared for everyone at once."
-        },
-        {
-          "title": "What starts clear?",
-          "pick": "Your own village's part of the world and the great roads between villages.",
-          "other": "Everything starts in mist."
-        }
-      ],
       "clips": [
         {
           "id": "walk",
@@ -10664,38 +10628,6 @@
           "How it will be built",
           "Six steps: territories, capturing, war votes, the war itself, allies and pay, then player factions. It is built and tested now, but stays switched off for real players until sign-in is verified, so nobody can cheat it."
         ]
-      ],
-      "choices": [
-        {
-          "title": "When does it go live?",
-          "pick": "Built and tested now, switched on for real players once sign-in is verified.",
-          "other": "Wait for sign-in before building."
-        },
-        {
-          "title": "Which villages fight?",
-          "pick": "All seven villages.",
-          "other": "Only the starting villages."
-        },
-        {
-          "title": "What is a territory?",
-          "pick": "Four per village around its home area, 28 in all.",
-          "other": "One per village, the whole countryside at once."
-        },
-        {
-          "title": "How do you capture?",
-          "pick": "Hold a shrine's circle with more of your village than the enemy for a minute.",
-          "other": "Beat the shrine's guardians, then hold it."
-        },
-        {
-          "title": "How is a war won?",
-          "pick": "War points from knockouts and territories held; most points after two hours wins.",
-          "other": "Capture the enemy village's war banner."
-        },
-        {
-          "title": "What does a war do to pay?",
-          "pick": "Six hours of 20% more mission pay for the winner, 10% less for the loser.",
-          "other": "Different amounts."
-        }
       ],
       "clips": []
     }

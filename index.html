@@ -148,7 +148,47 @@ function page(f) {
   const tablePart = rows ? `<section style="display:flex;flex-direction:column;gap:12px"><h2>${esc(tbl.title)}</h2><div class="tablewrap"><table>
     <tr>${tbl.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${rows}</table></div></section>` : '';
   // Optional parts: a feature still being designed has no clips yet, and
-  // may list its effects and the choices still open.
+  // may list its effects. Open choices and suggestions are never shown.
+  const clipsPart = clips || `<p class="muted">${esc(f.clipsNote || 'Clips appear here as each step is built.')}</p>`;
+  const effects = (f.effects || []).map(([n, w, c]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(w)}</td><td>${esc(c)}</td></tr>`).join('');
+  const effectsPart = effects ? `<section style="display:flex;flex-direction:column;gap:12px"><h2>Effects</h2><p class="muted">Each technique can take extra effects. Every one is a trade.</p><div class="tablewrap"><table>
+    <tr><th>Effect</th><th>What it does</th><th>The trade</th></tr>${effects}</table></div></section>` : '';
+  app.innerHTML = `<header><span class="eyebrow">Nindo: The Village</span><h1>Showcase</h1>
+    <p class="muted">Everything in the game, shown as it plays right now. Updated ${esc(data.updated)}.</p></header>
+    ${featured()}<section style="display:flex;flex-direction:column;gap:12px"><h2>What's new</h2><ul class="news">${news}</ul>${more}</section>${groups}`;
+  app.querySelectorAll('.fold').forEach(b => b.onclick = () => {
+    const open = b.getAttribute('aria-expanded') !== 'true';
+    b.previousElementSibling.querySelectorAll('.old').forEach(t => t.hidden = !open);
+    b.setAttribute('aria-expanded', open);
+    b.textContent = open ? 'Show fewer' : b.dataset.all;
+  });
+  watchVideos();
+  const btn = document.getElementById('more');
+  if (btn) btn.onclick = () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    app.querySelectorAll('.news .old').forEach(li => li.hidden = !open);
+    btn.setAttribute('aria-expanded', open);
+    btn.textContent = open ? 'Show less' : `Show ${extra} more`;
+  };
+}
+
+function page(f) {
+  const [d, t] = f.progress;
+  const how = f.how.map(([k, v]) => `<div><strong>${esc(k)}</strong><span>${esc(v)}</span></div>`).join('');
+  // A clip is a video, or a still image (.png/.jpg) that opens full size in a new tab.
+  const media = c => /\.(png|jpe?g)$/i.test(c.file)
+    ? `<a href="${esc(c.file)}" target="_blank" rel="noopener"><img src="${esc(c.file)}" alt="${esc(c.title)}" loading="lazy"></a>`
+    : `<video data-src="${esc(c.file)}" preload="none" muted loop playsinline tabindex="0" aria-label="${esc(c.title)}"></video>`;
+  const clips = f.clips.map(c => `<article class="clip">${media(c)}
+    <div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="muted">${esc(c.date)}</span></div></article>`).join('');
+  // The table is "Techniques" by default; a profession or system page can
+  // relabel it (e.g. Ranks) with table: {title, cols}, or leave it out.
+  const tbl = f.table || {title: 'Techniques', cols: ['Technique', 'Rank', 'What it does']};
+  const rows = (f.techniques || []).map(([n, r, w]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(r)}</td><td>${esc(w)}</td></tr>`).join('');
+  const tablePart = rows ? `<section style="display:flex;flex-direction:column;gap:12px"><h2>${esc(tbl.title)}</h2><div class="tablewrap"><table>
+    <tr>${tbl.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr>${rows}</table></div></section>` : '';
+  // Optional parts: a feature still being designed has no clips yet, and
+  // may list its effects. Open choices and suggestions are never shown.
   const clipsPart = clips || `<p class="muted">${esc(f.clipsNote || 'Clips appear here as each step is built.')}</p>`;
   const effects = (f.effects || []).map(([n, w, c]) => `<tr><td><strong>${esc(n)}</strong></td><td>${esc(w)}</td><td>${esc(c)}</td></tr>`).join('');
   const effectsPart = effects ? `<section style="display:flex;flex-direction:column;gap:12px"><h2>Effects</h2><p class="muted">Each technique can take extra effects. Every one is a trade.</p><div class="tablewrap"><table>
@@ -159,7 +199,6 @@ function page(f) {
     <p>${esc(f.intro)}</p><div class="bar" style="--c:${f.colour};max-width:320px"><i style="width:${Math.round(d / t * 100)}%"></i></div>
     <span class="muted">${esc(f.status)} · step ${d} of ${t} done</span></header>
     <section style="display:flex;flex-direction:column;gap:12px;--c:${f.colour}"><h2>How it works</h2><div class="how">${how}</div></section>
-    ${choicesPart}
     <section style="display:flex;flex-direction:column;gap:14px"><h2>In the game</h2>${clipsPart}</section>
     ${tablePart}${effectsPart}`;
   watchVideos();
