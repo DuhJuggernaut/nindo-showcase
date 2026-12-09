@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-09",
+   "feature": "worldmist",
+   "text": "World Mist is in the game: land you haven't mapped lies under a drifting mist that rolls back when you find each village's Trail Scribe."
+  },
+  {
+   "date": "2026-12-09",
    "feature": "missions",
    "text": "Missions step 3 is in the game: missions earn village promotions, and C-rank missions open at Village Trainee."
   },
@@ -10471,9 +10476,9 @@
    "name": "World Mist",
    "title": "A misty world that clears as you explore",
    "colour": "#a8b8c8",
-   "status": "Being designed: every choice made",
+   "status": "In the game",
    "progress": [
-    0,
+    3,
     3
    ],
    "intro": "Places you haven't opened up yet lie under a light, drifting mist. Up close you still see the ground, the paths and anyone near you; further off it fades into grey haze. Find a village's Trail Scribe and the mist rolls back over that whole part of the world, for good, and your map clears at the same moment.",
@@ -10517,7 +10522,15 @@
      "other": "Everything starts in mist."
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "id": "walk",
+     "file": "clips/world_mist.mp4",
+     "title": "Mist over unmapped land",
+     "text": "A Southern player heads into the Western Desert, which they haven't mapped yet. The great road stays clear, while the desert either side lies under a slow, drifting mist that opens up around them as they walk. In the Desert Village they find its Trail Scribe and accept the survey: the mist rolls back over the whole village in a few seconds, and stays gone for them. Another player who hasn't mapped it still sees the mist.",
+     "date": "2026-12-09"
+    }
+   ]
   },
   {
    "id": "family-tutors",
