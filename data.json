@@ -10386,18 +10386,18 @@
     ],
     [
      "How long it takes",
-     "With the suggested numbers, your first evening of sparring and fighting pays for both Rank 2 Arts. A whole family takes about two weeks of evenings, with the Ultimate last."
+     "With the suggested numbers, your first evening of sparring and fighting pays for both Rank 2 Arts. A whole family takes about two to three weeks of evenings, with the Ultimate last."
     ]
    ],
    "choices": [
     {
      "title": "How many points should each Art cost, and what should each activity pay?",
-     "pick": "Rank 2: 10, Rank 3: 20, Rank 4: 35, Rank 5: 55, Ultimate: 80. Win a spar: 3, close loss: 1, strong monster: 1, enemy shinobi: 2, night oni: 3, world boss: 8, at most 25 a day from fighting.",
+     "pick": "Rank 2: 10, Rank 3: 20, Rank 4: 40, Rank 5: 60, Ultimate: 100. Win a spar: 5, close loss: 2, strong monster: 1, enemy shinobi: 3, night oni: 4, world boss: 15 to everyone who helped, at most 20 a day from fighting. Sparring pays best.",
      "other": "Cheaper Arts so a family is learned in a few evenings, or dearer ones so it takes a month."
     },
     {
      "title": "Should a lost spar pay anything?",
-     "pick": "Yes, 1 point, but only if both players landed at least 3 hits.",
+     "pick": "Yes, 2 points, but only if both players landed at least 3 hits.",
      "other": "Only wins pay."
     }
    ],
