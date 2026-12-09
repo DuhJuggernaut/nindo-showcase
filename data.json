@@ -4,6 +4,11 @@
   {
    "date": "2026-12-09",
    "feature": "missions",
+   "text": "Missions: choices made, now building step 1, a mission desk in every village with delivery missions."
+  },
+  {
+   "date": "2026-12-09",
+   "feature": "missions",
    "text": "Being designed: Missions. Rank-based village missions, from deliveries to escorts, outlaw hunts and missions where rival villages work against each other."
   },
   {
@@ -10367,7 +10372,7 @@
    "name": "Missions",
    "title": "Village missions, from deliveries to manhunts",
    "colour": "#c08457",
-   "status": "Being designed",
+   "status": "Building step 1: a mission desk in every village and delivery missions",
    "progress": [
     0,
     5
@@ -10399,36 +10404,13 @@
      "Later, a village that wins a war pays more for its missions for a while, and a village that loses pays less. Even players who never fight other players help their village by doing missions."
     ],
     [
+     "Decided",
+     "Missions against other players wait until players sign in with a verified account. The village ranks open the missions: Village Student and Trainee take D-rank, Trainee takes C-rank, Village Guard takes B-rank, Village Spear and above take A-rank, and finishing missions earns promotions. Nindo Points: D-rank 3, C-rank 5, B-rank 8, A-rank 12, split across the squad. The new mission desk replaces the village's old mission board, and you take missions from an officer at a desk in each village's main hall."
+    ],
+    [
      "How it will be built",
      "Step 1: a mission desk in every village and D-rank deliveries. Step 2: C-rank escorts and outlaw hunts against computer enemies. Step 3: rising in village rank through missions to unlock harder ones. Step 4: smarter enemy squads. Step 5: B and A-rank missions against other players, and village fortunes from wars."
     ]
-   ],
-   "choices": [
-    {
-     "title": "When should missions against other players (B and A-rank) come?",
-     "pick": "After players sign in with a verified account, like the rest of player-against-player fighting, so nobody can farm rewards with a second character. Steps 1 to 4 come first.",
-     "other": "Build them now in the online world, with daily limits to slow farming."
-    },
-    {
-     "title": "Which ranks open which missions?",
-     "pick": "Use the village ranks the game already has: Village Student and Trainee take D-rank, Trainee takes C-rank, Village Guard takes B-rank, Village Spear and above take A-rank. Finishing missions earns promotions.",
-     "other": "A separate mission rank just for missions."
-    },
-    {
-     "title": "How many Nindo Points should each rank pay?",
-     "pick": "D-rank 3, C-rank 5, B-rank 8, A-rank 12, split across the squad. (The tutor numbers had 3 for an easy mission and 8 for a hard one.)",
-     "other": "Only two prices: 3 for D and C, 8 for B and A."
-    },
-    {
-     "title": "What happens to the village's old mission board?",
-     "pick": "Replace it with the new mission desk; its one-time requests become D and C-rank missions.",
-     "other": "Keep both: the old board for one-time village requests, the desk for repeatable missions."
-    },
-    {
-     "title": "Where do you take missions?",
-     "pick": "A mission desk in each village's main hall, run by an NPC officer.",
-     "other": "The village leader's building, or a board you can open from anywhere in your village."
-    }
    ],
    "clips": []
   },
