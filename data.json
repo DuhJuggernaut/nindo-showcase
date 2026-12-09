@@ -4,7 +4,7 @@
   {
    "date": "2026-12-08",
    "feature": "family-tutors",
-   "text": "Being designed: Family Tutors. Learn your family's Arts from a tutor in your family house, with skill points earned by sparring and fighting."
+   "text": "Being designed: Family Tutors. Learn your family's Arts from a tutor in your family house, with Nindo Points earned by sparring and fighting."
   },
   {
    "date": "2026-12-08",
@@ -10362,7 +10362,7 @@
     0,
     3
    ],
-   "intro": "Every family house has a tutor in its training hall, an elder of the family. You learn your family's Arts from them by spending skill points, and you earn skill points by playing with other people, not by grinding the same monsters alone.",
+   "intro": "Every family house has a tutor in its training hall, an elder of the family. You learn your family's Arts from them by spending Nindo Points, and you earn Nindo Points by playing with other people, not by grinding the same monsters alone.",
    "how": [
     [
      "Rank 1 is free",
@@ -10370,7 +10370,7 @@
     ],
     [
      "Spend points at your tutor",
-     "Each rank has two Arts, and each Art costs skill points. Higher ranks cost more, and the Ultimate costs the most. You choose which Art to learn first. A tutor only teaches their own family."
+     "Each rank has two Arts, and each Art costs Nindo Points. Higher ranks cost more, and the Ultimate costs the most. You choose which Art to learn first. Nindo Points are only ever earned by playing, never bought. A tutor only teaches their own family."
     ],
     [
      "Earn points by sparring",
