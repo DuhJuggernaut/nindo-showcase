@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-09",
+   "feature": "missions",
+   "text": "Missions step 2 is in the game: squads of up to four, C-rank escorts with roadside ambushes, and hunts for named outlaws."
+  },
+  {
+   "date": "2026-12-09",
    "feature": "worldmist",
    "text": "New design: World Mist. Places you haven't opened up yet lie under a light mist that rolls back when you find each village's Trail Scribe."
   },
@@ -10387,9 +10392,9 @@
    "name": "Missions",
    "title": "Village missions, from deliveries to manhunts",
    "colour": "#c08457",
-   "status": "Building step 2: squads, escorts and outlaw hunts",
+   "status": "In the game: deliveries, escorts, outlaw hunts and squads",
    "progress": [
-    1,
+    2,
     5
    ],
    "intro": "Your village hands out missions by rank. Low ranks carry packages and guard travellers; high ranks escort through rival territory, slip into enemy villages and hunt other players. Missions pay Embers and Nindo Points, a squad of up to four shares the reward, and some missions set villages against each other without any scheduled event.",
@@ -10433,6 +10438,13 @@
      "file": "clips/mis_delivery.mp4",
      "title": "A D-rank delivery",
      "text": "Walk into the Southern Village's palace, ask the Mission Officer at his desk for a delivery, and carry the sealed package to Akari outside the Angerborn house. The scroll on the left shows the job, and handing it over pays 50 Embers and 3 Nindo Points. Every village has three delivery routes and pays for up to 10 deliveries a day.",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "escort",
+     "file": "clips/mis_escort.mp4",
+     "title": "A C-rank escort",
+     "text": "Take an escort from the Mission Officer and lead Emi the Traveller out of the Southern Village. Road bandits spring an ambush on the open forest road and run in from a few tiles away, and every swing winds up so you can see it coming. Bring Emi safely to the Guildhall to earn 120 Embers and 5 Nindo Points, shared by everyone in your squad who is nearby. Squads of up to four can take C-rank missions together, and outlaw hunts pay the same.",
      "date": "2026-12-09"
     }
    ]
