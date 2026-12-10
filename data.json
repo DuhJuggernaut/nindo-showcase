@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "feature": "arena",
+      "text": "The Arena, step 4: tournaments are in. Every hour the game holds a tournament, from 1v1 up to 5v5. Sign up at the Tournament desk, fight through the bracket, and the winners earn a champion title and a place on the winners' board."
+    },
+    {
+      "date": "2026-12-09",
+      "feature": "arena",
       "text": "The Arena, step 3: team fights are in. Queue at the Arena desk for 2v2 up to 5v5, alone, with a friend or with your whole squad, and fight best of 3 rounds on the main floor while everyone watches from the stands. Squads now hold five."
     },
     {
@@ -10691,9 +10696,9 @@
       "name": "The Arena",
       "title": "Spars, team fights, tournaments, free for all and battle royale",
       "colour": "#c9963a",
-      "status": "Building: steps 1-3 of 7 done",
+      "status": "Building: steps 1-4 of 7 done",
       "progress": [
-        3,
+        4,
         7
       ],
       "intro": "Fight other players for fun, for rating and for Nindo Points. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, team tournaments, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as an open-air arena that anyone can walk into and watch.",
@@ -10712,7 +10717,7 @@
         ],
         [
           "Team tournaments",
-          "1v1 up to 5v5. Anyone can open a tournament at the Tournament desk for 4, 8 or 16 teams. Matches are fought on the main floor one at a time while everyone watches, and the bracket shows on the match board. The winners get a champion title on their player card and their names on the winners' board in the hall."
+          "The game holds a tournament every hour, on the hour, and the size takes turns: 1v1, 2v2, 3v3, 4v4, then 5v5. Sign-ups open at the Tournament desk 10 minutes before, with a notice to everyone online. Matches are fought one at a time on the main floor while everyone watches, and the bracket shows on the match board. The winners get a champion title on their player card and their names on the winners' board in the hall."
         ],
         [
           "Free for all",
