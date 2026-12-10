@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "feature": "arena",
+      "text": "The Arena, step 5: free for all is in. Queue alone at the Arena desk, fight up to 7 others for 5 minutes, and get back up 5 seconds after every knockdown. The most knockdowns wins."
+    },
+    {
+      "date": "2026-12-09",
+      "feature": "arena",
       "text": "The Arena, step 4: tournaments are in. Every hour the game holds a tournament, from 1v1 up to 5v5. Sign up at the Tournament desk, fight through the bracket, and the winners earn a champion title and a place on the winners' board."
     },
     {
@@ -10696,9 +10701,9 @@
       "name": "The Arena",
       "title": "Spars, team fights, tournaments, free for all and battle royale",
       "colour": "#c9963a",
-      "status": "Building: steps 1-4 of 7 done",
+      "status": "Building: steps 1-5 of 7 done",
       "progress": [
-        4,
+        5,
         7
       ],
       "intro": "Fight other players for fun, for rating and for Nindo Points. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, team tournaments, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as an open-air arena that anyone can walk into and watch.",
@@ -10721,7 +10726,7 @@
         ],
         [
           "Free for all",
-          "Up to 8 players for 5 minutes on the main floor. When you are knocked down you are back in 5 seconds. The most knockouts wins."
+          "Queue alone at the Arena desk. Up to 8 fighters, everyone against everyone on the main floor for 5 minutes. It starts once 3 people are in and nobody else joins for 30 seconds, or straight away with 8. When you are knocked down you are back on your feet 5 seconds later. A live board shows the top three. The most knockdowns wins."
         ],
         [
           "Battle royale",
