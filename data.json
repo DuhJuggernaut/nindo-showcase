@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-10",
+      "feature": "branded",
+      "text": "Brandborn, The Ember Tribunal, is designed: the first family of the Black Covenant, five dark families coming to the East Village."
+    },
+    {
+      "date": "2026-12-10",
       "feature": "villages",
       "text": "The South, East and West Villages are walled in, each in its own style: sandstone in the West, stone and timber in the South, and a coral ring inside the East's sea dome."
     },
@@ -10679,15 +10684,15 @@
     {
       "id": "branded",
       "group": "families",
-      "name": "Branded",
-      "title": "",
+      "name": "Brandborn",
+      "title": "The Ember Tribunal",
       "colour": "#d9471e",
-      "status": "Being designed",
+      "status": "Designed",
       "progress": [
         0,
         6
       ],
-      "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Branded fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
+      "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Brandborn fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
       "how": [
         [
           "Three brands",
@@ -10702,8 +10707,12 @@
           "The brands glow above a marked enemy's head, one mark for each brand, so your team can see who's ready to be punished."
         ],
         [
-          "The dark families",
-          "Branded is the first of five dark families planned for the East Village. Each one can be played alone, but they're made to help each other: the others will each get their own way to use an enemy Branded has marked."
+          "The Black Covenant",
+          "Brandborn is the first of the Black Covenant, five dark families planned for the East Village. Each one can be played alone, but they're made to help each other: the others will each get their own way to use an enemy Brandborn has marked. All five wear soot black, each with its own colour: Brandborn's glowing iron orange and ember gold."
+        ],
+        [
+          "Fair to fight",
+          "Others' heals burn off the newest brand on an ally, at most one every 2 seconds. Final Judgment reaches every branded enemy within 30 tiles, takes at most 45% of a player's health, and is cancelled by staggering or knocking down the caster. Bosses take every brand but are never held, rooted, pulled or knocked down."
         ]
       ],
       "techniques": [
