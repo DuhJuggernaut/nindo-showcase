@@ -4,6 +4,11 @@
     {
       "date": "2026-12-10",
       "feature": "territory-war",
+      "text": "Territory: every shrine now stands in the open, the East Village's on the sand and the Navy's on snowy islands."
+    },
+    {
+      "date": "2026-12-10",
+      "feature": "territory-war",
       "text": "Territory: holding land now pays your whole village (more mission pay, cheaper shops, extra herbs), and every village builds its own shrine. The villages are now the North, South, East and West Village."
     },
     {
@@ -10675,6 +10680,10 @@
         [
           "Every village builds its own shrine",
           "The North Village raises an ice pillar, the West Village a sandstone obelisk, the South Village a wooden forest gate, the East Village a coral spire with a glowing pearl, the Government a marble column, the Navy a ship's mast with an anchor and the Nomads a horned totem. The cloth on each shows who holds the land: plain linen, the holder's colour, or red edges while it is fought over."
+        ],
+        [
+          "Where the shrines stand",
+          "Every shrine stands in a clearing, so you can always see it and walk round its circle. The East Village's shrines stand on the sand by the sea, and the Navy's four each stand on a small snowy island in the frozen sea."
         ],
         [
           "Declaring war",
