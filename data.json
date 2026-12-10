@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-10",
+      "feature": "branded",
+      "text": "New family being designed: Branded, the first of five dark families coming to the East Village. It burns up to three brands onto its enemies, each weakening them a different way, then makes them pay."
+    },
+    {
+      "date": "2026-12-10",
       "feature": "territory-war",
       "text": "Territory: every territory now has a landmark that matches its name, like the ice fangs at Frostfang Pass, the anchor at Anchor Point and the covered wagon on Wagon Trail Flats."
     },
@@ -10660,6 +10665,101 @@
           "With the suggested numbers, your first evening of sparring and fighting pays for both Rank 2 Arts. A whole family takes about two to three weeks of evenings, with the Ultimate last."
         ]
       ],
+      "clips": []
+    },
+    {
+      "id": "branded",
+      "group": "families",
+      "name": "Branded",
+      "title": "",
+      "colour": "#d9471e",
+      "status": "Being designed",
+      "progress": [
+        0,
+        6
+      ],
+      "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Branded fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
+      "how": [
+        [
+          "Three brands",
+          "Brand of Ruin makes an enemy take 15% more damage. Brand of Withering cuts its healing by 20%. Brand of Torment slows it by 20%. An enemy can carry all three at once, one of each, and each lasts 8 seconds; branding it again refreshes that brand."
+        ],
+        [
+          "Dark Resonance",
+          "Your own Arts deal 3% more damage for each brand on the target, up to 9% at three."
+        ],
+        [
+          "Plain to see",
+          "The brands glow above a marked enemy's head, one mark for each brand, so your team can see who's ready to be punished."
+        ],
+        [
+          "The dark families",
+          "Branded is the first of five dark families planned for the East Village. Each one can be played alone, but they're made to help each other: the others will each get their own way to use an enemy Branded has marked."
+        ]
+      ],
+      "techniques": [
+        [
+          "Brand of Ruin",
+          "1",
+          "A burning sigil thrown from the hand. Applies Brand of Ruin."
+        ],
+        [
+          "Cursed Chains",
+          "1",
+          "Dark chains burst up round an enemy, holding it in place for a moment, then slowing it."
+        ],
+        [
+          "Brand of Withering",
+          "2",
+          "A seal flicked off two fingers that wraps the first enemy it meets. Applies Brand of Withering."
+        ],
+        [
+          "Curse Detonation",
+          "2",
+          "The curse bursts round an enemy, hurting everyone near it. More damage for every brand on it; three brands stagger it."
+        ],
+        [
+          "Brand of Torment",
+          "3",
+          "A sigil opens under an enemy and climbs onto it, unless it steps off in time. Applies Brand of Torment."
+        ],
+        [
+          "Shadow Sentence",
+          "3",
+          "The enemy's own shadow rises and holds it, longer if it carries all three brands."
+        ],
+        [
+          "Marked for Judgment",
+          "4",
+          "Every brand on an enemy flares at once: the more brands, the bigger the hit."
+        ],
+        [
+          "Binding Edict",
+          "4",
+          "Chains lash across an area, slowing everyone; branded enemies are held, and fully branded ones are dragged to the middle."
+        ],
+        [
+          "Sentence of the Damned",
+          "5",
+          "A huge cursed blade forms above a branded enemy and falls a moment later on the spot shown on the ground. More damage per brand; three brands knock it down."
+        ],
+        [
+          "Ritual of Suffering",
+          "5",
+          "A ritual circle that hurts only branded enemies standing in it, harder on those with all three."
+        ],
+        [
+          "Final Judgment",
+          "6",
+          "Ultimate. A burning sigil appears over every enemy carrying your brands as you channel; when the channel ends, every brand still on them explodes at once."
+        ],
+        [
+          "Domain of the Damned",
+          "6",
+          "Ultimate. A huge cursed domain, shown on the ground first, that keeps hurting everyone inside, branded enemies most."
+        ]
+      ],
+      "clipsNote": "Being designed: clips come as each rank is built.",
       "clips": []
     },
     {
