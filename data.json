@@ -1,6 +1,11 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "news": [
+    {
+      "date": "2026-12-10",
+      "feature": "family-tutors",
+      "text": "Family Tutors: spars now pay Nindo Points. Win a spar for 5, or lose after a real fight (both of you land 3 hits) for 2, up to 3 paying spars a day with the same person. And every family's tutor now has their own look, holding what their family fights with."
+    },
     {
       "date": "2026-12-10",
       "feature": "arena",
@@ -10594,9 +10599,9 @@
       "name": "Family Tutors",
       "title": "Learning your family's Arts",
       "colour": "#e2b75a",
-      "status": "Being designed: numbers chosen",
+      "status": "Being built: tutors in every house, points from fighting and spars",
       "progress": [
-        0,
+        2,
         3
       ],
       "intro": "Every family house has a tutor in its training hall, an elder of the family. You learn your family's Arts from them by spending Nindo Points, and you earn Nindo Points by playing with other people, not by grinding the same monsters alone.",
@@ -10604,6 +10609,10 @@
         [
           "Rank 1 is free",
           "When you join a family you know its two Rank 1 Arts straight away. Every Art you already have stays yours."
+        ],
+        [
+          "Every tutor is their own person",
+          "No two tutors look alike. Each has their own hair, face and beard, and holds what their family fights with. Families who fight bare-handed wear it on their fists: Ironfist's iron gauntlets, Ascendantborn's ball of Ki, Floeborn's bear claws and Angerborn's broken shackles. The others carry a family staff, like Krakenborn's trident, Wolfborn's blood-moon totem and Candyborn's lollipop. The tutor turns to look at you when you talk to them."
         ],
         [
           "Spend points at your tutor",
