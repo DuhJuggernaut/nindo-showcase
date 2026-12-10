@@ -4,6 +4,11 @@
     {
       "date": "2026-12-10",
       "feature": "family-tutors",
+      "text": "Family Tutors is complete: missions, territory shrines and village wars all pay Nindo Points, alongside fighting and spars."
+    },
+    {
+      "date": "2026-12-10",
+      "feature": "family-tutors",
       "text": "Family Tutors: spars now pay Nindo Points. Win a spar for 5, or lose after a real fight (both of you land 3 hits) for 2, up to 3 paying spars a day with the same person. And every family's tutor now has their own look, holding what their family fights with."
     },
     {
@@ -10599,9 +10604,9 @@
       "name": "Family Tutors",
       "title": "Learning your family's Arts",
       "colour": "#e2b75a",
-      "status": "Being built: tutors in every house, points from fighting and spars",
+      "status": "In the game: tutors in every house, and every way to earn Nindo Points",
       "progress": [
-        2,
+        3,
         3
       ],
       "intro": "Every family house has a tutor in its training hall, an elder of the family. You learn your family's Arts from them by spending Nindo Points, and you earn Nindo Points by playing with other people, not by grinding the same monsters alone.",
@@ -10628,7 +10633,7 @@
         ],
         [
           "Missions, territory and wars",
-          "Missions will pay too: 3 for an easy one, 8 for a hard one. Later, helping your village capture territory pays 10, and fighting in a village war pays 6, with 12 more for the winners."
+          "Missions pay too: 3 for a D mission, 5 for a C, 8 for a B and 12 for an A. Capturing a territory shrine for your village pays 10 and defending one pays 5, up to 3 a day. Fighting in a village war pays 6, or 12 if your village wins, and helping an allied village pays half."
         ],
         [
           "How long it takes",
