@@ -4,6 +4,11 @@
     {
       "date": "2026-12-10",
       "feature": "branded",
+      "text": "Brandborn's Rank 3 is in the game: Brand of Torment burns a spiral onto the ground that coils up anyone still standing on it, slowing them, and Shadow Sentence turns an enemy's own shadow into clawed hands that hold them in place."
+    },
+    {
+      "date": "2026-12-10",
+      "feature": "branded",
       "text": "Brandborn's Rank 2 is in the game: Brand of Withering sends a burning paper talisman that cuts healing, and Curse Detonation bursts harder for every brand on its target. Rank 1 got a new look too: Brand of Ruin now forms in the air and launches itself, and Cursed Chains burst out of a dark rift."
     },
     {
@@ -10697,9 +10702,9 @@
       "name": "Brandborn",
       "title": "The Ember Tribunal",
       "colour": "#d9471e",
-      "status": "Being built: Ranks 1 and 2 in the game",
+      "status": "Being built: Ranks 1 to 3 in the game",
       "progress": [
-        2,
+        3,
         6
       ],
       "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Brandborn fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
