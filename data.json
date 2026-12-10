@@ -4,6 +4,11 @@
     {
       "date": "2026-12-10",
       "feature": "branded",
+      "text": "Brandbound's Rank 5 is in the game: Sentence of the Damned hangs a huge cursed blade over a branded enemy and drops it a second later on anyone still in its burning circle, and Ritual of Suffering opens a five-pointed ritual circle that burns every branded enemy inside each second."
+    },
+    {
+      "date": "2026-12-10",
+      "feature": "branded",
       "text": "Brandbound's Rank 4 is in the game: Marked for Judgment drives every brand on an enemy down into them at once, hitting harder the more they carry, and Binding Edict whips chains across a wide circle, slowing everyone and holding the branded in place."
     },
     {
@@ -10707,9 +10712,9 @@
       "name": "Brandbound",
       "title": "The Ember Tribunal",
       "colour": "#d9471e",
-      "status": "Being built: Ranks 1 to 4 in the game",
+      "status": "Being built: Ranks 1 to 5 in the game",
       "progress": [
-        4,
+        5,
         6
       ],
       "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Brandbound fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
