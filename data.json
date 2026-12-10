@@ -4,6 +4,11 @@
     {
       "date": "2026-12-10",
       "feature": "branded",
+      "text": "Brandborn's Rank 1 is in the game: Brand of Ruin throws a burning sigil that makes its target take 15% more damage from every hit, and Cursed Chains bursts up round an enemy to hold it, then slow it."
+    },
+    {
+      "date": "2026-12-10",
+      "feature": "branded",
       "text": "Brandborn, The Ember Tribunal, is designed: the first family of the Black Covenant, five dark families coming to the East Village."
     },
     {
@@ -10687,9 +10692,9 @@
       "name": "Brandborn",
       "title": "The Ember Tribunal",
       "colour": "#d9471e",
-      "status": "Designed",
+      "status": "Being built: Rank 1 in the game",
       "progress": [
-        0,
+        1,
         6
       ],
       "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Brandborn fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
