@@ -2,6 +2,11 @@
   "updated": "2026-12-09",
   "news": [
     {
+      "date": "2026-12-10",
+      "feature": "arena",
+      "text": "The Arena, step 6: battle royale is in. Queue at the Arena desk as a solo, a duo or a squad of 4, and fight up to 40 players in the valley behind the arena. Supply boxes give back health and Life Force, the safe area shrinks in steps over about 10 minutes, and the last team standing wins. Also new: the two Arts of each rank from 3 to 6 now share one cooldown, so you pick which one fits the moment."
+    },
+    {
       "date": "2026-12-09",
       "feature": "arena",
       "text": "The Arena, step 5: free for all is in. Queue alone at the Arena desk, fight up to 7 others for 5 minutes, and get back up 5 seconds after every knockdown. The most knockdowns wins."
@@ -10701,9 +10706,9 @@
       "name": "The Arena",
       "title": "Spars, team fights, tournaments, free for all and battle royale",
       "colour": "#c9963a",
-      "status": "Building: steps 1-5 of 7 done",
+      "status": "Building: steps 1-6 of 7 done",
       "progress": [
-        5,
+        6,
         7
       ],
       "intro": "Fight other players for fun, for rating and for Nindo Points. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, team tournaments, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as an open-air arena that anyone can walk into and watch.",
@@ -10730,7 +10735,7 @@
         ],
         [
           "Battle royale",
-          "Up to 20 players in solos, duos or squads, in the walled highland valley behind the arena: pine woods, boulders, old ruins and a stream you can only cross at two bridges. Everyone fights with their own Arts and weapons; supply boxes only heal and restore Chakra. The safe area shrinks in steps, and the next one is always shown before it moves. The last player or team standing wins."
+          "Up to 40 players as solos, duos or squads of 4, in the walled highland valley behind the arena: pine woods, boulders, old ruins and a stream. Teams start spread round the edge, and everyone fights with their own Arts and weapons. Walking onto one of the 30 supply boxes gives back health and Life Force. The safe area shrinks in 5 steps over about 10 minutes; the next ring shows on the ground and the maps 30 seconds before it moves, and staying outside hurts more each step. Alone, a knockdown puts you out. In a team, only a teammate can revive you, and once you are out you can watch your team. The last player or team standing wins, and that win lets you into the 4v4 and 5v5 tournaments."
         ],
         [
           "Rating and rewards",
