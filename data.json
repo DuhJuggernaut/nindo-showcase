@@ -4,27 +4,27 @@
     {
       "date": "2026-12-10",
       "feature": "branded",
-      "text": "Brandborn's Rank 4 is in the game: Marked for Judgment drives every brand on an enemy down into them at once, hitting harder the more they carry, and Binding Edict whips chains across a wide circle, slowing everyone and holding the branded in place."
+      "text": "Brandbound's Rank 4 is in the game: Marked for Judgment drives every brand on an enemy down into them at once, hitting harder the more they carry, and Binding Edict whips chains across a wide circle, slowing everyone and holding the branded in place."
     },
     {
       "date": "2026-12-10",
       "feature": "branded",
-      "text": "Brandborn's Rank 3 is in the game: Brand of Torment burns a spiral onto the ground that coils up anyone still standing on it, slowing them, and Shadow Sentence turns an enemy's own shadow into clawed hands that hold them in place."
+      "text": "Brandbound's Rank 3 is in the game: Brand of Torment burns a spiral onto the ground that coils up anyone still standing on it, slowing them, and Shadow Sentence turns an enemy's own shadow into clawed hands that hold them in place."
     },
     {
       "date": "2026-12-10",
       "feature": "branded",
-      "text": "Brandborn's Rank 2 is in the game: Brand of Withering sends a burning paper talisman that cuts healing, and Curse Detonation bursts harder for every brand on its target. Rank 1 got a new look too: Brand of Ruin now forms in the air and launches itself, and Cursed Chains burst out of a dark rift."
+      "text": "Brandbound's Rank 2 is in the game: Brand of Withering sends a burning paper talisman that cuts healing, and Curse Detonation bursts harder for every brand on its target. Rank 1 got a new look too: Brand of Ruin now forms in the air and launches itself, and Cursed Chains burst out of a dark rift."
     },
     {
       "date": "2026-12-10",
       "feature": "branded",
-      "text": "Brandborn's Rank 1 is in the game: Brand of Ruin throws a burning sigil that makes its target take 15% more damage from every hit, and Cursed Chains bursts up round an enemy to hold it, then slow it."
+      "text": "Brandbound's Rank 1 is in the game: Brand of Ruin throws a burning sigil that makes its target take 15% more damage from every hit, and Cursed Chains bursts up round an enemy to hold it, then slow it."
     },
     {
       "date": "2026-12-10",
       "feature": "branded",
-      "text": "Brandborn, The Ember Tribunal, is designed: the first family of the Black Covenant, five dark families coming to the East Village."
+      "text": "Brandbound, The Ember Tribunal, is designed: the first family of the Forbidden Five, five dark families coming to the East Village."
     },
     {
       "date": "2026-12-10",
@@ -10704,7 +10704,7 @@
     {
       "id": "branded",
       "group": "families",
-      "name": "Brandborn",
+      "name": "Brandbound",
       "title": "The Ember Tribunal",
       "colour": "#d9471e",
       "status": "Being built: Ranks 1 to 4 in the game",
@@ -10712,7 +10712,7 @@
         4,
         6
       ],
-      "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Brandborn fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
+      "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Brandbound fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
       "how": [
         [
           "Three brands",
@@ -10727,8 +10727,8 @@
           "The brands glow above a marked enemy's head, one mark for each brand, so your team can see who's ready to be punished."
         ],
         [
-          "The Black Covenant",
-          "Brandborn is the first of the Black Covenant, five dark families planned for the East Village. Each one can be played alone, but they're made to help each other: the others will each get their own way to use an enemy Brandborn has marked. All five wear soot black, each with its own colour: Brandborn's glowing iron orange and ember gold."
+          "The Forbidden Five",
+          "Brandbound is the first of the Forbidden Five, five dark families planned for the East Village. Each one can be played alone, but they're made to help each other: the others will each get their own way to use an enemy Brandbound has marked. All five wear soot black, each with its own colour: Brandbound's glowing iron orange and ember gold."
         ],
         [
           "Fair to fight",
