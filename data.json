@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-10",
+      "feature": "territory-war",
+      "text": "Territory: holding land now pays your whole village (more mission pay, cheaper shops, extra herbs), and every village builds its own shrine. The villages are now the North, South, East and West Village."
+    },
+    {
+      "date": "2026-12-10",
       "feature": "family-tutors",
       "text": "Family Tutors is complete: missions, territory shrines and village wars all pay Nindo Points, alongside fighting and spars."
     },
@@ -204,7 +209,7 @@
     {
       "date": "2026-12-07",
       "feature": "gingerbreadborn",
-      "text": "Being designed: Gingerbreadborn, the Southern Village's fifth and last candy family. They command a gingerbread army that charges in straight lines, shield and heal the team, and whatever gingerbread breaks leaves a healing piece behind. Their big move traps everyone inside a giant gingerbread house. 13 choices are open."
+      "text": "Being designed: Gingerbreadborn, the South Village's fifth and last candy family. They command a gingerbread army that charges in straight lines, shield and heal the team, and whatever gingerbread breaks leaves a healing piece behind. Their big move traps everyone inside a giant gingerbread house. 13 choices are open."
     },
     {
       "date": "2026-12-07",
@@ -289,7 +294,7 @@
     {
       "date": "2026-12-07",
       "feature": "candyborn",
-      "text": "Being designed: Candyborn, the Southern Village's fourth candy family. Their body is liquid candy in seven colours at once: they coat enemies layer by layer until they're sealed in a hard candy shell, and finish with a giant candy wave. 12 choices are open."
+      "text": "Being designed: Candyborn, the South Village's fourth candy family. Their body is liquid candy in seven colours at once: they coat enemies layer by layer until they're sealed in a hard candy shell, and finish with a giant candy wave. 12 choices are open."
     },
     {
       "date": "2026-12-06",
@@ -374,7 +379,7 @@
     {
       "date": "2026-12-06",
       "feature": "candyland",
-      "text": "Candy Land is built: a small candy town west of the Southern Village, with a big house for each candy family and two plots saved for the families still to come."
+      "text": "Candy Land is built: a small candy town west of the South Village, with a big house for each candy family and two plots saved for the families still to come."
     },
     {
       "date": "2026-12-06",
@@ -459,7 +464,7 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
-      "text": "Gummyborn step 1 is in: pick the family in the Southern Village, stretchy 2-tile jabs and hop-kicks stick gummy on enemies, slowing them more with each blob until they're stuck in place, and Gummyborn Arts will shake off gummy blobs that heal you."
+      "text": "Gummyborn step 1 is in: pick the family in the South Village, stretchy 2-tile jabs and hop-kicks stick gummy on enemies, slowing them more with each blob until they're stuck in place, and Gummyborn Arts will shake off gummy blobs that heal you."
     },
     {
       "date": "2026-12-05",
@@ -469,7 +474,7 @@
     {
       "date": "2026-12-05",
       "feature": "gummyborn",
-      "text": "New family being designed: Gummyborn, the Southern Village's stretchy, sticky gummy brawlers who swing on strands and fling enemies around. Twelve choices are still being decided."
+      "text": "New family being designed: Gummyborn, the South Village's stretchy, sticky gummy brawlers who swing on strands and fling enemies around. Twelve choices are still being decided."
     },
     {
       "date": "2026-12-05",
@@ -539,7 +544,7 @@
     {
       "date": "2026-12-04",
       "feature": "peppermintborn",
-      "text": "Building Peppermintborn has started: first the family itself in the Southern Village, the candy weapon in its three forms, switching between them, and punches and kicks that become thrusts, arrows and bolts."
+      "text": "Building Peppermintborn has started: first the family itself in the South Village, the candy weapon in its three forms, switching between them, and punches and kicks that become thrusts, arrows and bolts."
     },
     {
       "date": "2026-12-04",
@@ -549,7 +554,7 @@
     {
       "date": "2026-12-04",
       "feature": "peppermintborn",
-      "text": "A new family is being designed: Peppermintborn, Chocolateborn's candy cousin from the Southern Village. One candy weapon moulds into a Spear, a Bow or a Staff, and each form hits with a different stat."
+      "text": "A new family is being designed: Peppermintborn, Chocolateborn's candy cousin from the South Village. One candy weapon moulds into a Spear, a Bow or a Staff, and each form hits with a different stat."
     },
     {
       "date": "2026-12-04",
@@ -589,7 +594,7 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
-      "text": "Chocolateborn can now be made: pick it in the Southern Village and choose White or Dark chocolate (one free change later from your character card). Your chocolate and what it's doing show under your health. See how both chocolates look"
+      "text": "Chocolateborn can now be made: pick it in the South Village and choose White or Dark chocolate (one free change later from your character card). Your chocolate and what it's doing show under your health. See how both chocolates look"
     },
     {
       "date": "2026-12-04",
@@ -604,7 +609,7 @@
     {
       "date": "2026-12-04",
       "feature": "chocolateborn",
-      "text": "Chocolateborn: the plan is settled. A Southern Village family; pick White or Dark when you make your character (one free change later), and the giant of rank 5 is the Chocolate Titan"
+      "text": "Chocolateborn: the plan is settled. A South Village family; pick White or Dark when you make your character (one free change later), and the giant of rank 5 is the Chocolate Titan"
     },
     {
       "date": "2026-12-04",
@@ -659,7 +664,7 @@
     {
       "date": "2026-12-03",
       "feature": "ascendantborn",
-      "text": "Ascendantborn have their own family outfit: an amber-gold training gi with a white sash, the Northern Village emblem on the chest and a raised fist in a flaring aura on the back."
+      "text": "Ascendantborn have their own family outfit: an amber-gold training gi with a white sash, the North Village emblem on the chest and a raised fist in a flaring aura on the back."
     },
     {
       "date": "2026-12-03",
@@ -986,7 +991,7 @@
         6,
         6
       ],
-      "intro": "A Northern Village family that hunts like a wolf. Wolfborn get faster as their prey gets weaker, heal through every claw that lands, scare enemies into running, and fight harder when their pack falls. At the top rank they turn into a towering werewolf.",
+      "intro": "A North Village family that hunts like a wolf. Wolfborn get faster as their prey gets weaker, heal through every claw that lands, scare enemies into running, and fight harder when their pack falls. At the top rank they turn into a towering werewolf.",
       "how": [
         [
           "Bloodtrail",
@@ -1628,7 +1633,7 @@
         6,
         6
       ],
-      "intro": "Southern Village brawlers whose wounds only make them angrier. The more an AngerBorn bleeds, the faster they heal and the harder they hit. And something far larger waits under the skin: the Behemoth, a second body with its own health, so an enemy may have to beat the same AngerBorn twice in one fight.",
+      "intro": "South Village brawlers whose wounds only make them angrier. The more an AngerBorn bleeds, the faster they heal and the harder they hit. And something far larger waits under the skin: the Behemoth, a second body with its own health, so an enemy may have to beat the same AngerBorn twice in one fight.",
       "how": [
         [
           "Endless Rage",
@@ -2154,7 +2159,7 @@
         6,
         6
       ],
-      "intro": "Southern Village juggernauts who get stronger the faster they move. Once a ForceBorn gets going, stopping them is the other side's problem: every stomp throws out a shockwave, every charge carries them through a crowd, and at the top rank they swell into the Unstoppable Form, which nothing can harm at full speed.",
+      "intro": "South Village juggernauts who get stronger the faster they move. Once a ForceBorn gets going, stopping them is the other side's problem: every stomp throws out a shockwave, every charge carries them through a crowd, and at the top rank they swell into the Unstoppable Form, which nothing can harm at full speed.",
       "how": [
         [
           "Force",
@@ -2350,7 +2355,7 @@
         6,
         6
       ],
-      "intro": "An Eastern Village family bound to the kraken of the deep. Krakenborn don't chase: they raise tentacles round the ground they mean to hold and make enemies fight inside their reach. The tentacles are their weapon, their shield and their healing, and every one they set makes the ground around them more dangerous.",
+      "intro": "An East Village family bound to the kraken of the deep. Krakenborn don't chase: they raise tentacles round the ground they mean to hold and make enemies fight inside their reach. The tentacles are their weapon, their shield and their healing, and every one they set makes the ground around them more dangerous.",
       "how": [
         [
           "Abyssal Devourer",
@@ -2742,7 +2747,7 @@
         6,
         6
       ],
-      "intro": "An Eastern Village family of sinister, unpredictable fighters. Serpentborn win through poison, binds and sabotage: every bite makes the enemy weaker, and once they're weak enough the serpent coils round them and doesn't let go. At the top rank they burst out of their skin as an enormous serpent.",
+      "intro": "An East Village family of sinister, unpredictable fighters. Serpentborn win through poison, binds and sabotage: every bite makes the enemy weaker, and once they're weak enough the serpent coils round them and doesn't let go. At the top rank they burst out of their skin as an enormous serpent.",
       "how": [
         [
           "Serpent Venom",
@@ -2949,7 +2954,7 @@
         6,
         6
       ],
-      "intro": "A Northern Village family bonded with polar bears. Floeborn are enormous predators who refuse to be moved: they close the distance, soak up punishment behind layers of ice armour, slow anyone trying to escape and tear through groups with huge bear swipes. You can run from the polar bear, but you can't easily get away.",
+      "intro": "A North Village family bonded with polar bears. Floeborn are enormous predators who refuse to be moved: they close the distance, soak up punishment behind layers of ice armour, slow anyone trying to escape and tear through groups with huge bear swipes. You can run from the polar bear, but you can't easily get away.",
       "how": [
         [
           "Glacial Shields",
@@ -3135,7 +3140,7 @@
         6,
         6
       ],
-      "intro": "A Northern Village family who fight from range with ice. Frostveil take over a battlefield the longer a fight runs: needles and shards slow their enemies, mirrors of ice let them strike from unexpected places, and a heavy ice attack shatters everything they've built up for a burst of damage.",
+      "intro": "A North Village family who fight from range with ice. Frostveil take over a battlefield the longer a fight runs: needles and shards slow their enemies, mirrors of ice let them strike from unexpected places, and a heavy ice attack shatters everything they've built up for a burst of damage.",
       "how": [
         [
           "Cold",
@@ -3310,7 +3315,7 @@
         6,
         6
       ],
-      "intro": "A Northern Village family of pure hand-to-hand fighters. No weapons, no projectiles: just punches, elbows, shoulders and gauntlets. Ironfist close the distance, overwhelm you with relentless combinations, and get more dangerous the longer they stay in your face. Their straight-line charges can be sidestepped, though, and a miss is punished.",
+      "intro": "A North Village family of pure hand-to-hand fighters. No weapons, no projectiles: just punches, elbows, shoulders and gauntlets. Ironfist close the distance, overwhelm you with relentless combinations, and get more dangerous the longer they stay in your face. Their straight-line charges can be sidestepped, though, and a miss is punished.",
       "how": [
         [
           "Relentless Pursuit",
@@ -3496,7 +3501,7 @@
         6,
         6
       ],
-      "intro": "A Northern Village family of exact, close-range fighters. Clear-Eye don't overpower you: they read your attack, step out of it, and answer with palm strikes and pressure-point hits that land exactly where they mean them to. Every clean hit builds Precision, and a patient Clear-Eye cashes it all in on one decisive blow.",
+      "intro": "A North Village family of exact, close-range fighters. Clear-Eye don't overpower you: they read your attack, step out of it, and answer with palm strikes and pressure-point hits that land exactly where they mean them to. Every clean hit builds Precision, and a patient Clear-Eye cashes it all in on one decisive blow.",
       "how": [
         [
           "Precision",
@@ -3675,7 +3680,7 @@
         6,
         6
       ],
-      "intro": "A Northern Village family who grow their weapons and armour from their own bones. Swords form in their hands, darts and spears fly from their palms, and at the highest ranks whole fields and cathedrals of bone rise out of the ground to wall enemies in.",
+      "intro": "A North Village family who grow their weapons and armour from their own bones. Swords form in their hands, darts and spears fly from their palms, and at the highest ranks whole fields and cathedrals of bone rise out of the ground to wall enemies in.",
       "how": [
         [
           "Living Skeleton",
@@ -4033,7 +4038,7 @@
         6,
         6
       ],
-      "intro": "A Northern Village family of predatory assassins. Momentumborn don't fight fair: feints, elbows, low blows and joint locks open you up, cripple you, and set up one brutal finishing strike. Without an opening they're far less frightening, so they hunt for one.",
+      "intro": "A North Village family of predatory assassins. Momentumborn don't fight fair: feints, elbows, low blows and joint locks open you up, cripple you, and set up one brutal finishing strike. Without an opening they're far less frightening, so they hunt for one.",
       "how": [
         [
           "Predator's Momentum",
@@ -4212,7 +4217,7 @@
         6,
         6
       ],
-      "intro": "A Northern Village family of martial artists who train until their bodies break their limits. An Ascendantborn soaks up punishment early in a fight, and every blow they take fills their Awakening. Once it's full they change, and for the rest of the fight they plant their feet and fire pure energy: beams, bolts and great spheres of light. No element touches it, so nothing resists it but plain toughness.",
+      "intro": "A North Village family of martial artists who train until their bodies break their limits. An Ascendantborn soaks up punishment early in a fight, and every blow they take fills their Awakening. Once it's full they change, and for the rest of the fight they plant their feet and fire pure energy: beams, bolts and great spheres of light. No element touches it, so nothing resists it but plain toughness.",
       "how": [
         [
           "Awakening",
@@ -4382,7 +4387,7 @@
           "id": "asc_o1",
           "file": "clips/asc_outfit-moves.mp4",
           "title": "The family training gi",
-          "text": "Walking and running in all 8 directions in the amber-gold training gi: a white sash and wristbands, the Northern Village emblem on the chest and the family crest, a raised fist in a flaring aura, on the back.",
+          "text": "Walking and running in all 8 directions in the amber-gold training gi: a white sash and wristbands, the North Village emblem on the chest and the family crest, a raised fist in a flaring aura, on the back.",
           "date": "2026-12-03"
         },
         {
@@ -4524,7 +4529,7 @@
         4,
         4
       ],
-      "intro": "Family outfits for Peppermintborn and Chocolateborn, the Southern Village's two candy families. They take their mood from a bright, storybook candy world: sweets you could almost eat, striped and glossy and wrapped. The Southern Village is warm, so nothing here is a heavy coat. Peppermintborn wears the Candy-Cane Duelist and Chocolateborn wears the Wrapped Bar. The other four designs are kept for later as outfits to buy in the store.",
+      "intro": "Family outfits for Peppermintborn and Chocolateborn, the South Village's two candy families. They take their mood from a bright, storybook candy world: sweets you could almost eat, striped and glossy and wrapped. The South Village is warm, so nothing here is a heavy coat. Peppermintborn wears the Candy-Cane Duelist and Chocolateborn wears the Wrapped Bar. The other four designs are kept for later as outfits to buy in the store.",
       "how": [
         [
           "One outfit per family",
@@ -4695,7 +4700,7 @@
         4,
         4
       ],
-      "intro": "Gummyborn, the Southern Village's third candy family, has its family outfit and its own family crest. Wearing it, a Gummyborn is a living gummy person: head, face, arms and legs all glossy see-through gummy candy, in an open cream vest, a belt of gummy beads, baggy cream trousers and plum shin wraps. The gummy body takes the player's own gummy colour.",
+      "intro": "Gummyborn, the South Village's third candy family, has its family outfit and its own family crest. Wearing it, a Gummyborn is a living gummy person: head, face, arms and legs all glossy see-through gummy candy, in an open cream vest, a belt of gummy beads, baggy cream trousers and plum shin wraps. The gummy body takes the player's own gummy colour.",
       "how": [
         [
           "Steps",
@@ -4707,7 +4712,7 @@
         ],
         [
           "Who can wear it",
-          "Gummyborn from the Southern Village. It's in your bag like every family outfit."
+          "Gummyborn from the South Village. It's in your bag like every family outfit."
         ],
         [
           "The crest",
@@ -4770,7 +4775,7 @@
         6,
         6
       ],
-      "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate. A Southern Village family.",
+      "intro": "A family that floods the ground with chocolate first and fights second. Every Art leaves chocolate behind, and one switch turns all of it boiling hot or rock hard. Enemies trapped in hardened chocolate can be eaten by the whole team for huge damage, and the bites heal whoever lands them. Each Chocolateborn chooses to be White chocolate or Dark chocolate. A South Village family.",
       "how": [
         [
           "Chocolate on the ground",
@@ -5072,7 +5077,7 @@
         6,
         6
       ],
-      "intro": "Chocolateborn's candy cousin from the Southern Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
+      "intro": "Chocolateborn's candy cousin from the South Village. A Peppermintborn moulds one candy weapon into whatever the fight needs: a Candy Cane Spear up close, a Peppermint Bow at range, or a Peppermint Staff for casting. Each form hits with a different stat, so the same family can be built three very different ways. Its strength is switching, not raw damage.",
       "how": [
         [
           "Three forms, three stats",
@@ -5314,7 +5319,7 @@
         6,
         6
       ],
-      "intro": "The Southern Village's third candy family, after Chocolateborn and Peppermintborn. A Gummyborn has no weapon: its own stretchy, sticky gummy body is the weapon. It swings across the field on gummy strands, bounces off walls, sticks enemies to itself, then drags, flings and piles them up wherever it wants. Very fast and very hard to shake off, but never impossible to escape.",
+      "intro": "The South Village's third candy family, after Chocolateborn and Peppermintborn. A Gummyborn has no weapon: its own stretchy, sticky gummy body is the weapon. It swings across the field on gummy strands, bounces off walls, sticks enemies to itself, then drags, flings and piles them up wherever it wants. Very fast and very hard to shake off, but never impossible to escape.",
       "how": [
         [
           "Stickiness",
@@ -5603,7 +5608,7 @@
         6,
         6
       ],
-      "intro": "The Southern Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
+      "intro": "The South Village's fourth candy family. A Candyborn's whole body is liquid candy. It whips, pours and floods candy over its enemies, layering it on until they're sealed inside a hard candy shell, and then the whole team breaks the shell with its heaviest hits. A candy mage that controls the battlefield, and hard to hurt with fists and blades.",
       "how": [
         [
           "Colours",
@@ -5882,7 +5887,7 @@
         6,
         6
       ],
-      "intro": "The Southern Village's fifth and last candy family. A Gingerbreadborn commands a gingerbread army: little soldiers that charge in straight lines and stop after a set distance, so aiming them to catch several enemies is how it does its damage. It shields and heals the team, and whatever gingerbread it builds leaves a piece behind when it breaks that heals whoever eats it, the candy families most of all. A support tank that hits hard when played well.",
+      "intro": "The South Village's fifth and last candy family. A Gingerbreadborn commands a gingerbread army: little soldiers that charge in straight lines and stop after a set distance, so aiming them to catch several enemies is how it does its damage. It shields and heals the team, and whatever gingerbread it builds leaves a piece behind when it breaks that heals whoever eats it, the candy families most of all. A support tank that hits hard when played well.",
       "how": [
         [
           "Colours",
@@ -6130,7 +6135,7 @@
         4,
         4
       ],
-      "intro": "Candyborn, the Southern Village's fourth candy family, has its family outfit and its own family crest. The Candy Court Mage wears a sleeveless open robe of glossy swirled candy in all seven candy colours over a cream shirt, with a belt of round candy beads, baggy cream trousers and sandals. His arms are bare and his own hair shows.",
+      "intro": "Candyborn, the South Village's fourth candy family, has its family outfit and its own family crest. The Candy Court Mage wears a sleeveless open robe of glossy swirled candy in all seven candy colours over a cream shirt, with a belt of round candy beads, baggy cream trousers and sandals. His arms are bare and his own hair shows.",
       "how": [
         [
           "Steps",
@@ -6138,7 +6143,7 @@
         ],
         [
           "Who can wear it",
-          "Candyborn from the Southern Village. It's in your bag like every family outfit."
+          "Candyborn from the South Village. It's in your bag like every family outfit."
         ],
         [
           "The crest",
@@ -9419,7 +9424,7 @@
       },
       "techniques": [
         [
-          "Northern Village",
+          "North Village",
           "Snow: soft flakes drifting down slowly",
           "A frozen home where toughness and loyalty keep you alive. Its families prize discipline, hardy bodies and skills sharpened by generations of bitter winters. Families: Clear-Eye, Boneforge, Frostveil, Ironfist, Momentumborn, Wolfborn, Floeborn, Ascendantborn."
         ],
@@ -9429,7 +9434,7 @@
           "A military city built on order, sea power and the law. Its families train to control a fight, protect their crews and finish hard missions. Families: Stormblade, Echostrike, Swordsaint, Earthbreaker, Chainbound, Shieldborn, Gatorborn."
         ],
         [
-          "Eastern Village",
+          "East Village",
           "Rain, always: thin pale streaks and wet ground (the sealed tunnel stays dry)",
           "A home beneath the ocean, shaped by water, ancient seals and the old ways of the sea. The Abyssborn and Currentweaver both trace their gifts to a blessing from the Deep Sea Terror. Families: Waterbody, Sealheart, Serpentborn, Toadpact, Abyssborn, Currentweaver, Krakenborn."
         ],
@@ -9439,7 +9444,7 @@
           "Wanderers who live by moving and giving back to the land. They learn from animals, roots, spores and the balance of nature. The beast families began here. Families: Hivekeeper, Boarborn, Skyborn, Ursaborn, Rootblood, Venomveil, Sporeveil, Dactylborn, Dragonkinborn."
         ],
         [
-          "Southern Village",
+          "South Village",
           "Windy: green leaves blowing through the streets",
           "A rich, ambitious city where fame and strong techniques make a family's name. Fire is honoured most, alongside the mind and healing. Families: Flamegaze, Firestaff, Smokeborn, Mindlink, Bloomheal, Felineborn, Forceborn, Angerborn, Chocolateborn."
         ],
@@ -9449,7 +9454,7 @@
           "A home of intelligence, secrets and strange research, living on the uneasy line between public order and hidden experiments. Families: Shadowbind, Dreamweave, Bloodweave, Bloodpact, Inkborn, Houndborn."
         ],
         [
-          "Western Village",
+          "West Village",
           "Sunny: faint golden dust in the air",
           "A desert home that survives on clever defences and hard building. Its people turn harsh land to their advantage with constructs, traps and explosives. Families: Giantbody, Stringhand, Sandguard, Ironforge, Blastwright, Glassveil, Stingborn."
         ]
@@ -9457,7 +9462,7 @@
       "clips": [
         {
           "file": "clips/weather_north.mp4",
-          "title": "Northern Village: snow",
+          "title": "North Village: snow",
           "text": "Soft flakes drift slowly down over the frozen town.",
           "date": "2026-12-04"
         },
@@ -9469,7 +9474,7 @@
         },
         {
           "file": "clips/weather_ocean.mp4",
-          "title": "Eastern Village: rain",
+          "title": "East Village: rain",
           "text": "Rain never stops under the ocean: pale streaks, splashes and puddles on the stone. The sealed tunnel in stays dry.",
           "date": "2026-12-04"
         },
@@ -9481,7 +9486,7 @@
         },
         {
           "file": "clips/weather_south.mp4",
-          "title": "Southern Village: windy",
+          "title": "South Village: windy",
           "text": "Green leaves blow down the city's streets.",
           "date": "2026-12-04"
         },
@@ -9493,7 +9498,7 @@
         },
         {
           "file": "clips/weather_desert.mp4",
-          "title": "Western Village: sunny",
+          "title": "West Village: sunny",
           "text": "Clear sun with faint golden dust floating over the sand.",
           "date": "2026-12-04"
         },
@@ -9516,15 +9521,15 @@
         5,
         5
       ],
-      "intro": "Just west of the Southern Village, at the end of its west road, sits Candy Land: a small candy town that belongs to the Southern Village. Each candy family has a big house there, in its own colours.",
+      "intro": "Just west of the South Village, at the end of its west road, sits Candy Land: a small candy town that belongs to the South Village. Each candy family has a big house there, in its own colours.",
       "how": [
         [
           "Where it is",
-          "Walk out of the Southern Village along its west road. The road runs straight into the main candy street."
+          "Walk out of the South Village along its west road. The road runs straight into the main candy street."
         ],
         [
-          "Part of the Southern Village",
-          "You still choose the Southern Village when you make a character. Its laws apply in Candy Land too."
+          "Part of the South Village",
+          "You still choose the South Village when you make a character. Its laws apply in Candy Land too."
         ],
         [
           "Family houses",
@@ -9625,7 +9630,7 @@
           "id": "road",
           "file": "clips/cl_road_in.png",
           "title": "The road in",
-          "text": "Where the Southern Village road reaches town, by the Candy Land sign.",
+          "text": "Where the South Village road reaches town, by the Candy Land sign.",
           "date": "2026-12-06"
         },
         {
@@ -10453,7 +10458,7 @@
         ],
         [
           "Fainting",
-          "At 0% you faint completely. The clinic's ambulance (the white van in the Southern Village) comes for you: two medics lift you onto a stretcher and wheel you inside, and you wake in a ward bed with a lingering injury until you're treated."
+          "At 0% you faint completely. The clinic's ambulance (the white van in the South Village) comes for you: two medics lift you onto a stretcher and wheel you inside, and you wake in a ward bed with a lingering injury until you're treated."
         ],
         [
           "Who",
@@ -10532,14 +10537,14 @@
           "id": "delivery",
           "file": "clips/mis_delivery.mp4",
           "title": "A D-rank delivery",
-          "text": "Walk into the Southern Village's palace, ask the Mission Officer at his desk for a delivery, and carry the sealed package to Akari outside the Angerborn house. The scroll on the left shows the job, and handing it over pays 50 Embers and 3 Nindo Points. Every village has three delivery routes and pays for up to 10 deliveries a day.",
+          "text": "Walk into the South Village's palace, ask the Mission Officer at his desk for a delivery, and carry the sealed package to Akari outside the Angerborn house. The scroll on the left shows the job, and handing it over pays 50 Embers and 3 Nindo Points. Every village has three delivery routes and pays for up to 10 deliveries a day.",
           "date": "2026-12-09"
         },
         {
           "id": "escort",
           "file": "clips/mis_escort.mp4",
           "title": "A C-rank escort",
-          "text": "Take an escort from the Mission Officer and lead Emi the Traveller out of the Southern Village. Road bandits spring an ambush on the open forest road and run in from a few tiles away, and every swing winds up so you can see it coming. Bring Emi safely to the Guildhall to earn 120 Embers and 5 Nindo Points, shared by everyone in your squad who is nearby. Squads of up to four can take C-rank missions together, and outlaw hunts pay the same.",
+          "text": "Take an escort from the Mission Officer and lead Emi the Traveller out of the South Village. Road bandits spring an ambush on the open forest road and run in from a few tiles away, and every swing winds up so you can see it coming. Bring Emi safely to the Guildhall to earn 120 Embers and 5 Nindo Points, shared by everyone in your squad who is nearby. Squads of up to four can take C-rank missions together, and outlaw hunts pay the same.",
           "date": "2026-12-09"
         },
         {
@@ -10593,7 +10598,7 @@
           "id": "walk",
           "file": "clips/world_mist.mp4",
           "title": "Mist over unmapped land",
-          "text": "A Southern player heads into the Western Desert, which they haven't mapped yet. The great road stays clear, while the desert either side lies under a slow, drifting mist that opens up around them as they walk. In the Desert Village they find its Trail Scribe and accept the survey: the mist rolls back over the whole village in a few seconds, and stays gone for them. Another player who hasn't mapped it still sees the mist.",
+          "text": "A Southern player heads into the Western Desert, which they haven't mapped yet. The great road stays clear, while the desert either side lies under a slow, drifting mist that opens up around them as they walk. In the West Village they find its Trail Scribe and accept the survey: the mist rolls back over the whole village in a few seconds, and stays gone for them. Another player who hasn't mapped it still sees the mist.",
           "date": "2026-12-09"
         }
       ]
@@ -10657,11 +10662,19 @@
       "how": [
         [
           "Territories",
-          "Each village keeps its home area safe. The land around it is split into four territories, north, east, south and west, each with a capture shrine. That is 28 territories across the world. A territory is neutral, held by a village, or contested while two sides fight over it. Great roads and the independent towns can never be captured."
+          "Each village keeps its home area safe. The land around it is split into four territories, north, east, south and west, each with a capture shrine. The East Village's east side is open sea that belongs to no one, so there are 27 territories across the world. A territory is neutral, held by a village, or contested while two sides fight over it. Great roads and the independent towns can never be captured."
         ],
         [
           "Capturing",
           "Stand inside a shrine's circle with more of your village than the enemy for a minute and the territory is yours. While both sides are inside it is contested. The village that holds it is warned when someone tries to take it."
+        ],
+        [
+          "Holding land pays",
+          "While your village holds territory, everyone from it gains. Missions pay 2% more for each territory held, up to 10% more. Your village's own shops sell 2% cheaper for each one, up to 10% off. And a wild herb you pick in your village's land has a 1 in 4 chance of giving one more. Lose the land and the bonus goes with it."
+        ],
+        [
+          "Every village builds its own shrine",
+          "The North Village raises an ice pillar, the West Village a sandstone obelisk, the South Village a wooden forest gate, the East Village a coral spire with a glowing pearl, the Government a marble column, the Navy a ship's mast with an anchor and the Nomads a horned totem. The cloth on each shows who holds the land: plain linen, the holder's colour, or red edges while it is fought over."
         ],
         [
           "Declaring war",
@@ -10693,28 +10706,28 @@
           "id": "capture",
           "file": "clips/territory_capture.mp4",
           "title": "Taking a shrine",
-          "text": "A Desert player steps into the shrine circle at Mossgate Woods, north of the Southern Village. The gauge starts to fill and the Southern Village is warned. When a Southern player steps in too, the circle flashes red: \"Contested!\" and the capture stops. Once the defender steps out, the Desert player finishes the capture, the banner turns to the Desert Village's colours, and everyone hears the news.",
+          "text": "A Desert player steps into the shrine circle at Mossgate Woods, north of the South Village. The gauge starts to fill and the South Village is warned. When a Southern player steps in too, the circle flashes red: \"Contested!\" and the capture stops. Once the defender steps out, the Desert player finishes the capture, the banner turns to the West Village's colours, and everyone hears the news.",
           "date": "2026-12-09"
         },
         {
           "id": "vote",
           "file": "clips/war_vote.mp4",
           "title": "Voting for war",
-          "text": "At the mission desk, a Southern player votes for war on the Desert Village, their rival for the land. War is declared and both villages hear about it. A Desert player gets a card asking if they want to join, and enlists. Crossed swords appear by the names of everyone who joined, and when the minute is up the war begins and the scoreboard appears.",
+          "text": "At the mission desk, a Southern player votes for war on the West Village, their rival for the land. War is declared and both villages hear about it. A Desert player gets a card asking if they want to join, and enlists. Crossed swords appear by the names of everyone who joined, and when the minute is up the war begins and the scoreboard appears.",
           "date": "2026-12-09"
         },
         {
           "id": "fight",
           "file": "clips/war_fight.mp4",
           "title": "The fight",
-          "text": "Out in the forest, two enlisted players from the warring villages meet. Only enlisted players can hurt each other. A kick knocks the Desert fighter down and the Southern Village scores a point. The world map shows the war front, the two villages' lands striped in red, with a crossed-swords mark where the fighting is.",
+          "text": "Out in the forest, two enlisted players from the warring villages meet. Only enlisted players can hurt each other. A kick knocks the Desert fighter down and the South Village scores a point. The world map shows the war front, the two villages' lands striped in red, with a crossed-swords mark where the fighting is.",
           "date": "2026-12-09"
         },
         {
           "id": "helpers",
           "file": "clips/war_helpers.mp4",
           "title": "Helpers, the report and the pay",
-          "text": "The Southern Village is outnumbered, so a player from the Ocean Village signs up to help at their own mission desk. They fight for the Southern side and score the knockout. When the war ends, everyone who fought gets a war report, and the helper earns half the Nindo Points. For six hours the winners' missions pay 20% more, and the losing village's desk shows its missions paying 10% less.",
+          "text": "The South Village is outnumbered, so a player from the East Village signs up to help at their own mission desk. They fight for the Southern side and score the knockout. When the war ends, everyone who fought gets a war report, and the helper earns half the Nindo Points. For six hours the winners' missions pay 20% more, and the losing village's desk shows its missions paying 10% less.",
           "date": "2026-12-09"
         }
       ]
