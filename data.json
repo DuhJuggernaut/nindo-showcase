@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-10",
+      "feature": "villages",
+      "text": "The South, East and West Villages are walled in, each in its own style: sandstone in the West, stone and timber in the South, and a coral ring inside the East's sea dome."
+    },
+    {
+      "date": "2026-12-10",
       "feature": "branded",
       "text": "New family being designed: Branded, the first of five dark families coming to the East Village. It burns up to three brands onto its enemies, each weakening them a different way, then makes them pay."
     },
@@ -9432,6 +9437,10 @@
         [
           "The land between",
           "The countryside has lighter weather of its own: snow flurries near the north, dry air toward the west, a sea breeze on the coasts and a light breeze elsewhere."
+        ],
+        [
+          "Village walls",
+          "Every village is walled in. The West's wall is sandstone. The South's is stone with a timber walkway, running right up to the old entrance gate. The East's is a coral ring just inside its sea dome, with one gate where the tunnel comes in. The walls stand taller than a person and hide anyone behind them, and every gate has a tower on either side. The Navy and the Nomads have no walls."
         ]
       ],
       "table": {
