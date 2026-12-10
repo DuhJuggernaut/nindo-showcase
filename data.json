@@ -4,6 +4,11 @@
     {
       "date": "2026-12-10",
       "feature": "arena",
+      "text": "The Arena is complete. Step 7 adds your player level: it grows with everything you do, never resets and has no top, and shows beside your name with a coloured frame at levels 10, 30, 50, 100 and 200. Ranked matches open at level 30, every mode keeps its own rating, and matches pay Nindo Points."
+    },
+    {
+      "date": "2026-12-10",
+      "feature": "arena",
       "text": "The Arena, step 6: battle royale is in. Queue at the Arena desk as a solo, a duo or a squad of 4, and fight up to 40 players in the valley behind the arena. Supply boxes give back health and Life Force, the safe area shrinks in steps over about 10 minutes, and the last team standing wins. Also new: the two Arts of each rank from 3 to 6 now share one cooldown, so you pick which one fits the moment."
     },
     {
@@ -10706,12 +10711,12 @@
       "name": "The Arena",
       "title": "Spars, team fights, tournaments, free for all and battle royale",
       "colour": "#c9963a",
-      "status": "Building: steps 1-6 of 7 done",
+      "status": "Complete",
       "progress": [
-        6,
+        7,
         7
       ],
-      "intro": "Fight other players for fun, for rating and for Nindo Points. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, team tournaments, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as an open-air arena that anyone can walk into and watch.",
+      "intro": "Fight other players for fun, for rating and for Nindo Points, and grow your player level as you play. Quick spars with whoever is standing next to you, team fights from 2v2 up to 5v5, team tournaments, a free for all, and a battle royale for solos, duos and squads. Everything happens at the Grand Tournament Grounds, rebuilt as an open-air arena that anyone can walk into and watch.",
       "how": [
         [
           "Spars",
@@ -10738,8 +10743,16 @@
           "Up to 40 players as solos, duos or squads of 4, in the walled highland valley behind the arena: pine woods, boulders, old ruins and a stream. Teams start spread round the edge, and everyone fights with their own Arts and weapons. Walking onto one of the 30 supply boxes gives back health and Life Force. The safe area shrinks in 5 steps over about 10 minutes; the next ring shows on the ground and the maps 30 seconds before it moves, and staying outside hurts more each step. Alone, a knockdown puts you out. In a team, only a teammate can revive you, and once you are out you can watch your team. The last player or team standing wins, and that win lets you into the 4v4 and 5v5 tournaments."
         ],
         [
-          "Rating and rewards",
-          "Each mode has its own rating, with Solo/Duo and Team kept apart, shown at the grounds. Matches pay Nindo Points for the family tutors, with a daily limit, because playing with people pays best."
+          "Player level",
+          "Your player level shows how long and how much you have played. It never resets and has no top. You earn it from everything you do: missions, Arena matches, spars, monsters, oni, world bosses, territory, wars, profession work, and time spent actually playing (standing idle earns nothing). It shows beside your name above your head, with a coloured frame at levels 10, 30, 50, 100 and 200, and on your player card with your time played, missions done, Arena wins and world bosses."
+        ],
+        [
+          "Normal and ranked",
+          "Every Arena mode has a Normal queue, open to everyone, and a Ranked queue that opens at level 30. Each mode keeps its own rating, with Solo/Duo and Team kept apart, starting at 1000 and shown after your first 5 matches. Spars and tournaments are never rated."
+        ],
+        [
+          "Rewards",
+          "Every match pays Nindo Points for the family tutors and experience to anyone who landed at least 3 hits: more for a win, a good place or knockdowns, with at most 30 Arena points a day. Tournament champions get 20 extra."
         ],
         [
           "Fair fights",
