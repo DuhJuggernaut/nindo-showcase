@@ -4,6 +4,11 @@
     {
       "date": "2026-12-10",
       "feature": "territory-war",
+      "text": "Territory: the Navy's snowy islands now have a rocky shore, so they stand out from the ice."
+    },
+    {
+      "date": "2026-12-10",
+      "feature": "territory-war",
       "text": "Territory: every shrine now stands in the open, the East Village's on the sand and the Navy's on snowy islands."
     },
     {
@@ -10683,7 +10688,7 @@
         ],
         [
           "Where the shrines stand",
-          "Every shrine stands in a clearing, so you can always see it and walk round its circle. The East Village's shrines stand on the sand by the sea, and the Navy's four each stand on a small snowy island in the frozen sea."
+          "Every shrine stands in a clearing, so you can always see it and walk round its circle. The East Village's shrines stand on the sand by the sea, and the Navy's four each stand on a small snowy island in the frozen sea, ringed by a rocky shore with a low cliff on its south side."
         ],
         [
           "Declaring war",
