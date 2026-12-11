@@ -4,6 +4,11 @@
     {
       "date": "2026-12-11",
       "feature": "deathbound",
+      "text": "Deathbound is complete: all six ranks are in the game. The Ultimates are Last Rite, which strikes a linked enemy through the link wherever it stands and can execute the badly hurt, and Seal of the Last Judgment, a great seal 20 tiles across that links everyone inside and bursts with bone spikes every second."
+    },
+    {
+      "date": "2026-12-11",
+      "feature": "deathbound",
       "text": "Deathbound Rank 5 is in the game: Binding Seal, a ritual seal 10 tiles across that makes links bite harder, traps linked enemies inside and blazes when one falls; and Executioner's Leap, a leap of up to 10 tiles that lands with a cleave and a ring of bone spikes, hitting twice as hard on the badly hurt."
     },
     {
@@ -10886,9 +10891,9 @@
       "name": "Deathbound",
       "title": "The Last Rite",
       "colour": "#7a1f1f",
-      "status": "Being built: Ranks 1 to 5",
+      "status": "Complete",
       "progress": [
-        5,
+        6,
         6
       ],
       "intro": "The second of five dark families coming to the East Village. A Deathbound is a close-range executioner with a heavy blade: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened.",
