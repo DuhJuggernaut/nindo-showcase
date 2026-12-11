@@ -4,6 +4,11 @@
   {
    "date": "2026-12-11",
    "feature": "flamegaze",
+   "text": "Flamegaze's design is finished: bright golden fire from the eyes, and pitch-black flames when its forbidden eyes awaken, including a fireball twenty tiles wide."
+  },
+  {
+   "date": "2026-12-11",
+   "feature": "flamegaze",
    "text": "Flamegaze, the fire-eyed family of the South Village, is being designed: twelve Arts that set the battlefield on fire with a look, and forbidden black flames that cost the user their own health."
   },
   {
@@ -10943,12 +10948,12 @@
    "name": "Flamegaze",
    "title": "The Eyes of Eternal Fire",
    "colour": "#ffb020",
-   "status": "Being designed",
+   "status": "Designed",
    "progress": [
     0,
     6
    ],
-   "intro": "A South Village family whose eyes command fire. A Flamegaze sets the ground ablaze just by looking at it, spreads the flames, turns them into weapons and blows them all up, or puts out every fire around it. With its forbidden eyes awakened it pays with its own health for black flames far stronger than normal fire. It has no dash, no shield and no way to heal itself, so whoever reaches it fast wins.",
+   "intro": "A South Village family whose eyes command fire. A Flamegaze sets the ground ablaze just by looking at it, spreads the flames, turns them into weapons and blows them all up, or puts out every fire around it. With its forbidden eyes awakened it pays with its own health for pure black flames far stronger than normal fire. It has no dash, no shield and no way to heal itself, so whoever reaches it fast wins.",
    "how": [],
    "techniques": [],
    "clipsNote": "Clips appear here as each rank is built.",
