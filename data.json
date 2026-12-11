@@ -4,6 +4,11 @@
     {
       "date": "2026-12-11",
       "feature": "deathbound",
+      "text": "Deathbound Rank 3 is in the game: Pale Lunge, a dash straight through enemies that cuts each one and links the last, and Marrow Cage, a ring of bone spikes that traps one enemy for a moment, longer if it is linked."
+    },
+    {
+      "date": "2026-12-11",
+      "feature": "deathbound",
       "text": "Deathbound Rank 2 is in the game: Reaping Arc, a wide sweep that hits linked enemies harder, and Rite of Pain, a guard with the blade planted that drives a bone spike up through anyone who strikes it."
     },
     {
@@ -10871,9 +10876,9 @@
       "name": "Deathbound",
       "title": "The Last Rite",
       "colour": "#7a1f1f",
-      "status": "Being built: Ranks 1 and 2",
+      "status": "Being built: Ranks 1 to 3",
       "progress": [
-        2,
+        3,
         6
       ],
       "intro": "The second of five dark families coming to the East Village. A Deathbound is a close-range executioner with a heavy blade: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened.",
