@@ -3,6 +3,11 @@
   "news": [
     {
       "date": "2026-12-11",
+      "feature": "deathbound",
+      "text": "The next dark family is being designed: Deathbound, a close-range executioner whose blood link makes every wound it takes cost its enemies too."
+    },
+    {
+      "date": "2026-12-11",
       "feature": "branded",
       "text": "Brandbound's first ranks got their own makeover. Brand of Ruin flies big and burning and sears its mark onto whoever it hits, Brand of Withering leaves its target wreathed in sickly smoke, Curse Detonation erupts in dark fire and scorches the ground, and Brand of Torment wraps its target in a burning coil and leaves its sigil burnt into the earth."
     },
@@ -10842,6 +10847,23 @@
           "Ultimate. Slam both palms down: a circle 14 tiles across burns its edge onto the ground for a second as a warning, then opens for 6 seconds. Everyone inside is slowed and hurt every second, branded enemies most; those with all three brands are held in place as it opens."
         ]
       ],
+      "clipsNote": "Clips are coming.",
+      "clips": []
+    },
+    {
+      "id": "deathbound",
+      "group": "families",
+      "name": "Deathbound",
+      "title": "",
+      "colour": "#7a1f1f",
+      "status": "Being designed",
+      "progress": [
+        0,
+        6
+      ],
+      "intro": "The second of five dark families coming to the East Village. A Deathbound is a close-range executioner: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened. Its Arts are being designed.",
+      "how": [],
+      "techniques": [],
       "clipsNote": "Clips are coming.",
       "clips": []
     },
