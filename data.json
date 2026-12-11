@@ -4,6 +4,11 @@
     {
       "date": "2026-12-11",
       "feature": "deathbound",
+      "text": "Deathbound Rank 5 is in the game: Binding Seal, a ritual seal 10 tiles across that makes links bite harder, traps linked enemies inside and blazes when one falls; and Executioner's Leap, a leap of up to 10 tiles that lands with a cleave and a ring of bone spikes, hitting twice as hard on the badly hurt."
+    },
+    {
+      "date": "2026-12-11",
+      "feature": "deathbound",
       "text": "Deathbound Rank 4 is in the game: Severing Throw, a spinning blade hurled 8 tiles that cuts on the way out and again on the way back, throwing enemies aside; and Condemn, which sentences a linked enemy so the link bites harder, can't be outrun, and heals the Deathbound as it hurts them."
     },
     {
@@ -10881,9 +10886,9 @@
       "name": "Deathbound",
       "title": "The Last Rite",
       "colour": "#7a1f1f",
-      "status": "Being built: Ranks 1 to 4",
+      "status": "Being built: Ranks 1 to 5",
       "progress": [
-        4,
+        5,
         6
       ],
       "intro": "The second of five dark families coming to the East Village. A Deathbound is a close-range executioner with a heavy blade: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened.",
