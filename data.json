@@ -4,6 +4,11 @@
     {
       "date": "2026-12-11",
       "feature": "deathbound",
+      "text": "Deathbound Rank 2 is in the game: Reaping Arc, a wide sweep that hits linked enemies harder, and Rite of Pain, a guard with the blade planted that drives a bone spike up through anyone who strikes it."
+    },
+    {
+      "date": "2026-12-11",
+      "feature": "deathbound",
       "text": "Deathbound Rank 1 is in the game: the blood link, which passes a share of every wound a Deathbound takes onto the enemies it has cut; Blood Toll, a stepping cut that links the first enemy it hits; and Bone Spikes, a line of bone spikes bursting out of the ground."
     },
     {
@@ -10866,9 +10871,9 @@
       "name": "Deathbound",
       "title": "The Last Rite",
       "colour": "#7a1f1f",
-      "status": "Being built: Rank 1",
+      "status": "Being built: Ranks 1 and 2",
       "progress": [
-        1,
+        2,
         6
       ],
       "intro": "The second of five dark families coming to the East Village. A Deathbound is a close-range executioner with a heavy blade: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened.",
