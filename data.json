@@ -4,6 +4,11 @@
     {
       "date": "2026-12-11",
       "feature": "deathbound",
+      "text": "Deathbound, The Last Rite, is designed: twelve Arts built around a blood link, a ritual seal and executions. Building starts next."
+    },
+    {
+      "date": "2026-12-11",
+      "feature": "deathbound",
       "text": "The next dark family is being designed: Deathbound, a close-range executioner whose blood link makes every wound it takes cost its enemies too."
     },
     {
@@ -10854,14 +10859,14 @@
       "id": "deathbound",
       "group": "families",
       "name": "Deathbound",
-      "title": "",
+      "title": "The Last Rite",
       "colour": "#7a1f1f",
-      "status": "Being designed",
+      "status": "Designed",
       "progress": [
         0,
         6
       ],
-      "intro": "The second of five dark families coming to the East Village. A Deathbound is a close-range executioner: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened. Its Arts are being designed.",
+      "intro": "The second of five dark families coming to the East Village. A Deathbound is a close-range executioner with a heavy blade: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened.",
       "how": [],
       "techniques": [],
       "clipsNote": "Clips are coming.",
