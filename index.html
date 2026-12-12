@@ -57,6 +57,7 @@ body{margin:0}
 .featured video{display:block;width:100%;height:auto;background:#000;cursor:zoom-in}
 .featured div{padding:16px 18px;display:flex;flex-direction:column;gap:8px;justify-content:center}
 @media (max-width:720px){.featured{grid-template-columns:1fr}}
+.rank-head{font-size:20px;color:var(--c);border-bottom:1px solid var(--line);padding:10px 0 6px;margin-top:6px}
 .group-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
 </style>
 
@@ -139,8 +140,31 @@ function page(f) {
   const media = c => /\.(png|jpe?g)$/i.test(c.file)
     ? `<a href="${esc(c.file)}" target="_blank" rel="noopener"><img src="${esc(c.file)}" alt="${esc(c.title)}" loading="lazy"></a>`
     : `<video data-src="${esc(c.file)}" preload="none" muted loop playsinline tabindex="0" aria-label="${esc(c.title)}"></video>`;
-  const clips = f.clips.map(c => `<article class="clip">${media(c)}
-    <div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="muted">${esc(c.date)}</span></div></article>`).join('');
+  const card = c => `<article class="clip">${media(c)}
+    <div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><span class="muted">${esc(c.date)}</span></div></article>`;
+  // A family's clips go under their Art's rank: a clip's own "rank", a title
+  // that starts "Rank N", or the technique its title starts with (the longest
+  // name wins). Clips of no one Art (outfits, icons, the family's own rules)
+  // come first, under "The family".
+  const named = (f.techniques || []).filter(r => r.length > 2 && /\d/.test(r[1]))
+    .map(r => [String(r[0]).toLowerCase(), +String(r[1]).match(/\d/)[0]]).sort((a, b) => b[0].length - a[0].length);
+  const rankOf = c => {
+    if (c.rank) return +c.rank;
+    const m = /^rank (\d)/i.exec(c.title);
+    if (m) return +m[1];
+    const t = c.title.toLowerCase();
+    const hit = named.find(([n]) => t === n || t.startsWith(n + ' ') || t.startsWith(n + ':'));
+    return hit ? hit[1] : 0;
+  };
+  const ranked = f.clips.map(c => [rankOf(c), c]);
+  let clips = '';
+  if (ranked.filter(([r]) => r).length >= 2) {
+    for (const r of [0, 1, 2, 3, 4, 5, 6]) {
+      const group = ranked.filter(([x]) => x === r);
+      if (!group.length) continue;
+      clips += `<h3 class="rank-head" style="--c:${f.colour}">${r ? 'Rank ' + r : 'The family'}</h3>${group.map(([, c]) => card(c)).join('')}`;
+    }
+  } else clips = f.clips.map(card).join('');
   // The table is "Techniques" by default; a profession or system page can
   // relabel it (e.g. Ranks) with table: {title, cols}, or leave it out.
   const tbl = f.table || {title: 'Techniques', cols: ['Technique', 'Rank', 'What it does']};

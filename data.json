@@ -11316,14 +11316,16 @@
      "file": "clips/flamegaze_fg_12.mp4",
      "title": "Final Combustion",
      "text": "Sovereign's Extinction, tapped: the cut-in, then every patch of the Flamegaze's black fire flares and explodes at once.",
-     "date": "2026-12-12"
+     "date": "2026-12-12",
+     "rank": 6
     },
     {
      "id": "flamegaze_fg_12_silence",
      "file": "clips/flamegaze_fg_12_silence.mp4",
      "title": "Eternal Silence",
      "text": "Sovereign's Extinction, held: the cut-in, then every fire around goes out at once, and for 10 seconds no fire burns near the Flamegaze.",
-     "date": "2026-12-12"
+     "date": "2026-12-12",
+     "rank": 6
     }
    ]
   },
