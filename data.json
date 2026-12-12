@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "bloodbound",
+   "text": "The Bloodbound's design is done: The Crimson Hunger, in wet crimson. Building starts next."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "bloodbound",
    "text": "The Bloodbound, a vampire family for the East Village, is being designed."
   },
   {
@@ -11343,9 +11348,9 @@
    "id": "bloodbound",
    "group": "families",
    "name": "Bloodbound",
-   "title": "",
+   "title": "The Crimson Hunger",
    "colour": "#b3102e",
-   "status": "Being designed",
+   "status": "Designed",
    "progress": [
     0,
     6
