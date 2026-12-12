@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "bloodbound",
+   "text": "Bloodbound Rank 6: the Ultimates Blood Dominion and Crimson Apocalypse, plus the Blood Reservoir. All six ranks are in."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "bloodbound",
    "text": "Bloodbound Rank 5: the Bloodfiend Transformation and the Crimson Devourer blood whirlpool."
   },
   {
@@ -11377,7 +11382,7 @@
    "colour": "#b3102e",
    "status": "Being built",
    "progress": [
-    5,
+    6,
     6
    ],
    "intro": "The third of five dark families coming to the East Village. A Bloodbound is a vampire who gets stronger the longer it fights: it dashes in, bites, claws and drinks the blood spilled around it to heal, building Blood Frenzy until it hits, heals and strikes far harder.",
@@ -11449,6 +11454,16 @@
      "Crimson Devourer",
      "Rank 5",
      "Opens a whirlpool of blood 6 tiles wide for 4 seconds that keeps hurting, bleeding and dragging enemies to the middle while it feeds its owner."
+    ],
+    [
+     "Blood Dominion",
+     "Rank 6",
+     "Spends a full 10 Blood Frenzy to raise a storm of blood 20 tiles wide that follows its owner for 8 seconds, hurting and slowing everyone inside and drinking from them. Its edge glows on the ground a second before it opens."
+    ],
+    [
+     "Crimson Apocalypse",
+     "Rank 6",
+     "Gathers every pool of spilled blood nearby and the stored Blood Reservoir for a moment behind a glowing warning circle, then bursts it all out 12 tiles round in one enormous blast that knocks everyone down."
     ]
    ],
    "clips": []
