@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "news": [
+  {
+   "date": "2026-12-12",
+   "feature": "flamegaze",
+   "text": "Flamegaze is complete: all six ranks are in the game, with crimson fire from the eyes, black fire when its forbidden eyes awaken, falling and flying suns, its own house and the Royal Mantle family outfit. Every Art now has a clip."
+  },
   {
    "date": "2026-12-11",
    "feature": "flamegaze",
-   "text": "Flamegaze's design is finished: bright golden fire from the eyes, and pitch-black flames when its forbidden eyes awaken, including a fireball twenty tiles wide."
+   "text": "Flamegaze's design is finished: fire from the eyes, and pitch-black flames when its forbidden eyes awaken, including a fireball twenty tiles wide."
   },
   {
    "date": "2026-12-11",
@@ -10947,17 +10952,199 @@
    "group": "families",
    "name": "Flamegaze",
    "title": "The Eyes of Eternal Fire",
-   "colour": "#ffb020",
-   "status": "Designed",
+   "colour": "#e23b1c",
+   "status": "Complete",
    "progress": [
-    0,
+    6,
     6
    ],
-   "intro": "A South Village family whose eyes command fire. A Flamegaze sets the ground ablaze just by looking at it, spreads the flames, turns them into weapons and blows them all up, or puts out every fire around it. With its forbidden eyes awakened it pays with its own health for pure black flames far stronger than normal fire. It has no dash, no shield and no way to heal itself, so whoever reaches it fast wins.",
-   "how": [],
-   "techniques": [],
-   "clipsNote": "Clips appear here as each rank is built.",
-   "clips": []
+   "intro": "A South Village family whose eyes command fire. A Flamegaze sets the ground ablaze just by looking at it: bursts, pillars, whirlwinds and beams of crimson fire land wherever it stares, and its Ultimates drop or hurl whole suns. With its forbidden eyes awakened it pays with its own health for pure black flames, far stronger than normal fire. It has no dash, no shield and no way to heal itself, so whoever reaches it fast wins.",
+   "how": [
+    [
+     "Fire from the eyes",
+     "Every Flamegaze Art lands where the user looks. The fire is a deep crimson sunset: red, orange and gold, with cream-white hearts."
+    ],
+    [
+     "Scorch",
+     "Everything its fire touches burns for 4 seconds, and a Flamegaze deals 10% more to anyone already burning. A burning enemy can be seen through the mist by whoever set it alight."
+    ],
+    [
+     "Eclipse Gaze",
+     "The forbidden eyes. Switched on, the eyes turn black and crimson and bleed, and every fire Art burns black: a quarter stronger, setting enemies burning with black fire and leaving black fire on the ground for 8 seconds. Each Art costs health instead of stamina, and staying on drains a little health every second."
+    ],
+    [
+     "Its own fire",
+     "Black fire on the ground, Heaven's Cinder's crater and Solar Annihilation's burning ground are the Flamegaze's own fire. Obsidian Execution makes spears burst out of every patch of it, and Final Combustion blows it all up at once."
+    ],
+    [
+     "Hand seals",
+     "Heaven's Cinder is cast with two hand seals and Solar Annihilation with three, each glowing in the air as it's made."
+    ],
+    [
+     "Warnings",
+     "The big Arts show where they'll land before they hit: Heaven's Cinder's landing circle glows for 2 seconds, and Solar Annihilation's whole path glows while the sun gathers."
+    ],
+    [
+     "Weakness",
+     "No dash, no shield and no healing: a Flamegaze has to keep its distance."
+    ]
+   ],
+   "techniques": [
+    [
+     "Combustion Glare",
+     "1",
+     "Stare at a spot up to 8 tiles away: it glows for half a second, then bursts into fire 2 tiles across."
+    ],
+    [
+     "Blazing Glance",
+     "1",
+     "A sweep of the eyes sends a crescent of fire 3 tiles deep across the front, shoving enemies back a tile."
+    ],
+    [
+     "Infernal Focus",
+     "2",
+     "A pillar of fire 3 tiles across erupts up to 9 tiles away, throwing those in its middle into the air."
+    ],
+    [
+     "Thorned Inferno",
+     "2",
+     "Spikes of fire burst out of the ground all round, 3 tiles out, throwing enemies 2 tiles away and slowing them."
+    ],
+    [
+     "Eclipse Gaze",
+     "3",
+     "Switch the forbidden eyes on or off: black fire, a quarter stronger, paid for with health instead of stamina."
+    ],
+    [
+     "Flamebind Stare",
+     "3",
+     "Stare at an enemy within 7 tiles: flames rise and wrap them, holding them in place for 2 seconds."
+    ],
+    [
+     "Hellfire Spiral",
+     "4",
+     "A whirlwind of fire 10 tiles across spins for 5 seconds, burning everyone inside and dragging them to its middle."
+    ],
+    [
+     "Searing Beam",
+     "4",
+     "Fire pours from the eyes in a beam 8 tiles wide and 12 long, throwing everyone in it 4 tiles back."
+    ],
+    [
+     "Heaven's Cinder",
+     "5",
+     "Two hand seals and a look up: a giant sun crashes down on a circle 7 tiles across, knocking everyone down and leaving a burning crater."
+    ],
+    [
+     "Obsidian Execution",
+     "5",
+     "Jagged spears of fire burst out of a marked spot and every patch of the Flamegaze's own fire within 15 tiles."
+    ],
+    [
+     "Solar Annihilation",
+     "6",
+     "The Ultimate. Three hand seals, then a sun as wide as the 20-tile path flies down it and explodes 24 tiles across on the first person or wall it reaches."
+    ],
+    [
+     "Sovereign's Extinction",
+     "6",
+     "The second Ultimate. Tap: every patch of the Flamegaze's fire within 20 tiles explodes at once. Hold: Eternal Silence puts out every fire within 20 tiles and keeps fire away for 10 seconds."
+    ]
+   ],
+   "clipsNote": "Every Art, recorded in the game on practice dummies.",
+   "clips": [
+    {
+     "id": "flamegaze_fg_01",
+     "file": "clips/flamegaze_fg_01.mp4",
+     "title": "Combustion Glare",
+     "text": "The Flamegaze stares at a spot: it glows for half a second, then bursts into crimson fire, leaving a scorch mark on the ground.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_02",
+     "file": "clips/flamegaze_fg_02.mp4",
+     "title": "Blazing Glance",
+     "text": "A sweep of the eyes sends a crescent of fire across the front, burning and shoving back everyone in it.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_03",
+     "file": "clips/flamegaze_fg_03.mp4",
+     "title": "Infernal Focus",
+     "text": "The spot glows, then a roaring pillar of fire erupts there and throws the ones in its middle into the air.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_04",
+     "file": "clips/flamegaze_fg_04.mp4",
+     "title": "Thorned Inferno",
+     "text": "Spikes of fire burst out of the ground in a ring all round the Flamegaze, throwing everyone away and slowing them.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_05",
+     "file": "clips/flamegaze_fg_05.mp4",
+     "title": "Eclipse Gaze",
+     "text": "The forbidden eyes awaken: the eye closes, snaps open black and crimson and starts to bleed. Then Infernal Focus erupts in black fire, which stays burning on the ground.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_06",
+     "file": "clips/flamegaze_fg_06.mp4",
+     "title": "Flamebind Stare",
+     "text": "A burning stare reaches an enemy and flames rise to wrap it, holding it in place while it burns.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_07",
+     "file": "clips/flamegaze_fg_07.mp4",
+     "title": "Hellfire Spiral",
+     "text": "A whirlwind of fire 10 tiles across spins in place for 5 seconds, dragging everyone in it toward its middle.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_08",
+     "file": "clips/flamegaze_fg_08.mp4",
+     "title": "Searing Beam",
+     "text": "The path ahead glows, then fire pours from the eyes in a beam 8 tiles wide, throwing everyone in it back and scorching the ground.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_09",
+     "file": "clips/flamegaze_fg_09.mp4",
+     "title": "Heaven's Cinder",
+     "text": "Two hand seals and a look up: its landing circle glows on the ground for 2 seconds while a giant sun forms, then it crashes down and leaves a burning crater.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_10",
+     "file": "clips/flamegaze_fg_10.mp4",
+     "title": "Obsidian Execution",
+     "text": "With black fire left on the ground by three Arts under Eclipse Gaze, jagged spears of fire burst out of the marked spot and every patch of it at once.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_11",
+     "file": "clips/flamegaze_fg_11.mp4",
+     "title": "Solar Annihilation",
+     "text": "The Flamegaze's cut-in, then three hand seals while the whole path glows on the ground. A sun as wide as the path flies down it and explodes, leaving the ground burning.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_12",
+     "file": "clips/flamegaze_fg_12.mp4",
+     "title": "Final Combustion",
+     "text": "Sovereign's Extinction, tapped: the cut-in, then every patch of the Flamegaze's black fire flares and explodes at once.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "flamegaze_fg_12_silence",
+     "file": "clips/flamegaze_fg_12_silence.mp4",
+     "title": "Eternal Silence",
+     "text": "Sovereign's Extinction, held: the cut-in, then every fire around goes out at once, and for 10 seconds no fire burns near the Flamegaze.",
+     "date": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "territory-war",
