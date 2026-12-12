@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-12",
+   "feature": "flamegaze",
+   "text": "Solar Annihilation no longer bursts on the first person it touches: it sweeps up everyone in its path and carries them to the end before it explodes."
+  },
+  {
+   "date": "2026-12-12",
    "feature": "deathbound",
    "text": "Deathbound has a new name: Cursebound. Everything else about the family stays the same."
   },
@@ -11163,7 +11168,7 @@
     ],
     [
      "Warnings",
-     "The big Arts show where they'll land before they hit: Heaven's Cinder's landing circle glows for 2 seconds, and Solar Annihilation's whole path glows while the sun gathers."
+     "The big Arts show where they'll land before they hit: Heaven's Cinder's landing circle glows for 2 seconds, and Solar Annihilation's whole path and the spot where it will burst glow while the sun gathers."
     ],
     [
      "Weakness",
@@ -11224,7 +11229,7 @@
     [
      "Solar Annihilation",
      "6",
-     "The Ultimate. Three hand seals, then a sun as wide as the 20-tile path flies down it and explodes 24 tiles across on the first person or wall it reaches."
+     "The Ultimate. Three hand seals while the path and the spot where it will burst glow, then a sun as wide as the 20-tile path flies down it, sweeping up everyone it touches and carrying them to the end, where it explodes 24 tiles across with them inside."
     ],
     [
      "Sovereign's Extinction",
@@ -11308,7 +11313,7 @@
      "id": "flamegaze_fg_11",
      "file": "clips/flamegaze_fg_11.mp4",
      "title": "Solar Annihilation",
-     "text": "The Flamegaze's cut-in, then three hand seals while the whole path glows on the ground. A sun as wide as the path flies down it and explodes, leaving the ground burning.",
+     "text": "The Flamegaze's cut-in, then three hand seals while the path and the spot where it will burst glow on the ground. A sun as wide as the path flies down it, sweeps up the dummies it touches and carries them to the end, where it explodes and leaves the ground burning.",
      "date": "2026-12-12"
     },
     {
