@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "bloodbound",
+   "text": "Bloodbound Rank 4 is built: Feast of the Damned roars blood out of everyone within 8 tiles, and Sanguine Rend leaps in and tears the ground open."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "bloodbound",
    "text": "Bloodbound Rank 3 is built: Blood Rush tackles from 7 tiles away, and Blood Mist turns the body into a cloud of blood that nothing can touch."
   },
   {
@@ -11367,7 +11372,7 @@
    "colour": "#b3102e",
    "status": "Being built",
    "progress": [
-    3,
+    4,
     6
    ],
    "intro": "The third of five dark families coming to the East Village. A Bloodbound is a vampire who gets stronger the longer it fights: it dashes in, bites, claws and drinks the blood spilled around it to heal, building Blood Frenzy until it hits, heals and strikes far harder.",
@@ -11419,6 +11424,16 @@
      "Blood Mist",
      "3",
      "Burst into a cloud of blood for a moment and drift half again as fast. Nothing can touch the cloud. Everyone it passes through bleeds, and when the body reforms, enemies close by are slowed."
+    ],
+    [
+     "Feast of the Damned",
+     "4",
+     "A blood-curdling roar that hits everyone within 8 tiles and slows them. Blood streams out of each of them into the Bloodbound, healing it more for every enemy caught."
+    ],
+    [
+     "Sanguine Rend",
+     "4",
+     "Leap up to 8 tiles and tear through the ground with both claws, ripping into everyone in front and drinking any spilled blood there. The landing shows on the ground in crimson while the Bloodbound is in the air."
     ]
    ],
    "clips": []
