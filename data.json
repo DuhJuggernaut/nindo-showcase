@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-12",
+   "feature": "deathbound",
+   "text": "Every Deathbound Art now has a clip, from Blood Toll's first link to the great Seal of the Last Judgment."
+  },
+  {
+   "date": "2026-12-12",
    "feature": "flamegaze",
    "text": "Flamegaze is complete: all six ranks are in the game, with crimson fire from the eyes, black fire when its forbidden eyes awaken, falling and flying suns, its own house and the Royal Mantle family outfit. Every Art now has a clip."
   },
@@ -10942,10 +10947,181 @@
     6
    ],
    "intro": "The second of five dark families coming to the East Village. A Deathbound is a close-range executioner with a heavy blade: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened.",
-   "how": [],
-   "techniques": [],
-   "clipsNote": "Clips are coming.",
-   "clips": []
+   "how": [
+    [
+     "Blood links",
+     "Many Deathbound Arts tie the first enemy they hit to the Deathbound with a blood link for 10 seconds, up to two at a time, within 12 tiles. While linked, 30% of every wound the Deathbound takes is copied onto them (40% if a Brandbound has branded them)."
+    ],
+    [
+     "The executioner's blade",
+     "Every Art is swung, thrown or driven into the ground with a heavy executioner's blade. Its cuts leave dark scars on the ground."
+    ],
+    [
+     "Condemned",
+     "Condemn marks a linked enemy for 6 seconds: its link holds however far it runs, copies half of every wound, and the Deathbound heals from the damage it deals to it."
+    ],
+    [
+     "Ritual seals",
+     "Binding Seal opens the Deathbound's own seal round it, trapping linked enemies inside; the great Seal of the Last Judgment opens one 20 tiles across that links everyone caught in it. When an enemy falls inside, the rite completes and strikes everyone else."
+    ],
+    [
+     "Executions",
+     "Arts that strike below 30% health hit twice as hard. Last Rite executes what it leaves nearly dead: NPCs are defeated and players knocked down, never bosses."
+    ],
+    [
+     "Warnings",
+     "Executioner's Leap shows its landing circle while in the air, Last Rite burns a great seal over its target for 1.5 seconds, and the Seal of the Last Judgment shows its edge for 1 second before it opens. Getting 12 tiles away escapes Last Rite."
+    ]
+   ],
+   "techniques": [
+    [
+     "Blood Toll",
+     "1",
+     "A step forward and an arc cut 2 tiles ahead that links the first enemy hit."
+    ],
+    [
+     "Bone Spikes",
+     "1",
+     "A stamp raises bone spikes along a line 5 tiles long, slowing everyone they hit."
+    ],
+    [
+     "Reaping Arc",
+     "2",
+     "A wide half-circle sweep 2 tiles deep. Linked enemies take 50% more and their links last 10 seconds again."
+    ],
+    [
+     "Rite of Pain",
+     "2",
+     "Plant the blade and guard for 1.5 seconds, taking 20% less. Anyone who hits the Deathbound takes a bone spike back."
+    ],
+    [
+     "Pale Lunge",
+     "3",
+     "A dash 4 tiles straight through enemies, cutting each one and linking the last."
+    ],
+    [
+     "Marrow Cage",
+     "3",
+     "A ring of bone spikes bursts up round an enemy within 6 tiles and holds them in it for a moment."
+    ],
+    [
+     "Severing Throw",
+     "4",
+     "The blade is hurled 8 tiles and flies back, cutting everyone both ways and throwing those cut twice 4 tiles aside."
+    ],
+    [
+     "Condemn",
+     "4",
+     "Point at a linked enemy: it is Condemned for 6 seconds, its link copies half of every wound and the Deathbound heals off it."
+    ],
+    [
+     "Binding Seal",
+     "5",
+     "The blade is driven into the ground and a ritual seal 10 tiles across opens for 8 seconds, trapping linked enemies and strengthening the links."
+    ],
+    [
+     "Executioner's Leap",
+     "5",
+     "A leap up to 10 tiles over people onto the aimed spot. The landing strikes everyone in it and slides them 2 tiles back."
+    ],
+    [
+     "Last Rite",
+     "6",
+     "The Ultimate. The blade is raised over a linked enemy up to 20 tiles away while a great seal burns over it, then it is struck through the link wherever it stands, and executed if it's left nearly dead."
+    ],
+    [
+     "Seal of the Last Judgment",
+     "6",
+     "The second Ultimate. A great seal 20 tiles across opens for 7 seconds, linking everyone inside, with bone spikes bursting across it every second."
+    ]
+   ],
+   "clipsNote": "Every Art, recorded in the game on practice dummies.",
+   "clips": [
+    {
+     "id": "deathbound_db_01",
+     "file": "clips/deathbound_db_01.mp4",
+     "title": "Blood Toll",
+     "text": "A step and a heavy arc cut, and a blood link ties the first dummy hit to the Deathbound.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_02",
+     "file": "clips/deathbound_db_02.mp4",
+     "title": "Bone Spikes",
+     "text": "A stamp, and bone spikes burst up in a line across the ground, hitting each dummy in the way.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_03",
+     "file": "clips/deathbound_db_03.mp4",
+     "title": "Reaping Arc",
+     "text": "Blood Toll links a dummy, then a wide sweep cuts everything in front, hitting the linked one harder.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_04",
+     "file": "clips/deathbound_db_04.mp4",
+     "title": "Rite of Pain",
+     "text": "The Deathbound plants the blade and guards inside a ring of blood, ready to send spikes back at anyone who hits it.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_05",
+     "file": "clips/deathbound_db_05.mp4",
+     "title": "Pale Lunge",
+     "text": "A pale dash straight through the dummies, cutting each one it passes.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_06",
+     "file": "clips/deathbound_db_06.mp4",
+     "title": "Marrow Cage",
+     "text": "The blade points at a dummy and a ring of bone spikes bursts up round it, caging it in place.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_07",
+     "file": "clips/deathbound_db_07.mp4",
+     "title": "Severing Throw",
+     "text": "The blade is hurled out, cuts through the line and flies back to the hand, throwing the dummies aside.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_08",
+     "file": "clips/deathbound_db_08.mp4",
+     "title": "Condemn",
+     "text": "Blood Toll links a dummy, then the Deathbound points and its mark burns over it: Condemned.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_09",
+     "file": "clips/deathbound_db_09.mp4",
+     "title": "Binding Seal",
+     "text": "The blade is driven into the ground and the Deathbound's ritual seal opens round it, holding the linked dummy inside.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_10",
+     "file": "clips/deathbound_db_10.mp4",
+     "title": "Executioner's Leap",
+     "text": "A leap high over the ground onto the far dummies, its landing circle showing while in the air, then a crushing landing.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_11",
+     "file": "clips/deathbound_db_11.mp4",
+     "title": "Last Rite",
+     "text": "The Deathbound's cut-in, then the blade is raised as a great seal burns over the linked dummy, and the blow falls through the link.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "deathbound_db_12",
+     "file": "clips/deathbound_db_12.mp4",
+     "title": "Seal of the Last Judgment",
+     "text": "The cut-in, then a great seal 20 tiles across shows its edge, opens, and bone spikes burst across it.",
+     "date": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "flamegaze",
