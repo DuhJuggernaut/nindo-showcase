@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "bloodbound",
+   "text": "Bloodbound Rank 2 is built: Blood Offering drinks the blood spilled around the fight, and Blood Claws slashes four times. Hard hits and falls now spill blood too."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "bloodbound",
    "text": "Bloodbound Rank 1 is built: Vampiric Bite and Crimson Pounce, with Bleed, pools of spilled blood and Blood Frenzy filling ten drops beside the health bar."
   },
   {
@@ -11357,7 +11362,7 @@
    "colour": "#b3102e",
    "status": "Being built",
    "progress": [
-    1,
+    2,
     6
    ],
    "intro": "The third of five dark families coming to the East Village. A Bloodbound is a vampire who gets stronger the longer it fights: it dashes in, bites, claws and drinks the blood spilled around it to heal, building Blood Frenzy until it hits, heals and strikes far harder.",
@@ -11389,6 +11394,16 @@
      "Crimson Pounce",
      "1",
      "Leap up to 4 tiles and land on the first enemy in the way: claws hold them for a moment, they start to bleed, and the Bloodbound heals."
+    ],
+    [
+     "Blood Offering",
+     "2",
+     "Hold out a hand: every pool of spilled blood within 5 tiles streams into it and heals, more from the big pools left where someone fell. With no blood nearby it can't be used."
+    ],
+    [
+     "Blood Claws",
+     "2",
+     "Nails grow into blood claws for 4 quick slashes in front, 2 tiles deep. They cut bleeding enemies deeper, the last one makes them bleed, and Blood Frenzy makes the slashes come faster."
     ]
    ],
    "clips": []
