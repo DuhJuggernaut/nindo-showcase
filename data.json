@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-12",
+   "feature": "bloodbound",
+   "text": "The Bloodbound, a vampire family for the East Village, is being designed."
+  },
+  {
+   "date": "2026-12-12",
    "feature": "flamegaze",
    "text": "Solar Annihilation no longer bursts on the first person it touches: it sweeps up everyone in its path and carries them to the end before it explodes."
   },
@@ -11333,6 +11338,39 @@
      "rank": 6
     }
    ]
+  },
+  {
+   "id": "bloodbound",
+   "group": "families",
+   "name": "Bloodbound",
+   "title": "",
+   "colour": "#b3102e",
+   "status": "Being designed",
+   "progress": [
+    0,
+    6
+   ],
+   "intro": "The third of five dark families coming to the East Village. A Bloodbound is a vampire who gets stronger the longer it fights: it dashes in, bites, claws and drinks the blood spilled around it to heal, building Blood Frenzy until it hits, heals and strikes far harder.",
+   "how": [
+    [
+     "Blood Frenzy",
+     "Every bite, catch and drink of blood builds Blood Frenzy, up to 10. Each stack makes the Bloodbound heal, hit and swing a little more, and at 10 those bonuses double."
+    ],
+    [
+     "Bleed",
+     "Many of its Arts make enemies bleed for a few seconds, and hit bleeding enemies harder."
+    ],
+    [
+     "Spilled blood",
+     "Fights leave pools of blood on the ground, and some Bloodbound Arts drink them to heal."
+    ],
+    [
+     "Weak to fire",
+     "Its body runs on blood, so fire hurts it more than anyone else."
+    ]
+   ],
+   "techniques": [],
+   "clips": []
   },
   {
    "id": "territory-war",
