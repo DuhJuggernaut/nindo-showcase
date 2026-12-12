@@ -98,7 +98,18 @@ function home() {
   // Each group shows its first few tiles; the rest open with its button.
   const FOLD = 6;
   const groups = data.groups.map(g => {
-    const fs = data.features.filter(f => f.group === g.id);
+    // Most recently updated first: the newest news line (or clip) about each
+    // feature; ties and features with no dates keep the newest-added first.
+    const latest = f => {
+      let d = '';
+      for (const n of data.news) if (n.feature === f.id && n.date > d) d = n.date;
+      for (const c of f.clips || []) if (c.date && c.date > d) d = c.date;
+      return d;
+    };
+    const newsAt = f => { const i = data.news.findIndex(n => n.feature === f.id); return i < 0 ? 1e9 : i; };
+    const fs = data.features.map((f, i) => [f, i]).filter(([f]) => f.group === g.id)
+      .sort((a, b) => latest(b[0]).localeCompare(latest(a[0])) || newsAt(a[0]) - newsAt(b[0]) || b[1] - a[1])
+      .map(([f]) => f);
     const tiles = fs.map((f, i) => {
       const [d, t] = f.progress;
       return `<a class="tile${i >= FOLD ? ' old' : ''}" href="#${f.id}" style="--c:${f.colour}"${i >= FOLD ? ' hidden' : ''}>
