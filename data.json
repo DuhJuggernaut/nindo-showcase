@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "bloodbound",
+   "text": "Bloodbound Rank 5: the Bloodfiend Transformation and the Crimson Devourer blood whirlpool."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "bloodbound",
    "text": "Bloodbound Rank 4 is built: Feast of the Damned roars blood out of everyone within 8 tiles, and Sanguine Rend leaps in and tears the ground open."
   },
   {
@@ -11372,7 +11377,7 @@
    "colour": "#b3102e",
    "status": "Being built",
    "progress": [
-    4,
+    5,
     6
    ],
    "intro": "The third of five dark families coming to the East Village. A Bloodbound is a vampire who gets stronger the longer it fights: it dashes in, bites, claws and drinks the blood spilled around it to heal, building Blood Frenzy until it hits, heals and strikes far harder.",
@@ -11434,6 +11439,16 @@
      "Sanguine Rend",
      "4",
      "Leap up to 8 tiles and tear through the ground with both claws, ripping into everyone in front and drinking any spilled blood there. The landing shows on the ground in crimson while the Bloodbound is in the air."
+    ],
+    [
+     "Bloodfiend Transformation",
+     "Rank 5",
+     "Becomes a winged Bloodfiend for 12 seconds: darker skin, glowing red eyes, harder body attacks, faster feet, longer pounces and more claw slashes."
+    ],
+    [
+     "Crimson Devourer",
+     "Rank 5",
+     "Opens a whirlpool of blood 6 tiles wide for 4 seconds that keeps hurting, bleeding and dragging enemies to the middle while it feeds its owner."
     ]
    ],
    "clips": []
