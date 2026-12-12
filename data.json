@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "bloodbound",
+   "text": "Bloodbound Rank 3 is built: Blood Rush tackles from 7 tiles away, and Blood Mist turns the body into a cloud of blood that nothing can touch."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "bloodbound",
    "text": "Bloodbound Rank 2 is built: Blood Offering drinks the blood spilled around the fight, and Blood Claws slashes four times. Hard hits and falls now spill blood too."
   },
   {
@@ -11362,7 +11367,7 @@
    "colour": "#b3102e",
    "status": "Being built",
    "progress": [
-    2,
+    3,
     6
    ],
    "intro": "The third of five dark families coming to the East Village. A Bloodbound is a vampire who gets stronger the longer it fights: it dashes in, bites, claws and drinks the blood spilled around it to heal, building Blood Frenzy until it hits, heals and strikes far harder.",
@@ -11404,6 +11409,16 @@
      "Blood Claws",
      "2",
      "Nails grow into blood claws for 4 quick slashes in front, 2 tiles deep. They cut bleeding enemies deeper, the last one makes them bleed, and Blood Frenzy makes the slashes come faster."
+    ],
+    [
+     "Blood Rush",
+     "3",
+     "Become a streak of blood and rush 7 tiles ahead. The first enemy reached is tackled and stunned, made to bleed and fed on. It leaves a wet smear on the ground, with heel marks where it stops."
+    ],
+    [
+     "Blood Mist",
+     "3",
+     "Burst into a cloud of blood for a moment and drift half again as fast. Nothing can touch the cloud. Everyone it passes through bleeds, and when the body reforms, enemies close by are slowed."
     ]
    ],
    "clips": []
