@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "deathrite",
+   "text": "Deathbound Rank 6, the Ultimates: Death's Judgment warns, then opens a huge circle of blood that judges everyone inside, and Curse of Immortality wraps the Deathbound in black smoke that keeps it standing. Every rank is in."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "deathrite",
    "text": "Deathbound Rank 5: Circle of Repulsion paints a great circle of blood that throws enemies back in waves, and Shared Suffering hurls cursed chains that hold an enemy in place."
   },
   {
@@ -11651,7 +11656,7 @@
    "colour": "#e0233a",
    "status": "Being built",
    "progress": [
-    5,
+    6,
     6
    ],
    "intro": "The fourth of eight dark families coming to the East Village. A Deathbound is a ritual executioner: it cuts its enemies, drinks the blood they spill to bind one of them to itself, then wounds its own body, and every wound lands on the bound enemy instead.",
