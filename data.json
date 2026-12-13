@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "deathrite",
+   "text": "New Deathbound clip: the two modes. Watch it switch from Predator Mode, where its Arts attack enemies, to Self-Ritual Mode, where it cuts itself and passes every wound to a bound enemy, and back again."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "deathrite",
    "text": "Deathbound is complete, with a clip of every Art: watch it cut, bind and drink in Predator Mode, then switch to Self-Ritual Mode and turn its own wounds on a bound enemy."
   },
   {
@@ -11746,6 +11751,13 @@
     ]
    ],
    "clips": [
+    {
+     "id": "deathrite_dr_switch",
+     "file": "clips/deathrite_dr_switch.mp4",
+     "title": "The two modes: Predator and Self-Ritual",
+     "text": "The Deathbound fights in one of two modes and can flip between them at any time (one switch every second and a half). It starts in Predator Mode, where its Arts are ordinary attacks: here Blood Draw cuts the dummy and binds it, marked by the drop of blood over its head. Switching to Self-Ritual Mode shows the close-up of its palm being cut. Now every Art turns the blade on the Deathbound itself, and each wound races down the bond to burst open on the bound enemy, so it can hurt someone it isn't even touching. Its own cuts hurt it only half as much and can never kill it. Switching back to Predator Mode shows the hand gripping the knife again, and the same Leg Offering now cuts the dummy directly.",
+     "date": "2026-12-13"
+    },
     {
      "id": "deathrite_dr_01",
      "file": "clips/deathrite_dr_01.mp4",
