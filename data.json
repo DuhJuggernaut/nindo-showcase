@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "deathrite",
+   "text": "Deathbound's first rank is being built: Leg Offering and Blood Draw, two curved knives, and the X key that switches between cutting enemies and cutting yourself so the wound lands on the enemy you've bound."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "deathrite",
    "text": "Deathbound, The Death Ritual, is designed, and the dark families grow from five to eight: the Forbidden Eight. Deathbound is the fourth, a ritual executioner whose own wounds land on the enemy it has bound."
   },
   {
@@ -11624,9 +11629,9 @@
    "name": "Deathbound",
    "title": "The Death Ritual",
    "colour": "#e0233a",
-   "status": "Designed",
+   "status": "Being built",
    "progress": [
-    0,
+    1,
     6
    ],
    "intro": "The fourth of eight dark families coming to the East Village. A Deathbound is a ritual executioner: it cuts its enemies, drinks the blood they spill to bind one of them to itself, then wounds its own body, and every wound lands on the bound enemy instead.",
