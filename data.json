@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "marionette",
+   "text": "Marionette is complete: both Ultimates are in the game. Legion of Strings opens a wooden puppet stage full of small puppets that drop in on strings and take a bow before they burst, and Living Marionette turns the user's own body into a bladed battle puppet."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "marionette",
    "text": "Marionette Rank 5 is in the game: Theater of Agony sends both puppets leaping in to fight inside a storm of steel and needles before a purple poison fog settles, and Severed Will strings an enemy up like a puppet, drags it wherever you point and slams it into the ground."
   },
   {
@@ -11918,9 +11923,9 @@
    "name": "Marionette",
    "title": "The Puppet Theater",
    "colour": "#a8262c",
-   "status": "Being built: Ranks 1-5 in the game",
+   "status": "Complete: all six ranks in the game",
    "progress": [
-    5,
+    6,
     6
    ],
    "intro": "A new West Village family that fights through its puppets. A Marionette user ties two puppets to their fingers with lifeforce strings and sends them in from different sides, cutting, poisoning and trapping enemies while their own body stays out of danger.",
@@ -12000,12 +12005,12 @@
     [
      "Legion of Strings",
      "6",
-     "The Ultimate: a puppet stage opens, and a crowd of small puppets drops in on strings to attack."
+     "The Ultimate: the ground glows red and gold for a second, then a wooden puppet stage opens with red curtains along the back. For 15 seconds small puppets drop in on strings and cut every enemy on it, your other Arts hit harder and reach further, and when the curtain falls every puppet still standing takes a bow and bursts."
     ],
     [
      "Living Marionette",
      "6",
-     "The Ultimate: the user's own body opens into a battle puppet with blades in its arms."
+     "The Ultimate: the user's own body becomes a puppet for 20 seconds, with wooden plates, blades along the forearms and strings from the hands. Tougher, faster and harder-hitting, attacks reach further and poison, and a fall to zero instead pulls the body back together once."
     ]
    ]
   },
