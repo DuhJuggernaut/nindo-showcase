@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "deathrite",
+   "text": "Deathbound, The Death Ritual, is designed, and the dark families grow from five to eight: the Forbidden Eight. Deathbound is the fourth, a ritual executioner whose own wounds land on the enemy it has bound."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "deathrite",
    "text": "A new family is being designed for the East Village: the Deathbound, ritual executioners who pass their own wounds on to their enemies."
   },
   {
@@ -10957,7 +10962,7 @@
     6,
     6
    ],
-   "intro": "The first of five dark families coming to the East Village, each its own way to fight but built to work together. A Brandbound fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
+   "intro": "The first of eight dark families coming to the East Village, each its own way to fight but built to work together. A Brandbound fights from mid range and burns up to three brands onto its enemies, each one weakening them a different way. Then it makes those brands pay: blasts that grow with every brand, holds that last longer, and two ultimates that cash in every brand at once. It doesn't win by raw damage. It makes the enemy team weaker and weaker until it passes judgment.",
    "how": [
     [
      "Three brands",
@@ -10972,8 +10977,8 @@
      "The brands glow above a marked enemy's head, one mark for each brand, so your team can see who's ready to be punished."
     ],
     [
-     "The Forbidden Five",
-     "Brandbound is the first of the Forbidden Five, five dark families planned for the East Village. Each one can be played alone, but they're made to help each other: the others will each get their own way to use an enemy Brandbound has marked. All five wear soot black, each with its own colour: Brandbound's glowing iron orange and ember gold."
+     "The Forbidden Eight",
+     "Brandbound is the first of the Forbidden Eight, eight dark families planned for the East Village. Each one can be played alone, but they're made to help each other: the others will each get their own way to use an enemy Brandbound has marked. All five wear soot black, each with its own colour: Brandbound's glowing iron orange and ember gold."
     ],
     [
      "Fair to fight",
@@ -11056,7 +11061,7 @@
     6,
     6
    ],
-   "intro": "The second of five dark families coming to the East Village. A Cursebound is a close-range executioner with a heavy blade: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened.",
+   "intro": "The second of eight dark families coming to the East Village. A Cursebound is a close-range executioner with a heavy blade: it ties itself to its enemies with a blood link, so every wound it takes costs them too, opens a ritual seal that traps the fight, and finishes the weakened.",
    "how": [
     [
      "Blood links",
@@ -11445,7 +11450,7 @@
     6,
     6
    ],
-   "intro": "The third of five dark families coming to the East Village. A Bloodbound is a vampire who gets stronger the longer it fights: it dashes in, bites, claws and drinks the blood spilled around it to heal, building Blood Frenzy until it hits, heals and strikes far harder.",
+   "intro": "The third of eight dark families coming to the East Village. A Bloodbound is a vampire who gets stronger the longer it fights: it dashes in, bites, claws and drinks the blood spilled around it to heal, building Blood Frenzy until it hits, heals and strikes far harder.",
    "how": [
     [
      "Blood Frenzy",
@@ -11617,14 +11622,14 @@
    "id": "deathrite",
    "group": "families",
    "name": "Deathbound",
-   "title": "",
-   "colour": "#4a0b12",
-   "status": "Being designed",
+   "title": "The Death Ritual",
+   "colour": "#e0233a",
+   "status": "Designed",
    "progress": [
     0,
     6
    ],
-   "intro": "A new East Village family of ritual executioners. A Deathbound cuts its enemies, drinks the blood they spill to bind one of them to itself, then wounds its own body, and every wound lands on the bound enemy instead.",
+   "intro": "The fourth of eight dark families coming to the East Village. A Deathbound is a ritual executioner: it cuts its enemies, drinks the blood they spill to bind one of them to itself, then wounds its own body, and every wound lands on the bound enemy instead.",
    "how": [
     [
      "Blood Communion",
