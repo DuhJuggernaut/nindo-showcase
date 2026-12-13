@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "deathrite",
+   "text": "Deathbound's fourth rank is being built: Heart Offering, a lunging cut across the chest that finishes weakened enemies, and Blood Harvest, tendrils of blood that lash every enemy nearby and drag them in."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "deathrite",
    "text": "Deathbound's third rank is being built: Cursed Circle, a ring of black blood that curses everyone inside it, and Ritual Wound, a blade driven deep that staggers the enemy."
   },
   {
@@ -11641,7 +11646,7 @@
    "colour": "#e0233a",
    "status": "Being built",
    "progress": [
-    3,
+    4,
     6
    ],
    "intro": "The fourth of eight dark families coming to the East Village. A Deathbound is a ritual executioner: it cuts its enemies, drinks the blood they spill to bind one of them to itself, then wounds its own body, and every wound lands on the bound enemy instead.",
