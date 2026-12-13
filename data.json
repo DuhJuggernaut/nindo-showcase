@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-12",
+   "feature": "deathrite",
+   "text": "A new family is being designed for the East Village: the Deathbound, ritual executioners who pass their own wounds on to their enemies."
+  },
+  {
+   "date": "2026-12-12",
    "feature": "bloodbound",
    "text": "Bloodbound is complete: a video of every one of its 12 Arts is up, from the Vampiric Bite to the Crimson Apocalypse."
   },
@@ -11607,6 +11612,100 @@
      "date": "2026-12-12"
     }
    ]
+  },
+  {
+   "id": "deathrite",
+   "group": "families",
+   "name": "Deathbound",
+   "title": "",
+   "colour": "#4a0b12",
+   "status": "Being designed",
+   "progress": [
+    0,
+    6
+   ],
+   "intro": "A new East Village family of ritual executioners. A Deathbound cuts its enemies, drinks the blood they spill to bind one of them to itself, then wounds its own body, and every wound lands on the bound enemy instead.",
+   "how": [
+    [
+     "Blood Communion",
+     "Drinking an enemy's spilled blood heals the Deathbound and binds that enemy to it for a short time. Each pool of blood can be drunk once."
+    ],
+    [
+     "Living Zombie",
+     "Wounds the Deathbound gives itself hurt it only half as much, and can never kill it."
+    ],
+    [
+     "Two modes",
+     "A switch between Predator Mode, where every Art attacks enemies, and Self-Ritual Mode, where every Art cuts the Deathbound itself and passes the wound to the bound enemy."
+    ],
+    [
+     "The ritual circle",
+     "Inside its own circle, the wounds it passes on land in full. Stepping out ends the ritual."
+    ]
+   ],
+   "techniques": [
+    [
+     "Leg Offering",
+     "1",
+     "Lunge in and cut at an enemy's legs, leaving them bleeding and slowed. In Self-Ritual Mode the Deathbound cuts its own leg, and the bound enemy suffers the same wound."
+    ],
+    [
+     "Blood Draw",
+     "1",
+     "A quick cut that makes an enemy bleed and spill blood to drink. In Self-Ritual Mode it cuts its own palm and keeps the blood for later rituals."
+    ],
+    [
+     "Arm Offering",
+     "2",
+     "A vicious cut at the arm with a heavy bleed. In Self-Ritual Mode the Deathbound cuts its own arm and the bound enemy takes the wound."
+    ],
+    [
+     "Blood Consumption",
+     "2",
+     "Lunge in and bite, draining Health and binding the enemy. In Self-Ritual Mode it drinks spilled enemy blood to heal and bind whoever it came from."
+    ],
+    [
+     "Cursed Circle",
+     "3",
+     "A cursed circle that hurts enemies inside, bleeding ones most. In Self-Ritual Mode it is the ritual circle where every self-wound lands on the bound enemy in full."
+    ],
+    [
+     "Ritual Wound",
+     "3",
+     "Drive the blade into an enemy, staggering them. In Self-Ritual Mode the Deathbound drives it into itself, and the bound enemy staggers instead."
+    ],
+    [
+     "Heart Offering",
+     "4",
+     "A long lunge and a deep cut across the chest that hurts bleeding enemies even more. In Self-Ritual Mode the cut is its own, the damage the enemy's."
+    ],
+    [
+     "Blood Harvest",
+     "4",
+     "Blood tendrils lash every enemy nearby and pull their blood back to heal. In Self-Ritual Mode a burst of its own blood hits the bound enemy harder the more it bleeds."
+    ],
+    [
+     "Circle of Repulsion",
+     "5",
+     "A large circle whose waves push enemies back out while the Deathbound stands safer inside it. In Self-Ritual Mode it keeps everyone away from the ritual."
+    ],
+    [
+     "Shared Suffering",
+     "5",
+     "Cursed chains catch an enemy and hold it, longer the more it bleeds. In Self-Ritual Mode the Deathbound chains itself and the bound enemy is held."
+    ],
+    [
+     "Death's Judgment",
+     "6",
+     "The Ultimate: a huge ritual circle shows on the ground, then opens, tearing at everyone inside. In Self-Ritual Mode every self-wound inside it lands on the bound enemy with devastating force."
+    ],
+    [
+     "Curse of Immortality",
+     "6",
+     "The Ultimate: a cursed state that makes the Deathbound harder to hurt and stop, and heals it as it hits. In Self-Ritual Mode its self-wounds cost less and hit the enemy harder."
+    ]
+   ],
+   "clips": []
   },
   {
    "id": "territory-war",
