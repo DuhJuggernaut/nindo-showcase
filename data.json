@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "deathrite",
+   "text": "Deathbound is complete, with a clip of every Art: watch it cut, bind and drink in Predator Mode, then switch to Self-Ritual Mode and turn its own wounds on a bound enemy."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "deathrite",
    "text": "Deathbound Rank 6, the Ultimates: Death's Judgment warns, then opens a huge circle of blood that judges everyone inside, and Curse of Immortality wraps the Deathbound in black smoke that keeps it standing. Every rank is in."
   },
   {
@@ -11654,7 +11659,7 @@
    "name": "Deathbound",
    "title": "The Death Ritual",
    "colour": "#e0233a",
-   "status": "Being built",
+   "status": "Complete",
    "progress": [
     6,
     6
@@ -11740,7 +11745,118 @@
      "The Ultimate: a cursed state that makes the Deathbound harder to hurt and stop, and heals it as it hits. In Self-Ritual Mode its self-wounds cost less and hit the enemy harder."
     ]
    ],
-   "clips": []
+   "clips": [
+    {
+     "id": "deathrite_dr_01",
+     "file": "clips/deathrite_dr_01.mp4",
+     "title": "Leg Offering",
+     "text": "A lunge and a wide, low cut across the dummy's legs. It bleeds and is slowed.",
+     "date": "2026-12-13",
+     "rank": 1
+    },
+    {
+     "id": "deathrite_dr_02",
+     "file": "clips/deathrite_dr_02.mp4",
+     "title": "Blood Draw",
+     "text": "A quick cut throws the dummy back. It bleeds onto the ground and is bound to the Deathbound, marked by the drop of blood over its head.",
+     "date": "2026-12-13",
+     "rank": 1
+    },
+    {
+     "id": "deathrite_dr_03",
+     "file": "clips/deathrite_dr_03.mp4",
+     "title": "Arm Offering",
+     "text": "A vicious cut at the arm throws the dummy back and leaves deep gouges in the ground where it stood.",
+     "date": "2026-12-13",
+     "rank": 2
+    },
+    {
+     "id": "deathrite_dr_04",
+     "file": "clips/deathrite_dr_04.mp4",
+     "title": "Blood Consumption",
+     "text": "A lunge and a bite, and a thick stream of the dummy's blood pours into the Deathbound's mouth, healing it and binding the dummy.",
+     "date": "2026-12-13",
+     "rank": 2
+    },
+    {
+     "id": "deathrite_dr_05",
+     "file": "clips/deathrite_dr_05.mp4",
+     "title": "Cursed Circle",
+     "text": "The Deathbound paints a cursed circle of blood round itself, and every dummy inside is hurt each second.",
+     "date": "2026-12-13",
+     "rank": 3
+    },
+    {
+     "id": "deathrite_dr_06",
+     "file": "clips/deathrite_dr_06.mp4",
+     "title": "Ritual Wound",
+     "text": "The blade is driven straight into the dummy, which staggers back and leaves a cracked crater behind.",
+     "date": "2026-12-13",
+     "rank": 3
+    },
+    {
+     "id": "deathrite_dr_07",
+     "file": "clips/deathrite_dr_07.mp4",
+     "title": "Heart Offering",
+     "text": "A long lunge ends in a deep cut across the chest that tears a gash into the ground.",
+     "date": "2026-12-13",
+     "rank": 4
+    },
+    {
+     "id": "deathrite_dr_08",
+     "file": "clips/deathrite_dr_08.mp4",
+     "title": "Blood Harvest",
+     "text": "Thick tendrils of blood burst from the Deathbound, lash every dummy nearby, drag them in and swallow their blood back.",
+     "date": "2026-12-13",
+     "rank": 4
+    },
+    {
+     "id": "deathrite_dr_09",
+     "file": "clips/deathrite_dr_09.mp4",
+     "title": "Circle of Repulsion",
+     "text": "A great circle of blood, and every moment a wall of blood rolls out from its centre, shoving the dummies back to the edge.",
+     "date": "2026-12-13",
+     "rank": 5
+    },
+    {
+     "id": "deathrite_dr_10",
+     "file": "clips/deathrite_dr_10.mp4",
+     "title": "Shared Suffering",
+     "text": "Cursed chains fly out, catch the dummy and wrap round it, holding it in place.",
+     "date": "2026-12-13",
+     "rank": 5
+    },
+    {
+     "id": "deathrite_dr_11",
+     "file": "clips/deathrite_dr_11.mp4",
+     "title": "Death's Judgment",
+     "text": "The Ultimate: the Deathbound's cut-in, then the edge of a huge circle shows on the ground before it opens, flooding the ground with blood and tearing at every dummy inside.",
+     "date": "2026-12-13",
+     "rank": 6
+    },
+    {
+     "id": "deathrite_dr_12",
+     "file": "clips/deathrite_dr_12.mp4",
+     "title": "Curse of Immortality",
+     "text": "The Ultimate: the Deathbound's cut-in, then its body turns cursed, black skin and a skull face, and it keeps cutting while the curse holds it up.",
+     "date": "2026-12-13",
+     "rank": 6
+    },
+    {
+     "id": "deathrite_dr_ritual_cuts",
+     "file": "clips/deathrite_dr_ritual_cuts.mp4",
+     "title": "Self-Ritual: wounds passed on",
+     "text": "Blood Draw binds the dummy, the Deathbound switches to Self-Ritual Mode with a grin, then cuts its own leg, arm, side and chest. Each time a pulse of blood races down the bond and the same wound bursts open on the dummy.",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "deathrite_dr_ritual_circle",
+     "file": "clips/deathrite_dr_ritual_circle.mp4",
+     "title": "Self-Ritual: the ritual circle",
+     "text": "Bound to the dummy, the Deathbound switches to Self-Ritual Mode and paints its ritual circle. Inside it, every wound it gives itself lands on the dummy in full.",
+     "date": "2026-12-13"
+    }
+   ]
   },
   {
    "id": "territory-war",
