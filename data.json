@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "deathrite",
+   "text": "Deathbound: Blood Consumption now really bites, and a bound enemy can always tell who bound them. Matching blood drops hang over both, and an arrow on the edge of the screen points to the Deathbound when it's out of sight."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "deathrite",
    "text": "New Deathbound clip: the two modes. Watch it switch from Predator Mode, where its Arts attack enemies, to Self-Ritual Mode, where it cuts itself and passes every wound to a bound enemy, and back again."
   },
   {
@@ -11759,6 +11764,13 @@
      "date": "2026-12-13"
     },
     {
+     "id": "deathrite_dr_bound",
+     "file": "clips/deathrite_dr_bound.mp4",
+     "title": "Who bound you",
+     "text": "When a Deathbound binds you, the same blood drop hangs over both your heads, so anyone can see which two are tied, and for you its drop burns bright red. When it walks out of sight, a blood-drop arrow on the edge of your screen keeps pointing at it as it circles round, until it steps back into view.",
+     "date": "2026-12-13"
+    },
+    {
      "id": "deathrite_dr_01",
      "file": "clips/deathrite_dr_01.mp4",
      "title": "Leg Offering",
@@ -11786,7 +11798,7 @@
      "id": "deathrite_dr_04",
      "file": "clips/deathrite_dr_04.mp4",
      "title": "Blood Consumption",
-     "text": "A lunge and a bite, and a thick stream of the dummy's blood pours into the Deathbound's mouth, healing it and binding the dummy.",
+     "text": "A low lunge, and the Deathbound sinks its teeth into the dummy: the fangs snap shut in a spray of blood, then it pulls back and a thick stream of the dummy's blood follows it out into its mouth, healing it and binding the dummy.",
      "date": "2026-12-13",
      "rank": 2
     },
