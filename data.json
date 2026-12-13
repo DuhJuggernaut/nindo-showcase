@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "marionette",
+   "text": "Marionette Rank 4 is in the game: Iron Maiden shuts an enemy inside a puppet's body while hidden blades strike, then bursts open and throws them, and Marionette Exchange swaps you with a puppet in a flash of gold, leaving a burst of poison where you stood."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "marionette",
    "text": "Marionette Rank 3 is in the game: Master of Strings turns your strings to thick gold, so the puppets hit harder, move faster and reach further while you slow down, and Emergency Reconstruction sews broken puppets back together with golden thread."
   },
   {
@@ -11908,9 +11913,9 @@
    "name": "Marionette",
    "title": "The Puppet Theater",
    "colour": "#a8262c",
-   "status": "Being built: Ranks 1-3 in the game",
+   "status": "Being built: Ranks 1-4 in the game",
    "progress": [
-    3,
+    4,
     6
    ],
    "intro": "A new West Village family that fights through its puppets. A Marionette user ties two puppets to their fingers with lifeforce strings and sends them in from different sides, cutting, poisoning and trapping enemies while their own body stays out of danger.",
