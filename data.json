@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "marionette",
+   "text": "Marionette Rank 2 is in the game: Marionette Ambush sinks a puppet into its shadow and raises it behind your enemy for one heavy blow, and Tangled Fate flings a gold web that holds whoever steps in, then slows them."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "marionette",
    "text": "Marionette Rank 1 is in the game: two lacquered puppets on gold strings fight beside you. Send one across the field, let the Executioner dash in with Razor Command, or open its chest for Hidden Arsenal's fan of poisoned needles."
   },
   {
@@ -11898,9 +11903,9 @@
    "name": "Marionette",
    "title": "The Puppet Theater",
    "colour": "#a8262c",
-   "status": "Being built: Rank 1 in the game",
+   "status": "Being built: Ranks 1-2 in the game",
    "progress": [
-    1,
+    2,
     6
    ],
    "intro": "A new West Village family that fights through its puppets. A Marionette user ties two puppets to their fingers with lifeforce strings and sends them in from different sides, cutting, poisoning and trapping enemies while their own body stays out of danger.",
