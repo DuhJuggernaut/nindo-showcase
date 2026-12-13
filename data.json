@@ -4,6 +4,11 @@
   {
    "date": "2026-12-12",
    "feature": "bloodbound",
+   "text": "Bloodbound is complete: a video of every one of its 12 Arts is up, from the Vampiric Bite to the Crimson Apocalypse."
+  },
+  {
+   "date": "2026-12-12",
+   "feature": "bloodbound",
    "text": "Bloodbound grow long hooked blood claws from their hands during Blood Claws and the Bloodfiend Transformation, and their claw swipes now tear through the air as curved blood blades that fling drops of blood."
   },
   {
@@ -11430,7 +11435,7 @@
    "name": "Bloodbound",
    "title": "The Crimson Hunger",
    "colour": "#b3102e",
-   "status": "Being built",
+   "status": "Complete",
    "progress": [
     6,
     6
@@ -11516,7 +11521,92 @@
      "Gathers every pool of spilled blood nearby and the stored Blood Reservoir for a moment behind a glowing warning circle, then bursts it all out 12 tiles round in one enormous blast that knocks everyone down."
     ]
    ],
-   "clips": []
+   "clips": [
+    {
+     "id": "bloodbound_bb_01",
+     "file": "clips/bloodbound_bb_01.mp4",
+     "title": "Vampiric Bite",
+     "text": "A lunge onto the nearest dummy and a bite: it is held for a moment and starts to bleed.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_02",
+     "file": "clips/bloodbound_bb_02.mp4",
+     "title": "Crimson Pounce",
+     "text": "A leap of 4 tiles onto the first dummy in the way, claws first, and it starts to bleed.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_03",
+     "file": "clips/bloodbound_bb_03.mp4",
+     "title": "Blood Offering",
+     "text": "Pools of spilled blood all around stream into the Bloodbound's hand and heal it.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_04",
+     "file": "clips/bloodbound_bb_04.mp4",
+     "title": "Blood Claws",
+     "text": "Nails grow into blood claws for four fast slashes in front, leaving the dummies bleeding.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_05",
+     "file": "clips/bloodbound_bb_05.mp4",
+     "title": "Blood Rush",
+     "text": "The Bloodbound becomes a streak of blood, rushes 7 tiles and tackles the first dummy, leaving a wet smear behind.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_06",
+     "file": "clips/bloodbound_bb_06.mp4",
+     "title": "Blood Mist",
+     "text": "The body bursts into a cloud of blood that drifts through the dummies, then forms again.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_07",
+     "file": "clips/bloodbound_bb_07.mp4",
+     "title": "Feast of the Damned",
+     "text": "A bite first, then a roar: blood streams out of every dummy nearby into the Bloodbound.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_08",
+     "file": "clips/bloodbound_bb_08.mp4",
+     "title": "Sanguine Rend",
+     "text": "A warning cone, then a leap of 8 tiles that tears the ground open in front with both claws.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_09",
+     "file": "clips/bloodbound_bb_09.mp4",
+     "title": "Bloodfiend Transformation",
+     "text": "Wings and blood claws: the Bloodbound turns into a Bloodfiend, then slashes and bites in that form.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_10",
+     "file": "clips/bloodbound_bb_10.mp4",
+     "title": "Crimson Devourer",
+     "text": "A whirling vortex of blood 12 tiles across drags the dummies in and drains them.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_11",
+     "file": "clips/bloodbound_bb_11.mp4",
+     "title": "Blood Dominion",
+     "text": "The Ultimate: the hit area shows first, then a storm of blood 20 tiles across rages for 8 seconds.",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bb_12",
+     "file": "clips/bloodbound_bb_12.mp4",
+     "title": "Crimson Apocalypse",
+     "text": "The Ultimate: blood gathers from every pool, the warning shows, and a crimson blast 24 tiles across goes off.",
+     "date": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "territory-war",
