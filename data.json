@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "marionette",
+   "text": "Marionette Rank 3 is in the game: Master of Strings turns your strings to thick gold, so the puppets hit harder, move faster and reach further while you slow down, and Emergency Reconstruction sews broken puppets back together with golden thread."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "marionette",
    "text": "Marionette Rank 2 is in the game: Marionette Ambush sinks a puppet into its shadow and raises it behind your enemy for one heavy blow, and Tangled Fate flings a gold web that holds whoever steps in, then slows them."
   },
   {
@@ -11903,9 +11908,9 @@
    "name": "Marionette",
    "title": "The Puppet Theater",
    "colour": "#a8262c",
-   "status": "Being built: Ranks 1-2 in the game",
+   "status": "Being built: Ranks 1-3 in the game",
    "progress": [
-    2,
+    3,
     6
    ],
    "intro": "A new West Village family that fights through its puppets. A Marionette user ties two puppets to their fingers with lifeforce strings and sends them in from different sides, cutting, poisoning and trapping enemies while their own body stays out of danger.",
