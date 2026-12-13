@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-12",
+   "feature": "flamegaze",
+   "text": "Flamegaze's Blazing Glance now sweeps a real crescent of fire across the ground in front of you, with a wall of flames standing on it, instead of a thin line."
+  },
+  {
+   "date": "2026-12-12",
    "feature": "bloodbound",
    "text": "Four Bloodbound Arts got a bloodier look: Feast of the Damned and Blood Offering now pull thick streams of blood, Blood Rush turns you into a solid streak of blood, and Crimson Apocalypse floods its whole circle with a tide of blood before it drains back into the crater."
   },
