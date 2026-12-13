@@ -4,6 +4,11 @@
   {
    "date": "2026-12-13",
    "feature": "marionette",
+   "text": "Marionette Rank 5 is in the game: Theater of Agony sends both puppets leaping in to fight inside a storm of steel and needles before a purple poison fog settles, and Severed Will strings an enemy up like a puppet, drags it wherever you point and slams it into the ground."
+  },
+  {
+   "date": "2026-12-13",
+   "feature": "marionette",
    "text": "Marionette Rank 4 is in the game: Iron Maiden shuts an enemy inside a puppet's body while hidden blades strike, then bursts open and throws them, and Marionette Exchange swaps you with a puppet in a flash of gold, leaving a burst of poison where you stood."
   },
   {
@@ -11913,9 +11918,9 @@
    "name": "Marionette",
    "title": "The Puppet Theater",
    "colour": "#a8262c",
-   "status": "Being built: Ranks 1-4 in the game",
+   "status": "Being built: Ranks 1-5 in the game",
    "progress": [
-    4,
+    5,
     6
    ],
    "intro": "A new West Village family that fights through its puppets. A Marionette user ties two puppets to their fingers with lifeforce strings and sends them in from different sides, cutting, poisoning and trapping enemies while their own body stays out of danger.",
@@ -11985,12 +11990,12 @@
     [
      "Theater of Agony",
      "5",
-     "Both puppets storm one spot with blades, needles and poison, leaving a poison cloud."
+     "Both puppets leap to one spot and fight there in a storm of blades and needles, slowing everyone caught; the last cut throws them out and a poison fog settles, where the puppets hit even harder."
     ],
     [
      "Severed Will",
      "5",
-     "Strings catch an enemy's limbs, hold it, and drag it where the user wants."
+     "Gold strings catch an enemy by the wrists and ankles and hold it; press again to drag it where you want, then it is slammed down and tied to those nearby, slowing them all."
     ],
     [
      "Legion of Strings",
