@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "news": [
+  {
+   "date": "2026-12-14",
+   "feature": "marionette",
+   "text": "Marionette is on video: every Art, from the puppets' first cuts to both Ultimates, with Living Marionette's poison mist and string snare."
+  },
   {
    "date": "2026-12-13",
    "feature": "marionette",
@@ -12012,6 +12017,99 @@
      "6",
      "The Ultimate: the user's own body becomes a puppet for 20 seconds, with wooden plates, blades along the forearms and strings from the hands. Tougher, faster and harder-hitting, attacks reach further and poison, and a fall to zero instead pulls the body back together once."
     ]
+   ],
+   "clips": [
+    {
+     "id": "marionette_the_puppets",
+     "file": "clips/marionette_the_puppets.mp4",
+     "title": "The puppets",
+     "text": "Two puppets fight beside you on lifeforce strings: the Executioner and the Guardian. X sends the selected puppet to where you point, where it fights on its own; press X twice to call both back.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_razor_command",
+     "file": "clips/marionette_razor_command.mp4",
+     "title": "Rank 1: Razor Command",
+     "text": "Your selected puppet dashes up to 4 tiles to the enemy nearest where you aim and cuts it 4 times in under a second. The last cut leaves it bleeding.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_hidden_arsenal",
+     "file": "clips/marionette_hidden_arsenal.mp4",
+     "title": "Rank 1: Hidden Arsenal",
+     "text": "Your selected puppet's chest opens and fires a fan of 7 poisoned needles, 5 tiles long. An enemy can be struck by up to 3 of them, and is poisoned.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_marionette_ambush",
+     "file": "clips/marionette_marionette_ambush.mp4",
+     "title": "Rank 2: Marionette Ambush",
+     "text": "Your selected puppet sinks into its shadow and rises behind an enemy up to 6 tiles away, then strikes once, hard, throwing it 3 tiles toward you.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_tangled_fate",
+     "file": "clips/marionette_tangled_fate.mp4",
+     "title": "Rank 2: Tangled Fate",
+     "text": "You fling a net of strings 4 tiles across over a spot up to 8 tiles away. An enemy in it is dragged toward the middle, held for 2 seconds, then slowed.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_master_of_strings",
+     "file": "clips/marionette_master_of_strings.mp4",
+     "title": "Rank 3: Master of Strings",
+     "text": "Switch on to pour your strength into your strings: your puppets hit harder, move and strike faster and reach further, while you move slower. Press again to switch it off.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_emergency_reconstruction",
+     "file": "clips/marionette_emergency_reconstruction.mp4",
+     "title": "Rank 3: Emergency Reconstruction",
+     "text": "Gold thread sews your puppets back together: each one standing gets back 40% of its Health, a broken one is rebuilt at your side, and they take less damage for a moment.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_iron_maiden",
+     "file": "clips/marionette_iron_maiden.mp4",
+     "title": "Rank 4: Iron Maiden",
+     "text": "Your selected puppet rushes up to 8 tiles to an enemy and shuts it inside its body for 3 seconds while hidden blades strike 6 times, then the doors burst open and throw it 4 tiles.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_marionette_exchange",
+     "file": "clips/marionette_marionette_exchange.mp4",
+     "title": "Rank 4: Marionette Exchange",
+     "text": "You and your selected puppet, up to 12 tiles away, swap places at once. Where you stood, a burst of poison hurts everyone in it and throws them 4 tiles away.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_theater_of_agony",
+     "file": "clips/marionette_theater_of_agony.mp4",
+     "title": "Rank 5: Theater of Agony",
+     "text": "Both puppets leap to a spot up to 12 tiles away and fight there for 4 seconds, cutting everyone in an area 8 tiles across. The last cut throws them out, then a poison fog settles.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_severed_will",
+     "file": "clips/marionette_severed_will.mp4",
+     "title": "Rank 5: Severed Will",
+     "text": "Strings shoot up to 10 tiles into one enemy's arms and legs and hold it in place, then drag it 5 tiles toward you and slam it into the ground.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_legion_of_strings",
+     "file": "clips/marionette_legion_of_strings.mp4",
+     "title": "Rank 6: Legion of Strings",
+     "text": "Ultimate. A puppet theater 24 tiles across opens around you, its edge shown first so anyone can get out. Small puppets drop onto the stage on strings and attack, and when it closes every one still standing takes a bow and bursts.",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_living_marionette",
+     "file": "clips/marionette_living_marionette.mp4",
+     "title": "Rank 6: Living Marionette",
+     "text": "Ultimate. Your own body opens into a battle puppet for 20 seconds, with blades along your forearms and strings from your fingertips. Hold F to spray poison mist from your chest; press V to reel an enemy in on your strings and stab it with a back blade.",
+     "date": "2026-12-14"
+    }
    ]
   },
   {
