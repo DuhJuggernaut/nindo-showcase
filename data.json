@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-17",
  "news": [
+  {
+   "date": "2026-12-17",
+   "feature": "gingerbreadborn",
+   "text": "The Gingerbread Guard can now bake out of a fight: healing pieces, little helpers that fetch herbs, and an outfit that cracks as you get hurt."
+  },
   {
    "date": "2026-12-14",
    "feature": "marionette",
@@ -6506,6 +6511,27 @@
      "title": "Gingerbread soldiers on guard",
      "text": "The family's base: three gingerbread soldiers, each with a red cap, white icing and a candy-cane spear, charge side by side in straight lines and then stand guard where they stopped. The soldiers march, guard and crumble in every direction.",
      "date": "2026-12-07"
+    },
+    {
+     "id": "gingerbreadborn_living_bakery",
+     "file": "clips/gingerbreadborn_living_bakery.mp4",
+     "title": "Living Bakery",
+     "text": "Out of a fight, tap Ctrl+K to bake a healing gingerbread piece where you point, up to 2 tiles away. Hold it instead to bake a little gingerbread helper in a baker's hat, who follows you around. You can have 5 bakes out at once.",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "gingerbreadborn_household_helpers",
+     "file": "clips/gingerbreadborn_household_helpers.mp4",
+     "title": "Household Helpers",
+     "text": "Point at wild herbs up to 10 tiles away and press Ctrl+K: a helper walks over, picks them and carries them back in a basket on its hat, straight into your bag. Helpers only pick common plants; the hidden ones are still yours to find.",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "gingerbreadborn_gingerbread_physiology",
+     "file": "clips/gingerbreadborn_gingerbread_physiology.mp4",
+     "title": "Gingerbread Physiology",
+     "text": "Your gingerbread outfit shows how hurt you are: as your health drops, cracks spread across it and the icing flakes away. Heal up and it mends. Everyone around you can see it.",
+     "date": "2026-12-17"
     }
    ]
   },
