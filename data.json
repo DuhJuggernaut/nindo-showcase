@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "news": [
+  {
+   "date": "2026-12-19",
+   "feature": "roles",
+   "text": "New: every family sorted by role. Find the DPS, Bruisers, Juggernauts, Tanks, Supports and more, and pick the family that fits how you like to fight."
+  },
   {
    "date": "2026-12-17",
    "feature": "gingerbreadborn",
@@ -12289,5 +12294,175 @@
    "clips": [],
    "clipsNote": "Clips appear here as each step is built."
   }
- ]
+ ],
+ "roles": [
+  {
+   "id": "dps",
+   "name": "DPS",
+   "colour": "#ef4444",
+   "blurb": "Deals the most damage, but can't take much back. Stay alive and the enemy melts."
+  },
+  {
+   "id": "bruiser",
+   "name": "Bruiser",
+   "colour": "#f97316",
+   "blurb": "Fights up close and trades blows: hits hard and can take a few back."
+  },
+  {
+   "id": "juggernaut",
+   "name": "Juggernaut",
+   "colour": "#a78bfa",
+   "blurb": "Very hard to stop or put down. Walks through what would end anyone else and keeps coming."
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "colour": "#60a5fa",
+   "blurb": "Soaks the damage and holds enemies in place so the team can work."
+  },
+  {
+   "id": "support",
+   "name": "Support",
+   "colour": "#4ade80",
+   "blurb": "Heals and shields the team. Keeps everyone else in the fight."
+  },
+  {
+   "id": "utility",
+   "name": "Utility",
+   "colour": "#2dd4bf",
+   "blurb": "Moves the team, changes the fight and sets up the plays others finish."
+  },
+  {
+   "id": "assassin",
+   "name": "Assassin",
+   "colour": "#e11d48",
+   "blurb": "Picks off one target in a burst, waiting for the opening to strike."
+  },
+  {
+   "id": "controller",
+   "name": "Controller",
+   "colour": "#38bdf8",
+   "blurb": "Slows, traps and holds ground. Decides where the fight happens."
+  },
+  {
+   "id": "summoner",
+   "name": "Summoner",
+   "colour": "#fbbf24",
+   "blurb": "Fights through partners: a hound, puppets, an army."
+  }
+ ],
+ "familyRoles": {
+  "ironfist": [
+   "bruiser",
+   "dps"
+  ],
+  "cleareye": [
+   "dps",
+   "controller"
+  ],
+  "boneforge": [
+   "bruiser",
+   "controller"
+  ],
+  "momentumborn": [
+   "assassin",
+   ""
+  ],
+  "frostveil": [
+   "controller",
+   "dps"
+  ],
+  "ascendantborn": [
+   "dps",
+   "juggernaut"
+  ],
+  "wolfborn": [
+   "bruiser",
+   "assassin"
+  ],
+  "floeborn": [
+   "tank",
+   "controller"
+  ],
+  "dactylborn": [
+   "utility",
+   "dps"
+  ],
+  "dragonkinborn": [
+   "bruiser",
+   "dps"
+  ],
+  "gatorborn": [
+   "assassin",
+   "controller"
+  ],
+  "earthbreaker": [
+   "bruiser",
+   "controller"
+  ],
+  "houndborn": [
+   "summoner",
+   "bruiser"
+  ],
+  "angerborn": [
+   "juggernaut",
+   "bruiser"
+  ],
+  "forceborn": [
+   "juggernaut",
+   ""
+  ],
+  "flamegaze": [
+   "dps",
+   ""
+  ],
+  "chocolateborn": [
+   "controller",
+   "support"
+  ],
+  "peppermintborn": [
+   "dps",
+   "utility"
+  ],
+  "gummyborn": [
+   "controller",
+   "utility"
+  ],
+  "candyborn": [
+   "controller",
+   "utility"
+  ],
+  "gingerbreadborn": [
+   "support",
+   "summoner"
+  ],
+  "krakenborn": [
+   "controller",
+   "tank"
+  ],
+  "serpentborn": [
+   "controller",
+   "dps"
+  ],
+  "branded": [
+   "dps",
+   "utility"
+  ],
+  "deathbound": [
+   "assassin",
+   "controller"
+  ],
+  "bloodbound": [
+   "bruiser",
+   "dps"
+  ],
+  "deathrite": [
+   "assassin",
+   "bruiser"
+  ],
+  "marionette": [
+   "summoner",
+   "controller"
+  ]
+ }
 }

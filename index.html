@@ -70,6 +70,14 @@ body{margin:0}
 @media (max-width:720px){.featured{grid-template-columns:1fr}}
 .rank-head{font-size:24px;color:var(--fg);background:var(--panel);border-left:6px solid var(--c);border-bottom:1px solid var(--gold);padding:10px 14px;margin-top:10px;letter-spacing:.04em}
 .group-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+/* Families by role: role chips (each in its role's colour) and role tags on family tiles. */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-left:4px solid var(--r);padding:6px 12px;font:600 15px var(--body);cursor:pointer;text-decoration:none;display:inline-flex;gap:8px;align-items:baseline}
+.chip:hover,.chip[aria-pressed="true"]{border-color:var(--r);background:#1a2848}
+.chip small{color:var(--muted);font-weight:400}
+.role{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border:1px solid var(--r);color:var(--r);text-decoration:none}
+.role.main{background:var(--r);color:var(--bg)}
+.roles-row{display:flex;flex-wrap:wrap;gap:6px}
 </style>
 
 </head>
@@ -138,7 +146,7 @@ function home() {
   const more = extra ? `<button class="more" id="more" aria-expanded="false">Show ${extra} more</button>` : '';
   app.innerHTML = `<header><span class="eyebrow">Nindo: The Village</span><h1>Showcase</h1>
     <p class="muted">Everything in the game, shown as it plays right now. Updated ${esc(data.updated)}.</p></header>
-    ${featured()}<section style="display:flex;flex-direction:column;gap:12px"><h2>What's new</h2><ul class="news">${news}</ul>${more}</section>${groups}`;
+    ${featured()}<section style="display:flex;flex-direction:column;gap:12px"><h2>What's new</h2><ul class="news">${news}</ul>${more}</section>${roleStrip()}${groups}`;
   app.querySelectorAll('.fold').forEach(b => b.onclick = () => {
     const open = b.getAttribute('aria-expanded') !== 'true';
     b.previousElementSibling.querySelectorAll('.old').forEach(t => t.hidden = !open);
@@ -201,11 +209,55 @@ function page(f) {
     <tr><th>Effect</th><th>What it does</th><th>The trade</th></tr>${effects}</table></div></section>` : '';
   app.innerHTML = `<header style="--c:${f.colour}"><a href="#" class="eyebrow">← Showcase</a><h1 style="color:${f.colour}">${esc(f.name)}: ${esc(f.title)}</h1>
     <p>${esc(f.intro)}</p><div class="bar" style="--c:${f.colour};max-width:320px"><i style="width:${Math.round(d / t * 100)}%"></i></div>
-    <span class="muted">${esc(f.status)} · step ${d} of ${t} done</span></header>
+    <span class="muted">${esc(f.status)} · step ${d} of ${t} done</span>${roleTags(f.id)}</header>
     <section style="display:flex;flex-direction:column;gap:12px;--c:${f.colour}"><h2>How it works</h2><div class="how">${how}</div></section>
     <section style="display:flex;flex-direction:column;gap:14px"><h2>In the game</h2>${clipsPart}</section>
     ${tablePart}${effectsPart}`;
   watchVideos();
+}
+
+// Families by role. data.roles lists the roles; data.familyRoles gives each
+// family page its main role and an optional second one.
+const roleById = id => (data.roles || []).find(r => r.id === id);
+function familiesIn(roleId) {
+  const fr = data.familyRoles || {};
+  const pick = slot => data.features.filter(f => fr[f.id] && fr[f.id][slot] === roleId)
+    .sort((a, b) => a.name.localeCompare(b.name));
+  return {main: pick(0), also: pick(1)};
+}
+function roleTags(id) {
+  const [a, b] = (data.familyRoles || {})[id] || [];
+  if (!a) return '';
+  const one = (rid, main) => { const r = roleById(rid); return r ? `<a class="role${main ? ' main' : ''}" style="--r:${r.colour}" href="#roles/${r.id}">${main ? '' : 'Also '}${esc(r.name)}</a>` : ''; };
+  return `<div class="roles-row">${one(a, true)}${b ? one(b, false) : ''}</div>`;
+}
+function roleStrip() {
+  if (!(data.roles || []).length) return '';
+  const chips = data.roles.map(r => `<a class="chip" style="--r:${r.colour}" href="#roles/${r.id}">${esc(r.name)} <small>${familiesIn(r.id).main.length}</small></a>`).join('');
+  return `<section style="display:flex;flex-direction:column;gap:12px"><div class="group-head"><h2>Families by role</h2><a href="#roles">See every role →</a></div>
+    <p class="muted">Not sure which family to play? Pick how you like to fight.</p><div class="chips">${chips}</div></section>`;
+}
+function roles(only) {
+  const chosen = roleById(only) ? only : '';
+  const chips = `<button class="chip" style="--r:var(--gold)" data-role="" aria-pressed="${!chosen}">Every role</button>` +
+    data.roles.map(r => `<button class="chip" style="--r:${r.colour}" data-role="${r.id}" aria-pressed="${chosen === r.id}">${esc(r.name)} <small>${familiesIn(r.id).main.length}</small></button>`).join('');
+  const tile = (f, r, main) => `<a class="tile" href="#${f.id}" style="--c:${f.colour}">
+      <h3>${esc(f.name)}</h3><span class="muted">${esc(f.title)}</span>
+      <span class="role${main ? ' main' : ''}" style="--r:${r.colour}">${main ? 'Main role' : 'Also plays it'}</span></a>`;
+  const sections = data.roles.filter(r => !chosen || r.id === chosen).map(r => {
+    const {main, also} = familiesIn(r.id);
+    const tiles = main.map(f => tile(f, r, true)).join('') + also.map(f => tile(f, r, false)).join('');
+    return `<section style="display:flex;flex-direction:column;gap:12px">
+      <h3 class="rank-head" style="--c:${r.colour};color:${r.colour}">${esc(r.name)}</h3>
+      <p>${esc(r.blurb)}</p><span class="muted">${main.length} main · ${also.length} also</span>
+      ${tiles ? `<div class="tiles">${tiles}</div>` : '<p class="muted">No family plays this yet.</p>'}</section>`;
+  }).join('');
+  app.innerHTML = `<header><a href="#" class="eyebrow">← Showcase</a><h1>Families by role</h1>
+    <p>Every family has one main role, the way it fights best, and some have a second they can also play. Pick a role to see who plays it, then open a family to see its Arts.</p></header>
+    <div class="chips">${chips}</div>${sections}`;
+  app.querySelectorAll('button.chip').forEach(b => b.onclick = () => {
+    location.hash = b.dataset.role ? '#roles/' + b.dataset.role : '#roles';
+  });
 }
 
 // Clips load when they come near the screen, play while on it and pause when
@@ -230,8 +282,9 @@ function watchVideos() {
 
 function route() {
   if (!data) return;
+  const role = /^#roles(?:\/([\w-]+))?$/.exec(location.hash);
   const f = data.features.find(x => '#' + x.id === location.hash);
-  f ? page(f) : home();
+  role ? roles(role[1] || '') : f ? page(f) : home();
   window.scrollTo(0, 0);
 }
 
