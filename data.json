@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "news": [
+  {
+   "date": "2026-12-20",
+   "feature": "gravebound",
+   "text": "New dark family: the Gravebound, necromancers of the East Village. Raise a horde of zombies, spread an infection that stops enemies healing, and end fights with a plague or an army of the dead."
+  },
   {
    "date": "2026-12-19",
    "feature": "roles",
@@ -12293,6 +12298,193 @@
    "techniques": [],
    "clips": [],
    "clipsNote": "Clips appear here as each step is built."
+  },
+  {
+   "id": "gravebound",
+   "group": "families",
+   "name": "Gravebound",
+   "title": "The Lords of Decay",
+   "colour": "#8fd14f",
+   "status": "Complete",
+   "progress": [
+    6,
+    6
+   ],
+   "intro": "The fifth of eight dark families coming to the East Village. A Gravebound is a necromancer who sees every fallen body as a soldier still to be raised. It fights through an undead army that grabs, bombards and overwhelms, and spreads an infection that stops enemies healing.",
+   "how": [
+    [
+     "Graveyard Reclamation",
+     "Anyone who falls near a Gravebound, friend, enemy or animal, leaves a grave. A zombie raised from a grave rises stronger."
+    ],
+    [
+     "Infected",
+     "Zombie bites fill an enemy's Infected meter. When it fills, the enemy rots for 15 seconds, losing health and healing far less, and the Gravebound heals."
+    ],
+    [
+     "The horde",
+     "Up to 15 zombies follow a Gravebound at once. Each Art raises its own kind: guards, grabbers, swarms, a plague carrier, mortars and an abomination."
+    ]
+   ],
+   "techniques": [
+    [
+     "Raise Undead",
+     "1",
+     "Point at a grave or the ground up to 6 tiles away and a zombie claws its way up, follows you and bites any enemy near it. Raised from a grave, it has more health. Up to 15 zombies at once."
+    ],
+    [
+     "Grave Command",
+     "1",
+     "Order the ground up to 8 tiles away to give up its dead: two zombies rise there and guard the spot, biting the first enemy that comes near."
+    ],
+    [
+     "Grave Grasp",
+     "2",
+     "The ground cracks and two zombies burst out half a second later. An enemy caught in the crack is grabbed and held for a moment, hurt while held."
+    ],
+    [
+     "Rotting Barrage",
+     "2",
+     "Three zombies rise and swarm everyone in a small area, going for the most Infected first. Their bites spread the infection faster."
+    ],
+    [
+     "Decay Engine",
+     "3",
+     "Switch it on and your own health drains into a Decay meter while your zombies run faster than you and bite far faster. Every bite they land fills the meter back up."
+    ],
+    [
+     "Gravebound Command",
+     "3",
+     "Point at one enemy: for 8 seconds every zombie you have drops what it is doing and surrounds that enemy from all sides."
+    ],
+    [
+     "Plague Carrier",
+     "4",
+     "A bloated plague zombie rises inside a poison cloud that hurts and infects everyone near it. Destroy it and it bursts, infecting everyone around."
+    ],
+    [
+     "Grave Mortar",
+     "4",
+     "Two rooted zombies rise in open graves and lob rotting balls at enemies up to 12 tiles away. Each one's landing spot shows on the ground before it falls."
+    ],
+    [
+     "Graveyard Siege",
+     "5",
+     "Turn a patch of ground into a graveyard: zombies rise in waves, each sent after its own enemy, hunting the fully Infected first."
+    ],
+    [
+     "Undying Abomination",
+     "5",
+     "Stitch together a hulking abomination with twice a zombie's health and heavy blows. Every fourth blow slams the ground and knocks down everyone nearby."
+    ],
+    [
+     "Plague of the Damned",
+     "6",
+     "The Ultimate: its path shows on the ground, then a wall of green mist 20 tiles wide rolls forward. Everyone it touches is fully Infected and, for a few seconds, turns on their own allies."
+    ],
+    [
+     "Army of the Damned",
+     "6",
+     "The Ultimate: the ground around you splits in a huge ring, shown a moment before, and 20 extra zombies tear free and hunt everything nearby."
+    ]
+   ],
+   "clips": [
+    {
+     "id": "gravebound_raise_undead",
+     "file": "clips/gravebound_raise_undead.mp4",
+     "title": "Raise Undead",
+     "text": "A zombie claws its way up out of the ground beside the enemy and starts biting. Each bite fills the enemy's Infected meter, the green bar under its health.",
+     "date": "2026-12-20",
+     "rank": 1
+    },
+    {
+     "id": "gravebound_grave_command",
+     "file": "clips/gravebound_grave_command.mp4",
+     "title": "Grave Command",
+     "text": "The ground gives up two of its dead at once. They stand guard over the spot and bite the first enemy that comes near.",
+     "date": "2026-12-20",
+     "rank": 1
+    },
+    {
+     "id": "gravebound_grave_grasp",
+     "file": "clips/gravebound_grave_grasp.mp4",
+     "title": "Grave Grasp",
+     "text": "The ground cracks open under the enemy. Half a second later two zombies burst out, and the enemy is grabbed and held while they get to work.",
+     "date": "2026-12-20",
+     "rank": 2
+    },
+    {
+     "id": "gravebound_rotting_barrage",
+     "file": "clips/gravebound_rotting_barrage.mp4",
+     "title": "Rotting Barrage",
+     "text": "Three zombies rise in the middle of a group and swarm everyone near them, going for the most Infected first.",
+     "date": "2026-12-20",
+     "rank": 2
+    },
+    {
+     "id": "gravebound_decay_engine",
+     "file": "clips/gravebound_decay_engine.mp4",
+     "title": "Decay Engine",
+     "text": "Switched on, the Gravebound's own health drains into the Decay meter over its head, and its zombies bite far faster. Every bite they land fills the meter back up.",
+     "date": "2026-12-20",
+     "rank": 3
+    },
+    {
+     "id": "gravebound_gravebound_command",
+     "file": "clips/gravebound_gravebound_command.mp4",
+     "title": "Gravebound Command",
+     "text": "The Gravebound marks one enemy, and every zombie it has drops what it was doing and surrounds that enemy from all sides.",
+     "date": "2026-12-20",
+     "rank": 3
+    },
+    {
+     "id": "gravebound_plague_carrier",
+     "file": "clips/gravebound_plague_carrier.mp4",
+     "title": "Plague Carrier",
+     "text": "A bloated plague zombie rises inside a rolling poison cloud. Everyone caught in the cloud is hurt and infected.",
+     "date": "2026-12-20",
+     "rank": 4
+    },
+    {
+     "id": "gravebound_grave_mortar",
+     "file": "clips/gravebound_grave_mortar.mp4",
+     "title": "Grave Mortar",
+     "text": "Two zombies rise in open graves and lob rotting balls at enemies far away. A green mark on the ground shows where each one will land, so you can dodge it.",
+     "date": "2026-12-20",
+     "rank": 4
+    },
+    {
+     "id": "gravebound_graveyard_siege",
+     "file": "clips/gravebound_graveyard_siege.mp4",
+     "title": "Graveyard Siege",
+     "text": "The ground turns into a graveyard, with tombstones and open graves. Zombies rise from it in waves, each sent after its own enemy.",
+     "date": "2026-12-20",
+     "rank": 5
+    },
+    {
+     "id": "gravebound_undying_abomination",
+     "file": "clips/gravebound_undying_abomination.mp4",
+     "title": "Undying Abomination",
+     "text": "A hulking abomination is stitched together beside the enemy and hits with heavy blows. Every fourth blow slams the ground and knocks down everyone nearby.",
+     "date": "2026-12-20",
+     "rank": 5
+    },
+    {
+     "id": "gravebound_plague_of_the_damned",
+     "file": "clips/gravebound_plague_of_the_damned.mp4",
+     "title": "Rank 6: Plague of the Damned",
+     "text": "The Ultimate. Its path shows on the ground for a second, then a wall of green mist 20 tiles wide rolls forward. Everyone it touches is fully Infected and, for a few seconds, turns on their own allies.",
+     "date": "2026-12-20",
+     "rank": 6
+    },
+    {
+     "id": "gravebound_army_of_the_damned",
+     "file": "clips/gravebound_army_of_the_damned.mp4",
+     "title": "Rank 6: Army of the Damned",
+     "text": "The Ultimate. The ground around the Gravebound splits in a huge ring, shown a moment before, and 20 extra zombies tear free and hunt everything nearby.",
+     "date": "2026-12-20",
+     "rank": 6
+    }
+   ]
   }
  ],
  "roles": [
@@ -12461,6 +12653,10 @@
    "bruiser"
   ],
   "marionette": [
+   "summoner",
+   "controller"
+  ],
+  "gravebound": [
    "summoner",
    "controller"
   ]
