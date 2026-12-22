@@ -4,6 +4,11 @@
   {
    "date": "2026-12-22",
    "feature": "dungeons",
+   "text": "The Stormcrown Spire's bosses now have Ultimates of their own: Heaven's Gale, Shatter Cascade and a two-strike Crown of Storms, each shown on the ground two seconds before it lands so you can get clear."
+  },
+  {
+   "date": "2026-12-22",
+   "feature": "dungeons",
    "text": "The Stormcrown Spire's bosses now make a real entrance: the Abbot of Gales drops in on a whirlwind, the Glass Sentinel bursts out of its glass prison, and the Stormcrown comes down on a bolt of lightning."
   },
   {
@@ -12286,21 +12291,21 @@
      "id": "dungeons_the_abbot_of_gales",
      "file": "clips/dungeons_the_abbot_of_gales.mp4",
      "title": "The Abbot of Gales",
-     "text": "The master of the gale monks drops in on a roaring whirlwind on the first floor. A ring on the ground warns of his own whirlwind, which throws everyone in it 3 tiles away, and at half health he splits into himself and a mirror image.",
+     "text": "The master of the gale monks drops in on a roaring whirlwind on the first floor. A ring on the ground warns of his own whirlwind, which throws everyone in it 3 tiles away, and at half health he splits into himself and a mirror image. Worn down to a third, he calls Heaven's Gale: five wind lanes tear down the hall, and only the gaps between them are safe.",
      "date": "2026-12-22"
     },
     {
      "id": "dungeons_the_glass_sentinel",
      "file": "clips/dungeons_the_glass_sentinel.mp4",
      "title": "The Glass Sentinel",
-     "text": "The guardian of the frozen galleries bursts out of its glass prison when the doors lock behind you, scattering shards across the floor. Its shield only breaks when two players crack both of its cores together, one from the front and one from the back.",
+     "text": "The guardian of the frozen galleries bursts out of its glass prison when the doors lock behind you, scattering shards across the floor. Its shield only breaks when two players crack both of its cores together, one from the front and one from the back. Worn down to a third, it calls Shatter Cascade: three rings of ice burst outward one after another, each with a gap in a different place.",
      "date": "2026-12-22"
     },
     {
      "id": "dungeons_the_stormcrown",
      "file": "clips/dungeons_the_stormcrown.mp4",
      "title": "The Stormcrown",
-     "text": "The storm that wears a crown comes down on the roof on a huge bolt of lightning and leaves a glowing crater. When it takes to the air, only blows from 2 tiles away or more can reach it, and its dives scorch the ground.",
+     "text": "The storm that wears a crown comes down on the roof on a huge bolt of lightning and leaves a glowing crater. When it takes to the air, only blows from 2 tiles away or more can reach it, and its dives scorch the ground. Its Crown of Storms strikes the whole roof twice: shelter beside a lightning rod, and the second strike spares only two of them.",
      "date": "2026-12-22"
     }
    ]
