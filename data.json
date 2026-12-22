@@ -4,6 +4,11 @@
   {
    "date": "2026-12-22",
    "feature": "dungeons",
+   "text": "The Stormcrown Spire's bosses now make a real entrance: the Abbot of Gales drops in on a whirlwind, the Glass Sentinel bursts out of its glass prison, and the Stormcrown comes down on a bolt of lightning."
+  },
+  {
+   "date": "2026-12-22",
+   "feature": "dungeons",
    "text": "The Stormcrown Spire's three bosses are on video: the Abbot of Gales, the Glass Sentinel and the Stormcrown, each with its entrance."
   },
   {
@@ -12281,21 +12286,21 @@
      "id": "dungeons_the_abbot_of_gales",
      "file": "clips/dungeons_the_abbot_of_gales.mp4",
      "title": "The Abbot of Gales",
-     "text": "The master of the gale monks steps out of the wind on the first floor. A ring on the ground warns of his whirlwind, which throws everyone in it 3 tiles away, and at half health he splits into himself and a mirror image.",
+     "text": "The master of the gale monks drops in on a roaring whirlwind on the first floor. A ring on the ground warns of his own whirlwind, which throws everyone in it 3 tiles away, and at half health he splits into himself and a mirror image.",
      "date": "2026-12-22"
     },
     {
      "id": "dungeons_the_glass_sentinel",
      "file": "clips/dungeons_the_glass_sentinel.mp4",
      "title": "The Glass Sentinel",
-     "text": "The guardian of the frozen galleries wakes when the doors lock behind you. Its shield only breaks when two players crack both of its cores together, one from the front and one from the back.",
+     "text": "The guardian of the frozen galleries bursts out of its glass prison when the doors lock behind you, scattering shards across the floor. Its shield only breaks when two players crack both of its cores together, one from the front and one from the back.",
      "date": "2026-12-22"
     },
     {
      "id": "dungeons_the_stormcrown",
      "file": "clips/dungeons_the_stormcrown.mp4",
      "title": "The Stormcrown",
-     "text": "The storm that wears a crown lands on the roof in a flash of lightning. When it takes to the air, only blows from 2 tiles away or more can reach it.",
+     "text": "The storm that wears a crown comes down on the roof on a huge bolt of lightning and leaves a glowing crater. When it takes to the air, only blows from 2 tiles away or more can reach it, and its dives scorch the ground.",
      "date": "2026-12-22"
     }
    ]
