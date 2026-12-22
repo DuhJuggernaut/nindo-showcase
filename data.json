@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "news": [
+  {
+   "date": "2026-12-22",
+   "feature": "dungeons",
+   "text": "The Stormcrown Spire's three bosses are on video: the Abbot of Gales, the Glass Sentinel and the Stormcrown, each with its entrance."
+  },
   {
    "date": "2026-12-20",
    "feature": "gravebound",
@@ -12238,6 +12243,60 @@
      "title": "Helpers, the report and the pay",
      "text": "The South Village is outnumbered, so a player from the East Village signs up to help at their own mission desk. They fight for the Southern side and score the knockout. When the war ends, everyone who fought gets a war report, and the helper earns half the Nindo Points. For six hours the winners' missions pay 20% more, and the losing village's desk shows its missions paying 10% less.",
      "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "dungeons",
+   "group": "world",
+   "name": "Dungeons",
+   "title": "The Stormcrown Spire",
+   "colour": "#7fb3e0",
+   "status": "Built: the Sealed Crypt, Ashfang Mine and the Stormcrown Spire",
+   "progress": [
+    3,
+    3
+   ],
+   "intro": "Dungeons mix exploring and fighting, and every player walks the same halls. The Stormcrown Spire is a storm-wrapped monastery tower, three floors high, with a boss waiting at the end of each floor. Every family brings its own Arts inside.",
+   "how": [
+    [
+     "A boss on every floor",
+     "The Abbot of Gales guards the monastery, the Glass Sentinel the frozen galleries, and the Stormcrown waits on the roof."
+    ],
+    [
+     "They make an entrance",
+     "Each boss arrives with its name card and a moment of its own: the Abbot steps out of the wind, the Sentinel wakes, the Stormcrown lands. Nobody can hurt it until it is done."
+    ],
+    [
+     "Work as a team",
+     "The Glass Sentinel's shield breaks only when both of its cores crack together, one from the front and one from the back."
+    ],
+    [
+     "Warnings first",
+     "Big blows mark the ground before they land, so you can get out of the way."
+    ]
+   ],
+   "clips": [
+    {
+     "id": "dungeons_the_abbot_of_gales",
+     "file": "clips/dungeons_the_abbot_of_gales.mp4",
+     "title": "The Abbot of Gales",
+     "text": "The master of the gale monks steps out of the wind on the first floor. A ring on the ground warns of his whirlwind, which throws everyone in it 3 tiles away, and at half health he splits into himself and a mirror image.",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "dungeons_the_glass_sentinel",
+     "file": "clips/dungeons_the_glass_sentinel.mp4",
+     "title": "The Glass Sentinel",
+     "text": "The guardian of the frozen galleries wakes when the doors lock behind you. Its shield only breaks when two players crack both of its cores together, one from the front and one from the back.",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "dungeons_the_stormcrown",
+     "file": "clips/dungeons_the_stormcrown.mp4",
+     "title": "The Stormcrown",
+     "text": "The storm that wears a crown lands on the roof in a flash of lightning. When it takes to the air, only blows from 2 tiles away or more can reach it.",
+     "date": "2026-12-22"
     }
    ]
   },
