@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-22",
+   "feature": "soulbound",
+   "text": "New design: Soulbound, the sixth dark family of the East Village. A bound soul fights beside them, shares their friends' wounds and drains the life out of enemies."
+  },
+  {
+   "date": "2026-12-22",
    "feature": "dungeons",
    "text": "The Stormcrown Spire's bosses now have Ultimates of their own: Heaven's Gale, Shatter Cascade and a two-strike Crown of Storms, each shown on the ground two seconds before it lands so you can get clear."
   },
@@ -12554,6 +12559,108 @@
      "rank": 6
     }
    ]
+  },
+  {
+   "id": "soulbound",
+   "group": "families",
+   "name": "Soulbound",
+   "title": "The Pact of Two Souls",
+   "colour": "#a78bfa",
+   "status": "Designed",
+   "progress": [
+    0,
+    6
+   ],
+   "intro": "The sixth of eight dark families coming to the East Village. A Soulbound never fights alone: a bound soul floats at their shoulder, fires beside them, carries their pacts to friends and pulls the life out of enemies. They take part of their friends' wounds, heal from the blows those friends land, and grow stronger whenever someone falls nearby.",
+   "how": [
+    [
+     "Bound Soul",
+     "A soul of pale violet flame floats beside every Soulbound. Each punch, kick or kunai sends a soul bolt from it at the same target. It can't be hit or destroyed."
+    ],
+    [
+     "Soul Pact",
+     "Soul bolts and Arts build up soul energy inside an enemy. Fill it and they are Soul Pacted: the Soulbound and their squad see them through walls and stealth for a while."
+    ],
+    [
+     "Shared Soul",
+     "Up to three friends can be Soul Pacted too. The Soulbound takes a fifth of every blow they take, and heals a little from every blow they land."
+    ],
+    [
+     "Soul Harvest",
+     "When anyone falls near a Soulbound, friend, enemy or animal, the soul drifts into their companion and heals them."
+    ],
+    [
+     "Soul Meter",
+     "Fighting, healing and souls fill a meter. When it's full, the next Art is Empowered: stronger hits, bigger heals, tougher shields."
+    ],
+    [
+     "Beyond the fight",
+     "A Soulbound sees the knocked-down nearby as soul flames, can stand where someone fell to see who struck them down, and can send their soul to hand an item to a squad mate."
+    ]
+   ],
+   "techniques": [
+    [
+     "Twin Soul Blast",
+     "1",
+     "You and your soul each fire a bolt at an enemy. If both hit, the second hits harder."
+    ],
+    [
+     "Soul Link",
+     "1",
+     "Your soul flies to a friend and ties you together: you take part of their wounds and heal from the blows they land."
+    ],
+    [
+     "Soul Piercer",
+     "2",
+     "You and your soul fire one blast that tears through every enemy in a long line, hitting the Soul Pacted hardest."
+    ],
+    [
+     "Soul Drain",
+     "2",
+     "Your soul reaches out and drains an enemy for a few seconds, healing you. Get too far away or behind a wall and it breaks."
+    ],
+    [
+     "Soul Barrier",
+     "3",
+     "Your soul wraps a friend, or you, in a shield. If it breaks, it bursts and hurts the enemies around."
+    ],
+    [
+     "Soul Exchange",
+     "3",
+     "Switch it on and your soul pours your own life into your linked friends, healing them while it costs you."
+    ],
+    [
+     "Soul Detonation",
+     "4",
+     "Set off the soul energy built up inside a Soul Pacted enemy: the more there is, the bigger the blast."
+    ],
+    [
+     "Soul Sanctuary",
+     "4",
+     "A bed of soul flames that heals friends standing in it and fills enemies inside with soul energy."
+    ],
+    [
+     "Twin Soul Barrage",
+     "5",
+     "You and your soul fire wave after wave of bolts into a wide cone, hitting the Soul Pacted hardest."
+    ],
+    [
+     "Soul Reclamation",
+     "5",
+     "Your soul tears at every Soul Pacted enemy nearby at once, sharing the stolen life between you and your friends."
+    ],
+    [
+     "Soul Overwrite",
+     "6",
+     "The Ultimate: its path lights up on the ground, then you and your soul roll forward as one huge wave of soul flame. Everyone it touches is Soul Pacted and staggered."
+    ],
+    [
+     "Eternal Covenant",
+     "6",
+     "The Ultimate: you merge with your soul, which grows to twice your height and fires at Soul Pacted enemies by itself while your links to friends grow stronger."
+    ]
+   ],
+   "clips": []
   }
  ],
  "roles": [
@@ -12728,6 +12835,10 @@
   "gravebound": [
    "summoner",
    "controller"
+  ],
+  "soulbound": [
+   "support",
+   "dps"
   ]
  }
 }
