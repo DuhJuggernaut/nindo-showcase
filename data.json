@@ -4,6 +4,11 @@
   {
    "date": "2026-12-23",
    "feature": "soulbound",
+   "text": "Soul Sanctuary, Twin Soul Barrage and Soul Reclamation got sharper new looks."
+  },
+  {
+   "date": "2026-12-23",
+   "feature": "soulbound",
    "text": "Soulbound Ranks 1 to 5 are now on the page, with the bound soul's new look."
   },
   {
@@ -12776,7 +12781,7 @@
      "id": "soulbound_soul_sanctuary",
      "file": "clips/soulbound_soul_sanctuary.mp4",
      "title": "Rank 4: Soul Sanctuary",
-     "text": "Raise a bed of soul flames 4 tiles across. Friends inside heal over time, and enemies standing in it fill with soul energy.",
+     "text": "Raise a bed of soul flames 4 tiles across, ringed by small souls with their hands raised. Friends inside heal on every beat, and enemies standing in it fill with soul energy.",
      "date": "2026-12-23",
      "rank": 4
     },
@@ -12792,7 +12797,7 @@
      "id": "soulbound_soul_reclamation",
      "file": "clips/soulbound_soul_reclamation.mp4",
      "title": "Rank 5: Soul Reclamation",
-     "text": "Your soul swells and reaches out to tear at every enemy carrying a Soul Pact nearby, healing you and the friends around you.",
+     "text": "Your soul swells and its clawed arms tear at every enemy carrying a Soul Pact nearby, ripping shreds of soul out of them to heal you and the friends around you.",
      "date": "2026-12-23",
      "rank": 5
     }
