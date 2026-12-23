@@ -4,6 +4,11 @@
   {
    "date": "2026-12-23",
    "feature": "soulbound",
+   "text": "Eternal Covenant got bigger: your merged soul now towers four times your height."
+  },
+  {
+   "date": "2026-12-23",
+   "feature": "soulbound",
    "text": "Soul Overwrite got bigger: the wave now rolls 40 tiles down a lane 20 tiles wide."
   },
   {
@@ -12713,7 +12718,7 @@
      "id": "soulbound_eternal_covenant",
      "file": "clips/soulbound_eternal_covenant.mp4",
      "title": "Rank 6: Eternal Covenant",
-     "text": "Your soul dives into your back and rises behind you twice your height, its clawed hands on your shoulders and your eyes gone black. For 15 seconds it flicks soul bolts at Soul Pacted enemies by itself, and every hit you land Soul Pacts at once.",
+     "text": "Your soul dives into your back and rises behind you four times your height, standing in a pool of soul fire with its clawed hands closed round you and your eyes gone black. For 15 seconds it flicks soul bolts at Soul Pacted enemies by itself, and every hit you land Soul Pacts at once.",
      "date": "2026-12-23",
      "rank": 6
     }
