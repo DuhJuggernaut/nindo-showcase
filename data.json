@@ -4,6 +4,11 @@
   {
    "date": "2026-12-23",
    "feature": "soulbound",
+   "text": "Soul Overwrite got bigger: the wave now rolls 40 tiles down a lane 20 tiles wide."
+  },
+  {
+   "date": "2026-12-23",
+   "feature": "soulbound",
    "text": "Soulbound's Ultimates are on video: watch your soul grow into a giant and roll down a lane as a wave of soul flame, or merge with you and stand over you with its hands on your shoulders."
   },
   {
@@ -12700,7 +12705,7 @@
      "id": "soulbound_soul_overwrite",
      "file": "clips/soulbound_soul_overwrite.mp4",
      "title": "Rank 6: Soul Overwrite",
-     "text": "Its path lights up on the ground, then your soul rises as a giant and rolls 20 tiles down the lane as a wave of soul flame, raking the ground with its claws. Everyone it touches has their soul torn loose, then it rears up and slams down at the end, leaving the lane burnt violet-black.",
+     "text": "Its path lights up on the ground, then your soul rises as a giant and rolls 40 tiles down a lane 20 tiles wide as a wave of soul flame, raking the ground with its claws. Everyone it touches has their soul torn loose, then it rears up and slams down at the end, leaving the lane burnt violet-black.",
      "date": "2026-12-23",
      "rank": 6
     },
