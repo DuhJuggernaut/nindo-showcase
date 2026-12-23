@@ -4,6 +4,11 @@
   {
    "date": "2026-12-23",
    "feature": "soulbound",
+   "text": "Soulbound Ranks 1 to 5 are now on the page, with the bound soul's new look."
+  },
+  {
+   "date": "2026-12-23",
+   "feature": "soulbound",
    "text": "Your bound soul got a new look: it now floats at your shoulder as a small version of the giant soul of the Ultimates."
   },
   {
@@ -12726,6 +12731,70 @@
      "text": "Your soul dives into your back and rises behind you four times your height, standing in a pool of soul fire with its clawed hands closed round you and your eyes gone black. For 15 seconds it flicks soul bolts at Soul Pacted enemies by itself, and every hit you land Soul Pacts at once.",
      "date": "2026-12-23",
      "rank": 6
+    },
+    {
+     "id": "soulbound_twin_soul_blast",
+     "file": "clips/soulbound_twin_soul_blast.mp4",
+     "title": "Rank 1: Twin Soul Blast",
+     "text": "You and the soul at your side each fire a skull of soul flame at an enemy. Every hit builds soul energy in them, and the second bolt hits harder when both land.",
+     "date": "2026-12-23",
+     "rank": 1
+    },
+    {
+     "id": "soulbound_soul_piercer",
+     "file": "clips/soulbound_soul_piercer.mp4",
+     "title": "Rank 2: Soul Piercer",
+     "text": "You and your soul fire one beam 12 tiles straight ahead. It tears through every enemy in its path and throws each one 3 tiles back, leaving a burnt line on the ground.",
+     "date": "2026-12-23",
+     "rank": 2
+    },
+    {
+     "id": "soulbound_soul_drain",
+     "file": "clips/soulbound_soul_drain.mp4",
+     "title": "Rank 2: Soul Drain",
+     "text": "Your soul reaches out a long clawed arm and grips an enemy, draining them for 3 seconds and healing you while you walk slowly.",
+     "date": "2026-12-23",
+     "rank": 2
+    },
+    {
+     "id": "soulbound_soul_barrier",
+     "file": "clips/soulbound_soul_barrier.mp4",
+     "title": "Rank 3: Soul Barrier",
+     "text": "Your soul rises behind a friend, or you, and wraps them in its arms inside a ring of soul flame: a shield that bursts outward and hurts nearby enemies if it breaks.",
+     "date": "2026-12-23",
+     "rank": 3
+    },
+    {
+     "id": "soulbound_soul_detonation",
+     "file": "clips/soulbound_soul_detonation.mp4",
+     "title": "Rank 4: Soul Detonation",
+     "text": "Point at an enemy full of soul energy and your soul sets it off: a pillar of soul fire erupts out of them, throws them back and leaves a crater.",
+     "date": "2026-12-23",
+     "rank": 4
+    },
+    {
+     "id": "soulbound_soul_sanctuary",
+     "file": "clips/soulbound_soul_sanctuary.mp4",
+     "title": "Rank 4: Soul Sanctuary",
+     "text": "Raise a bed of soul flames 4 tiles across. Friends inside heal over time, and enemies standing in it fill with soul energy.",
+     "date": "2026-12-23",
+     "rank": 4
+    },
+    {
+     "id": "soulbound_twin_soul_barrage",
+     "file": "clips/soulbound_twin_soul_barrage.mp4",
+     "title": "Rank 5: Twin Soul Barrage",
+     "text": "You and your soul fire three waves of soul bolts into a wide cone. The early waves push enemies back; the last one throws them 5 tiles and scorches the ground where they land.",
+     "date": "2026-12-23",
+     "rank": 5
+    },
+    {
+     "id": "soulbound_soul_reclamation",
+     "file": "clips/soulbound_soul_reclamation.mp4",
+     "title": "Rank 5: Soul Reclamation",
+     "text": "Your soul swells and reaches out to tear at every enemy carrying a Soul Pact nearby, healing you and the friends around you.",
+     "date": "2026-12-23",
+     "rank": 5
     }
    ]
   }
