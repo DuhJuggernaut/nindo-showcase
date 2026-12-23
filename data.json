@@ -12800,6 +12800,13 @@
      "text": "Your soul swells and its clawed arms tear at every enemy carrying a Soul Pact nearby, ripping shreds of soul out of them to heal you and the friends around you.",
      "date": "2026-12-23",
      "rank": 5
+    },
+    {
+     "id": "soulbound_soul_exchange",
+     "file": "clips/soulbound_soul_exchange.mp4",
+     "title": "Rank 3: Soul Exchange",
+     "text": "Switch it on and soul flames burst around you as your soul presses its silver mask onto your face. You wear the mask while your life pours into your Soul Pacted friends, healing them every second.",
+     "date": "2026-12-23"
     }
    ]
   }
