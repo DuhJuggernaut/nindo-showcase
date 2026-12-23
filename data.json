@@ -4,6 +4,11 @@
   {
    "date": "2026-12-22",
    "feature": "soulbound",
+   "text": "Soulbound's third rank: Soul Barrier wraps a friend in soul flame that soaks their wounds and bursts when it breaks, and Soul Exchange pours the Soulbound's own life into their friends."
+  },
+  {
+   "date": "2026-12-22",
+   "feature": "soulbound",
    "text": "Soulbound's second rank: Soul Piercer burns a 12-tile lane through every enemy in its path and throws them back, and Soul Drain grips an enemy with the bound soul and pulls their life into you."
   },
   {
@@ -12578,7 +12583,7 @@
    "colour": "#a78bfa",
    "status": "Being built",
    "progress": [
-    2,
+    3,
     6
    ],
    "intro": "The sixth of eight dark families coming to the East Village. A Soulbound never fights alone: a bound soul floats at their shoulder, fires beside them, carries their pacts to friends and pulls the life out of enemies. They take part of their friends' wounds, heal from the blows those friends land, and grow stronger whenever someone falls nearby.",
