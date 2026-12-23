@@ -4,6 +4,11 @@
   {
    "date": "2026-12-22",
    "feature": "soulbound",
+   "text": "Soulbound's first rank is being built: the bound soul now floats at their shoulder and fires beside every blow, Twin Soul Blast sends two soul bolts, and Soul Link ties a friend so the Soulbound takes a share of their wounds."
+  },
+  {
+   "date": "2026-12-22",
+   "feature": "soulbound",
    "text": "New design: Soulbound, the sixth dark family of the East Village. A bound soul fights beside them, shares their friends' wounds and drains the life out of enemies."
   },
   {
@@ -12566,9 +12571,9 @@
    "name": "Soulbound",
    "title": "The Pact of Two Souls",
    "colour": "#a78bfa",
-   "status": "Designed",
+   "status": "Being built",
    "progress": [
-    0,
+    1,
     6
    ],
    "intro": "The sixth of eight dark families coming to the East Village. A Soulbound never fights alone: a bound soul floats at their shoulder, fires beside them, carries their pacts to friends and pulls the life out of enemies. They take part of their friends' wounds, heal from the blows those friends land, and grow stronger whenever someone falls nearby.",
