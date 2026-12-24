@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "news": [
+  {
+   "date": "2026-12-24",
+   "feature": "dungeons",
+   "text": "The Drowned Shrine is finished: at the bottom of the shrine, in the Drowned Altar, the Tide Oracle decides where the water goes, and the last of her three stages ends in her Ultimate, Tidal Collapse."
+  },
   {
    "date": "2026-12-23",
    "feature": "soulbound",
@@ -12372,6 +12377,27 @@
      "title": "The Stormcrown",
      "text": "The storm that wears a crown comes down on the roof on a huge bolt of lightning and leaves a glowing crater. When it takes to the air, only blows from 2 tiles away or more can reach it, and its dives scorch the ground. Its Crown of Storms strikes the whole roof twice: shelter beside a lightning rod, and the second strike spares only two of them.",
      "date": "2026-12-22"
+    },
+    {
+     "id": "dungeons_the_tide_oracle",
+     "file": "clips/dungeons_the_tide_oracle.mp4",
+     "title": "The Tide Oracle",
+     "text": "At the bottom of the Drowned Shrine the door comes down behind you, and the Tide Oracle rises out of her altar on a column of sea water. She is three times your height and can't be hurt while she rises. Rings on the floor warn of her whirlpools a second before they open: they pull you toward their middle and hurt for as long as you stay in them. A line on the ground warns of her Undertow Lash just before it cracks out.",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "dungeons_the_flood",
+     "file": "clips/dungeons_the_flood.mp4",
+     "title": "The Flood",
+     "text": "Worn down to two thirds, she raises her arms. The edge of the room glows for two seconds, and then the sea pours in waist-deep. Only six raised stones stay dry, and a stone gives way after 20 seconds with someone standing on it, so you have to keep moving between them while Brine Lurkers come up out of the water.",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "dungeons_tidal_collapse",
+     "file": "clips/dungeons_tidal_collapse.mp4",
+     "title": "Tidal Collapse",
+     "text": "Worn down to a third, she drains the room all at once and leaves fish, weed and planks across the floor. Then she calls her Ultimate, Tidal Collapse. The walls glow for two seconds, leaving one dry gap, and a wave crashes in from every wall. Stand in the gap or take a heavy blow. She calls it again every minute and attacks faster until she falls.",
+     "date": "2026-12-24"
     }
    ]
   },
