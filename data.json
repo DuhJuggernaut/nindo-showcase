@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-24",
+   "feature": "dungeon_hard",
+   "text": "Hard versions of all four dungeons are being designed: made for groups of three, with new dangers in every dungeon and new moves for their bosses."
+  },
+  {
+   "date": "2026-12-24",
    "feature": "dungeons",
    "text": "The Drowned Shrine is finished: at the bottom of the shrine, in the Drowned Altar, the Tide Oracle decides where the water goes, and the last of her three stages ends in her Ultimate, Tidal Collapse."
   },
@@ -12332,10 +12337,10 @@
    "name": "Dungeons",
    "title": "The Stormcrown Spire",
    "colour": "#7fb3e0",
-   "status": "Built: the Sealed Crypt, Ashfang Mine and the Stormcrown Spire",
+   "status": "Built: the Sealed Crypt, Ashfang Mine, the Stormcrown Spire and the Drowned Shrine",
    "progress": [
-    3,
-    3
+    4,
+    4
    ],
    "intro": "Dungeons mix exploring and fighting, and every player walks the same halls. The Stormcrown Spire is a storm-wrapped monastery tower, three floors high, with a boss waiting at the end of each floor. Every family brings its own Arts inside.",
    "how": [
@@ -12400,6 +12405,46 @@
      "date": "2026-12-24"
     }
    ]
+  },
+  {
+   "id": "dungeon_hard",
+   "group": "world",
+   "name": "Hard Dungeons",
+   "title": "Every dungeon, on Hard",
+   "colour": "#c2414b",
+   "status": "Being designed: Hard versions of all four dungeons",
+   "progress": [
+    0,
+    4
+   ],
+   "intro": "Clear a dungeon and its Hard version opens: the same halls, darker and lit in cold red, made for a group of three. Hard isn't just tougher enemies. Every dungeon gets new dangers to read and answer, and its bosses learn new moves.",
+   "how": [
+    [
+     "Opened by a clear",
+     "Clear a dungeon on Normal and its door lets you choose Hard. In a group, one player who has cleared it opens Hard for everyone with them."
+    ],
+    [
+     "Its own halls",
+     "Hard runs happen in their own copy of the dungeon, shared by everyone on Hard, so nobody on Normal walks into them by surprise."
+    ],
+    [
+     "Made for three",
+     "Enemies are set for a group of three, and every fight room has elites with an Art of their own. A solo clear is a real feat."
+    ],
+    [
+     "New dangers",
+     "Spike waves run down the Crypt's corridor, the Mine's lamps go out, a gale blows through the Spire, and the Shrine's tide comes in faster."
+    ],
+    [
+     "New boss moves",
+     "The Crypt Warden and the Furnace Oni get Ultimates of their own, the Abbot of Gales splits into three, and the Tide Oracle's Tidal Collapse comes twice."
+    ],
+    [
+     "Better rewards",
+     "Twice the Embers, an extra material, rare drops four times as often, a material found only on Hard, and a best grade of its own."
+    ]
+   ],
+   "clips": []
   },
   {
    "id": "arena",
