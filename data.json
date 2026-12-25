@@ -3,6 +3,11 @@
  "news": [
   {
    "date": "2026-12-25",
+   "feature": "marionette",
+   "text": "Arts that switch on now play their own moment on screen: Master of Strings, Decay Engine, Mantle of the Mountain, Bloodfiend Transformation, Ivory Juggernaut, Chocolate Tempering and Fluid Form."
+  },
+  {
+   "date": "2026-12-25",
    "feature": "enemy-arts",
    "text": "Wild enemies with Arts of their own are on video: the Ember Cinderling, Mire Crocodile, Spitting Viper, Briarcrown Stag and Gloamstep Fox. Every Art is marked on the ground first, so you can step out of it."
   },
@@ -12347,6 +12352,14 @@
      "title": "Rank 6: Living Marionette",
      "text": "Ultimate. Your own body opens into a battle puppet for 20 seconds, with blades along your forearms and strings from your fingertips. Hold F to spray poison mist from your chest; press V to reel an enemy in on your strings and stab it with a back blade.",
      "date": "2026-12-14"
+    },
+    {
+     "id": "marionette_master_of_strings_switching_on",
+     "file": "clips/marionette_master_of_strings_switching_on.mp4",
+     "title": "Rank 3: Master of Strings, switching on",
+     "text": "Your hands rise between red curtains and gold strings snap tight from every fingertip, then your puppets fight harder.",
+     "date": "2026-12-25",
+     "rank": 3
     }
    ]
   },
