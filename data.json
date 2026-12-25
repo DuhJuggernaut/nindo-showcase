@@ -12813,6 +12813,14 @@
      "text": "The Ultimate. The ground around the Gravebound splits in a huge ring, shown a moment before, and 20 extra zombies tear free and hunt everything nearby.",
      "date": "2026-12-20",
      "rank": 6
+    },
+    {
+     "id": "gravebound_decay_engine_switching_on",
+     "file": "clips/gravebound_decay_engine_switching_on.mp4",
+     "title": "Rank 3: Decay Engine, switching on",
+     "text": "Veins crawl up your arm and glow green with every heartbeat as rot steams off it: the Decay Engine is running.",
+     "date": "2026-12-25",
+     "rank": 3
     }
    ]
   },
