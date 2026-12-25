@@ -5517,6 +5517,22 @@
      "title": "Skin tones with Dark chocolate",
      "text": "After picking Dark chocolate, the skin list offers the six deeper tones. The lighter ones are greyed out.",
      "date": "2026-12-05"
+    },
+    {
+     "id": "chocolateborn_chocolate_tempering_switching",
+     "file": "clips/chocolateborn_chocolate_tempering_switching.mp4",
+     "title": "Rank 3: Chocolate Tempering, switching",
+     "text": "A snap of the fingers sets the chocolate into a hard bar (SNAP!), and the next snap melts it back to a boil (BOIL!).",
+     "date": "2026-12-25",
+     "rank": 3
+    },
+    {
+     "id": "chocolateborn_fluid_form_switching_on",
+     "file": "clips/chocolateborn_fluid_form_switching_on.mp4",
+     "title": "Rank 5: Fluid Form, switching on",
+     "text": "Your raised hand melts from the fingertips down and slumps into a glossy puddle, then you flow away.",
+     "date": "2026-12-25",
+     "rank": 5
     }
    ],
    "techniques": [
