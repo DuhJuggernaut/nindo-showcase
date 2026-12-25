@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "news": [
+  {
+   "date": "2026-12-25",
+   "feature": "enemy-arts",
+   "text": "Wild enemies with Arts of their own are on video: the Ember Cinderling, Mire Crocodile, Spitting Viper, Briarcrown Stag and Gloamstep Fox. Every Art is marked on the ground first, so you can step out of it."
+  },
   {
    "date": "2026-12-24",
    "feature": "dungeon_hard",
@@ -10571,6 +10576,113 @@
      "Avalanche Cataclysm",
      "Below 30% health",
      "A lair-wide avalanche; only the shelter survives."
+    ]
+   ]
+  },
+  {
+   "id": "enemy-arts",
+   "group": "world",
+   "name": "Enemy Arts",
+   "title": "Wild enemies with Arts of their own",
+   "colour": "#e0703a",
+   "status": "Complete",
+   "progress": [
+    1,
+    1
+   ],
+   "intro": "Some wild enemies fight with an Art of their own. Every one is marked on the ground before it lands, so a player who reads the warning can step out of it. Each enemy also has an element, one weakness and one resistance, which you learn by hitting it.",
+   "how": [
+    [
+     "Read the warning",
+     "Each enemy Art shows its area on the ground first, for about a second. Step out of it and it misses."
+    ],
+    [
+     "Rare enemies",
+     "About 1 in 8 Cinderlings, saltwater crocodiles and Glasssand vipers is a rare one, with a coloured rim, twice the health and an Art."
+    ],
+    [
+     "Elements",
+     "Heavy blows and enemy Arts can leave you BURNED, SOAKED, WEIGHTED, VENOM or SHADED."
+    ],
+    [
+     "Weaknesses",
+     "Each enemy takes more from one kind of blow and less from another. A weak spot shows as a big yellow number with WEAK!, a resisted one as a small grey number."
+    ],
+    [
+     "Learn them by hunting",
+     "The first hit that finds a weakness or resistance adds it to your bestiary and to the enemy's target frame."
+    ]
+   ],
+   "clips": [
+    {
+     "id": "enemy_arts_ember_lunge",
+     "file": "clips/enemy_arts_ember_lunge.mp4",
+     "title": "Ember Cinderling: Ember Lunge",
+     "text": "Its 4-tile line lights up on the ground. Step aside and it dashes past; stand in it and it sets you BURNED, leaving fire along the line.",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "enemy_arts_undertow",
+     "file": "clips/enemy_arts_undertow.mp4",
+     "title": "Mire Crocodile: Undertow",
+     "text": "A swirling ring of water marks 2 tiles round it. Get out in time, or be dragged in and SOAKED.",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "enemy_arts_spit_pool",
+     "file": "clips/enemy_arts_spit_pool.mp4",
+     "title": "Spitting Viper: Spit Pool",
+     "text": "It marks the ground at your feet, then spits a pool of venom that stays for 4 seconds. Stay in it and the VENOM keeps biting.",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "enemy_arts_rock_toss",
+     "file": "clips/enemy_arts_rock_toss.mp4",
+     "title": "Briarcrown Stag: Rock Toss",
+     "text": "A circle marks where its boulder will fall. Dodge the first; the second lands and leaves you WEIGHTED.",
+     "date": "2026-12-25"
+    },
+    {
+     "id": "enemy_arts_shadow_step",
+     "file": "clips/enemy_arts_shadow_step.mp4",
+     "title": "Gloamstep Fox: Shadow Step",
+     "text": "It marks the ground behind you, blinks there and strikes from the dark, leaving you SHADED.",
+     "date": "2026-12-25"
+    }
+   ],
+   "table": {
+    "title": "Enemy Arts",
+    "cols": [
+     "Art",
+     "Who uses it",
+     "What it does"
+    ]
+   },
+   "techniques": [
+    [
+     "Ember Lunge",
+     "Ember Cinderling",
+     "Warns a 4-tile line, then dashes along it and leaves a burning strip. BURNED."
+    ],
+    [
+     "Undertow",
+     "Mire Crocodile",
+     "Warns a ring 2 tiles round itself, then pulls everyone in it 1 tile closer. SOAKED."
+    ],
+    [
+     "Spit Pool",
+     "Spitting Viper",
+     "Warns a puddle at your feet; it stays 4 seconds and poisons whoever stands in it. VENOM."
+    ],
+    [
+     "Rock Toss",
+     "Briarcrown Stag, Hornbacks in the mine",
+     "Warns a circle at your feet, then a boulder lands there. WEIGHTED."
+    ],
+    [
+     "Shadow Step",
+     "Gloamstep Fox, Lantern-Eater, Crypt Warden",
+     "Marks the ground behind you, then blinks there and strikes. SHADED."
     ]
    ]
   },
