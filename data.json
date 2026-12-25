@@ -11951,6 +11951,14 @@
      "title": "Crimson Apocalypse",
      "text": "The Ultimate: blood gathers from every pool, the warning shows, and a crimson blast 24 tiles across goes off.",
      "date": "2026-12-12"
+    },
+    {
+     "id": "bloodbound_bloodfiend_transformation_switching_on",
+     "file": "clips/bloodbound_bloodfiend_transformation_switching_on.mp4",
+     "title": "Rank 5: Bloodfiend Transformation, switching on",
+     "text": "Your eyes turn red and weep blood, fangs grow and wings burst open behind you, then you become the Bloodfiend.",
+     "date": "2026-12-25",
+     "rank": 5
     }
    ]
   },
